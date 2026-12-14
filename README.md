@@ -1,7 +1,7 @@
 # sop-llm-dataset
 
-We checked decompression of SODA and three small E23 syntax datasets.<br>
-The new modules contain 832 examples in four compressed parts, including 64 Wikipedia definitions.<br>
+We checked decompression of SODA and four small E23 syntax datasets.<br>
+The pilot contains 832 examples and a separate 384-example dialogue extension.<br>
 Keep the compressed parts here and pin each domain with its manifest in [sop-wireVM](https://github.com/ml-circuits-research/sop-wireVM).
 
 ## Using the data
@@ -48,3 +48,8 @@ the decompressed sources.csv.gz as well as the ordered parts.
 * **knowledge-humor-v1** contains 16 project-written two-sentence jokes in 64
   examples. The prompts and jokes were created for this experiment with AI assistance.
   No mined joke collection is included.
+
+The separate **knowledge-dialog-v1** extension reuses the two ConceptNet statements
+for the first 32 subjects in the E23 seeded ordering. It adds 128 two-fact answers
+and 256 follow-ups. The first_id and second_id columns refer to knowledge-objects-v1
+source rows. The same ConceptNet attribution and CC BY 4.0 license apply.
