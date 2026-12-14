@@ -1,12 +1,18 @@
 # sop-llm-dataset
 
-We checked 137,799 new English Wikipedia definitions against the source paragraphs.<br>
-The nine E31 domains contain 1,636,018 wires, including 1,006,751 target wires.<br>
+We checked 143,480 new English Wikipedia definitions against the source paragraphs.<br>
+The nine E31 domains contain 1,707,445 wires, including 1,052,177 target wires.<br>
 Use the pinned manifests in sop-wireVM. Keep raw articles and public evaluation tasks outside the training dataset.
 
 ## E31 · Distinct articles
 
-The breadth-*-v1 modules contain one short question and definition per article.
+The breadth-*-v1 modules and additive breadth-*-v2 modules contain one short
+question and definition per article. Use both sets together. The 137,799 original
+rows and 5,681 additional articles have disjoint Wikipedia page IDs.
+The supplement covers 5,674 cases whose answer needed an expanded inventory of
+literal values and seven needing a different reader. The latter include six rVSS
+and one brainVSS answer. The manifest's answer_reader field identifies overrides.
+The user question always uses spacy-direct.
 Each item ID starts with its page ID. Every sources-NNN.csv.gz row has an article
 and contributor history link, the raw shard name, a zero-based row and a half-open
 character range in the original text. The two SHA-256 values cover the original
