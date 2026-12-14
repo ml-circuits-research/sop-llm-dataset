@@ -1,8 +1,13 @@
 # sop-llm-dataset
 
-We checked compressed SODA, E23 knowledge and ten E24 skill modules.<br>
-E23 contains 1,216 examples and E24 contains 7,600 scripted examples.<br>
+We checked five E27 training domains through the compressed CSV loader.<br>
+They contain 13,965 examples in 50 parts, each with up to 1,000 physical lines.<br>
 Keep the compressed parts here and pin each domain with its manifest in [sop-wireVM](https://github.com/ml-circuits-research/sop-wireVM).
+
+The scene-*-v1 modules cover activities, travel, animals, belongings and events.
+They contain AI-authored English training dialogues with spaCy-direct Syntax readings.
+Each has single exchanges, updates and changes of topic. All rows use the training split.
+The generator and pinned manifests are in [E27](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e27_topics).
 
 ## Using the data
 
