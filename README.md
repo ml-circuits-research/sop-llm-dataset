@@ -1,8 +1,22 @@
 # sop-llm-dataset
 
-We validated 25 knowledge modules for the three-generator comparison in E29.<br>
-They add 111,837 training examples. The Simple English subset reserves 1,078 articles for testing.<br>
-Keep the compressed parts here and pin each domain with its manifest in [sop-wireVM](https://github.com/ml-circuits-research/sop-wireVM).
+We checked 137,799 new English Wikipedia definitions against the source paragraphs.<br>
+The nine E31 domains contain 1,636,018 wires, including 1,006,751 target wires.<br>
+Use the pinned manifests in sop-wireVM. Keep raw articles and public evaluation tasks outside the training dataset.
+
+## E31 · Distinct articles
+
+The breadth-*-v1 modules contain one short question and definition per article.
+Each item ID starts with its page ID. Every sources-NNN.csv.gz row has an article
+and contributor history link, the raw shard name, a zero-based row and a half-open
+character range in the original text. The two SHA-256 values cover the original
+first paragraph and the normalized answer separately, both encoded in UTF-8.
+The [snapshot from English Wikipedia contributors](https://huggingface.co/datasets/wikimedia/wikipedia/tree/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.en)
+uses shards 1 through 10. We removed parenthetical text, selected introductory
+definitions, normalized spacing, and added questions, topic groupings and Syntax
+readings. The adaptations are shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+See [E31 preparation](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e31_breadth).
+The model receives no article IDs or URLs.
 
 ## E29 · Background knowledge
 
