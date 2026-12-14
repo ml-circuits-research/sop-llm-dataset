@@ -1,8 +1,38 @@
 # sop-llm-dataset
 
-We checked five E27 training domains through the compressed CSV loader.<br>
-They contain 13,965 examples in 50 parts, each with up to 1,000 physical lines.<br>
+We validated 25 knowledge modules for the three-generator comparison in E29.<br>
+They add 111,837 training examples. The Simple English subset reserves 1,078 articles for testing.<br>
 Keep the compressed parts here and pin each domain with its manifest in [sop-wireVM](https://github.com/ml-circuits-research/sop-wireVM).
+
+## E29 · Background knowledge
+
+The 25 domains contain 298 compressed data parts. Each sources-NNN.csv.gz
+lists the source of the underlying answer and the local identifier. The first
+component of each item ID identifies that record. The manifests pin the digest
+of the uncompressed source tables concatenated in filename order. Article titles
+and broad topic groupings are approximate. These are training examples and can
+include mistakes or dated information.
+
+* facts-*-v1 contains 9,675 training articles and 1,078 separate test articles from
+  [Simple English Wikipedia contributors](https://huggingface.co/datasets/wikimedia/wikipedia/tree/3e1f92c331f318af862b87e2319ed5dc26d80f5d/20231101.simple).
+  A dev row asks a new question about a training article. A test row uses an article
+  withheld from the added curriculum. Each training article supplies six examples.
+* enwiki-*-v1 contains 15,998 additional lead sentences from the first local shard of
+  [English Wikipedia contributors](https://huggingface.co/datasets/wikimedia/wikipedia/tree/main/20231101.en).
+  There are three prompts per answer. Both Wikipedia sources use November 2023 snapshots.
+  The source tables provide the article and contributor history links. We selected short
+  definitions, removed parenthetical material, normalized spacing and added English
+  questions, dialogue context and syntax annotations. The Wikipedia adaptations
+  are shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+* commons-*-v1 contains 1,931 English assertions from
+  [ConceptNet 5.7 contributors](https://conceptnet.io/), restricted to the ConceptNet 4
+  English source and assertions marked [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  The source tables list assertion identifiers, dataset and license. Surface annotations
+  were removed and capitalization, punctuation, prompts and syntax readings added.
+
+Exact preparation code is in [sop-wireVM](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e29_facts).
+
+## E27 · Conversation topics
 
 The scene-*-v1 modules cover activities, travel, animals, belongings and events.
 They contain AI-authored English training dialogues with spaCy-direct Syntax readings.
