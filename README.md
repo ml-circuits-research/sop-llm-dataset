@@ -1,7 +1,7 @@
 # sop-llm-dataset
 
-We checked decompression of SODA and four small E23 syntax datasets.<br>
-The pilot contains 832 examples and a separate 384-example dialogue extension.<br>
+We checked compressed SODA, E23 knowledge and ten E24 skill modules.<br>
+E23 contains 1,216 examples and E24 contains 7,600 scripted examples.<br>
 Keep the compressed parts here and pin each domain with its manifest in [sop-wireVM](https://github.com/ml-circuits-research/sop-wireVM).
 
 ## Using the data
@@ -53,3 +53,17 @@ The separate **knowledge-dialog-v1** extension reuses the two ConceptNet stateme
 for the first 32 subjects in the E23 seeded ordering. It adds 128 two-fact answers
 and 256 follow-ups. The first_id and second_id columns refer to knowledge-objects-v1
 source rows. The same ConceptNet attribution and CC BY 4.0 license apply.
+
+
+## E24 controlled exercises
+
+Each skills-*-v1 directory contains 640 training examples, 40 calibration examples and
+80 test examples. The ten domains share the pattern catalogue in dataset/skills-v1.csv.gz.
+The project generated the prompts and answer patterns with AI assistance. The held-out
+formulations are intended for diagnostic comparisons. These exercises are separate
+from the SODA dialogue evaluation and from its training sources.
+
+The knowledge exercises adapt the E23 object statements, lead sentences and jokes.
+The per-source credits and history links in knowledge-objects-v1/sources.csv.gz
+and knowledge-wiki-v1/sources.csv.gz apply to the reused facts. The adapted knowledge
+module is shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
