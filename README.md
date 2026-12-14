@@ -1,7 +1,7 @@
 # sop-llm-dataset
 
-We compressed the SODA syntax annotations and compared each decompressed CSV with the original bytes.<br>
-The initial 10,198 data parts shrank from 4,059,877,536 bytes to 561,437,658 bytes with identical content.<br>
+We checked decompression of SODA and three small E23 syntax datasets.<br>
+The new modules contain 832 examples in four compressed parts, including 64 Wikipedia definitions.<br>
 Keep the compressed parts here and pin each domain with its manifest in [sop-wireVM](https://github.com/ml-circuits-research/sop-wireVM).
 
 ## Using the data
@@ -26,3 +26,25 @@ distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 We normalized whitespace, segmented utterances, assigned speaker roles and splits, and added
 SOP Lang Syntax annotations with soplang-nlu. The repository MIT license applies to project code.
 The data retain their source license.
+
+## Knowledge pilot for E23
+
+Three independent English modules share 64 everyday subjects. All examples use
+spaCy-direct SOP Lang Syntax. Only the final reply is supervised. A source id
+followed by a hyphen and prompt index identifies each example. The manifest pins
+the decompressed sources.csv.gz as well as the ordered parts.
+
+* **knowledge-objects-v1** contains 128 adapted statements in 512 examples.
+  Source assertions from [ConceptNet 5.7](https://conceptnet.io/) by Robyn Speer
+  and contributors, including Princeton WordNet 3.1 and ConceptNet 4.
+  The per-assertion URI, dataset, original relation and object, and license are in
+  sources.csv.gz. We selected assertions marked [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
+  paraphrased them into simple sentences and added prompts and follow-up turns.
+* **knowledge-wiki-v1** contains 64 adapted lead sentences in 256 examples from
+  [Simple English Wikipedia contributors, November 2023](https://huggingface.co/datasets/wikimedia/wikipedia/tree/3e1f92c331f318af862b87e2319ed5dc26d80f5d/20231101.simple).
+  Article and author history links appear in sources.csv.gz. We removed parenthetical
+  text, shortened leads, normalized whitespace and added prompts and syntax annotations.
+  This module is shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+* **knowledge-humor-v1** contains 16 project-written two-sentence jokes in 64
+  examples. The prompts and jokes were created for this experiment with AI assistance.
+  No mined joke collection is included.
