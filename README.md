@@ -1,8 +1,23 @@
 # sop-llm-dataset
 
-We formalized the training split of Simple Everyday Conversations and checked all 223 compressed parts.<br>
-There are 13,995 synthetic dialogues, 54,818 assistant turns and 50,989 distinct normalized response texts.<br>
-Use source session and turn IDs for comparison. The validation split stays out of training.
+We checked conversational, humor and reasoning examples against the compressed manifests.<br>
+The new humor and riddle modules contain 10,903 joke pairs and 732 riddle exchanges.<br>
+Keep the original splits and source identifiers. Public evaluation questions remain separate.
+
+## E31 · Humor and riddles
+
+* everyday-jokes-v1 derives from the [shuttie/dadjokes training split](https://huggingface.co/datasets/shuttie/dadjokes/tree/6e7d1330cafd54d51dca0dbab2224f64a6f275b4).
+  We kept question and punchline pairs, restored terminal question marks, removed repeated
+  setups, normalized whitespace and added Syntax readings. The 10,903 pairs contain
+  9,577 distinct response texts. [Apache 2.0](dataset/everyday-jokes-v1/LICENSE).
+* everyday-riddles-v1 derives from [g-ronimo/riddles_evolved](https://huggingface.co/datasets/g-ronimo/riddles_evolved/tree/bc5648714f8a891dce962eb52b6aadff2b3469ef).
+  We selected the first question and response from each eligible row, normalized
+  whitespace and added Syntax readings. [Apache 2.0](dataset/everyday-riddles-v1/LICENSE).
+
+The item IDs are zero-based input row indices. The manifests include file digests.
+The [filtering code](https://github.com/ml-circuits-research/sop-wireVM/blob/main/experiments/e31_breadth/playful.py)
+uses automated checks. Content can contain errors or unsuitable jokes. No human
+suitability review is implied.
 
 ## E31 · Conversational practice
 
