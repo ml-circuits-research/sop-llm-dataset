@@ -1,8 +1,20 @@
 # sop-llm-dataset
 
-We checked 143,480 new English Wikipedia definitions against the source paragraphs.<br>
-The nine E31 domains contain 1,707,445 wires, including 1,052,177 target wires.<br>
-Use the pinned manifests in sop-wireVM. Keep raw articles and public evaluation tasks outside the training dataset.
+We formalized the training split of Simple Everyday Conversations and checked all 223 compressed parts.<br>
+There are 13,995 synthetic dialogues, 54,818 assistant turns and 50,989 distinct normalized response texts.<br>
+Use source session and turn IDs for comparison. The validation split stays out of training.
+
+## E31 · Conversational practice
+
+The [Simple Everyday Conversations training split by AIMadeSimpleResearch](https://huggingface.co/datasets/AIMadeSimpleResearch/simple-everyday-conversations/tree/7d0fc8907a2fb3031aafa4ffce2076ba104864b7)
+is distributed under the [Apache 2.0 license](dataset/simple-everyday-v1/LICENSE).
+The simple-everyday-v1 files are derived from its training shard. We normalized
+whitespace, divided messages into sentences, assigned the original zero-based
+session and turn positions, and added SOP Lang Syntax readings from spacy-direct.
+All 125,693 distinct input segments and reply segments passed the reader check.
+The manifest includes the input shard hash. The full conversations stay intact.
+The code repository derives context windows and excludes held-out evaluation prompts.
+The source dataset is synthetic. Its interactions can contain mistakes.
 
 ## E31 · Distinct articles
 
