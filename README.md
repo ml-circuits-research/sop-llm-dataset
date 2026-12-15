@@ -4,6 +4,10 @@ We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog ca
 All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
 Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
 
+## E64 · event questions
+
+[Question evidence](dataset/toolVSS/soda-event-questions-v1) contains 813 observations from 813 SODA training conversations in modules 0–119. Each row names the module, conversation, zero-based user turn and question sentence in the next turn, plus the predicate, attachment, noun, article, question form and observed verb. These are candidate bindings for the existing question tool. They carry no human ratings. The [experiment](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e64_questions) failed its dialogue coverage criterion. The SODA attribution and CC BY 4.0 terms below apply.
+
 ## E62 · comment-level frequencies
 
 [Comment counts](dataset/toolVSS/comment-counts-e62-v1) cover 42,663 complete training readings from [GoEmotions, Demszky et al. (2020)](https://github.com/google-research/google-research/tree/7951440944924ac61b6e2f9a2a3c715834005c40/goemotions). Positive and negative are single polarity groups. Mixed and other comments form the third group. The first empty term holds the document totals. Each later row counts documents containing that term, once per document. Coverage includes terms with five or more occurrences and terms in the [VADER lexicon](https://github.com/cjhutto/vaderSentiment/tree/44fc044cd877310ee8278a0eadf34bcd50d41d06). Only frequencies are included. See [filtering and code](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e62_context).
