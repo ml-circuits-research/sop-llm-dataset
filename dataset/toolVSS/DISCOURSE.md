@@ -10,3 +10,9 @@ We kept dialogue and turn IDs, removed all utterances and values, and added indi
 * Exact means an identical full call, or no proposal on a turn without a recorded call. Latest uses the same proposed method and set of fields and picks the most recent witness per field.
 
 Each gzip file has a header and at most 999 data rows. The manifest hashes the decompressed bytes.
+
+## Changes of coordinates
+
+The [development ledger](transport-dev-v1) and [test ledger](transport-test-v1) add results from the [transfer comparison](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/transport). They use the same source and CC BY-SA 4.0 terms as the original ledger. Each row is a decision after a recorded prefix. No text, values or calls are included.
+
+Original uses the full history. Context can propose additional role bindings from older or current evidence. Relation also uses similarities of public role names, descriptions and enumerations. Transported indicates a proposal using at least one such link. Transferable identifies calls blocked solely by role if the checker can freely reassign the observed values. In_frame indicates that the preceding machine step exposed the recorded service. Unseen indicates a recorded call to a service absent from the training catalog. These latter three columns are evaluation diagnostics only.
