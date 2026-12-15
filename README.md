@@ -1,15 +1,15 @@
 # sop-llm-dataset
 
-We tested deductions during toolVSS data preparation using a compact WordNet noun graph.<br>
-1,000 simulated calls replayed. Separately, 140 existing responses had supporting classification paths.<br>
-Keep these [two modules](dataset/toolVSS) outside the frozen v1 training mixture.
+We compared toolVSS discovery with and without the reference answer on 500 simulated pairs.<br>
+All 1,000 proof traces replayed without hints, and misleading hints never changed the proven answer.<br>
+Use [proofs-v1](dataset/toolVSS/proofs-v1) as annotations on bindings-v1. Keep the v1 training mixture frozen.
 
 ## toolVSS deduction modules
 
 [Preparation and checks](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e44_discovery)
 use [Princeton WordNet 3.1](https://wordnet.princeton.edu/), Copyright 2011
 by Princeton University. All rights reserved. The [notice](dataset/toolVSS/wordnet31-SOURCE.txt.gz)
-and [license](dataset/toolVSS/wordnet31-LICENSE.gz) accompany both modules.
+and [license](dataset/toolVSS/wordnet31-LICENSE.gz) accompany these modules.
 
 * [bindings-v1](dataset/toolVSS/bindings-v1) contains 500 simulated pairs.
   Keep both rows of each group together. Each has four facts, a question,
@@ -17,6 +17,14 @@ and [license](dataset/toolVSS/wordnet31-LICENSE.gz) accompany both modules.
   realization. Every trace has the same call sequence. These demonstrate
   value selection under changed premises. They cannot teach when to invoke
   deduction in isolation.
+* [proofs-v1](dataset/toolVSS/proofs-v1) records [E46](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e46_proofs)
+  reference-only calls, premise IDs, immediate WordNet edge IDs, decoded
+  conclusions and their rVSS circuits. Join on (group, branch) to bindings-v1.
+  Keep both branches together even across part boundaries. The same 1,000
+  contexts occur once in each module. All proof traces use the same five
+  operations with 12 different argument patterns. Only the input facts and
+  question are available for prediction. Never expose proof annotations,
+  conclusions or the original verdict as input.
 * [class-evidence-v1](dataset/toolVSS/class-evidence-v1) refers to 140 rows
   from the ConceptNet-derived [commons-isa-v1](dataset/commons-isa-v1) module
   credited below. These represent 47 distinct pairs of senses. Each path
