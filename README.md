@@ -4,6 +4,16 @@ We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog ca
 All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
 Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
 
+## E54 · resumed expectation experiment
+
+All three derived modules use construction conversations 0–119 only. The [213,081 expectation rows](dataset/toolVSS/expect-expectations-v1) preserve the event tier and key, relation, literal normalized tail and distinct conversation support. The space-separated source identifiers are parquet row numbers from [the original construction links](dataset/toolVSS/expect-construction-v1), which supply conversation ID, speaker, original index and both syntax sides.
+
+The separate [2,823 dialogue rows](dataset/toolVSS/expect-replies-v1) count uniquely attributable reply evidence. [Source records](dataset/toolVSS/expect-reply-sources-v1) join by zero-based row, followed by module, conversation ID, PersonX, prompting speaker and zero-based turn and sentence positions. These are hypotheses from SODA. See [the protocol](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e54_expect) and SODA credit and CC BY 4.0 terms below.
+
+## Archived E69 · response family observations
+
+[Training positions](dataset/toolVSS/soda-reactions-train-v1) and [calibration positions](dataset/toolVSS/soda-reactions-validation-v1) point into SODA modules 0–109 and 110–119 respectively. The opening family describes the original next turn. It is a weak label from E51. The E69 comparison was stopped. The same SODA attribution applies.
+
 ## E67 and E68 · dialogue continuations
 
 [Follow-up evidence](dataset/toolVSS/soda-continuations-v1) contains 22,315 cue and question observations at 10,723 distinct turns in 10,635 training conversations. The question is from the next SODA turn. The original speaker then continued with a declarative sentence and supplied some new lexical material in the turn. This is weak evidence. It does not establish that the question helped or that the continuation answered it.
