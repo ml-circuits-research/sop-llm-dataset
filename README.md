@@ -1,5 +1,21 @@
 # sop-llm-dataset
 
+We tested recognition of short user replies with and without the preceding system move.<br>
+On 12,521 SGD replies, exact user action sets rose from 10,312 to 11,846 using that record.<br>
+Use the [short-turn data](dataset/toolVSS/SHORT-MOVES.md) for dialogue interpretation. Keep reply quality and executed tool plans separate.
+
+## E76 · Short user moves
+
+[Sources, credit, changes and license](dataset/toolVSS/SHORT-MOVES.md) · [Experimental protocol](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e76_open_move). All three official splits remain separate. The assistant's prior action set is an input only in the state-aware variants. The current user's annotated action set is a label.
+
+## E72 to E75 · Evidence and scope
+
+The support and grounding series contain controlled memory scenarios, their rVSS readings, supervision and paired executions. [E72](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e72_support) uses v2 of the fitting pairs. [E73](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e73_grounding) adds differing attributes and missing values. These examples reuse templates and are not a count of independent natural conversations.
+
+The [E74](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e74_topics) reaction modules reference the existing SODA turns for fitting and keep the rVSS evaluation inputs and actual output separately. [E75](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e75_persona) uses SODA, [CLINC](dataset/toolVSS/CLINC.md) and E73 controls. Use the earlier SODA attribution below. These are research measurements only.
+
+## E48 · Earlier toolVSS mixture
+
 We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog calls.<br>
 All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
 Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
