@@ -1,8 +1,41 @@
 # sop-llm-dataset
 
-We checked conversational, humor and reasoning examples against the compressed manifests.<br>
-The new humor and riddle modules contain 10,903 joke pairs and 732 riddle exchanges.<br>
-Keep the original splits and source identifiers. Public evaluation questions remain separate.
+We replayed the E38 memory exercises and E39 SODA choices through SOP tools.<br>
+There are 3,647 single-turn E38 traces and 10,136 E39 training choices.<br>
+Keep SGD source evidence separate from executed traces.
+
+## E38 and E39 · Dialogue through tools
+
+* `dialogue-memory-e38-v2` contains controlled English exercises, rVSS readings,
+  calls, selected output circuits and checked decodeNL realizations. A session
+  groups earlier facts and two independent question branches with the same turn
+  index. Commit the note rows in order and run each question on a separate copy.
+  Individual successful notes from incomplete sessions also occur. For missing
+  facts, accept uncertainty only after an empty memory lookup. The preliminary
+  local v1 failed that check and is excluded.
+* `dialogue-options-soda-e39-v1` refers to the existing scale-soda modules by
+  zero-based module, item and prompt turn. It stores calls and the reference
+  and decoded reply. Reconstruct candidate order and prior syntax using
+  [E39](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e39_options).
+  This subset contains only exact catalog matches with one sentence on each
+  side. It strongly favors a few common questions.
+* Phrases in both experiments derive from [SODA](https://huggingface.co/datasets/allenai/soda)
+  by Kim et al., under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+  SODA is synthetic. No new language model generated the labels. Each
+  manifest lists the SHA-256 of the decompressed parts. Each part has at most
+  999 records plus the header.
+
+## E37 · Source evidence for service queries
+
+Eight `sgd-evidence-*-v1` modules contain only dialogue and turn identifiers,
+service names, operations and matched field keys. All rows refer to the
+[SGD training split](https://github.com/google-research-datasets/dstc8-schema-guided-dialogue/tree/e852981ae34990f4358979625854259302feaa78/train).
+Turn numbers are zero-based. Follow-ups point back to the verified initial
+query. The source license and attribution are in the
+[original repository](https://github.com/google-research-datasets/dstc8-schema-guided-dialogue/blob/e852981ae34990f4358979625854259302feaa78/LICENSE.txt).
+The [audit](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e37_planning)
+describes selection limits. These pointers carry no raw account data,
+utterances or serialized service results.
 
 ## E31 · Humor and riddles
 
