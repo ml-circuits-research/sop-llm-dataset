@@ -1,8 +1,43 @@
 # sop-llm-dataset
 
-We compared toolVSS discovery with and without the reference answer on 500 simulated pairs.<br>
-All 1,000 proof traces replayed without hints, and misleading hints never changed the proven answer.<br>
-Use [proofs-v1](dataset/toolVSS/proofs-v1) as annotations on bindings-v1. Keep the v1 training mixture frozen.
+We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog calls.<br>
+All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
+Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
+
+## toolVSS v2
+
+[Training and validation](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e48_reasoning)
+use four training domains and a separate catalog of inputs. The learner sees the
+current syntax, session state, legal calls and executed results. Family, source,
+target, future calls and reference reply are supervision or audit fields.
+
+| Module | Training rows | Origin |
+|---|---:|---|
+| [Reasoning](dataset/toolVSS/reasoning-v1) | 2,983 | Controlled assertions, membership, joins, rule application, unknown and conflicting evidence |
+| [Conversation](dataset/toolVSS/followups-v1) | 7,065 | 6,170 source-grounded follow-ups, 697 social reactions, 198 controlled tone contrasts |
+| [Memory](dataset/dialogue-memory-e38-v2) | 3,605 | E38 without the 42 social controls |
+| [Catalog](dataset/dialogue-route-e41-v1) | 1,104 | Three views per training restaurant |
+| [Catalog inputs](dataset/toolVSS/catalog-inputs-v1) | 0 | 778 supporting rows including 368 training records, prompts and checked output circuits |
+
+The reasoning module reuses the 1,000 paired inputs of bindings-v1. Avoid
+counting those twice. The [WordNet notice](dataset/toolVSS/wordnet31-SOURCE.txt.gz)
+and [license](dataset/toolVSS/wordnet31-LICENSE.gz) apply. Keep each group and
+all of its variants together. The catalog inputs come from the recorded
+[Schema-Guided Dialogue](https://github.com/google-research-datasets/dstc8-schema-guided-dialogue)
+fixtures described in E41. The 100 evaluation restaurants are excluded.
+
+For follow-ups and social reactions, source is the SODA module number, item ID,
+zero-based prompt position, prompt sentence count and reply sentence count,
+separated by slashes. Only the final input sentence and first reply sentence are
+used. Social supervision is at family level and may realize a different phrase.
+The mood rows instead carry a numeric index into the controlled E48 generator.
+The synthetic SODA source and attribution are below. No GoEmotions comments
+are distributed here. The code repository holds the derived word counts.
+
+The compressed parts have up to 999 single-line records plus a header. Check
+the SHA-256 of each decompressed part and of each decompressed manifest.
+The 778 fixture rows, 1,996 alternative history presentations, replay and
+loss weighting do not add independent training rows.
 
 ## toolVSS deduction modules
 
