@@ -52,3 +52,9 @@ The primary key is dialogue and turn. New means the active service is absent fro
 Read is −1 outside the previous isolated observation panel. On that panel, 0 denotes no request and no response, 1 an unanswered request, 2 a correct delivery, 3 a wrong or incomplete delivery, and 4 an unsolicited one. This is the first isolated fit from the preceding section.
 
 The companion adds two availability masks and the corresponding exact binding flags. Framed allows typed clock and date links with the simulation calendar. Shifted changes the year of interpretation only. Year_changed marks proposed methods containing a date that followed that change. No original calendar, text or argument value is required to verify the aggregate comparisons.
+
+## Crossing the training and inference readers
+
+[Development](readers-dev-v1), [test](readers-test-v1) and [the inference-only sample](readers-sample-v1) extend the trajectory measurements above with identical turn keys. They are numeric derivatives of the same Schema-Guided Dialogue archive, with the attribution and CC BY-SA 4.0 terms given above. The sample contains a subset of test dialogues. [Protocol](https://github.com/ml-circuits-research/sop-wireVM/blob/main/experiments/trajectory/readers.md).
+
+The first two ledgers name the training reader followed by the inference reader. Direct denotes spaCy-direct. The sample uses the first rVSS-trained fit with each listed reader. The final numerical index is the paired initialization within the arm. Goal is the next recorded movement in the local frame. A negative prediction denotes selection of the local method at that absolute index with no complete binding. An exact flag requires a complete proposed local operation identical to the recorded call. Transaction is the bitmask of transactional options in this frame. No raw utterance, argument or model parameter is included.
