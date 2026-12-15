@@ -4,6 +4,18 @@ We replayed the E38 memory exercises and E39 SODA choices through SOP tools.<br>
 There are 3,647 single-turn E38 traces and 10,136 E39 training choices.<br>
 Keep SGD source evidence separate from executed traces.
 
+## E41 · toolVSS routing
+
+The 1,104 rows of `dialogue-route-e41-v1` are training-only decision
+scenarios constructed from read-only restaurant fixtures. Keep the question
+constant across the three session states. Visible field references identify
+the records and their displayed attributes. The local fixture digest,
+[preparation code](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e41_route)
+and pinned SGD source are necessary to replay them. The 100 separate test
+restaurants are excluded from the training plans. These are simulated
+scenarios using recorded values. No service was contacted. The clarification
+comes from the same SODA source credited below.
+
 ## E38 and E39 · Dialogue through tools
 
 * `dialogue-memory-e38-v2` contains controlled English exercises, rVSS readings,
