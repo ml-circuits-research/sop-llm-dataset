@@ -1,8 +1,27 @@
 # sop-llm-dataset
 
-We replayed the E38 memory exercises and E39 SODA choices through SOP tools.<br>
-There are 3,647 single-turn E38 traces and 10,136 E39 training choices.<br>
-Keep SGD source evidence separate from executed traces.
+We replayed the toolVSS training examples through SOP tools and checked their outputs.<br>
+The [v1 manifest](dataset/toolVSS/v1/manifest.csv.gz) selects 14,845 training turns in three modules.<br>
+Keep the original corpora, evidence and executable examples separate.
+
+## toolVSS v1
+
+The manifest references sibling modules under `dataset/` by name and pins
+the SHA-256 of each decompressed module manifest. Each module pins its CSV
+parts. The [training code](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e42_toolvss)
+replays the calls and checks the resulting syntax before fitting.
+
+| Module | Training turns | Source and selection |
+|---|---:|---|
+| [Memory](dataset/dialogue-memory-e38-v2) | 3,605 | Simulated assignments and recall. Omit 42 social controls. |
+| [Conversation](dataset/dialogue-options-soda-e39-v1) | 10,136 | References into existing SODA modules. Only choices among 26 certified replies. |
+| [Catalog](dataset/dialogue-route-e41-v1) | 1,104 | Three simulated visibility states per restaurant with recorded values. |
+
+A row describes a single turn. The index contains no test data. The original
+SODA modules and the SGD evidence below are inputs to preparation. Neither is
+counted wholesale as verified examples. Reproduction needs the source corpora
+and fixtures described in the linked experiments. Keep v1 fixed and publish a
+new manifest when the selection changes.
 
 ## E41 · toolVSS routing
 
