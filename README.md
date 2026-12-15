@@ -1,8 +1,27 @@
 # sop-llm-dataset
 
-We replayed the toolVSS training examples through SOP tools and checked their outputs.<br>
-The [v1 manifest](dataset/toolVSS/v1/manifest.csv.gz) selects 14,845 training turns in three modules.<br>
-Keep the original corpora, evidence and executable examples separate.
+We tested deductions during toolVSS data preparation using a compact WordNet noun graph.<br>
+1,000 simulated calls replayed. Separately, 140 existing responses had supporting classification paths.<br>
+Keep these [two modules](dataset/toolVSS) outside the frozen v1 training mixture.
+
+## toolVSS deduction modules
+
+[Preparation and checks](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e44_discovery)
+use [Princeton WordNet 3.1](https://wordnet.princeton.edu/), Copyright 2011
+by Princeton University. All rights reserved. The [notice](dataset/toolVSS/wordnet31-SOURCE.txt.gz)
+and [license](dataset/toolVSS/wordnet31-LICENSE.gz) accompany both modules.
+
+* [bindings-v1](dataset/toolVSS/bindings-v1) contains 500 simulated pairs.
+  Keep both rows of each group together. Each has four facts, a question,
+  rVSS circuits, executed calls, a verdict, a proof fingerprint and checked
+  realization. Every trace has the same call sequence. These demonstrate
+  value selection under changed premises. They cannot teach when to invoke
+  deduction in isolation.
+* [class-evidence-v1](dataset/toolVSS/class-evidence-v1) refers to 140 rows
+  from the ConceptNet-derived [commons-isa-v1](dataset/commons-isa-v1) module
+  credited below. These represent 47 distinct pairs of senses. Each path
+  connects WordNet noun offsets. Only the semantic relation was checked.
+  No generated dialogue or gold tool sequence is implied.
 
 ## toolVSS v1
 
