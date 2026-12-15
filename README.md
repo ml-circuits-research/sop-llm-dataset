@@ -4,6 +4,10 @@ We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog ca
 All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
 Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
 
+## E60 · labeled requests
+
+[CLINC150 data and attribution](dataset/toolVSS/CLINC.md). Three split-specific modules contain rVSS readings and labels for choosing among eight dialogue actions and abstaining on unrelated requests.
+
 ## E56 · toolVSS speech actions
 
 [Selection and replay](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e56_policy) use the following two additional training modules with the earlier v2 records.
