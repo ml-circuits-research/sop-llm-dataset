@@ -4,6 +4,15 @@ We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog ca
 All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
 Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
 
+## E56 · toolVSS speech actions
+
+[Selection and replay](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e56_policy) use the following two additional training modules with the earlier v2 records.
+
+* [social-e56-v1](dataset/toolVSS/social-e56-v1) has 51,118 selected contexts. 40,432 come from training conversations in SODA modules 0–119. The rest come from the existing practice modules. Selection uses the speech family of an observed reply, with role, event and request constraints. 17,278 rendered responses contain a question.
+* [persona-e56-v1](dataset/toolVSS/persona-e56-v1) uses 870 SODA questions with weak labels from matching a property to a declared assistant fact. The fact belongs to the application. It is not a claim originally made by a SODA speaker.
+
+Each row records the original module, item ID and zero-based turn, the selected action, the preceding response sentence when available, the user input circuits, the executed calls, rendered output and the SHA-256 of the resulting SOP. The preceding sentence is a context feature. The chosen legal phrasing can differ from the source reply. Replaying the trace checks execution and provenance only. The SODA credits and CC BY 4.0 attribution below also apply here. Earlier manifests remain frozen.
+
 ## toolVSS E54 · SODA expectation inputs
 
 The [experiment report](https://github.com/ml-circuits-research/sop-wireVM/blob/main/E53.status.md) separates an event that inspired a dialogue from claims made in individual replies. These are linked source observations. The original SODA attribution and CC BY 4.0 terms below apply.
