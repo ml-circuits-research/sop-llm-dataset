@@ -12,6 +12,8 @@ Use the [short-turn data](dataset/toolVSS/SHORT-MOVES.md) for dialogue interpret
 
 The support and grounding series contain controlled memory scenarios, their rVSS readings, supervision and paired executions. [E72](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e72_support) uses v2 of the fitting pairs. [E73](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e73_grounding) adds differing attributes and missing values. These examples reuse templates and are not a count of independent natural conversations.
 
+[Role evidence in training](dataset/toolVSS/door-pairs-train-v1) and [calibration](dataset/toolVSS/door-pairs-calibration-v1) retain each earlier label alongside its revision. A positive pair now requires an identical role word or a shared WordNet noun sense. This changes 1,116 of 17,400 and 288 of 4,320 rows. Unsupported means the selected relation lacks evidence and does not establish that the two words are unrelated. The original evaluation inputs are unchanged.
+
 The [E74](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e74_topics) reaction modules reference the existing SODA turns for fitting and keep the rVSS evaluation inputs and actual output separately. [E75](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e75_persona) uses SODA, [CLINC](dataset/toolVSS/CLINC.md) and E73 controls. Use the earlier SODA attribution below. These are research measurements only.
 
 ## E48 · Earlier toolVSS mixture
