@@ -4,6 +4,16 @@ We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog ca
 All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
 Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
 
+## toolVSS E54 · SODA expectation inputs
+
+The [experiment report](https://github.com/ml-circuits-research/sop-wireVM/blob/main/E53.status.md) separates an event that inspired a dialogue from claims made in individual replies. These are linked source observations. The original SODA attribution and CC BY 4.0 terms below apply.
+
+* [expect-syntax-v1](dataset/toolVSS/expect-syntax-v1) stores 284,170 distinct original head and tail strings and their soplang-nlu spacy-direct en_core_web_lg circuits. Text escapes backslash, LF and CR as `\\`, `\n` and `\r`. Restore SOP wire breaks with wirevm.corpus.multiline. Integer IDs index this shared dictionary. Reading an ID does not grant permission to count test observations as training data.
+* [expect-construction-v1](dataset/toolVSS/expect-construction-v1) links 964,218 archived conversations in scale-soda-0000 through 0119 to the original Parquet row (zero-based), source index, speaker role for PersonX, relation and two dictionary IDs. 959,948 rows are usable.
+* [expect-test-v1](dataset/toolVSS/expect-test-v1) links 194,156 conversations in modules 0120 through 0144, of which 193,346 are usable. Keep these modules separate. Unaligned speaker lists leave PersonX blank and usable=0 in both partitions.
+
+The [verification script](https://github.com/ml-circuits-research/sop-wireVM/blob/main/experiments/e54_expect/verify.py) checks every manifest, part digest, physical line count and reconstructed module digest. Each data file holds at most 999 rows plus a header.
+
 ## toolVSS v2
 
 [Training and validation](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e48_reasoning)
