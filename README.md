@@ -4,6 +4,12 @@ We trained toolVSS on 14,757 rows for reasoning, dialogue, memory and catalog ca
 All 10,048 new rows replayed and passed the SOP schema check. Rebuilding from committed inputs reproduced the model bytes.<br>
 Use the [v2 manifest](dataset/toolVSS/v2) for E48 and keep earlier mixtures fixed.
 
+## E67 and E68 · dialogue continuations
+
+[Follow-up evidence](dataset/toolVSS/soda-continuations-v1) contains 22,315 cue and question observations at 10,723 distinct turns in 10,635 training conversations. The question is from the next SODA turn. The original speaker then continued with a declarative sentence and supplied some new lexical material in the turn. This is weak evidence. It does not establish that the question helped or that the continuation answered it.
+
+[Predicate structures](dataset/toolVSS/soda-continuation-roles-v1) adds one row per original position. Join by module, conversation ID, zero-based turn and question sentence index. Count a position once even if several features in the first table describe it. The files contain training examples from SODA modules 0–119 only. Each gzip member has at most 999 records and a header. The SODA attribution and CC BY 4.0 terms below apply. See [selection](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e67_events) and [structural constraints](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e68_roles) for the filters, limitations and results.
+
 ## E64 · event questions
 
 [Question evidence](dataset/toolVSS/soda-event-questions-v1) contains 813 observations from 813 SODA training conversations in modules 0–119. Each row names the module, conversation, zero-based user turn and question sentence in the next turn, plus the predicate, attachment, noun, article, question form and observed verb. These are candidate bindings for the existing question tool. They carry no human ratings. The [experiment](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e64_questions) failed its dialogue coverage criterion. The SODA attribution and CC BY 4.0 terms below apply.
