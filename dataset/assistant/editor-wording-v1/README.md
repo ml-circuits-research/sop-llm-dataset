@@ -6,6 +6,19 @@ Use this growing collection only for training. Keep the original validation and 
 
 [Worked example and executable check](../) · [Base module and source guide](../editor-v1) · [Coverage and variety](https://github.com/ml-circuits-research/sop-wireVM/tree/main/dataset/assistant/editor-wording-v1)
 
+## Snapshot on 16 December 2026
+
+We replayed 102,517 alternatives from the CSV modules, including 75,565 editor and 26,952 dialogue requests. Together they cover 11,609 of the 345,324 original turns and 11,124 of the 123,353 source wordings after masking. The 140,648 semantic approvals include repeated forms, failures and held-out overlaps. The two collections overlap. The spatial study has a separate index and terms.
+
+| Coverage measure | Editor | Dialogue |
+| --- | ---: | ---: |
+| Original training turns | 292,984 | 52,340 |
+| At least one distinct alternative | 8,946 | 2,663 |
+| At least ten | 3,292 | 1,725 |
+| At least ten after requiring a two-token difference | 2,430 | 1,359 |
+
+The last check greedily chooses alternatives at least two token edits apart from the original and each other after masking values and trimming frequent polite padding. A good synonym can fail that check. Those examples remain available. [Per-operation coverage and method](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/editor/paraphrases#coverage-and-source-records) report the limits of this measurement.
+
 ## Choose one index
 
 | File | What it measures |
