@@ -1,13 +1,14 @@
 # Training a chat assistant that edits diagrams
 
 We replay user requests and their SOP tool calls in a stateful diagram editor.<br>
-[Editor v2](editor-v2) combines 345,324 training turns with separate development and test sessions. Extra wording coverage grows by batch.<br>
-Start with the base sessions. Use [wording alternatives](editor-wording-v1) only on the training side, and record the exact Git commit used.
+The [combined version](editor-dialogue-v1) trains on 642,908 requests, including 195,067 new requests in sessions with facts and edits.<br>
+Start with the base modules and use the version-specific replacements before appending new sessions.
 
 ## What to load
 
 | Directory | Contents and role |
 | --- | --- |
+| [editor-dialogue-v1](editor-dialogue-v1) | Session graph, drawing, facts, questions, corrections and evidence. Includes the replacement operations for previous name requests. |
 | [editor-v1](editor-v1) | Nine inherited modules, including simulation, WebMeet, SODA and CLINC. This guide documents fields and source terms. |
 | [editor-v2](editor-v2) | Ten additional studio modules with gestures, layout, links, shapes, multi-turn memory and other edits. Use the [v2 public constants](editor-v2/public) across all 19 modules. |
 | [editor-connection-order-v1](editor-connection-order-v1) | Optional replacement for the 25,831 training turns about editing an existing arrow in studio-connections. The object references belong to the new scene. |
