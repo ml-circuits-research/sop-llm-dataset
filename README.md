@@ -1,5 +1,7 @@
 # sop-llm-dataset
 
+[Drawing by dialogue](dataset/toolVSS/diagram-dialogue-v1) · Verified training paths, controlled tests and reconstructed WebMeet requests.
+
 [New held-service dialogue evaluation](dataset/toolVSS/SERVICE-DIALOGUES.md) · Four assistants, 96 paired goals, full traces and verified outcomes.
 
 We tested recognition of short user replies with and without the preceding system move.<br>
