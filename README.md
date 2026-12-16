@@ -1,5 +1,7 @@
 # sop-llm-dataset
 
+[Drawing commands in varied wording](dataset/toolVSS/diagram-wording-v1) · Additional client messages, verified training decisions and the held-out 128-dialogue panel.
+
 [Drawing by dialogue](dataset/toolVSS/diagram-dialogue-v1) · Verified training paths, controlled tests and reconstructed WebMeet requests.
 
 [New held-service dialogue evaluation](dataset/toolVSS/SERVICE-DIALOGUES.md) · Four assistants, 96 paired goals, full traces and verified outcomes.
