@@ -1,5 +1,7 @@
 # sop-llm-dataset
 
+[Additional editor training wordings](dataset/assistant/editor-wording-v1) · English alternatives with verified syntax and executable SOP calls, indexed by source session and turn.
+
 [Drawing commands in varied wording](dataset/toolVSS/diagram-wording-v1) · Additional client messages, verified training decisions and the held-out 128-dialogue panel.
 
 [Drawing by dialogue](dataset/toolVSS/diagram-dialogue-v1) · Verified training paths, controlled tests and reconstructed WebMeet requests.
