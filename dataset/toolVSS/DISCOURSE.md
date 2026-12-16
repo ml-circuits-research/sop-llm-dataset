@@ -306,3 +306,7 @@ The [environment and limits](https://github.com/ml-circuits-research/sop-wireVM/
 [Order on development](request-order-dev-v1) and [test](request-order-test-v1) are private diagnostic controls. The first request block is supplied by the checker before a read-only operation. Flags describe whether the questions were on offer, the target method was nominated, all values were covered, the exact operation was available, the policies picked it, and all values were covered pooling previous observations. Final flags compare assignments for the same nominated method. Minus one means unavailable comparison.
 
 These SGD derivatives are under CC BY-SA 4.0. The isolated SODA control uses ordinals under CC BY 4.0. See attribution above.
+
+## Binding several replies together
+
+The [development](answer-frame-dev-v1) and [test](answer-frame-test-v1) records are differences against the five original policies under the [public assignment experiment](https://github.com/ml-circuits-research/sop-wireVM/blob/main/experiments/answer_frame/protocol.md). Reuse the entire original recorded-policy replay in the absence of a key. For each changed dialogue, seed and order, retain the first two decisions, then replace the rest by these rows starting at position two. The reconstructed trajectory includes the menu size, local index, action kind and source mask at each step. Hash verification covers the reconstructed full panels, including all unchanged social examples. These SGD derivatives are under CC BY-SA 4.0. See attribution above.
