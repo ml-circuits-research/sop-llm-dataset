@@ -1,5 +1,7 @@
 # sop-llm-dataset
 
+[New held-service dialogue evaluation](dataset/toolVSS/SERVICE-DIALOGUES.md) · Four assistants, 96 paired goals, full traces and verified outcomes.
+
 We tested recognition of short user replies with and without the preceding system move.<br>
 On 12,521 SGD replies, exact user action sets rose from 10,312 to 11,846 using that record.<br>
 Use the [short-turn data](dataset/toolVSS/SHORT-MOVES.md) for dialogue interpretation. Keep reply quality and executed tool plans separate.
