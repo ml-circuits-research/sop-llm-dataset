@@ -1,7 +1,7 @@
 # sop-llm-dataset
 
 Start with [the assistant training guide](dataset/assistant). It includes a real example and a runnable check for toolVSS, wireVSS and toolLLM.<br>
-[Dialogue and diagram editing](dataset/assistant/editor-dialogue-v1) combines 642,908 supervised training requests, 18,028 development requests and 23,822 test requests.<br>
+[Dialogue and diagram editing with reference resolution](dataset/assistant/editor-reference-v1) combines 730,491 supervised training requests, 20,670 development requests and 29,097 test requests.<br>
 Use the documented replacements and additions to [editor v2](dataset/assistant/editor-v2) when reproducing this version.
 
 ## Which data should I use?
