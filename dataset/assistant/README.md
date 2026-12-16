@@ -10,6 +10,7 @@ Start with the base sessions. Use [wording alternatives](editor-wording-v1) only
 | --- | --- |
 | [editor-v1](editor-v1) | Nine inherited modules, including simulation, WebMeet, SODA and CLINC. This guide documents fields and source terms. |
 | [editor-v2](editor-v2) | Ten additional studio modules with gestures, layout, links, shapes, multi-turn memory and other edits. Use the [v2 public constants](editor-v2/public) across all 19 modules. |
+| [editor-connection-order-v1](editor-connection-order-v1) | Optional replacement for the 25,831 training turns about editing an existing arrow in studio-connections. The object references belong to the new scene. |
 | [editor-wording-v1](editor-wording-v1) | English rephrasings of existing **training** turns. Each row links to its original context. The version number here tracks the augmentation format independently. |
 
 The [wording directory](editor-wording-v1) has separate indexes for semantic approvals, distinct requests ready for all three models, and diagnostic data. They overlap. Never concatenate the indexes. The main training loader uses only `index.csv.gz`.
