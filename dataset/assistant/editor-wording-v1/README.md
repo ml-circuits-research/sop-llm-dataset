@@ -1,12 +1,22 @@
 # English requests for the editor and conversation tools
 
 These are alternative wordings of [editor-v2](../editor-v2) training turns, grouped by source and published in batches.<br>
-Each row has an rVSS reading and the original SOP calls. Those calls ran successfully on the original state and reproduced the reference effects.<br>
+All semantic approvals remain available. The default index selects distinct requests with a usable rVSS reading and a verified reference program.<br>
 Use this growing collection only for training. Keep the original validation and test conversations unchanged.
 
 [Worked example and executable check](../) · [Base module and source guide](../editor-v1) · [Coverage and variety](https://github.com/ml-circuits-research/sop-wireVM/tree/main/dataset/assistant/editor-wording-v1)
 
-## What each field means
+## Choose one index
+
+| File | What it measures |
+| --- | --- |
+| [semantic-index.csv.gz](semantic-index.csv.gz) | All candidates accepted by the independent reviewer. These records are kept even if parsing or execution fails. They include the source and alternative with placeholders, one bound example, its original tools, identifiers and provenance. For text training, deduplicate first and keep only `eligibility=train`. |
+| [index.csv.gz](index.csv.gz) | The shared training stream. One example per new normalized wording across the entire release. Rows with different names, values or polite padding alone collapse. Agreement on a lexical form is a proxy for variety. A one-word synonym can still matter. |
+| [expanded-index.csv.gz](expanded-index.csv.gz) | Earlier replay over many boards. Its 158,753 rows contain only 796 masked forms under the original audit. Use to study changes of object bindings, never to measure linguistic breadth. |
+
+Indexes overlap. Use one at a time. Identifiers in a masked template only stand for words during generation. The actual training call uses typed object references. Variants in the default stream are numbered independently of the earlier expansion. Reports of success on this stream describe reference program execution, never model accuracy.
+
+## What each field means in the shared training stream
 
 | Columns | Use |
 | --- | --- |

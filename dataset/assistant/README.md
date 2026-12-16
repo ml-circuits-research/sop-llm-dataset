@@ -12,20 +12,20 @@ Start with the base sessions. Use [wording alternatives](editor-wording-v1) only
 | [editor-v2](editor-v2) | Ten additional studio modules with gestures, layout, links, shapes, multi-turn memory and other edits. Use the [v2 public constants](editor-v2/public) across all 19 modules. |
 | [editor-wording-v1](editor-wording-v1) | English rephrasings of existing **training** turns. Each row links to its original context. The version number here tracks the augmentation format independently. |
 
+The [wording directory](editor-wording-v1) has separate indexes for semantic approvals, distinct requests ready for all three models, and diagnostic data. They overlap. Never concatenate the indexes. The main training loader uses only `index.csv.gz`.
+
 Keep each session in turn order even when it spans files. The first scene comes from the base record. At a chosen variant number, substitute that alternative where present and keep the base text elsewhere. Replay the session using the new readings so subsequent turns see the correct history. A context turn retained unchanged does not count as a new paraphrase. To exclude a source, skip that source in both the base stream and the alternatives.
 
 ## One request in all three strategies
 
-In `studio-layouts`, session `layouts-291-0`, turn `0`, the request was “Arrange Bluejay, Invoice and Cache in a grid.” Alternative 1 says “Arrange Bluejay, Invoice, and Cache as a grid.” This is a deliberately small difference. It illustrates why counting rows alone can exaggerate variety.
+In `studio-sessions`, session `sessions-0`, turn `2`, the request was “Connect Start to Design.” Alternative 5 says “Give Design an incoming arrow from Start.” The first name now denotes the destination.
 
 * **toolLLM** gets the user text and public context, including the current board.
 * **wireVSS** and **toolVSS** use the syntax reading and the public state. At a decision they may use only results already observed.
-* **All three** learn the same operation sequence. The object IDs come from this board. The first operation selects two nodes, the next adds Cache, and the last applies the grid to that selection.
+* **All three** learn the same operation sequence. The object IDs come from this board. Here `obj2` is Start and `obj1` is Design. Mention order alone would reverse the arrow.
 
 ```sop
-@t1 tool.draw-pair first=$obj3 second=$obj2
-@t2 tool.draw-include selection=$d1 member=$obj4
-@t3 tool.draw-layout members=$d2 axis=$p.grid
+@t1 tool.draw-arrow from=$obj2 to=$obj1
 ```
 
 During prediction keep reference calls, trace, expected reply, final board hashes, source IDs and reviewer decisions hidden. For evaluation use the original 12,328 development and 13,213 test turns. Measure actual tool effects. A successful replay confirms executability. It does not certify natural speech or prove that an LLM preserved every nuance.
@@ -55,14 +55,14 @@ def rows(folder, digest=None):
 
 def same(row):
     return (row["split"], row["source"], row["session"], row["turn"]) == (
-        "train", "studio-layouts", "layouts-291-0", "0")
+        "train", "studio-sessions", "sessions-0", "2")
 
 index = data(root / "editor-wording-v1/index.csv.gz")
 print("Published alternatives", sum(int(r["rows"]) for r in index))
-original = next(r for r in rows(root / "editor-v2/studio-layouts") if same(r))
-variant = next(r for item in index if item["module"].endswith("/studio-layouts")
+original = next(r for r in rows(root / "editor-v2/studio-sessions") if same(r))
+variant = next(r for item in index if item["module"].endswith("/studio-sessions")
                for r in rows(Path("dataset") / item["module"], item["manifest_sha256"])
-               if same(r) and r["variant"] == "1")
+               if same(r) and r["variant"] == "5")
 assert variant["calls"] == original["calls"] and variant["text"] != original["text"]
 print(original["text"], variant["text"], variant["syntax"], variant["calls"], sep="\n")
 ```
