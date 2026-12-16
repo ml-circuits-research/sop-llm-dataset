@@ -8,6 +8,7 @@ Start with the base modules and use the version-specific replacements before app
 
 | Directory | Contents and role |
 | --- | --- |
+| [editor-board-context-v1](editor-board-context-v1) | Optional training overlay on editor-reference-v1. Vary the unrelated board in dialogue-only sessions. |
 | [editor-reference-people-test-v1](editor-reference-people-test-v1) | Evaluation only. Tests singular “their” across 48 role terms and varying numbers of candidates. |
 | [editor-reference-v1](editor-reference-v1) | Typed pronoun resolution, ambiguity, clarification and resuming an interrupted question. Apply to editor-state-v1. |
 | [editor-state-v1](editor-state-v1) | Removes prior messages from the model input and makes pending link operations explicit. Replace the corresponding dialogue records. |
