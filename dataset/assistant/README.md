@@ -1,13 +1,15 @@
 # Training a chat assistant that edits diagrams
 
 We replay user requests and their SOP tool calls in a stateful diagram editor.<br>
-The [combined version](editor-dialogue-v1) trains on 642,908 requests, including 195,067 new requests in sessions with facts and edits.<br>
+The [reference edition](editor-reference-v1) trains on 730,491 requests, including 87,583 additional turns about reference and clarification.<br>
 Start with the base modules and use the version-specific replacements before appending new sessions.
 
 ## What to load
 
 | Directory | Contents and role |
 | --- | --- |
+| [editor-reference-v1](editor-reference-v1) | Typed pronoun resolution, ambiguity, clarification and resuming an interrupted question. Apply to editor-state-v1. |
+| [editor-state-v1](editor-state-v1) | Removes prior messages from the model input and makes pending link operations explicit. Replace the corresponding dialogue records. |
 | [editor-dialogue-v1](editor-dialogue-v1) | Session graph, drawing, facts, questions, corrections and evidence. Includes the replacement operations for previous name requests. |
 | [editor-v1](editor-v1) | Nine inherited modules, including simulation, WebMeet, SODA and CLINC. This guide documents fields and source terms. |
 | [editor-v2](editor-v2) | Ten additional studio modules with gestures, layout, links, shapes, multi-turn memory and other edits. Use the [v2 public constants](editor-v2/public) across all 19 modules. |
@@ -22,7 +24,7 @@ Keep each session in turn order even when it spans files. The first scene comes 
 
 In `studio-sessions`, session `sessions-0`, turn `2`, the request was “Connect Start to Design.” Alternative 5 says “Give Design an incoming arrow from Start.” The first name now denotes the destination.
 
-* **toolLLM** gets the user text and public context, including the current board.
+* **toolLLM** gets the current user text and a public view of the board and dialogue state. Previous messages remain outside the prompt.
 * **wireVSS** and **toolVSS** use the syntax reading and the public state. At a decision they may use only results already observed.
 * **All three** learn the same operation sequence. The object IDs come from this board. Here `obj2` is Start and `obj1` is Design. Mention order alone would reverse the arrow.
 
