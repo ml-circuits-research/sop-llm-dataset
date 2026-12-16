@@ -12,9 +12,16 @@ Use this growing collection only for training. Keep the original validation and 
 | --- | --- |
 | [semantic-index.csv.gz](semantic-index.csv.gz) | All candidates accepted by the independent reviewer. These records are kept even if parsing or execution fails. They include the source and alternative with placeholders, one bound example, its original tools, identifiers and provenance. For text training, deduplicate first and keep only `eligibility=train`. |
 | [index.csv.gz](index.csv.gz) | The shared training stream. One example per new normalized wording across the entire release. Rows with different names, values or polite padding alone collapse. Agreement on a lexical form is a proxy for variety. A one-word synonym can still matter. |
+| [reader-cases-index.csv.gz](reader-cases-index.csv.gz) | A regression panel. Each case has its original request, alternative, correct calls and first reading from each of three readers. See [failure notes](https://github.com/ml-circuits-research/soplang-nlu/blob/main/known-failures.md). |
 | [expanded-index.csv.gz](expanded-index.csv.gz) | Earlier replay over many boards. Its 158,753 rows contain only 796 masked forms under the original audit. Use to study changes of object bindings, never to measure linguistic breadth. |
 
 Indexes overlap. Use one at a time. Identifiers in a masked template only stand for words during generation. The actual training call uses typed object references. Variants in the default stream are numbered independently of the earlier expansion. Reports of success on this stream describe reference program execution, never model accuracy.
+
+## Reader regressions
+
+The initial [panel](reader-cases) has 411 editor cases selected for failing rVSS, including different bindings of similar commands. There are 375 distinct English messages. The 1,233 rows consist of three readings of each case. Join by `case_id`, then match the training session by source, session and turn. The identifier hashes source, session, turn, wording and reference program. A rejected circuit is stored separately from valid syntax. `diagnostic` records the validator's findings. Never use rejected syntax as a positive target.
+
+`original_check` reports the reference execution with the original evidence available. `literal_parts_check` adds access to individual words within each quoted value and preserves the whole string. This reproduces a technical failure independently of a learned policy. Missing a label such as “Account locked” can also mean a reader split it across wires. These examples are for debugging and regression tests. Their selection makes overall reader rankings inappropriate.
 
 ## What each field means in the shared training stream
 
