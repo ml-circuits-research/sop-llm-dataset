@@ -6,6 +6,8 @@ Use the original [editor-v1](../editor-v1) request modules together with the ten
 
 [Generator and verification](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/editor) · [Split counts and hashes](https://github.com/ml-circuits-research/sop-wireVM/blob/main/experiments/editor/revision/dataset.json) · [Contracts](https://github.com/ml-circuits-research/sop-wireVM/blob/main/schemas/tools/gestures.sop)
 
+[How to add alternative training requests](../editor-wording-v1) · [One example across all three models](../)
+
 ## Loading the common set
 
 Read the nine v1 request directories listed in the linked manifest under `base.domains`. Use only [public](public) from this directory for constants. The parent dataset at commit `f6a3168a8411a9848c586544add64898fca03922` stays in place to avoid duplicating the records. Use each module's manifest in file order. Every gzip member contains a UTF-8 CSV with a header and at most 999 records. Hashes refer to uncompressed bytes.

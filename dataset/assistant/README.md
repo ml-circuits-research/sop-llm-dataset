@@ -1,0 +1,70 @@
+# Training a chat assistant that edits diagrams
+
+We replay user requests and their SOP tool calls in a stateful diagram editor.<br>
+[Editor v2](editor-v2) combines 345,324 training turns with separate development and test sessions. Extra wording coverage grows by batch.<br>
+Start with the base sessions. Use [wording alternatives](editor-wording-v1) only on the training side, and record the exact Git commit used.
+
+## What to load
+
+| Directory | Contents and role |
+| --- | --- |
+| [editor-v1](editor-v1) | Nine inherited modules, including simulation, WebMeet, SODA and CLINC. This guide documents fields and source terms. |
+| [editor-v2](editor-v2) | Ten additional studio modules with gestures, layout, links, shapes, multi-turn memory and other edits. Use the [v2 public constants](editor-v2/public) across all 19 modules. |
+| [editor-wording-v1](editor-wording-v1) | English rephrasings of existing **training** turns. Each row links to its original context. The version number here tracks the augmentation format independently. |
+
+Keep each session in turn order even when it spans files. The first scene comes from the base record. At a chosen variant number, substitute that alternative where present and keep the base text elsewhere. Replay the session using the new readings so subsequent turns see the correct history. A context turn retained unchanged does not count as a new paraphrase. To exclude a source, skip that source in both the base stream and the alternatives.
+
+## One request in all three strategies
+
+In `studio-layouts`, session `layouts-291-0`, turn `0`, the request was “Arrange Bluejay, Invoice and Cache in a grid.” Alternative 1 says “Arrange Bluejay, Invoice, and Cache as a grid.” This is a deliberately small difference. It illustrates why counting rows alone can exaggerate variety.
+
+* **toolLLM** gets the user text and public context, including the current board.
+* **wireVSS** and **toolVSS** use the syntax reading and the public state. At a decision they may use only results already observed.
+* **All three** learn the same operation sequence. The object IDs come from this board. The first operation selects two nodes, the next adds Cache, and the last applies the grid to that selection.
+
+```sop
+@t1 tool.draw-pair first=$obj3 second=$obj2
+@t2 tool.draw-include selection=$d1 member=$obj4
+@t3 tool.draw-layout members=$d2 axis=$p.grid
+```
+
+During prediction keep reference calls, trace, expected reply, final board hashes, source IDs and reviewer decisions hidden. For evaluation use the original 12,328 development and 13,213 test turns. Measure actual tool effects. A successful replay confirms executability. It does not certify natural speech or prove that an LLM preserved every nuance.
+
+## Verify this example using only this repository
+
+Run from the repository root with Python 3. This checks the module and part hashes for the example, matches the source turn, prints its syntax and counts all published alternatives from the index.
+
+```python
+import csv, gzip, hashlib, io
+from pathlib import Path
+
+root = Path("dataset/assistant")
+
+def data(path, digest=None):
+    raw = gzip.decompress(path.read_bytes())
+    if digest:
+        assert hashlib.sha256(raw).hexdigest() == digest
+    assert raw.count(b"\n") <= 1000
+    return list(csv.DictReader(io.StringIO(raw.decode("utf-8"))))
+
+def rows(folder, digest=None):
+    for item in data(folder / "manifest.csv.gz", digest):
+        part = data(folder / item["part"], item["sha256_uncompressed"])
+        assert len(part) == int(item["records"])
+        yield from part
+
+def same(row):
+    return (row["split"], row["source"], row["session"], row["turn"]) == (
+        "train", "studio-layouts", "layouts-291-0", "0")
+
+index = data(root / "editor-wording-v1/index.csv.gz")
+print("Published alternatives", sum(int(r["rows"]) for r in index))
+original = next(r for r in rows(root / "editor-v2/studio-layouts") if same(r))
+variant = next(r for item in index if item["module"].endswith("/studio-layouts")
+               for r in rows(Path("dataset") / item["module"], item["manifest_sha256"])
+               if same(r) and r["variant"] == "1")
+assert variant["calls"] == original["calls"] and variant["text"] != original["text"]
+print(original["text"], variant["text"], variant["syntax"], variant["calls"], sep="\n")
+```
+
+For full replay use the [shared loader](https://github.com/ml-circuits-research/sop-wireVM/blob/main/experiments/editor/paraphrases/training.py) and matching [manifests](https://github.com/ml-circuits-research/sop-wireVM/tree/main/dataset/assistant/editor-wording-v1) in sop-wireVM. Compare the index hash with `verified.json` and the diversity measures in `diversity.json`. The audit counts both changed turns and all replayed turns with context. Quote the former for data volume. Report the number of distinct forms separately.

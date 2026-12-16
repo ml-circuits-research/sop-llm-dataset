@@ -4,6 +4,20 @@ These are alternative wordings of [editor-v2](../editor-v2) training turns, grou
 Each row has an rVSS reading and the original SOP calls. Those calls ran successfully on the original state and reproduced the reference effects.<br>
 Use this growing collection only for training. Keep the original validation and test conversations unchanged.
 
+[Worked example and executable check](../) · [Base module and source guide](../editor-v1) · [Coverage and variety](https://github.com/ml-circuits-research/sop-wireVM/tree/main/dataset/assistant/editor-wording-v1)
+
+## What each field means
+
+| Columns | Use |
+| --- | --- |
+| `split` | Always train. The original development and test partitions stay unchanged. |
+| `source, session, turn` | Join to one original training turn. The index starts at zero within each session. Load its preceding state before any action. |
+| `variant` | One-based alternative number within that turn. The numbers can stop at different counts for different turns. |
+| `text, syntax` | New English request and its actual rVSS reading. Rebuild the turn input from this reading. |
+| `calls` | Unchanged reference SOP program. This is the supervised target. |
+| `writer, reviewer` | Different model providers for proposal and screening. |
+| `proposal_sha256, review_sha256, position` | Hashes of the two model requests and one-based position in the cleaned proposal list for that source phrase. These refer to the local audit records. |
+
 ## Loading
 
 Read the modules in `index.csv.gz`. Each module has a `manifest.csv.gz` with row counts and SHA-256 digests of the uncompressed parts. Every gzip file contains a CSV with one header row and at most 999 data rows. A module may be skipped to exclude a domain.

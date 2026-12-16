@@ -1,6 +1,20 @@
 # sop-llm-dataset
 
-[Additional editor training wordings](dataset/assistant/editor-wording-v1) · English alternatives with verified syntax and executable SOP calls, indexed by source session and turn.
+Start with [the assistant training guide](dataset/assistant). It includes a real example and a runnable check for toolVSS, wireVSS and toolLLM.<br>
+[Editor v2](dataset/assistant/editor-v2) contains 345,324 training requests, 12,328 development requests and 13,213 test requests across its own and inherited modules.<br>
+Add [alternative wordings](dataset/assistant/editor-wording-v1) only to training. Check coverage before comparing models.
+
+## Which data should I use?
+
+| Purpose | Where to start |
+| --- | --- |
+| Train or reproduce the current chat and diagram assistant | [Shared training sets and model inputs](dataset/assistant) |
+| Understand the original tool plans, data sources and limitations | [Base records](dataset/assistant/editor-v1) and [studio extensions](dataset/assistant/editor-v2) |
+| Compare alternative ways of asking for the same edit | [Training wordings](dataset/assistant/editor-wording-v1) and [held-out dialogue tests](dataset/toolVSS/diagram-wording-v1) |
+| Investigate earlier dialogue, service and tool-selection experiments | [toolVSS](dataset/toolVSS) and the experiment notes below. These include test scores and predictions. Read each split before using it. |
+| Find background knowledge, jokes, SODA dialogue or source terms | [Using the data](#using-the-data) and [attribution](#attribution) |
+
+## Earlier dialogue datasets
 
 [Drawing commands in varied wording](dataset/toolVSS/diagram-wording-v1) · Additional client messages, verified training decisions and the held-out 128-dialogue panel.
 
