@@ -32,6 +32,7 @@ The new material comes from [an English scenario generator](https://github.com/m
 | [public](public) | Static entities, predicates, drawing arguments and other public constants shared across modules |
 | [reader-errors](reader-errors) | Three original requests missing an rVSS reading. brainVSS supplied the reading included in the main records. One request belongs to training, two to test. |
 | [reader-observations](reader-observations) | Diagnostic copies of 87 turns across three texts whose argument occurred only inside a larger value. Each record retains the original split, syntax, required argument and matching slot. Never append diagnostic copies to training. |
+| [support-eval](support-eval) | Separate evaluation-only readings of the [frozen role and ownership set](../../toolVSS/semantic-memory-v1). The two owners are asked about independently. Repeat after removing the relevant source. |
 
 ## Using the records
 
