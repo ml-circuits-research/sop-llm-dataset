@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # References and clarification
 
 These examples test whether an assistant can resolve pronouns from committed data alone.<br>

@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # Conversation and editor calls for toolVSS, wireVSS and toolLLM
 
 We replayed all 370,865 turns and checked the circuits against the SOP schemas.<br>

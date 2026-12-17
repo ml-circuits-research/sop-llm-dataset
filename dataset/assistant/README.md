@@ -1,10 +1,10 @@
-# Training a chat assistant that edits diagrams
+# Assistant data
 
-We replay user requests and their SOP tool calls in a stateful diagram editor.<br>
-The [reference edition](editor-reference-v1) trains on 730,491 requests, including 87,583 additional turns about reference and clarification.<br>
-Start with the base modules and use the version-specific replacements before appending new sessions.
+[editor-circuits-v1](editor-circuits-v1) is the only current input to the shared editor simulator.<br>
+The three policies use the same recipes and observe the current state after actual calls.<br>
+Every other directory here is a historical source in an older format. The old instructions below describe that migration history only.
 
-## What to load
+## Archived source modules
 
 | Directory | Contents and role |
 | --- | --- |

@@ -1,8 +1,10 @@
 # sop-llm-dataset
 
-Start with [the assistant training guide](dataset/assistant). It includes a real example and a runnable check for toolVSS, wireVSS and toolLLM.<br>
-[Dialogue and diagram editing with reference resolution](dataset/assistant/editor-reference-v1) combines 730,491 supervised training requests, 20,670 development requests and 29,097 test requests.<br>
-Use the documented replacements and additions to [editor v2](dataset/assistant/editor-v2) when reproducing this version.
+The active editor source is [editor-circuits-v1](dataset/assistant/editor-circuits-v1).<br>
+It supplies current syntax, initial SOP worlds and executable calls for 895,889 training requests, 20,530 development requests and 28,972 test requests.<br>
+Use the pinned manifest and the portable simulator. The older assistant modules are migration sources only.
+
+All other collections in this repository, including SODA, breadth, SGD, skills and the earlier toolVSS corpora, use legacy formats from archived experiments. Keep their source, license and attribution notes. They cannot be concatenated into the active training stream.
 
 ## Which data should I use?
 

@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # People and singular “their” · evaluation only
 
 This panel checks whether a previously discussed person survives a change of topic.<br>

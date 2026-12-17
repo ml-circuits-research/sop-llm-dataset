@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # Training boards with independent arrow order and destination position
 
 We checked how the intended arrow was chosen in all 25,831 training requests from the studio-connections module.<br>

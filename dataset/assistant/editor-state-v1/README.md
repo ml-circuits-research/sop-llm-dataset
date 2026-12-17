@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # Current request and committed state
 
 The three editor models use a single request and a view of the board and dialogue facts.<br>

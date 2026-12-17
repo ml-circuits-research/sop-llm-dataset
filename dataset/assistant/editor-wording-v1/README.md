@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # English requests for the editor and conversation tools
 
 These are alternative wordings of [editor-v2](../editor-v2) training turns, grouped by source and published in batches.<br>

@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # Dialogue state and diagram editing
 
 Each turn includes the user text, the syntax reading, the previous state and the actual SOP calls with their results.<br>

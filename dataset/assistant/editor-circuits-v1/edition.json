@@ -1,0 +1,11 @@
+{
+  "rows": {
+    "train": 936314,
+    "dev": 20670,
+    "test": 29097
+  },
+  "manifest": "b0814b008b4d0ff4e238d4409da202b30a627ac27b1c66c5492a9801008b3841",
+  "stream": "c0af24826d9eb36a85fc0818f7e8b253b5533bf7ca7ef2ed76a600df0d7341ff",
+  "schema": "bebf73305187518a532a2bcce03d4ed9a7c2acc4079443bd65eea052fa938f79",
+  "menu": "f999d18dfa56de1bc2c94f208b5b1201f783af105b37343b39e2b2c24ae54e3d"
+}

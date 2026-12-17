@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # Independent boards during dialogue training
 
 We changed only the initial board for 107,498 training sessions whose programs contain dialogue operations exclusively.<br>

@@ -1,3 +1,5 @@
+> **Legacy source format.** For current training use [editor-circuits-v1](../editor-circuits-v1).
+
 # Common input and executed tool calls
 
 One row represents one user turn on a simulated board. Every retained turn replayed under the SOP contracts.<br>
