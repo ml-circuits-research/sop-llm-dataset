@@ -17,3 +17,7 @@ Run the commands in sop-wireVM/tools/capabilities/README.md with the pinned SQLi
 ## Typed observations
 
 The value-kind observation is computed at request time. It adds no label column. The schema hashes cover the new typed observation. The menu and the uncompressed recipe hashes are unchanged. Run `WIREVM_READER=rvss python tools/capabilities/check-edition.py` from sop-wireVM after the environment and knowledge build in its capability guide. The check expands all ten CSV modules and re-creates their expected digests and measurements in a temporary directory.
+
+## Comparison supplements
+
+The implicit module pairs a previously unknown named person with another person who already has the same role. The next turn names the existing person again. The paired module uses the same verb for a library question and a question about a personal fact. Both use the original entity partitions, tools and interpreter. Rebuild using the instructions under sop-wireVM/tools/capabilities. These are simulated cases with verified effects.
