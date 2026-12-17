@@ -13,3 +13,7 @@ The identity split separates people's names. It repeats a controlled script with
 The knowledge module tests the candidate menu with sourced field reads, inverse queries, outgoing relations and personal follow-ups. There are 2,995 requests, including 285 four-turn contrasts. Selection uses single-word subjects in imported animal, geographic and calendar assertions. The question patterns are controlled. Holdouts separate subject names within their domain. Results check a supporting record and citation before publication. A matched assertion can be partial or coexist with other sources. A name match alone does not constitute a complete answer.
 
 Run the commands in sop-wireVM/tools/capabilities/README.md with the pinned SQLite build. The identity module retains the same CSVs, signed against the combined candidate contracts. The search snapshot is temporary and must never be supplied in the input before lookup.
+
+## Typed observations
+
+The value-kind observation is computed at request time. It adds no label column. The schema hashes cover the new typed observation. The menu and the uncompressed recipe hashes are unchanged. Run `WIREVM_READER=rvss python tools/capabilities/check-edition.py` from sop-wireVM after the environment and knowledge build in its capability guide. The check expands all ten CSV modules and re-creates their expected digests and measurements in a temporary directory.
