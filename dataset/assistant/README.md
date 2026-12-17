@@ -1,8 +1,8 @@
 # Assistant data
 
-[editor-circuits-v1](editor-circuits-v1) is the only current input to the shared editor simulator.<br>
+[editor-circuits-v1](editor-circuits-v1) is the baseline input to the shared editor simulator.<br>
 The three policies use the same recipes and observe the current state after actual calls.<br>
-Every other directory here is a historical source in an older format. The old instructions below describe that migration history only.
+[editor-capabilities-v1](editor-capabilities-v1) contains the separate pre-training candidate checks. Every other directory here is a historical source in an older format. The old instructions below describe that migration history only.
 
 ## Archived source modules
 
