@@ -1,0 +1,189 @@
+{
+  "assistant": {
+    "model": "gpt-6.2-sol",
+    "provider": "openai",
+    "upstream": "openai-sol"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 319218,
+      "inputTokens": 710562,
+      "outputTokens": 4018,
+      "requests": 250,
+      "usd": 0.85474
+    },
+    "decisions": 250,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 15235,
+      "outputTokens": 570,
+      "requests": 41,
+      "usd": 0.018084999999999997
+    },
+    "lengths": [
+      6,
+      6,
+      11,
+      6,
+      11
+    ],
+    "readerErrors": 0,
+    "refusals": 151,
+    "rejected": 11,
+    "repaired": 8,
+    "sessions": 5,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 319218,
+      "inputTokens": 725797,
+      "outputTokens": 4588,
+      "requests": 291,
+      "usd": 0.8728250000000002
+    },
+    "turns": 40,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 187172,
+      "inputTokens": 433934,
+      "outputTokens": 2830,
+      "requests": 188,
+      "usd": 0.5224270000000001
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 32,
+      "nouns": 23,
+      "programs": 14,
+      "turns": 26
+    },
+    "equalCountTrain": {
+      "nominalHeads": 62,
+      "nouns": 45,
+      "programs": 17,
+      "turns": 26
+    },
+    "seed": "pilot",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 3
+    }
+  },
+  "costPerRetainedUSD": 0.13060675000000002,
+  "date": "2026-12-18T12:56:58.427Z",
+  "families": {
+    "diagram": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "knowledge": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "mixed": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "objects": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1,
+        "recall": 1
+      },
+      "retained": 0
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "025fb1f9c2539288f05d2a46d0137314a2dbd28aa58c1c385dede6b78cbc766f"
+  },
+  "protocol": "sop-result",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 169224,
+      "inputTokens": 384665,
+      "outputTokens": 2107,
+      "requests": 133,
+      "usd": 0.46884800000000004
+    },
+    "decisions": 133,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 10289,
+      "outputTokens": 401,
+      "requests": 29,
+      "usd": 0.012294
+    },
+    "lengths": [
+      6,
+      6,
+      6,
+      11
+    ],
+    "readerErrors": 0,
+    "refusals": 46,
+    "rejected": 3,
+    "repaired": 7,
+    "sessions": 4,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 169224,
+      "inputTokens": 394954,
+      "outputTokens": 2508,
+      "requests": 162,
+      "usd": 0.48114200000000007
+    },
+    "turns": 29,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 134610,
+      "inputTokens": 315616,
+      "outputTokens": 1995,
+      "requests": 135,
+      "usd": 0.38310800000000006
+    }
+  },
+  "revision": "fd48e8a676a310c96d721da0aed1ccbf6a308966",
+  "seed": "pilot",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot"
+}

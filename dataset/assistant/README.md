@@ -4,7 +4,9 @@
 The three policies use the same recipes and observe the current state after actual calls.<br>
 [editor-capabilities-v1](editor-capabilities-v1) contains the separate pre-training candidate checks. Keep the independent evaluation modules outside the training loader.
 
-## Simulated conversations for owner review
+## Simulated conversations
+
+[Terra user and Sol assistant](simulated-conversation-human-terra-sol-v1) reached four of the same five private goals. The four verified sessions contain 29 turns, including three rollbacks, and 133 policy decisions. Generation and independent replay used [3420aa58](https://github.com/ml-circuits-research/sop-wireVM/tree/3420aa58/experiments/simulated_conversation). On 18 December 2026 the owner approved using reviewed examples for training. Raw modules stay separate. Only a derived selection with per-turn judgments and a second successful replay may supervise the small models. Private goals never enter the policy input. Keep all these sessions out of development and test.
 
 [SimulatedConversation v1](simulated-conversation-v1) contains two verified sessions from five attempts. Haiku played the user and Sonnet proposed one SOP wire per decision. The 17 requests include four rejected transactions. The module retains both the intermediate contexts and the final states. Keep it separate from training, development and test. Reproduction uses [the recorded WireVM revision](https://github.com/ml-circuits-research/sop-wireVM/tree/ed6dd8435eb000030a6dac422eb57b603dab5ddb/experiments/simulated_conversation).
 
