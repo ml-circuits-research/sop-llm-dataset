@@ -1,0 +1,192 @@
+{
+  "assistant": {
+    "model": "gpt-6.2-sol",
+    "provider": "openai",
+    "upstream": "openai-sol"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 291014,
+      "inputTokens": 669869,
+      "outputTokens": 3352,
+      "requests": 227,
+      "usd": 0.8202860000000001
+    },
+    "decisions": 227,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 39106,
+      "outputTokens": 4162,
+      "requests": 47,
+      "usd": 0.005992
+    },
+    "lengths": [
+      4,
+      12,
+      12,
+      7,
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 86,
+    "rejected": 7,
+    "repaired": 16,
+    "sessions": 5,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 291014,
+      "inputTokens": 708975,
+      "outputTokens": 7514,
+      "requests": 274,
+      "usd": 0.826278
+    },
+    "turns": 47,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 230760,
+      "inputTokens": 570413,
+      "outputTokens": 6726,
+      "requests": 227,
+      "usd": 0.6557660000000001
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 31,
+      "nouns": 21,
+      "programs": 8,
+      "turns": 10
+    },
+    "equalCountTrain": {
+      "nominalHeads": 21,
+      "nouns": 19,
+      "programs": 7,
+      "turns": 10
+    },
+    "seed": "pilot",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 3
+    }
+  },
+  "costPerRetainedUSD": 0.32788300000000004,
+  "date": "2026-12-18T11:50:07.399Z",
+  "families": {
+    "diagram": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "knowledge": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "mixed": {
+      "attempted": 1,
+      "misses": {
+        "recall": 1
+      },
+      "retained": 0
+    },
+    "objects": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1
+      },
+      "retained": 0
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {
+        "fact-count-or-roles": 1,
+        "identity": 1,
+        "recall": 1
+      },
+      "retained": 0
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "upstream": "anthropic-haiku"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "025fb1f9c2539288f05d2a46d0137314a2dbd28aa58c1c385dede6b78cbc766f"
+  },
+  "protocol": "sop-result",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 48716,
+      "inputTokens": 110814,
+      "outputTokens": 528,
+      "requests": 38,
+      "usd": 0.13434000000000001
+    },
+    "decisions": 38,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 6431,
+      "outputTokens": 464,
+      "requests": 11,
+      "usd": 0.000876
+    },
+    "lengths": [
+      4,
+      7
+    ],
+    "readerErrors": 0,
+    "refusals": 3,
+    "rejected": 1,
+    "repaired": 0,
+    "sessions": 2,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 48716,
+      "inputTokens": 117245,
+      "outputTokens": 992,
+      "requests": 49,
+      "usd": 0.135216
+    },
+    "turns": 11,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 48716,
+      "inputTokens": 117245,
+      "outputTokens": 992,
+      "requests": 49,
+      "usd": 0.135216
+    }
+  },
+  "revision": "517c26ab630b8d35053a7445bda8b1e7c0bb67bc",
+  "seed": "pilot",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot"
+}

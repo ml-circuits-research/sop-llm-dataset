@@ -8,6 +8,16 @@ The three policies use the same recipes and observe the current state after actu
 
 [SimulatedConversation v1](simulated-conversation-v1) contains two verified sessions from five attempts. Haiku played the user and Sonnet proposed one SOP wire per decision. The 17 requests include four rejected transactions. The module retains both the intermediate contexts and the final states. Keep it separate from training, development and test. Reproduction uses [the recorded WireVM revision](https://github.com/ml-circuits-research/sop-wireVM/tree/ed6dd8435eb000030a6dac422eb57b603dab5ddb/experiments/simulated_conversation).
 
+Two [Sol](simulated-conversation-sol-v1) and [Terra](simulated-conversation-terra-v1) pilots used the same five hidden objectives, Haiku user and opening messages. Later turns depend on the assistant's own actions. The assistant sees only public state, the current turn and transaction feedback. Their protocol `sop-result` explains the meaning of an already delivered reply. The Sonnet pilot above used an earlier prompt. Generation used [WireVM 517c26ab](https://github.com/ml-circuits-research/sop-wireVM/tree/517c26ab/experiments/simulated_conversation) and export used [3620b435](https://github.com/ml-circuits-research/sop-wireVM/tree/3620b435/experiments/simulated_conversation).
+
+| Assistant | Goals verified | Requests attempted | Retained session lengths | Est. USD per retained session |
+|---|---:|---:|---|---:|
+| Sol | 2/5 | 47 | 4 and 7 | 0.328 |
+| Terra | 1/5 | 57 | 12 | 0.371 |
+
+All three modules are unreviewed research data. They are excluded from model training and evaluation. The final goal can be correct even when individual steps fail. Do not use the entire trajectory as positive labels. The model IDs, prompt text, attempt totals, rejection reasons, state snapshots and manifest checks are described inside each module.
+
+
 | Evaluation data | Use |
 | --- | --- |
 | [editor-adjudication-v1](editor-adjudication-v1) | Extra semantic judgements on existing development rows only. |

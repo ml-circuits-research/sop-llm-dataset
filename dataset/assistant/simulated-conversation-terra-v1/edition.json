@@ -1,0 +1,194 @@
+{
+  "assistant": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 332038,
+      "inputTokens": 766123,
+      "outputTokens": 4038,
+      "requests": 259,
+      "usd": 0.4708509999999999
+    },
+    "decisions": 259,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 46320,
+      "outputTokens": 6332,
+      "requests": 58,
+      "usd": 0.007797999999999999
+    },
+    "lengths": [
+      12,
+      12,
+      12,
+      9,
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 108,
+    "rejected": 8,
+    "repaired": 17,
+    "sessions": 5,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 332038,
+      "inputTokens": 812443,
+      "outputTokens": 10370,
+      "requests": 317,
+      "usd": 0.47864899999999994
+    },
+    "turns": 57,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 258964,
+      "inputTokens": 640314,
+      "outputTokens": 9316,
+      "requests": 260,
+      "usd": 0.37067600000000006
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 26,
+      "nouns": 17,
+      "programs": 5,
+      "turns": 10
+    },
+    "equalCountTrain": {
+      "nominalHeads": 21,
+      "nouns": 19,
+      "programs": 7,
+      "turns": 10
+    },
+    "seed": "pilot",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 1
+    }
+  },
+  "costPerRetainedUSD": 0.37067600000000006,
+  "date": "2026-12-18T11:50:06.940Z",
+  "families": {
+    "diagram": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "knowledge": {
+      "attempted": 1,
+      "misses": {
+        "correction": 1
+      },
+      "retained": 0
+    },
+    "mixed": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1,
+        "recall": 1
+      },
+      "retained": 0
+    },
+    "objects": {
+      "attempted": 1,
+      "misses": {
+        "recall": 1
+      },
+      "retained": 0
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {
+        "correction": 1,
+        "fact": 1,
+        "fact-count-or-roles": 1
+      },
+      "retained": 0
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "upstream": "anthropic-haiku"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "025fb1f9c2539288f05d2a46d0137314a2dbd28aa58c1c385dede6b78cbc766f"
+  },
+  "protocol": "sop-result",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 55126,
+      "inputTokens": 124004,
+      "outputTokens": 559,
+      "requests": 43,
+      "usd": 0.07442499999999999
+    },
+    "decisions": 43,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 9823,
+      "outputTokens": 1284,
+      "requests": 12,
+      "usd": 0.001624
+    },
+    "lengths": [
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 17,
+    "rejected": 2,
+    "repaired": 1,
+    "sessions": 1,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 55126,
+      "inputTokens": 133827,
+      "outputTokens": 1843,
+      "requests": 55,
+      "usd": 0.07604899999999998
+    },
+    "turns": 12,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 43588,
+      "inputTokens": 107792,
+      "outputTokens": 1686,
+      "requests": 46,
+      "usd": 0.060190999999999995
+    }
+  },
+  "revision": "517c26ab630b8d35053a7445bda8b1e7c0bb67bc",
+  "seed": "pilot",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot"
+}
