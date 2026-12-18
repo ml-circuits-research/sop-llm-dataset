@@ -1,5 +1,7 @@
 # Assistant data
 
+[editor-history-steps-v1](editor-history-steps-v1) indexes 84,031 verified steps in replayed factual histories with a controlled 2,042-slot training comparison.
+
 [editor-circuits-v1](editor-circuits-v1) is the baseline input to the shared editor simulator.<br>
 The three policies use the same recipes and observe the current state after actual calls.<br>
 [editor-capabilities-v1](editor-capabilities-v1) contains the separate pre-training candidate checks. Keep the independent evaluation modules outside the training loader.
