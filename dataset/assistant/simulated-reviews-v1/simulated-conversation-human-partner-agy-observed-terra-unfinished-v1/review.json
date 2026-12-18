@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-partner-agy-observed-terra-unfinished-v1",
+  "manifest": "87eedafe7dfc4643c75e9be266e6a1c51804deb2c20a15db08197a387ed6d6b4",
+  "judge": "codex-review",
+  "purpose": "training",
+  "method": "Independent agent review. The reviewer saw the request and public circuit before seeing the proposed actions, effects and visible reply. No private goal or small-model predictions. Rollbacks and reader failures receive no vote.",
+  "votes": {
+    "context": 1,
+    "accept": 8
+  },
+  "sha256": "2cb9393e99c75692ad1bc1db72c5feddefcc2ab64ebf684d1c709c7dec94db49"
+}

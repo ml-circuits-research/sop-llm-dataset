@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-partner-devin-observed-terra-unfinished-v1",
+  "manifest": "d05f8fc339a152d47a549398f8847d23c33c8d223d90839a843cf353c9c3e451",
+  "judge": "codex-review",
+  "purpose": "training",
+  "method": "Independent agent review. The reviewer saw the request and public circuit before seeing the proposed actions, effects and visible reply. No private goal or small-model predictions. Rollbacks and reader failures receive no vote.",
+  "votes": {
+    "context": 5,
+    "accept": 1,
+    "reject": 1
+  },
+  "sha256": "cfb231545943475df21bb7042014c0603f06ffc4665cbe7ca42b16182f931073"
+}

@@ -1,0 +1,185 @@
+{
+  "assistant": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 91022,
+      "inputTokens": 189834,
+      "outputTokens": 1135,
+      "requests": 71,
+      "usd": 0.10903099999999999
+    },
+    "decisions": 71,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 236818,
+      "outputTokens": 38926,
+      "requests": 21,
+      "usd": null
+    },
+    "lengths": [
+      4,
+      5,
+      5,
+      5
+    ],
+    "readerErrors": 0,
+    "refusals": 11,
+    "rejected": 1,
+    "repaired": 7,
+    "sessions": 4,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 91022,
+      "inputTokens": 426652,
+      "outputTokens": 40061,
+      "requests": 92,
+      "usd": null
+    },
+    "turns": 19,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 91022,
+      "inputTokens": 426652,
+      "outputTokens": 40061,
+      "requests": 92,
+      "usd": null
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 15,
+      "nouns": 11,
+      "programs": 4,
+      "turns": 9
+    },
+    "equalCountTrain": {
+      "nominalHeads": 22,
+      "nouns": 16,
+      "programs": 8,
+      "turns": 9
+    },
+    "seed": "partner-agy-observed-terra",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 0
+    }
+  },
+  "costPerRetainedUSD": null,
+  "date": "2026-12-18T14:23:20.862Z",
+  "design": "observed",
+  "families": {
+    "object": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1
+      },
+      "retained": 0
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "preferences": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "schedule": {
+      "attempted": 1,
+      "misses": {
+        "correction": 1
+      },
+      "retained": 0
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "gemini-4-hydrogen-medium",
+    "provider": "openai",
+    "upstream": "agy"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "efc8ec107bc9a928be69bdaa8b5d9cd369fb9d76a3e6a8051be3fa84755fa8d6"
+  },
+  "protocol": "sop-result",
+  "purpose": "training",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 49998,
+      "inputTokens": 104935,
+      "outputTokens": 634,
+      "requests": 39,
+      "usd": 0.06060299999999999
+    },
+    "decisions": 39,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 112787,
+      "outputTokens": 18040,
+      "requests": 10,
+      "usd": null
+    },
+    "lengths": [
+      5,
+      5
+    ],
+    "readerErrors": 0,
+    "refusals": 8,
+    "rejected": 1,
+    "repaired": 4,
+    "sessions": 2,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 49998,
+      "inputTokens": 217722,
+      "outputTokens": 18674,
+      "requests": 49,
+      "usd": null
+    },
+    "turns": 10,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 49998,
+      "inputTokens": 217722,
+      "outputTokens": 18674,
+      "requests": 49,
+      "usd": null
+    }
+  },
+  "revision": "ebc801fc6962008c613097dc0b05715dffa41fec",
+  "seed": "partner-agy-observed-terra",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot",
+  "stopOnRepeatedRefusal": true
+}

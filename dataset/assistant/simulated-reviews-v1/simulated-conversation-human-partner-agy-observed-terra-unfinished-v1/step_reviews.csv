@@ -1,0 +1,2 @@
+session,turn,judge,calls,program,manifest,reason,stop
+fdde1aea1f95a217e1b1d190,0,codex-review,1 2,@t1 tool.frame-link parent=$party.user relation=$relation.role role=$literal.trip kind=$fresh.event @t2 tool.frame-set subject=$d1 field=$field.place act=$act.write value=$literal.Oslo,87eedafe7dfc4643c75e9be266e6a1c51804deb2c20a15db08197a387ed6d6b4,"Identifying the trip and writing Oslo are both justified. Saturday is still missing, so do not learn STOP. Both write orders were validated through the shared executor.",no

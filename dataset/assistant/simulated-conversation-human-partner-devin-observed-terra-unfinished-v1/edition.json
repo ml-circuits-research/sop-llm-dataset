@@ -1,0 +1,185 @@
+{
+  "assistant": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 129482,
+      "inputTokens": 266643,
+      "outputTokens": 1550,
+      "requests": 101,
+      "usd": 0.151375
+    },
+    "decisions": 101,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 151680,
+      "inputTokens": 232724,
+      "outputTokens": 5451,
+      "requests": 28,
+      "usd": null
+    },
+    "lengths": [
+      12,
+      7,
+      5,
+      4
+    ],
+    "readerErrors": 0,
+    "refusals": 30,
+    "rejected": 6,
+    "repaired": 8,
+    "sessions": 4,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 281162,
+      "inputTokens": 499367,
+      "outputTokens": 7001,
+      "requests": 129,
+      "usd": null
+    },
+    "turns": 28,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 281162,
+      "inputTokens": 499367,
+      "outputTokens": 7001,
+      "requests": 129,
+      "usd": null
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 11,
+      "nouns": 8,
+      "programs": 3,
+      "turns": 7
+    },
+    "equalCountTrain": {
+      "nominalHeads": 20,
+      "nouns": 17,
+      "programs": 5,
+      "turns": 7
+    },
+    "seed": "partner-devin-observed-terra",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 0
+    }
+  },
+  "completedGoals": 3,
+  "costPerRetainedUSD": null,
+  "date": "2026-12-18T14:23:21.412Z",
+  "design": "observed",
+  "families": {
+    "object": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "preferences": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "schedule": {
+      "attempted": 1,
+      "misses": {
+        "fact-count-or-roles": 1,
+        "identity": 1
+      },
+      "retained": 0
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "swe-2-medium",
+    "provider": "openai",
+    "upstream": "devin-swe2"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "partition": "unfinished",
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "efc8ec107bc9a928be69bdaa8b5d9cd369fb9d76a3e6a8051be3fa84755fa8d6"
+  },
+  "protocol": "sop-result",
+  "purpose": "training",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 44870,
+      "inputTokens": 90345,
+      "outputTokens": 536,
+      "requests": 35,
+      "usd": 0.05039500000000001
+    },
+    "decisions": 35,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 68736,
+      "inputTokens": 102336,
+      "outputTokens": 2294,
+      "requests": 12,
+      "usd": null
+    },
+    "lengths": [
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 18,
+    "rejected": 5,
+    "repaired": 3,
+    "sessions": 1,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 113606,
+      "inputTokens": 192681,
+      "outputTokens": 2830,
+      "requests": 47,
+      "usd": null
+    },
+    "turns": 12,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 113606,
+      "inputTokens": 192681,
+      "outputTokens": 2830,
+      "requests": 47,
+      "usd": null
+    }
+  },
+  "revision": "ebc801fc6962008c613097dc0b05715dffa41fec",
+  "seed": "partner-devin-observed-terra",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot",
+  "stopOnRepeatedRefusal": true
+}
