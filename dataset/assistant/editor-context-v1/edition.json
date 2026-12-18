@@ -1,0 +1,346 @@
+{
+  "variant": "twice",
+  "base": "4727a77d9a1918873973682468ff42e63466c594517332db32eba2c90ef3e5d9",
+  "donors": "f005819cc80ea8f2dbabf34d43d63546b4760c603b42f88cba9fe63e28297546",
+  "recipes": 507701,
+  "counts": {
+    "long": 435594,
+    "short": 172712,
+    "catalogue": 89412,
+    "alternate": 65200,
+    "answer change": 59110,
+    "entity collision": 34353,
+    "position limit": 33,
+    "The subject is ambiguous or unknown": 6778,
+    "ambiguity change": 1310
+  },
+  "groups": {
+    "all": {
+      "requests": 864502,
+      "long": 590206,
+      "pilot": 84903,
+      "pilot_long": 58430
+    },
+    "dialogue": {
+      "requests": 446297,
+      "long": 268456,
+      "pilot": 43715,
+      "pilot_long": 26713
+    },
+    "source/clinc": {
+      "requests": 10782,
+      "long": 8708,
+      "pilot": 1136,
+      "pilot_long": 966
+    },
+    "drawing": {
+      "requests": 418205,
+      "long": 321750,
+      "pilot": 41188,
+      "pilot_long": 31717
+    },
+    "source/generated": {
+      "requests": 195331,
+      "long": 155374,
+      "pilot": 19318,
+      "pilot_long": 15290
+    },
+    "source/interruptions": {
+      "requests": 35899,
+      "long": 29138,
+      "pilot": 3863,
+      "pilot_long": 3135
+    },
+    "source/original": {
+      "requests": 19090,
+      "long": 15358,
+      "pilot": 1953,
+      "pilot_long": 1565
+    },
+    "source/practice": {
+      "requests": 30640,
+      "long": 24734,
+      "pilot": 2906,
+      "pilot_long": 2378
+    },
+    "source/soda": {
+      "requests": 109182,
+      "long": 87113,
+      "pilot": 10790,
+      "pilot_long": 8649
+    },
+    "source/studio-connections": {
+      "requests": 26360,
+      "long": 21146,
+      "pilot": 2651,
+      "pilot_long": 2118
+    },
+    "source/studio-coordinates": {
+      "requests": 4506,
+      "long": 3573,
+      "pilot": 494,
+      "pilot_long": 400
+    },
+    "source/studio-history": {
+      "requests": 3629,
+      "long": 2854,
+      "pilot": 321,
+      "pilot_long": 255
+    },
+    "source/studio-layouts": {
+      "requests": 12564,
+      "long": 10058,
+      "pilot": 1186,
+      "pilot_long": 956
+    },
+    "source/studio-movement": {
+      "requests": 14083,
+      "long": 11424,
+      "pilot": 1441,
+      "pilot_long": 1209
+    },
+    "source/studio-publication": {
+      "requests": 2499,
+      "long": 1931,
+      "pilot": 261,
+      "pilot_long": 195
+    },
+    "source/studio-resizing": {
+      "requests": 14044,
+      "long": 11169,
+      "pilot": 1358,
+      "pilot_long": 1075
+    },
+    "source/studio-sessions": {
+      "requests": 17470,
+      "long": 13999,
+      "pilot": 1704,
+      "pilot_long": 1377
+    },
+    "source/studio-shapes": {
+      "requests": 8168,
+      "long": 6465,
+      "pilot": 770,
+      "pilot_long": 603
+    },
+    "source/studio-typography": {
+      "requests": 2544,
+      "long": 2065,
+      "pilot": 260,
+      "pilot_long": 215
+    },
+    "source/varied": {
+      "requests": 23376,
+      "long": 18764,
+      "pilot": 2274,
+      "pilot_long": 1823
+    },
+    "source/webmeet-diagram": {
+      "requests": 10143,
+      "long": 8148,
+      "pilot": 1072,
+      "pilot_long": 845
+    },
+    "source/webmeet-drawing": {
+      "requests": 710,
+      "long": 569,
+      "pilot": 71,
+      "pilot_long": 60
+    },
+    "source/talk-profile": {
+      "requests": 29100,
+      "long": 20580,
+      "pilot": 2892,
+      "pilot_long": 2136
+    },
+    "source/talk-roles": {
+      "requests": 15646,
+      "long": 11952,
+      "pilot": 1454,
+      "pilot_long": 1134
+    },
+    "source/talk-events": {
+      "requests": 33024,
+      "long": 26244,
+      "pilot": 2712,
+      "pilot_long": 2052
+    },
+    "source/talk-revision": {
+      "requests": 26603,
+      "long": 19899,
+      "pilot": 2532,
+      "pilot_long": 1957
+    },
+    "source/talk-questions": {
+      "requests": 18270,
+      "long": 13906,
+      "pilot": 1942,
+      "pilot_long": 1486
+    },
+    "source/talk-lookup": {
+      "requests": 24288,
+      "long": 9816,
+      "pilot": 2340,
+      "pilot_long": 1068
+    },
+    "source/talk-mixed": {
+      "requests": 32238,
+      "long": 22770,
+      "pilot": 3070,
+      "pilot_long": 2286
+    },
+    "source/talk-confusion": {
+      "requests": 27748,
+      "long": 18519,
+      "pilot": 2820,
+      "pilot_long": 1815
+    },
+    "source/talk-reference-person": {
+      "requests": 12442,
+      "long": 0,
+      "pilot": 1231,
+      "pilot_long": 0
+    },
+    "source/talk-reference-object": {
+      "requests": 9572,
+      "long": 0,
+      "pilot": 1048,
+      "pilot_long": 0
+    },
+    "source/talk-reference-unknown": {
+      "requests": 8000,
+      "long": 0,
+      "pilot": 756,
+      "pilot_long": 0
+    },
+    "source/talk-reference-ambiguity": {
+      "requests": 15248,
+      "long": 0,
+      "pilot": 1432,
+      "pilot_long": 0
+    },
+    "source/talk-reference-revisit": {
+      "requests": 17995,
+      "long": 3770,
+      "pilot": 1775,
+      "pilot_long": 438
+    },
+    "source/talk-reference-update": {
+      "requests": 12448,
+      "long": 0,
+      "pilot": 1102,
+      "pilot_long": 0
+    },
+    "source/talk-reference-possessive": {
+      "requests": 9540,
+      "long": 0,
+      "pilot": 1002,
+      "pilot_long": 0
+    },
+    "source/talk-reference-speaker": {
+      "requests": 16000,
+      "long": 10160,
+      "pilot": 1544,
+      "pilot_long": 944
+    },
+    "source/talk-reference-correction": {
+      "requests": 15320,
+      "long": 0,
+      "pilot": 1422,
+      "pilot_long": 0
+    }
+  },
+  "prior": {
+    "139": 13997,
+    "131": 10025,
+    "137": 9708,
+    "122": 9963,
+    "118": 11415,
+    "126": 17145,
+    "124": 15802,
+    "132": 17579,
+    "138": 15823,
+    "128": 10667,
+    "130": 15881,
+    "136": 14822,
+    "153": 15589,
+    "161": 3852,
+    "159": 12213,
+    "165": 3910,
+    "151": 14087,
+    "149": 8866,
+    "157": 11978,
+    "143": 9028,
+    "145": 13725,
+    "147": 14583,
+    "155": 9053,
+    "133": 15085,
+    "141": 14985,
+    "116": 5516,
+    "121": 13913,
+    "115": 7672,
+    "127": 14418,
+    "113": 3828,
+    "119": 7884,
+    "129": 15790,
+    "117": 8712,
+    "110": 588,
+    "120": 11945,
+    "112": 2195,
+    "142": 13605,
+    "140": 9030,
+    "146": 8898,
+    "163": 2880,
+    "154": 11982,
+    "156": 11783,
+    "162": 5514,
+    "148": 13342,
+    "152": 8256,
+    "150": 14578,
+    "134": 10027,
+    "125": 9620,
+    "135": 15740,
+    "123": 15113,
+    "109": 1837,
+    "111": 3034,
+    "107": 491,
+    "144": 14778,
+    "158": 4615,
+    "114": 3311,
+    "160": 5819,
+    "164": 1398,
+    "166": 694,
+    "167": 641,
+    "169": 202,
+    "168": 525,
+    "172": 119,
+    "170": 66,
+    "171": 32,
+    "173": 24,
+    "174": 10
+  },
+  "inputs": {
+    "assignments.csv.gz": "fa1bd6ceabb91adddea199bcdba8ccf704a33441573d3af052c790867e959329",
+    "prefixes.csv.gz": "f2732f1f4c31ec2399dfa93938a0b6c6e455ee4cd2801540b20a6d6b51d7a2e9"
+  },
+  "code": {
+    "prepare.py": "e666525643957240dd08bbebd20dc12ee27a47e23bc210ac3cbb2cc642896181",
+    "verify.mjs": "12003ad1eff7f3299da31afef8134bc2de6caf49884395280f88d367d17ee956",
+    "pack.mjs": "cca3b68352ac9a01e5f29285dcb2bd74a1a3b83c638966ec2d412a1526c8a23c",
+    "sources.py": "f4fe72d5735489bfef27655179c70fde363d1ab9272d0a5cf580e6975e8b0353",
+    "history.mjs": "a57cf4cbe4c4e506958bce1cc69e6f02a4f3e88865cd8a766d560cd80afd69c6",
+    "pair.mjs": "cd4b23b0a99e3f495d8c2aebc537a0d5b24e54c7f552cd8d2bedeb9bc3ce3791",
+    "catalogue.mjs": "4f5adbb1f1a89a16dceb9efee8538bdf406cd0394f4094fa2de7e3ba0460c47e",
+    "split.py": "69cb96c33f7ffdaf8990ab0d496c540d7f7b2e9f4dbc2e9c66081e1bfc28e6c7"
+  },
+  "pilot": {
+    "sizes": "13d008f2133af0278ac0648d7af6ad3b7190794115df360dbbfd9376dd4ffac6",
+    "types": "a6421c39894a35f9be17bdc5e1eebf5cad1849fdcab7ce458b07ff6f44e028cb",
+    "features": "b48695e54626fd08543a46f4bc73b5858c270b0b359c326eadff358b92cac2f6",
+    "lens": "1dd2972785c6b9df6920050e53f3e50d76bb8aff977f4b55bc8786b939a61382",
+    "wire": "8148f42fa722088085b81562d8c3cd78af4fb5798d60e710befb3110d820fbc2",
+    "gold": "237fafc63842c1d9a1b32d43974ea557ef819d9efa5880149c651eddc953f8a0",
+    "ids": "e7c60ae255ec314592f0460c221e7dec5a3c245776787090f400ae3f60a96eea",
+    "selection": "b613293753d2c0673536b28ee29d8f2a83ed0ba7100a60525469100316b5ecad"
+  }
+}

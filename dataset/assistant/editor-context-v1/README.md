@@ -1,0 +1,9 @@
+# Replayed training histories v1
+
+An optional training overlay for the common editor recipes. The [generator](https://github.com/ml-circuits-research/sop-wireVM/tree/f78dfb43/experiments/world_context) uses the typed 66-operation executor. Use the [edition and hashes](edition.json) with the original editor dataset. No evaluation rows or private chats contributed.
+
+* `prefixes.csv.gz` identifies the original training examples by source, session and turn. Execute in ordinal order, beginning with an empty canvas. The repeated SHA-256 identifies the serialized SOP result of each whole history.
+* `assignments.csv.gz` follows the common train recipe stream excluding reserved sessions. Recipe numbers are zero-based. Several scene variants can share source and session. Check the hash of each compact JSON group from sources.py. A history is applied only for status long, catalogue or alternate. Other rows keep their exact original starting state. A failed pairing stays in the audit and supplies no replacement label. Per-turn measurements list earlier user requests, visible world wires, whole encoded length and decision count. Headers distinguish the first history attempted from the chosen or failed history.
+* The paired pilot uses a deterministic session sample before fitting. The flag identifies every sampled session, including ones keeping their original short context. It is not a new test split. Future calls, hashes and acceptance decisions must never enter the model inputs.
+
+Of 864,502 supervised common training requests, 590,206 have 107–174 prior state wires after this overlay. This measures tolerance to distractors. Each synthetic history combines independent existing factual introductions. It does not imply 590,206 natural continuations or 590,206 independent conversations. Both use the same 2,048 histories. Restore the original drawing and its controls unchanged, then replay the actual target session and rebuild the observations dynamically.
