@@ -6,7 +6,7 @@ The three policies use the same recipes and observe the current state after actu
 
 ## Simulated conversations
 
-[Open SODA replay](simulated-conversation-human-speaker-stream-v1) replaces the second speaker with Terra and the real editor. Twelve conversations contain 121 first-speaker requests. Of these, 118 committed, including 104 with just a catalogue reply. Three readings failed. This is a training source with per-decision SOP state and source attribution. There is no session objective. Count executor validity separately from semantic quality.
+[Open SODA replay](simulated-conversation-human-speaker-stream-v1) replaces the second speaker with Terra and the real editor. Twelve conversations contain 121 first-speaker requests. Of these, 118 committed, including 104 with just a catalogue reply. Two readings failed and one request rolled back. This is a training source with per-decision SOP state and source attribution. There is no session objective. Count executor validity separately from semantic quality.
 
 [Terra conversations](simulated-conversation-human-terra-actor-conversation-v1) and [their unfinished sessions](simulated-conversation-human-terra-actor-conversation-unfinished-v1) cover 60 sessions with 339 requests. Replaying each partition separately retained decisions from 221/238 and 79/101 requests. The two partitions provide 637 and 218 decisions including approved request endings, before merging with other sources. The earlier [board run](simulated-conversation-human-terra-actor-board-v1) also contributes [nine requests in two unfinished sessions](simulated-conversation-human-terra-actor-board-unfinished-v1). Each partition shares its run's total cost ledger.
 
