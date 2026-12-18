@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "editor-context-v1": "15e37334ed6da87d361b84f839ddfb0cdb22102dce5a1d50f22e80275b4ff4c7",
+    "editor-multipart-v1": "3e1f5bf0cbc23db64cd2d6a741b735847115d4cd949de9c79d16ebb29b29d317"
+  },
+  "counts": {
+    "total": 4990,
+    "long": 4501,
+    "long_by_case": {
+      "fact-question": 779,
+      "two-questions": 1089,
+      "several-facts": 740,
+      "greet-introduction": 700,
+      "board-memory": 1193
+    },
+    "sessions": 436,
+    "repeats": {
+      "12": 194,
+      "11": 242
+    },
+    "texts": 337
+  },
+  "code": {
+    "compound.py": "815317391ba3549f923c621aa3c841571df871b725cf6a31dd0af6c1cb891b6a",
+    "compound.mjs": "f13c7880af8ff3e7f0c00aa16d250e183116c6ef0b6dcdca3416ee383712f607",
+    "requests.py": "a8a4e9e88a1757981d524b4aa0dea0119e4481249208111f7631aa82e6dd00ba"
+  },
+  "bindings_sha256": "76803a405d016cc09943d46901edcac93e85de703ddda76b46b39cd91c05003d",
+  "arrays": {
+    "sizes": "a13b6ae070dee81cf8a23c9b58c424320f8aaf6a256a76a3bd3eb0efdddb3661",
+    "types": "d5763eeda1c9d5771a34af3c411e16151bcc0d89033e59b4b84009ed9770ac5d",
+    "wire": "727f83617550c1ea22c92c4c39d252c3ebf0678efca5c094caa64776bd8735dd",
+    "features": "78b5ab7c230e9bc1c50f07560af138c3b8b7ac1ce00109facc157a465d205bb2",
+    "lens": "13ebe31031f020f41d8cd63862f7c4df4338d68505b73329863ef539077fb6ee",
+    "gold": "178000e17fa3c0f9496a69ac886157d992089da7dcdcfbcb22bb29ebb4865867"
+  }
+}
