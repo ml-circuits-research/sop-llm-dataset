@@ -1,5 +1,7 @@
 # Assistant data
 
+[Board wording proposals](editor-board-proposals-v1) archives 1,776 drafts. None are eligible for training or scoring.
+
 [Single follow-ups](editor-return-language-v1) add 1,332 training paraphrases after long interruptions. [Two-part requests](editor-joint-language-v1) add 680 training candidates and 216 separate development probes. They reuse existing histories. Filter by disposition before training.
 
 [Interleaved returns](editor-interleaved-v1) provides 6,027 dialogue histories interleaved with real drawing edits. All 50,475 opportunities have ten or more prior requests and over 100 public state wires. This is a training overlay.
