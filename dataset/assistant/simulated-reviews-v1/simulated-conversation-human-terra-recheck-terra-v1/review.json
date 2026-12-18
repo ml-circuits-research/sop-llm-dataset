@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-terra-recheck-terra-v1",
+  "manifest": "e25ab03d212af20c08dc14921ed3714114994d4b9f3bb80ce876100e8f31b326",
+  "judge": "codex-review",
+  "method": "Calibration and regression checks only. First recorded expected effects from each request and its public context. Then inspected the roles, actions, changes in the committed world and reply delivered to the user. Private objectives withheld. No vote on rollbacks or reader failures.",
+  "sha256": "821d6b797805697963303ac144a9effa8ffe93d41874b74e7a7a26175545b9e0"
+}
