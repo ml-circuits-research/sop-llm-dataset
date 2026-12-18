@@ -2,7 +2,15 @@
 
 [editor-circuits-v1](editor-circuits-v1) is the baseline input to the shared editor simulator.<br>
 The three policies use the same recipes and observe the current state after actual calls.<br>
-[editor-capabilities-v1](editor-capabilities-v1) contains the separate pre-training candidate checks. Every other directory here is a historical source in an older format. The old instructions below describe that migration history only.
+[editor-capabilities-v1](editor-capabilities-v1) contains the separate pre-training candidate checks. Keep the independent evaluation modules outside the training loader.
+
+| Evaluation data | Use |
+| --- | --- |
+| [editor-adjudication-v1](editor-adjudication-v1) | Extra semantic judgements on existing development rows only. |
+| [editor-confirmation-v1](editor-confirmation-v1) | Sealed sessions reserved for final confirmation. |
+| [editor-owner-v1](editor-owner-v1) | Separate prospective human feedback. |
+
+The old instructions below describe migration history only.
 
 ## Archived source modules
 

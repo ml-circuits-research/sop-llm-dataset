@@ -1,0 +1,51 @@
+{
+  "split": "dev",
+  "purpose": "secondary semantic review only",
+  "book": "aed2390a403ad23f531a7155ee1d83f8c2adfa938c0e2173333038f3b2e1cb2b",
+  "source_revision": "751f0205a11a2fba9f7fc42aaa3b91cec4ad4a8f",
+  "models": [
+    "claude-sonnet-5-5",
+    "gpt-6-luna"
+  ],
+  "rows": 2100,
+  "unique": 2084,
+  "actions": {
+    "keep": 552,
+    "partial": 146,
+    "reject": 53,
+    "review": 45,
+    "expand": 1208,
+    "replace": 96
+  },
+  "original_votes": {
+    "PP": 1760,
+    "IP": 123,
+    "II": 149,
+    "PI": 61,
+    "UP": 3,
+    "PU": 3,
+    "UI": 1
+  },
+  "shards": [
+    {
+      "path": "dev-0.csv.gz",
+      "sha256": "f41b12f6da127a3cc681a1f04ce8f2d761e85773eb3ef3fd8b5f9d82004bbc76",
+      "rows": 999
+    },
+    {
+      "path": "dev-1.csv.gz",
+      "sha256": "77201f011ccf3882128a2b41c02e28b856abb91cf8621f28438d939b9f9898e5",
+      "rows": 999
+    },
+    {
+      "path": "dev-2.csv.gz",
+      "sha256": "ea2cc95022fc0d9a398b30e6aa4fbdf25e2c5af18a4693ac5c0e18fa2b4db080",
+      "rows": 102
+    }
+  ],
+  "category_diagnostic": {
+    "path": "kind-dev.csv.gz",
+    "sha256": "0415887b1f378c3a9ff885364e2497df96f8f80b9fc59114704e2e5f44cd3815",
+    "rows": 708
+  }
+}
