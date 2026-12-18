@@ -1,5 +1,7 @@
 # Assistant data
 
+[Single follow-ups](editor-return-language-v1) add 1,332 training paraphrases after long interruptions. [Two-part requests](editor-joint-language-v1) add 680 training candidates and 216 separate development probes. They reuse existing histories. Filter by disposition before training.
+
 [Interleaved returns](editor-interleaved-v1) provides 6,027 dialogue histories interleaved with real drawing edits. All 50,475 opportunities have ten or more prior requests and over 100 public state wires. This is a training overlay.
 
 [AGY deciding the calls](simulated-conversation-human-continue-2-8-v1) and [Devin deciding the calls](simulated-conversation-human-continue-2-9-v1) are two separate 32-turn continuations of existing projects. Each begins after 11 committed turns. They are raw training sources for review. The 46 committed turns include partial answers and 18 exceed 256 positions. Do not train from all commits or treat a parent as a second supervised session. No score or test selection uses these modules.
