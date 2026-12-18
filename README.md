@@ -364,3 +364,7 @@ The knowledge exercises adapt the E23 object statements, lead sentences and joke
 The per-source credits and history links in knowledge-objects-v1/sources.csv.gz
 and knowledge-wiki-v1/sources.csv.gz apply to the reused facts. The adapted knowledge
 module is shared under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+
+## Editor confirmation and real verdicts
+
+The [frozen paired confirmation set](dataset/assistant/editor-confirmation-v1/) and [independent Save chat verdicts](dataset/assistant/editor-owner-v1/) are evaluation-only. Neither belongs in the training manifests.

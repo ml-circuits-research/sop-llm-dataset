@@ -1,0 +1,13 @@
+{
+  "seeds": {
+    "selection": 386766811,
+    "user": 4161806732,
+    "assistant": 3251823990
+  },
+  "sessions": 240,
+  "turns": 2880,
+  "sha256": "dacd22de0d96f49b9510553528bfb13320c1b7062a6f64089dc162aa088c8942",
+  "circuits": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+  "reader": "rvss",
+  "policy_evaluated": false
+}
