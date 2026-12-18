@@ -1,0 +1,266 @@
+{
+  "assistant": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 4672690,
+      "inputTokens": 6533318,
+      "outputTokens": 40349,
+      "requests": 1986,
+      "usd": 2.296603
+    },
+    "decisions": 2469,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 370304,
+      "outputTokens": 13807,
+      "requests": 569,
+      "usd": 0.43933900000000004
+    },
+    "lengths": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      4,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 553,
+    "rejected": 89,
+    "repaired": 113,
+    "sessions": 48,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 4672690,
+      "inputTokens": 6903622,
+      "outputTokens": 54156,
+      "requests": 2555,
+      "usd": 2.7359420000000005
+    },
+    "turns": 568,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 4672690,
+      "inputTokens": 6903622,
+      "outputTokens": 54156,
+      "requests": 2555,
+      "usd": 2.7359420000000005
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 664,
+      "nouns": 403,
+      "programs": 170,
+      "turns": 479
+    },
+    "equalCountTrain": {
+      "nominalHeads": 492,
+      "nouns": 336,
+      "programs": 63,
+      "turns": 479
+    },
+    "seed": "open-1",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 211,
+      "nouns": 43,
+      "programs": 139
+    }
+  },
+  "costPerRetainedUSD": 0.05821153191489363,
+  "criterion": "any-commit",
+  "date": "2026-12-18T15:19:41.131Z",
+  "design": "open",
+  "families": {
+    "open-conversation": {
+      "attempted": 11,
+      "misses": {},
+      "retained": 11
+    },
+    "open-diagram": {
+      "attempted": 21,
+      "misses": {},
+      "retained": 20
+    },
+    "open-mixed": {
+      "attempted": 16,
+      "misses": {},
+      "retained": 16
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "066c6b6d89789e1d24ed05503f827fcfc48739e24d9c5fa10512be22e66bcb71",
+    "human": "d6adc4d0f17656a2c876eae33f6715333f670f45e0c3dc6a99401b87c3d4e93b"
+  },
+  "protocol": "sop-result-teacher-stop",
+  "purpose": "training",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 4602070,
+      "inputTokens": 6446080,
+      "outputTokens": 39771,
+      "requests": 1956,
+      "usd": 2.273555
+    },
+    "decisions": 2439,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 368544,
+      "outputTokens": 13723,
+      "requests": 564,
+      "usd": 0.437159
+    },
+    "lengths": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 535,
+    "rejected": 85,
+    "repaired": 113,
+    "sessions": 47,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 4602070,
+      "inputTokens": 6814624,
+      "outputTokens": 53494,
+      "requests": 2520,
+      "usd": 2.7107140000000003
+    },
+    "turns": 564,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 4602070,
+      "inputTokens": 6814624,
+      "outputTokens": 53494,
+      "requests": 2520,
+      "usd": 2.7107140000000003
+    }
+  },
+  "revision": "a58d913b3c00a41a862dc62dfa8552cc4a8f9244",
+  "seed": "open-1",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot",
+  "stopOnRepeatedRefusal": true
+}
