@@ -1,0 +1,67 @@
+{
+  "split": "train",
+  "source": "15e37334ed6da87d361b84f839ddfb0cdb22102dce5a1d50f22e80275b4ff4c7",
+  "uncompressed_sha256": {
+    "edits.csv.gz": "a5c8955134444dff7ee917f04800425832a730a1831b4a630585035b941967ab",
+    "targets.csv.gz": "cf6b22858c329e3935525fb6d62a0b26f31414a2e284fb58286c0cffd8cfb0ed"
+  },
+  "actions": {
+    "tool.draw-node": 3240,
+    "tool.draw-arrow": 4886,
+    "tool.draw-set": 2340
+  },
+  "groups": [
+    {
+      "group": "edits",
+      "boards": 128,
+      "requests": 10466,
+      "texts": 4510,
+      "both": 2698,
+      "min_wires": 3,
+      "max_wires": 164,
+      "max_positions": 205
+    },
+    {
+      "group": "talk-reference-person",
+      "boards": 128,
+      "requests": 3256,
+      "texts": 1074,
+      "both": 3256,
+      "min_wires": 104,
+      "max_wires": 173,
+      "max_positions": 203
+    },
+    {
+      "group": "dialogue",
+      "boards": 128,
+      "requests": 5614,
+      "texts": 2030,
+      "both": 5614,
+      "min_wires": 104,
+      "max_wires": 173,
+      "max_positions": 203
+    },
+    {
+      "group": "talk-reference-object",
+      "boards": 128,
+      "requests": 2358,
+      "texts": 1176,
+      "both": 2358,
+      "min_wires": 104,
+      "max_wires": 173,
+      "max_positions": 202
+    }
+  ],
+  "sessions": 1600,
+  "skipped_property_edits": 52,
+  "code": {
+    "board_source.py": "f07f286533e5096476a53e082918fad981b7cd1443ee2cf1d22f649eba3d9fd1",
+    "board_edits.mjs": "05ad196facba102530949576dc39afc1dff01388ea0b923c49ccc82d19bcc341",
+    "board_plan.py": "80425fcf3504bc620cdb101ad840607e15e105b7bfd5a5b76560e79a3e1ea43e",
+    "boards.mjs": "a38dda1403a12e8df03e28df29287748a3148560d1cf11eeac7a2a3211e6e3c6",
+    "board_data.py": "6498a1cb5871428c4e04e94758226639c1e79048c8b56d156cd62261df70b7a9",
+    "growth_data.py": "a3d0de4fbddb05b0ce60a2b39e3d6b48c30b3ea3ca6ff3bdce53d44b91d37aca",
+    "pair.mjs": "2c73372d36258528f07507bd493fbc4db75cc7731b24ecfb0cf7ea73697ca8a3",
+    "sources.py": "f4fe72d5735489bfef27655179c70fde363d1ab9272d0a5cf580e6975e8b0353"
+  }
+}

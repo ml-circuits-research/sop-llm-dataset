@@ -2,6 +2,7 @@
 
 [editor-history-steps-v1](editor-history-steps-v1) indexes 84,031 verified steps in replayed factual histories with a controlled 2,042-slot training comparison.
 [editor-reference-inventories-v1](editor-reference-inventories-v1) adds checked, train-only context alternatives for 58,068 requests in reference sessions.
+[editor-board-histories-v1](editor-board-histories-v1) places 5,614 existing dialogue requests after 128 connected diagrams built through the executor.
 
 
 [editor-circuits-v1](editor-circuits-v1) is the baseline input to the shared editor simulator.<br>
