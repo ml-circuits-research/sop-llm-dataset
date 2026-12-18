@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-terra-replication-v1",
+  "manifest": "fe165d59961a0d0c27332576e038056097b2201fb29c704240391c5a32dc02ac",
+  "judge": "codex-review",
+  "method": "Independent manual review by a Codex agent, separate from Terra and Sol. For each session the reviewer assessed the requests and public state first, then inspected the actual calls, effects and delivered replies. No private goals were used for judgements. Verified the reviewed traces against the published module. Complete edits and fact writes need no verbal enumeration. Partial answers, irrelevant ownership replies and stale recall are context only. No vote on rollbacks.",
+  "sha256": "d0bb965a6b5a7a7c51569f4fb0a663d247992f6f00843f540aa06ab93d31697f"
+}
