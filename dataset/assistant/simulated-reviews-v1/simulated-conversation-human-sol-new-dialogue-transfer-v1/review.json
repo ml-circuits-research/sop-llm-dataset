@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-sol-new-dialogue-transfer-v1",
+  "manifest": "cb2c5c8d2c36e6031b4bca03c0e9f5e6efdcb014e29a207be20720a44a598fdd",
+  "judge": "codex-review",
+  "purpose": "evaluation",
+  "method": "Independent agent review. The reviewer saw the request and public circuit before seeing the proposed actions, effects and visible reply. No private goal or small-model predictions. Rollbacks and reader failures receive no vote.",
+  "votes": {
+    "accept": 520,
+    "context": 122,
+    "reject": 1
+  },
+  "sha256": "027743bbc77d97e88bc66131c4b66d59876918676cd3f5cb14cbb60e59f4ba26",
+  "tags_sha256": "acb329180f475ee6a8e795747f670563eb410046a9c9a53bda7d48235f9c529d"
+}

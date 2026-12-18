@@ -6,6 +6,10 @@ The three policies use the same recipes and observe the current state after actu
 
 ## Simulated conversations
 
+**Evaluation only.** The [independent transfer panel](simulated-conversation-human-sol-new-dialogue-transfer-v1) includes 152 of 176 sessions that reached their private goals. Its [turn reviews](simulated-reviews-v1/simulated-conversation-human-sol-new-dialogue-transfer-v1) distinguish 520 accepted targets, 122 context-only turns and one rejected example before admission checks. Four reader failures and 23 rollbacks received no verdict. Keep this panel separate from all training and checkpoint selection.
+
+**Training only.** [Open conversations with Terra](simulated-conversation-human-open-0-v1) used SODA openings as inspiration. The user saw the actual board and replies. The teacher chose one operation at a time. Of 448 turns, 367 committed and 81 rolled back. The source preserves all attempts. Downstream replay checks decide technical eligibility.
+
 [Open SODA replay](simulated-conversation-human-speaker-stream-v1) replaces the second speaker with Terra and the real editor. Twelve conversations contain 121 first-speaker requests. Of these, 118 committed, including 104 with just a catalogue reply. Two readings failed and one request rolled back. This is a training source with per-decision SOP state and source attribution. There is no session objective. Count executor validity separately from semantic quality.
 
 [Terra conversations](simulated-conversation-human-terra-actor-conversation-v1) and [their unfinished sessions](simulated-conversation-human-terra-actor-conversation-unfinished-v1) cover 60 sessions with 339 requests. Replaying each partition separately retained decisions from 221/238 and 79/101 requests. The two partitions provide 637 and 218 decisions including approved request endings, before merging with other sources. The earlier [board run](simulated-conversation-human-terra-actor-board-v1) also contributes [nine requests in two unfinished sessions](simulated-conversation-human-terra-actor-board-unfinished-v1). Each partition shares its run's total cost ledger.
