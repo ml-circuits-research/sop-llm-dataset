@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "multipart": "3e1f5bf0cbc23db64cd2d6a741b735847115d4cd949de9c79d16ebb29b29d317",
+    "selection": "97a1110d397f0fe6b08bb6b9ffdfc8edb3a8fb8240f34bd92d0b524e949b0b2a"
+  },
+  "counts": {
+    "setup": 1068
+  },
+  "presentation": "one per setup turn in steps only",
+  "arrays": {
+    "sizes": "289faadf7933152679e6b815a73bbf45376487502bef5cb27e3af5444586b9ba",
+    "types": "f07caffb796cdd60e7df21828634eb650f546070bc117e45f36d82b7953682ce",
+    "wire": "e7af2ac0c7cbd395a5fca46824ad7b19b48c41839ef83cedd76658c7dd9e67f9",
+    "features": "26abf3722462c1190db6a2b691c8c0b6e8413d4454c495d570e44ef911333442",
+    "lens": "1bc819a7f068ed27d0e280a28bf419f305469072881facdca449ab0c916e5884",
+    "gold": "8438e1ebb465e0d119ae3be7b587d2fba12447d0d3b59a8e26a509fe2545e176"
+  },
+  "split": "train",
+  "parent": "editor-multipart-v1",
+  "sessions": 436
+}
