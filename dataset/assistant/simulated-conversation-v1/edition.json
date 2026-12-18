@@ -1,0 +1,194 @@
+{
+  "assistant": {
+    "model": "claude-sonnet-5-5",
+    "provider": "anthropic",
+    "upstream": "anthropic-sonnet"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 1934038,
+      "outputTokens": 10184,
+      "requests": 400,
+      "usd": 3.969915999999999
+    },
+    "decisions": 400,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 45010,
+      "outputTokens": 8498,
+      "requests": 53,
+      "usd": 0.008749
+    },
+    "lengths": [
+      5,
+      12,
+      12,
+      12,
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 277,
+    "rejected": 26,
+    "repaired": 5,
+    "sessions": 5,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 1979048,
+      "outputTokens": 18682,
+      "requests": 453,
+      "usd": 3.978664999999999
+    },
+    "turns": 53,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 1183870,
+      "outputTokens": 14262,
+      "requests": 287,
+      "usd": 2.344109
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 31,
+      "nouns": 23,
+      "programs": 11,
+      "turns": 13
+    },
+    "equalCountTrain": {
+      "nominalHeads": 33,
+      "nouns": 26,
+      "programs": 8,
+      "turns": 13
+    },
+    "seed": "pilot",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 2
+    }
+  },
+  "costPerRetainedUSD": 1.1720545,
+  "date": "2026-12-18T11:28:25.422Z",
+  "families": {
+    "diagram": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "knowledge": {
+      "attempted": 1,
+      "misses": {
+        "correction": 1,
+        "fact": 1,
+        "fact-count-or-roles": 1
+      },
+      "retained": 0
+    },
+    "mixed": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "objects": {
+      "attempted": 1,
+      "misses": {
+        "fact-count-or-roles": 1,
+        "identity": 1
+      },
+      "retained": 0
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {
+        "fact-count-or-roles": 1,
+        "identity": 1
+      },
+      "retained": 0
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "claude-haiku-5-5",
+    "provider": "anthropic",
+    "upstream": "anthropic-haiku"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "18cbdc0360730b127228f159e1346ae0e03a163546cf93194fcc321c2b3b5936",
+    "human": "025fb1f9c2539288f05d2a46d0137314a2dbd28aa58c1c385dede6b78cbc766f"
+  },
+  "protocol": "single-sop-wire",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 450412,
+      "outputTokens": 2157,
+      "requests": 88,
+      "usd": 0.9223939999999995
+    },
+    "decisions": 88,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 14446,
+      "outputTokens": 2971,
+      "requests": 17,
+      "usd": 0.002931
+    },
+    "lengths": [
+      5,
+      12
+    ],
+    "readerErrors": 0,
+    "refusals": 46,
+    "rejected": 4,
+    "repaired": 3,
+    "sessions": 2,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 464858,
+      "outputTokens": 5128,
+      "requests": 105,
+      "usd": 0.9253249999999995
+    },
+    "turns": 17,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 322973,
+      "outputTokens": 4313,
+      "requests": 78,
+      "usd": 0.6334050000000001
+    }
+  },
+  "revision": "ed6dd8435eb000030a6dac422eb57b603dab5ddb",
+  "seed": "pilot",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot"
+}

@@ -4,6 +4,10 @@
 The three policies use the same recipes and observe the current state after actual calls.<br>
 [editor-capabilities-v1](editor-capabilities-v1) contains the separate pre-training candidate checks. Keep the independent evaluation modules outside the training loader.
 
+## Simulated conversations for owner review
+
+[SimulatedConversation v1](simulated-conversation-v1) contains two verified sessions from five attempts. Haiku played the user and Sonnet proposed one SOP wire per decision. The 17 requests include four rejected transactions. The module retains both the intermediate contexts and the final states. Keep it separate from training, development and test. Reproduction uses [the recorded WireVM revision](https://github.com/ml-circuits-research/sop-wireVM/tree/ed6dd8435eb000030a6dac422eb57b603dab5ddb/experiments/simulated_conversation).
+
 | Evaluation data | Use |
 | --- | --- |
 | [editor-adjudication-v1](editor-adjudication-v1) | Extra semantic judgements on existing development rows only. |
