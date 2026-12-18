@@ -1,0 +1,300 @@
+{
+  "assistant": {
+    "model": "gpt-6.2-sol",
+    "provider": "openai",
+    "upstream": "openai-sol"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 576900,
+      "inputTokens": 1220830,
+      "outputTokens": 6595,
+      "requests": 450,
+      "usd": 1.4114099999999998
+    },
+    "decisions": 450,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 59573,
+      "outputTokens": 1640,
+      "requests": 121,
+      "usd": 0.067773
+    },
+    "lengths": [
+      5,
+      4,
+      7,
+      5,
+      7,
+      8,
+      4,
+      6,
+      12,
+      6,
+      9,
+      4,
+      4,
+      4,
+      4,
+      2,
+      7,
+      8,
+      7,
+      5
+    ],
+    "readerErrors": 0,
+    "refusals": 134,
+    "rejected": 11,
+    "repaired": 38,
+    "sessions": 20,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 576900,
+      "inputTokens": 1280403,
+      "outputTokens": 8235,
+      "requests": 571,
+      "usd": 1.479183
+    },
+    "turns": 118,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 507672,
+      "inputTokens": 1135910,
+      "outputTokens": 7366,
+      "requests": 517,
+      "usd": 1.3130510000000002
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 73,
+      "nouns": 58,
+      "programs": 24,
+      "turns": 78
+    },
+    "equalCountTrain": {
+      "nominalHeads": 142,
+      "nouns": 108,
+      "programs": 27,
+      "turns": 78
+    },
+    "seed": "variety",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 4
+    }
+  },
+  "costPerRetainedUSD": 0.08206568750000001,
+  "date": "2026-12-18T13:12:20.003Z",
+  "design": "varied",
+  "families": {
+    "activity": {
+      "attempted": 1,
+      "misses": {
+        "fact-count-or-roles": 1,
+        "identity": 1
+      },
+      "retained": 0
+    },
+    "animal": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "colour": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "concept": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1,
+        "fact-count-or-roles": 1
+      },
+      "retained": 0
+    },
+    "connections": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "detour": {
+      "attempted": 1,
+      "misses": {
+        "diagram": 1,
+        "fact": 1
+      },
+      "retained": 0
+    },
+    "layout": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "mixed": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "object": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "outing": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "personal": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "position": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "preferences": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "rename": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "replacement": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "return": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "schedule": {
+      "attempted": 1,
+      "misses": {
+        "correction": 1
+      },
+      "retained": 0
+    },
+    "selection": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "workplace": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "9cbd33ca5f93885dfbd720afa24c012e6fec9733e07dc77db7aa275afe3e10bb"
+  },
+  "protocol": "sop-result",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 437162,
+      "inputTokens": 920857,
+      "outputTokens": 5005,
+      "requests": 341,
+      "usd": 1.061088
+    },
+    "decisions": 341,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 42160,
+      "outputTokens": 1110,
+      "requests": 88,
+      "usd": 0.04771
+    },
+    "lengths": [
+      4,
+      7,
+      5,
+      7,
+      8,
+      4,
+      6,
+      9,
+      4,
+      4,
+      4,
+      4,
+      2,
+      7,
+      8,
+      5
+    ],
+    "readerErrors": 0,
+    "refusals": 116,
+    "rejected": 10,
+    "repaired": 28,
+    "sessions": 16,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 437162,
+      "inputTokens": 963017,
+      "outputTokens": 6115,
+      "requests": 429,
+      "usd": 1.1087980000000002
+    },
+    "turns": 88,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 367934,
+      "inputTokens": 818524,
+      "outputTokens": 5246,
+      "requests": 375,
+      "usd": 0.9426660000000001
+    }
+  },
+  "revision": "ca162eeb487cc874b406b9839407d3c284975931",
+  "seed": "variety",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot"
+}

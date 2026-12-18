@@ -6,6 +6,8 @@ The three policies use the same recipes and observe the current state after actu
 
 ## Simulated conversations
 
+[Varied outcomes](simulated-conversation-human-terra-variety-v1) used 20 private tasks and six writing styles. Terra and Sol reached 16 goals in 118 attempted requests. [Independent review](simulated-reviews-v1/simulated-conversation-human-terra-variety-v1) assessed 88 retained turns. There were 69 complete turns, nine partial ones and ten rollbacks. These sessions were generated before the role-specific board preview and repeated refusal stop.
+
 The [Terra and Sol replication](simulated-conversation-human-terra-replication-v1) reached 14 of 20 objectives over 169 attempted requests. Independent [turn reviews](simulated-reviews-v1/simulated-conversation-human-terra-replication-v1) of the 109 retained requests identified 80 complete answers, 18 context-only cases and 11 rollbacks. This edition predates the second-refusal stop and board preview. Subsequent training selection may exclude further rows. The source remains immutable.
 
 [Terra user and Sol assistant](simulated-conversation-human-terra-sol-v1) reached four of the same five private goals. The four verified sessions contain 29 turns, including three rollbacks, and 133 policy decisions. Generation and independent replay used [3420aa58](https://github.com/ml-circuits-research/sop-wireVM/tree/3420aa58/experiments/simulated_conversation). On 18 December 2026 the owner approved using reviewed examples for training. Raw modules stay separate. Only a derived selection with per-turn judgments and a second successful replay may supervise the small models. Private goals never enter the policy input. Keep all these sessions out of development and test.

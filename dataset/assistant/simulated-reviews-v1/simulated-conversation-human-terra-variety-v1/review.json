@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-terra-variety-v1",
+  "manifest": "3f5b9767b73f12fa0ea2d666b937ba29163ad3d8d54f1c4dc53ca947c5bc6c58",
+  "judge": "codex-review",
+  "method": "Independent two-pass agent review. First noted acceptable effects from each current utterance and its public circuit. Then compared the actions, committed state and delivered answer. Private objectives withheld. No vote on rollbacks or reader failures.",
+  "sha256": "ab0cc6b5a3810c0033743c4dfafb69b15f8cc15e9494f3cf15d5fedc983a834d"
+}
