@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-terra-sol-v1",
+  "manifest": "88ef9772315b2cc10a908a229df2743719c037ac11a5605f9d5203ad9c4ab6f5",
+  "judge": "codex-review",
+  "method": "Direct agent inspection of committed programs and delivered replies after viewing the pilot. Non-blind. No vote on rollbacks.",
+  "sha256": "74e35356c3eb9bf25e18b9e5890b8f4738c1a3a7652948cbf283dabfe2f0b766"
+}
