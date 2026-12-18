@@ -1,0 +1,115 @@
+{
+  "split": "train",
+  "source": "15e37334ed6da87d361b84f839ddfb0cdb22102dce5a1d50f22e80275b4ff4c7",
+  "base": "4727a77d9a1918873973682468ff42e63466c594517332db32eba2c90ef3e5d9",
+  "uncompressed_sha256": {
+    "prefixes.csv.gz": "90efd28832a64c851db2d759b29ca66a5969988482344732717325491b949478",
+    "extensions.csv.gz": "01193dc141b84e696a76fd819c89693c441ab1330f03a8e594add411ed7fbf32"
+  },
+  "histories": 512,
+  "prefix_steps": 21060,
+  "eligible_recipes": 25699,
+  "eligible_sessions": 17219,
+  "accepted_sessions": 8704,
+  "outcomes": {
+    "answer change": 10123,
+    "ambiguity change": 9,
+    "unchanged meaning": 13386,
+    "entity collision": 2181
+  },
+  "sources": [
+    {
+      "case": "all",
+      "eligible": 111864,
+      "added": 58068,
+      "texts": 9438
+    },
+    {
+      "case": "operation/correct-pronoun",
+      "eligible": 2830,
+      "added": 1699,
+      "texts": 444
+    },
+    {
+      "case": "operation/pick",
+      "eligible": 2812,
+      "added": 1941,
+      "texts": 52
+    },
+    {
+      "case": "operation/resolve",
+      "eligible": 28513,
+      "added": 13386,
+      "texts": 625
+    },
+    {
+      "case": "talk-confusion",
+      "eligible": 9229,
+      "added": 1118,
+      "texts": 762
+    },
+    {
+      "case": "talk-reference-ambiguity",
+      "eligible": 15248,
+      "added": 10536,
+      "texts": 2252
+    },
+    {
+      "case": "talk-reference-correction",
+      "eligible": 15320,
+      "added": 9242,
+      "texts": 3305
+    },
+    {
+      "case": "talk-reference-object",
+      "eligible": 9572,
+      "added": 0,
+      "texts": 0
+    },
+    {
+      "case": "talk-reference-person",
+      "eligible": 12442,
+      "added": 0,
+      "texts": 0
+    },
+    {
+      "case": "talk-reference-possessive",
+      "eligible": 9540,
+      "added": 6482,
+      "texts": 1904
+    },
+    {
+      "case": "talk-reference-revisit",
+      "eligible": 14225,
+      "added": 12036,
+      "texts": 3956
+    },
+    {
+      "case": "talk-reference-speaker",
+      "eligible": 5840,
+      "added": 5840,
+      "texts": 1302
+    },
+    {
+      "case": "talk-reference-unknown",
+      "eligible": 8000,
+      "added": 5452,
+      "texts": 649
+    },
+    {
+      "case": "talk-reference-update",
+      "eligible": 12448,
+      "added": 7362,
+      "texts": 2076
+    }
+  ],
+  "code": {
+    "inventory_source.py": "a3bea1ef1ec7cb60e72980b9216473d64db0febed86106dd62854e94617526cb",
+    "inventory.mjs": "a767c9df46b2c8530fcc9f9a2fd1bfb2f7d09ed5424f5092f81f81deaaa63ad7",
+    "inventory_data.py": "d14e9cd5c028e0233f158959ca5486006a9507f382e790dcbbb340ac40c6ca5c",
+    "growth_data.py": "a3d0de4fbddb05b0ce60a2b39e3d6b48c30b3ea3ca6ff3bdce53d44b91d37aca",
+    "history.mjs": "a57cf4cbe4c4e506958bce1cc69e6f02a4f3e88865cd8a766d560cd80afd69c6",
+    "pair.mjs": "2c73372d36258528f07507bd493fbc4db75cc7731b24ecfb0cf7ea73697ca8a3",
+    "catalogue.mjs": "4f5adbb1f1a89a16dceb9efee8538bdf406cd0394f4094fa2de7e3ba0460c47e"
+  }
+}
