@@ -1,0 +1,188 @@
+{
+  "assistant": {
+    "model": "gpt-6.1-terra",
+    "provider": "openai",
+    "upstream": "openai-terra"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 2119284,
+      "inputTokens": 7758390,
+      "outputTokens": 18092,
+      "requests": 837,
+      "usd": 5.835864999999998
+    },
+    "decisions": 903,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 987648,
+      "inputTokens": 1371983,
+      "outputTokens": 29696,
+      "requests": 113,
+      "usd": null
+    },
+    "lengths": [
+      60,
+      53
+    ],
+    "readerErrors": 0,
+    "refusals": 191,
+    "rejected": 46,
+    "repaired": 14,
+    "sessions": 2,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 3106932,
+      "inputTokens": 9130373,
+      "outputTokens": 47788,
+      "requests": 950,
+      "usd": null
+    },
+    "turns": 113,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 3106932,
+      "inputTokens": 9130373,
+      "outputTokens": 47788,
+      "requests": 950,
+      "usd": null
+    }
+  },
+  "checkpoint": {
+    "notStarted": 0,
+    "planned": 2,
+    "sessions": [
+      {
+        "id": "82cc2b18388f3405e8f1e04a",
+        "reason": "turn-limit",
+        "turns": 60
+      },
+      {
+        "id": "01be6a8921896b966341e49d",
+        "reason": "budget-checkpoint",
+        "turns": 53
+      }
+    ]
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 170,
+      "nouns": 81,
+      "programs": 57,
+      "turns": 67
+    },
+    "equalCountTrain": {
+      "nominalHeads": 111,
+      "nouns": 83,
+      "programs": 25,
+      "turns": 67
+    },
+    "seed": "continue-2-2",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 64,
+      "nouns": 4,
+      "programs": 52
+    }
+  },
+  "costPerRetainedUSD": null,
+  "criterion": "any-commit",
+  "date": "2026-12-18T16:04:26.213Z",
+  "design": "open",
+  "families": {
+    "continued-diagram": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "continued-mixed": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "swe-2-medium",
+    "provider": "openai",
+    "upstream": "devin-swe2"
+  },
+  "limit": 60,
+  "original_manifest": "3ba027780664bcc3a8eee8333ef185af85ec5b31721c0a0b6eb91f94ddec5de2",
+  "overPositions": 56,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "e7236dd33dd853bd4d1f37794ff179ab53a3c23f210b585ae3813f07599db181",
+    "human": "8c51cb1976e1d011b1f83ff0b97bbb14d9f4c3f06b6cf7b9483592b2796c3de0"
+  },
+  "protocol": "sop-result-teacher-memory",
+  "purpose": "training",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 2119284,
+      "inputTokens": 7758390,
+      "outputTokens": 18092,
+      "requests": 837,
+      "usd": 5.835864999999998
+    },
+    "decisions": 903,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 987648,
+      "inputTokens": 1371983,
+      "outputTokens": 29696,
+      "requests": 113,
+      "usd": null
+    },
+    "lengths": [
+      60,
+      53
+    ],
+    "readerErrors": 0,
+    "refusals": 191,
+    "rejected": 46,
+    "repaired": 14,
+    "sessions": 2,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 3106932,
+      "inputTokens": 9130373,
+      "outputTokens": 47788,
+      "requests": 950,
+      "usd": null
+    },
+    "turns": 113,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 3106932,
+      "inputTokens": 9130373,
+      "outputTokens": 47788,
+      "requests": 950,
+      "usd": null
+    }
+  },
+  "revision": "c7e1f12643cd7a9015e4be104e47acd168bf8467",
+  "seed": "continue-2-2",
+  "snapshots": "sop-context-chain-v1",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot",
+  "stopOnRepeatedRefusal": true
+}
