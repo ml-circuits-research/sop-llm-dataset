@@ -1,0 +1,163 @@
+{
+  "assistant": {
+    "model": "gemini-4-hydrogen-medium",
+    "provider": "openai",
+    "upstream": "agy"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 15424,
+      "inputTokens": 4124648,
+      "outputTokens": 759374,
+      "requests": 203,
+      "usd": null
+    },
+    "decisions": 222,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 238208,
+      "inputTokens": 373854,
+      "outputTokens": 7892,
+      "requests": 32,
+      "usd": null
+    },
+    "lengths": [
+      32
+    ],
+    "readerErrors": 0,
+    "refusals": 14,
+    "rejected": 3,
+    "repaired": 5,
+    "sessions": 1,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 253632,
+      "inputTokens": 4498502,
+      "outputTokens": 767266,
+      "requests": 235,
+      "usd": null
+    },
+    "turns": 32,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 253632,
+      "inputTokens": 4498502,
+      "outputTokens": 767266,
+      "requests": 235,
+      "usd": null
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 155,
+      "nouns": 48,
+      "programs": 23,
+      "turns": 29
+    },
+    "equalCountTrain": {
+      "nominalHeads": 57,
+      "nouns": 44,
+      "programs": 18,
+      "turns": 29
+    },
+    "seed": "continue-2-8",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 96,
+      "nouns": 4,
+      "programs": 21
+    }
+  },
+  "costPerRetainedUSD": null,
+  "criterion": "any-commit",
+  "date": "2026-12-18T18:34:32.066Z",
+  "design": "open",
+  "families": {
+    "continued-diagram": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "swe-2-medium",
+    "provider": "openai",
+    "upstream": "devin-swe2"
+  },
+  "limit": 32,
+  "overPositions": 11,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "e7236dd33dd853bd4d1f37794ff179ab53a3c23f210b585ae3813f07599db181",
+    "human": "8c51cb1976e1d011b1f83ff0b97bbb14d9f4c3f06b6cf7b9483592b2796c3de0"
+  },
+  "protocol": "sop-result-teacher-memory",
+  "purpose": "training",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 15424,
+      "inputTokens": 4124648,
+      "outputTokens": 759374,
+      "requests": 203,
+      "usd": null
+    },
+    "decisions": 222,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 238208,
+      "inputTokens": 373854,
+      "outputTokens": 7892,
+      "requests": 32,
+      "usd": null
+    },
+    "lengths": [
+      32
+    ],
+    "readerErrors": 0,
+    "refusals": 14,
+    "rejected": 3,
+    "repaired": 5,
+    "sessions": 1,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 253632,
+      "inputTokens": 4498502,
+      "outputTokens": 767266,
+      "requests": 235,
+      "usd": null
+    },
+    "turns": 32,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 253632,
+      "inputTokens": 4498502,
+      "outputTokens": 767266,
+      "requests": 235,
+      "usd": null
+    }
+  },
+  "revision": "89ce12796a68f1152747080d1a807e0389aecb77",
+  "seed": "continue-2-8",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot",
+  "stopOnRepeatedRefusal": true
+}

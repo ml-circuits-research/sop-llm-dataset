@@ -1,5 +1,9 @@
 # Assistant data
 
+[Interleaved returns](editor-interleaved-v1) provides 6,027 dialogue histories interleaved with real drawing edits. All 50,475 opportunities have ten or more prior requests and over 100 public state wires. This is a training overlay.
+
+[AGY deciding the calls](simulated-conversation-human-continue-2-8-v1) and [Devin deciding the calls](simulated-conversation-human-continue-2-9-v1) are two separate 32-turn continuations of existing projects. Each begins after 11 committed turns. They are raw training sources for review. The 46 committed turns include partial answers and 18 exceed 256 positions. Do not train from all commits or treat a parent as a second supervised session. No score or test selection uses these modules.
+
 [editor-history-steps-v1](editor-history-steps-v1) indexes 84,031 verified steps in replayed factual histories with a controlled 2,042-slot training comparison.
 [editor-reference-inventories-v1](editor-reference-inventories-v1) adds checked, train-only context alternatives for 58,068 requests in reference sessions.
 [editor-board-histories-v1](editor-board-histories-v1) places 5,614 existing dialogue requests after 128 connected diagrams built through the executor.
