@@ -1,0 +1,299 @@
+{
+  "assistant": {
+    "model": "claude-opus-5-5",
+    "provider": "anthropic",
+    "upstream": "anthropic-opus"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 1517002,
+      "outputTokens": 16713,
+      "requests": 327,
+      "usd": 6.402268
+    },
+    "decisions": 327,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 1200015,
+      "outputTokens": 196189,
+      "requests": 106,
+      "usd": null
+    },
+    "lengths": [
+      5,
+      5,
+      5,
+      4,
+      8,
+      4,
+      4,
+      5,
+      7,
+      6,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      8,
+      7,
+      8,
+      5
+    ],
+    "readerErrors": 0,
+    "refusals": 40,
+    "rejected": 4,
+    "repaired": 28,
+    "sessions": 20,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2717017,
+      "outputTokens": 212902,
+      "requests": 433,
+      "usd": null
+    },
+    "turns": 103,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2717017,
+      "outputTokens": 212902,
+      "requests": 433,
+      "usd": null
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 83,
+      "nouns": 64,
+      "programs": 18,
+      "turns": 83
+    },
+    "equalCountTrain": {
+      "nominalHeads": 140,
+      "nouns": 100,
+      "programs": 37,
+      "turns": 83
+    },
+    "seed": "partner-agy-observed-opus",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 0,
+      "nouns": 0,
+      "programs": 1
+    }
+  },
+  "costPerRetainedUSD": null,
+  "date": "2026-12-18T14:30:44.191Z",
+  "design": "observed",
+  "families": {
+    "activity": {
+      "attempted": 1,
+      "misses": {
+        "identity": 1
+      },
+      "retained": 0
+    },
+    "animal": {
+      "attempted": 1,
+      "misses": {
+        "fact-count-or-roles": 1,
+        "identity": 1
+      },
+      "retained": 0
+    },
+    "colour": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "concept": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1
+      },
+      "retained": 0
+    },
+    "connections": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "detour": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "layout": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "mixed": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "object": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "outing": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "personal": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "position": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "preferences": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "rename": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "replacement": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "return": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "schedule": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "selection": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "workplace": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "gemini-4-hydrogen-medium",
+    "provider": "openai",
+    "upstream": "agy"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "efc8ec107bc9a928be69bdaa8b5d9cd369fb9d76a3e6a8051be3fa84755fa8d6"
+  },
+  "protocol": "sop-result",
+  "purpose": "training",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 1145016,
+      "outputTokens": 10220,
+      "requests": 247,
+      "usd": 4.784464
+    },
+    "decisions": 247,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 939274,
+      "outputTokens": 151347,
+      "requests": 83,
+      "usd": null
+    },
+    "lengths": [
+      5,
+      5,
+      5,
+      4,
+      4,
+      4,
+      6,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2,
+      8,
+      7,
+      8,
+      5
+    ],
+    "readerErrors": 0,
+    "refusals": 17,
+    "rejected": 0,
+    "repaired": 17,
+    "sessions": 17,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2084290,
+      "outputTokens": 161567,
+      "requests": 330,
+      "usd": null
+    },
+    "turns": 83,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 2084290,
+      "outputTokens": 161567,
+      "requests": 330,
+      "usd": null
+    }
+  },
+  "revision": "f06e2abaadfc092bc8ac45c26352e0ce6c15cea5",
+  "seed": "partner-agy-observed-opus",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot",
+  "stopOnRepeatedRefusal": true
+}

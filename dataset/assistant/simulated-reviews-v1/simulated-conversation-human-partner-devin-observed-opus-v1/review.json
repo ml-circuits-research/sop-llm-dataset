@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-partner-devin-observed-opus-v1",
+  "manifest": "db5ff5e3bc61eb4227892688d8ccd40227053325a6c39230de8245dfd59bf40a",
+  "judge": "codex-review",
+  "purpose": "training",
+  "method": "Independent agent review. The reviewer saw the request and public circuit before seeing the proposed actions, effects and visible reply. No private goal or small-model predictions. Rollbacks and reader failures receive no vote.",
+  "votes": {
+    "accept": 85,
+    "context": 3
+  },
+  "sha256": "100f0daa79788cc344f3287407a8b796df6fd2e10bd7798310724a48e2381ce1"
+}

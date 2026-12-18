@@ -1,0 +1,287 @@
+{
+  "assistant": {
+    "model": "claude-opus-5-5",
+    "provider": "anthropic",
+    "upstream": "anthropic-opus"
+  },
+  "attempted": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 1545418,
+      "outputTokens": 16980,
+      "requests": 335,
+      "usd": 6.5212720000000015
+    },
+    "decisions": 335,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 843520,
+      "inputTokens": 924323,
+      "outputTokens": 19416,
+      "requests": 112,
+      "usd": null
+    },
+    "lengths": [
+      5,
+      6,
+      5,
+      4,
+      6,
+      5,
+      4,
+      8,
+      5,
+      6,
+      4,
+      4,
+      4,
+      4,
+      6,
+      2,
+      7,
+      7,
+      10,
+      7
+    ],
+    "readerErrors": 0,
+    "refusals": 39,
+    "rejected": 4,
+    "repaired": 27,
+    "sessions": 20,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 843520,
+      "inputTokens": 2469741,
+      "outputTokens": 36396,
+      "requests": 447,
+      "usd": null
+    },
+    "turns": 109,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 843520,
+      "inputTokens": 2469741,
+      "outputTokens": 36396,
+      "requests": 447,
+      "usd": null
+    }
+  },
+  "comparison": {
+    "allTrain": {
+      "nominalHeads": 57456,
+      "nouns": 4684,
+      "programs": 83,
+      "turns": 871051
+    },
+    "confirmedCommitted": {
+      "nominalHeads": 27,
+      "nouns": 16,
+      "programs": 8,
+      "turns": 17
+    },
+    "equalCountTrain": {
+      "nominalHeads": 35,
+      "nouns": 23,
+      "programs": 10,
+      "turns": 17
+    },
+    "seed": "partner-devin-observed-opus",
+    "trainingDataset": "e45bf2daaa506da34db57d21a64d46185ab79c4a3b01b9dea5ff6c39e18e6b2d",
+    "trainingWeightsApplied": false,
+    "unseenInTrain": {
+      "nominalHeads": 1,
+      "nouns": 0,
+      "programs": 1
+    }
+  },
+  "completedGoals": 17,
+  "costPerRetainedUSD": null,
+  "date": "2026-12-18T14:30:44.604Z",
+  "design": "observed",
+  "families": {
+    "activity": {
+      "attempted": 1,
+      "misses": {
+        "fact-count-or-roles": 1,
+        "identity": 1
+      },
+      "retained": 0
+    },
+    "animal": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1
+      },
+      "retained": 0
+    },
+    "colour": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "concept": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "connections": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "detour": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "layout": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "mixed": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "object": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "outing": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "people": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "personal": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "position": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "preferences": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "rename": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "replacement": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "return": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "schedule": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "selection": {
+      "attempted": 1,
+      "misses": {},
+      "retained": 1
+    },
+    "workplace": {
+      "attempted": 1,
+      "misses": {
+        "fact": 1
+      },
+      "retained": 0
+    }
+  },
+  "format": "simulated-conversation-v1",
+  "history": false,
+  "human": {
+    "model": "swe-2-medium",
+    "provider": "openai",
+    "upstream": "devin-swe2"
+  },
+  "limit": 12,
+  "overPositions": 0,
+  "partition": "unfinished",
+  "positions": 256,
+  "promptDigest": {
+    "assistant": "c527544f6903eff701eae1159c26eda8d72a368112ccc4225130b49db9ee1cf1",
+    "human": "efc8ec107bc9a928be69bdaa8b5d9cd369fb9d76a3e6a8051be3fa84755fa8d6"
+  },
+  "protocol": "sop-result",
+  "purpose": "training",
+  "retained": {
+    "assistant": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 0,
+      "inputTokens": 292117,
+      "outputTokens": 5092,
+      "requests": 64,
+      "usd": 1.270308
+    },
+    "decisions": 64,
+    "human": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 158208,
+      "inputTokens": 171796,
+      "outputTokens": 2968,
+      "requests": 21,
+      "usd": null
+    },
+    "lengths": [
+      6,
+      4,
+      8
+    ],
+    "readerErrors": 0,
+    "refusals": 11,
+    "rejected": 1,
+    "repaired": 7,
+    "sessions": 3,
+    "total": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 158208,
+      "inputTokens": 463913,
+      "outputTokens": 8060,
+      "requests": 85,
+      "usd": null
+    },
+    "turns": 18,
+    "unique": {
+      "cacheCreationTokens": 0,
+      "cachedInputTokens": 158208,
+      "inputTokens": 463913,
+      "outputTokens": 8060,
+      "requests": 85,
+      "usd": null
+    }
+  },
+  "revision": "f06e2abaadfc092bc8ac45c26352e0ce6c15cea5",
+  "seed": "partner-devin-observed-opus",
+  "stamps": {
+    "catalog": "17aaf8401253d15c4088540e093589e655076e6c6fd22ff643295b23863e5c8f",
+    "library": "42e9f02526a15d79eaa44123e80ff93477d7b8229236416154b0193be7fdef5e",
+    "menu": "af125fabb37c5758d372f1eeb0596d703f2bc172a6c4822c526fa257619f69ea",
+    "nlu": "3ff239f1623f1d8fd6c1b5e6dbb63a859896db19",
+    "reader": "rvss",
+    "readerModel": "71d2eb8b5f0f1221f451fc48cedc6667c76b1c4f91a0e62549e977af45759b6f",
+    "schema": "9d340c698adf1b7fca91c1ba1a4d572e1ed278f0107c638183a98a568da8805d"
+  },
+  "status": "unreviewed-pilot",
+  "stopOnRepeatedRefusal": true
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-partner-agy-observed-opus-unfinished-v1",
+  "manifest": "9fc856c67ceb51c08a46502bc7edc63bc1de012a0372dcef6cb912dddd5b2ee8",
+  "judge": "codex-review",
+  "purpose": "training",
+  "method": "Independent agent review. The reviewer saw the request and public circuit before seeing the proposed actions, effects and visible reply. No private goal or small-model predictions. Rollbacks and reader failures receive no vote.",
+  "votes": {
+    "accept": 13,
+    "context": 3
+  },
+  "sha256": "60b81250e43b6890f0d515fb757326efa3acba0db94fda85c79588a0a6bbb73c"
+}

@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-terra-actor-conversation-v1",
+  "manifest": "ae698c5891244ab742aa47af8ed5227aab7964c5a8327900ec53305d046a3b7b",
+  "judge": "codex-review",
+  "purpose": "training",
+  "method": "Independent agent review. The reviewer saw the request and public circuit before seeing the proposed actions, effects and visible reply. No private goal or small-model predictions. Rollbacks and reader failures receive no vote.",
+  "votes": {
+    "context": 10,
+    "accept": 212
+  },
+  "sha256": "c44b9403186b2989f72f8bd038ed127c58349f6fa830a93a40d24283b3391261"
+}

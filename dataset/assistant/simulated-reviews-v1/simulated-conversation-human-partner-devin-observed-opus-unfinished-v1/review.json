@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-18",
+  "source": "simulated-conversation-human-partner-devin-observed-opus-unfinished-v1",
+  "manifest": "69febea5d34128d89e8822c3eea741c3be8af37c5b69d8b74d0a77a0d0bcc1ef",
+  "judge": "codex-review",
+  "purpose": "training",
+  "method": "Independent agent review. The reviewer saw the request and public circuit before seeing the proposed actions, effects and visible reply. No private goal or small-model predictions. Rollbacks and reader failures receive no vote.",
+  "votes": {
+    "accept": 12,
+    "context": 5
+  },
+  "sha256": "7b3c6ad341bb9938cb70a61f030134495502879f3ab6fddd8b336a927f54c283"
+}
