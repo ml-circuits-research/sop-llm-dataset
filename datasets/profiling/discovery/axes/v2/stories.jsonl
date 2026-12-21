@@ -1,0 +1,438 @@
+{"text":"When the crew got stranded at the station I took charge, split the jobs and made the final call on the bus.","signals":{"lead":1},"source":"authored-single"}
+{"text":"My first week as shift lead was mostly figuring out which decisions to delegate.","signals":{"lead":1},"source":"authored-single"}
+{"text":"They brought me in to direct the kitchen team through opening night. I still call the shots on the late shift.","signals":{"lead":1},"source":"authored-single"}
+{"text":"They offered me the supervisor role twice. I'd rather stay on the bench doing the actual repairs.","signals":{"lead":-1},"source":"authored-single"}
+{"text":"Someone else can steer the project. Give me one tricky piece of it and let me get on with it.","signals":{"lead":-1},"source":"authored-single"}
+{"text":"Even our roughest cuts get better when the editor and I sit shoulder to shoulder at the screen.","signals":{"team":1},"source":"authored-single"}
+{"text":"Pair programming sounded like a pain until we tried it. Now I hate going back to coding on my own.","signals":{"team":1},"source":"authored-single"}
+{"text":"My favorite part is getting everyone round a table to bounce half-baked ideas off each other.","signals":{"team":1},"source":"authored-single"}
+{"text":"I book an empty rehearsal room for a reason. I do my best work by myself.","signals":{"team":-1},"source":"authored-single"}
+{"text":"Group assignments used to drive me nuts, all that waiting. These days I pick solo projects whenever I can.","signals":{"team":-1},"source":"authored-single"}
+{"text":"Seven years in and I'm still chasing a cleaner edge on that one bread knife. The details are the point for me.","signals":{"craft":1},"source":"authored-single"}
+{"text":"I chose to specialize in bookbinding because I wanted to master every stitch in a single trade.","signals":{"craft":1},"source":"authored-single"}
+{"text":"Most people move on once the tune is playable. I spend months getting the phrasing just right.","signals":{"craft":1},"source":"authored-single"}
+{"text":"My desk is a mess of unrelated little projects. I'd rather know a bit about each one than specialize.","signals":{"craft":-1},"source":"authored-single"}
+{"text":"By the time people start calling me an expert I usually want to switch fields.","signals":{"craft":-1},"source":"authored-single"}
+{"text":"A design feels unfinished to me until a real person can walk into the building.","signals":{"execute":1},"source":"authored-single"}
+{"text":"That Friday I got the final boxes packed and shipped. Seeing the empty floor was the best bit.","signals":{"execute":1},"source":"authored-single"}
+{"text":"My colleagues tease me about how much I enjoy getting a project over the finish line.","signals":{"execute":1},"source":"authored-single"}
+{"text":"I love those first few days of wild ideas. Once it's time to deliver, I'm itching to start something new.","signals":{"execute":-1},"source":"authored-single"}
+{"text":"If I could spend all day exploring possibilities and let somebody else do the finishing, I would.","signals":{"execute":-1},"source":"authored-single"}
+{"text":"I still get a kick out of watching an apprentice do a weld I showed them without needing me there.","signals":{"mentor":1},"source":"authored-single"}
+{"text":"I walk new colleagues through their first client meeting and give them feedback afterwards.","signals":{"mentor":1},"source":"authored-single"}
+{"text":"For the last two seasons I've been teaching the younger players how to read a defense.","signals":{"mentor":1},"source":"authored-single"}
+{"text":"I turned down the tutor job because I'd rather spend those hours on my own practice.","signals":{"mentor":-1},"source":"authored-single"}
+{"text":"Coaching other cooks takes me away from the stove. I prefer cooking to teaching.","signals":{"mentor":-1},"source":"authored-single"}
+{"text":"When the venue flooded I switched the show to a courtyard and made the rain part of it.","signals":{"adaptive":1},"source":"authored-single"}
+{"text":"Our brief changed halfway through. I actually enjoyed rethinking the whole approach on the fly.","signals":{"adaptive":1},"source":"authored-single"}
+{"text":"I was halfway through the demo when the projector died, so I improvised with paper cups.","signals":{"adaptive":1},"source":"authored-single"}
+{"text":"Give me the same shift and workstation every day. Having to switch gears throws me off.","signals":{"adaptive":-1},"source":"authored-single"}
+{"text":"A sudden change of plan costs me a whole morning. I work much better when things stay put.","signals":{"adaptive":-1},"source":"authored-single"}
+{"text":"I got both drivers to explain what happened without interrupting each other. Eventually we agreed on a swap.","signals":{"mediate":1},"source":"authored-single"}
+{"text":"People pull me into disputes because I can usually find a compromise both sides can live with.","signals":{"mediate":1},"source":"authored-single"}
+{"text":"I sat down with the neighbors who were arguing over parking and helped them agree on a rota.","signals":{"mediate":1},"source":"authored-single"}
+{"text":"When two proposals clash I prefer an open debate. Finding the middle ground doesn't appeal to me much.","signals":{"mediate":-1},"source":"authored-single"}
+{"text":"I'd rather argue my case in the room than go back and forth between the two camps.","signals":{"mediate":-1},"source":"authored-single"}
+{"text":"I'll go to the party tired and come out buzzing because I met so many new people.","signals":{"social":1},"source":"authored-single"}
+{"text":"I boarded the train alone and spent the entire journey chatting with strangers. Loved it.","signals":{"social":1},"source":"authored-single"}
+{"text":"There's a long communal table in the cafe. I sit there on purpose so I can meet people.","signals":{"social":1},"source":"authored-single"}
+{"text":"After a couple of hours in a crowd I need a quiet evening alone to recharge.","signals":{"social":-1},"source":"authored-single"}
+{"text":"I like my friends just fine. Left to choose, though, I'd spend Sunday in my own company.","signals":{"social":-1},"source":"authored-single"}
+{"text":"I could tell the new guy felt left out so I saved him a seat and asked about his weekend.","signals":{"warmth":1},"source":"authored-single"}
+{"text":"Even when someone's taking forever to explain I try to listen patiently and see it their way.","signals":{"warmth":1},"source":"authored-single"}
+{"text":"I'm usually the one who notices when somebody in the room is uncomfortable and tries to put them at ease.","signals":{"warmth":1},"source":"authored-single"}
+{"text":"I'm pretty blunt with feedback. If the ending drags I'll say so, even if it stings.","signals":{"warmth":-1},"source":"authored-single"}
+{"text":"I'd rather hear a direct no than ten minutes of polite small talk. That's how I answer too.","signals":{"warmth":-1},"source":"authored-single"}
+{"text":"I put birthdays, bins and even watering the basil on my calendar. Otherwise I keep thinking about them.","signals":{"order":1},"source":"authored-single"}
+{"text":"Before a trip I've usually planned every stop right down to the lunch break.","signals":{"order":1},"source":"authored-single"}
+{"text":"My day starts with a checklist on the back of an envelope and ends with me ticking it off.","signals":{"order":1},"source":"authored-single"}
+{"text":"I leave my evenings open because I love deciding what to do at the last minute.","signals":{"order":-1},"source":"authored-single"}
+{"text":"Following a strict routine makes me restless. I prefer to see where the day takes me.","signals":{"order":-1},"source":"authored-single"}
+{"text":"We lost power during the broadcast and I was surprised how calm I stayed while the phones lit up.","signals":{"steady":1},"source":"authored-single"}
+{"text":"It takes a lot to rattle me. Even after a bad shift I can usually let it go by dinner.","signals":{"steady":1},"source":"authored-single"}
+{"text":"When a client starts shouting, my voice actually gets quieter. I stay pretty level.","signals":{"steady":1},"source":"authored-single"}
+{"text":"A sharp comment at breakfast can stay with me all day, even when I've sorted things out.","signals":{"steady":-1},"source":"authored-single"}
+{"text":"I get flustered really quickly when people pile urgent requests on me.","signals":{"steady":-1},"source":"authored-single"}
+{"text":"I picked the strangest dish on the menu just to find out what those flavors would do together.","signals":{"open":1},"source":"authored-single"}
+{"text":"Someone explained a completely different way of thinking about time and I couldn't stop asking questions.","signals":{"open":1},"source":"authored-single"}
+{"text":"The more unfamiliar an idea is, the more I want to play with it for a while.","signals":{"open":1},"source":"authored-single"}
+{"text":"I keep ordering the same soup because I know I'll enjoy it. Trying unfamiliar things rarely excites me.","signals":{"open":-1},"source":"authored-single"}
+{"text":"I've given the experimental stuff a fair shot. I'm happier with the familiar way of doing things.","signals":{"open":-1},"source":"authored-single"}
+{"text":"Replacing the zipper on my tent was oddly satisfying. I could spend hours fixing gear with my hands.","signals":{"practical":1},"source":"authored-single"}
+{"text":"I got an old sewing machine working again this weekend and now I'm looking for another one to repair.","signals":{"practical":1},"source":"authored-single"}
+{"text":"My favorite smell is sawdust. Give me a plank and some tools and I'm happy for the afternoon.","signals":{"practical":1},"source":"authored-single"}
+{"text":"I'd much rather figure out how a suspension bridge works on paper than build a model with my hands.","signals":{"practical":-1},"source":"authored-single"}
+{"text":"Assembling the parts bores me. I'd rather stay at the whiteboard thinking through the concept.","signals":{"practical":-1},"source":"authored-single"}
+{"text":"I keep digging through old shipping logs to work out why one route suddenly became so popular.","signals":{"inquiry":1},"source":"authored-single"}
+{"text":"I spent half my break analyzing an odd spike in the sensor data because the usual explanation didn't fit.","signals":{"inquiry":1},"source":"authored-single"}
+{"text":"We're researching why the seedlings do better near the door. My part is comparing the light measurements.","signals":{"inquiry":1},"source":"authored-single"}
+{"text":"Someone else can spend a year investigating why it works. I'm happiest putting a known method to use.","signals":{"inquiry":-1},"source":"authored-single"}
+{"text":"Given a choice between research and applying the findings on the ward, I'd go for the second.","signals":{"inquiry":-1},"source":"authored-single"}
+{"text":"I keep recording sounds around the house and turning them into little pieces of music.","signals":{"creative":1},"source":"authored-single"}
+{"text":"My bus ride home is when I sketch faces and make up characters for the comic I'm drawing.","signals":{"creative":1},"source":"authored-single"}
+{"text":"I finished writing my first short play last month. It's about two people fighting over a kettle.","signals":{"creative":1},"source":"authored-single"}
+{"text":"I'm happy making a dress from a pattern. Designing one from scratch doesn't tempt me.","signals":{"creative":-1},"source":"authored-single"}
+{"text":"Playing the score exactly as written gives me more pleasure than composing anything myself.","signals":{"creative":-1},"source":"authored-single"}
+{"text":"I volunteer at the station on Sundays helping lost passengers find their connections.","signals":{"helping":1},"source":"authored-single"}
+{"text":"Most Thursdays I help people at the library fill in forms they find confusing.","signals":{"helping":1},"source":"authored-single"}
+{"text":"Giving someone a hand when they're stuck is the bit of my week I'd really miss.","signals":{"helping":1},"source":"authored-single"}
+{"text":"I tried the buddy scheme and realized I'd prefer a task I can do independently to a helping role.","signals":{"helping":-1},"source":"authored-single"}
+{"text":"At the center I choose the jobs I can do on my own. I don't enjoy being the person everyone comes to for help.","signals":{"helping":-1},"source":"authored-single"}
+{"text":"What I like about a pitch is working out what would actually win over a skeptical room.","signals":{"enterprise":1},"source":"authored-single"}
+{"text":"I talked three local shops into backing the parade. The persuading part was fun.","signals":{"enterprise":1},"source":"authored-single"}
+{"text":"Half my job is convincing people to try an idea they initially dislike, and that suits me.","signals":{"enterprise":1},"source":"authored-single"}
+{"text":"I'd much rather prepare the material behind the scenes than pitch it to anyone.","signals":{"enterprise":-1},"source":"authored-single"}
+{"text":"Persuading strangers to back us wears me out. I'm happiest doing the background work.","signals":{"enterprise":-1},"source":"authored-single"}
+{"text":"I gave every jar in the shop a code so now we can track where each batch came from.","signals":{"systems":1},"source":"authored-single"}
+{"text":"I find sorting messy records into a searchable database incredibly relaxing.","signals":{"systems":1},"source":"authored-single"}
+{"text":"On rainy afternoons I actually enjoy reconciling the receipts against my spreadsheet.","signals":{"systems":1},"source":"authored-single"}
+{"text":"I don't like keeping logs. A loose pile of notes gives me more room to think.","signals":{"systems":-1},"source":"authored-single"}
+{"text":"All that filing and tagging feels like a chore. I'd rather leave things flexible.","signals":{"systems":-1},"source":"authored-single"}
+{"text":"I've been swimming laps before breakfast. The first five minutes are rough but I love the rhythm after that.","signals":{"movement":1},"source":"authored-single"}
+{"text":"I joined a pickup basketball game last summer and now I play every Wednesday.","signals":{"movement":1},"source":"authored-single"}
+{"text":"After a day at the desk I can't wait to get out on my bike and work up a sweat.","signals":{"movement":1},"source":"authored-single"}
+{"text":"After standing all shift I want the sofa. Exercise is the last thing I'd choose for fun.","signals":{"movement":-1},"source":"authored-single"}
+{"text":"Even when I have the time I'd rather put my feet up than play sports.","signals":{"movement":-1},"source":"authored-single"}
+{"text":"I get up early just to watch the herons hunting in the reeds by the canal.","signals":{"nature":1},"source":"authored-single"}
+{"text":"Most weekends I head out into the woods with a flask and sit somewhere quiet watching wildlife.","signals":{"nature":1},"source":"authored-single"}
+{"text":"I love being outside in the garden, especially when the first green shoots come up.","signals":{"nature":1},"source":"authored-single"}
+{"text":"Camping nearly put me off holidays for good. I'm much happier doing things indoors.","signals":{"nature":-1},"source":"authored-single"}
+{"text":"My friends spend every weekend hiking in the hills. I'd pick an afternoon inside over that any day.","signals":{"nature":-1},"source":"authored-single"}
+{"text":"I bought a train pass and spent the summer getting off at towns I'd never heard of.","signals":{"travel":1},"source":"authored-single"}
+{"text":"Every year I save up for a trip to a country I haven't been to yet.","signals":{"travel":1},"source":"authored-single"}
+{"text":"I love exploring unfamiliar cities on foot with my luggage still in a locker at the station.","signals":{"travel":1},"source":"authored-single"}
+{"text":"There's plenty to discover within a few miles of home. I have almost no desire to travel farther.","signals":{"travel":-1},"source":"authored-single"}
+{"text":"I was offered a trip abroad but I chose a week in my own neighborhood instead. I like staying local.","signals":{"travel":-1},"source":"authored-single"}
+{"text":"Nobody asked me to set up the repair cafe. I just booked the hall and got it started.","signals":{"initiative":1},"source":"authored-single"}
+{"text":"I founded a tool library after years of hearing people complain about buying drills.","signals":{"initiative":1},"source":"authored-single"}
+{"text":"That little side business was my idea. I started it from scratch during a slow season.","signals":{"initiative":1},"source":"authored-single"}
+{"text":"I do better with a clear brief from someone else than a blank sheet of paper.","signals":{"initiative":-1},"source":"authored-single"}
+{"text":"Starting projects myself isn't my thing. I'd rather join once somebody has set the direction.","signals":{"initiative":-1},"source":"authored-single"}
+{"text":"I took a chance on a tiny new firm even though the job came with no guarantees.","signals":{"risk":1},"source":"authored-single"}
+{"text":"I put my savings into a food truck knowing full well I might lose the lot.","signals":{"risk":1},"source":"authored-single"}
+{"text":"Leaving a secure post for a six-month contract felt like a gamble worth taking.","signals":{"risk":1},"source":"authored-single"}
+{"text":"A guaranteed paycheck beats a share of a possible windfall for me every time.","signals":{"risk":-1},"source":"authored-single"}
+{"text":"I passed on the venture because I couldn't stomach risking my own money.","signals":{"risk":-1},"source":"authored-single"}
+{"text":"I made a cardboard prototype and watched people struggle with the handle before changing it.","signals":{"experiment":1},"source":"authored-single"}
+{"text":"We tested two different menus on consecutive Fridays to see which one brought people back.","signals":{"experiment":1},"source":"authored-single"}
+{"text":"I like trying out a rough version on a few willing users before polishing anything.","signals":{"experiment":1},"source":"authored-single"}
+{"text":"I'd rather think through every step before I let anyone test an unfinished version.","signals":{"experiment":-1},"source":"authored-single"}
+{"text":"Building prototypes feels wasteful to me. I prefer to settle the design on paper first.","signals":{"experiment":-1},"source":"authored-single"}
+{"text":"I spent a week interviewing shopkeepers about the parts of their day that still give them trouble.","signals":{"opportunity":1},"source":"authored-single"}
+{"text":"Customers kept asking where to leave their bags. That's how I spotted the need for a luggage room.","signals":{"opportunity":1},"source":"authored-single"}
+{"text":"I follow delivery drivers on their rounds to see what problems our customers actually face.","signals":{"opportunity":1},"source":"authored-single"}
+{"text":"I make the things I want to own, even if the customers ask for something completely different.","signals":{"opportunity":-1},"source":"authored-single"}
+{"text":"I'd rather follow my own vision than survey potential buyers first.","signals":{"opportunity":-1},"source":"authored-single"}
+{"text":"My grant application came back rejected four times. I revised it again last night.","signals":{"persist":1},"source":"authored-single"}
+{"text":"Six failed auditions in and I'm still working toward that part.","signals":{"persist":1},"source":"authored-single"}
+{"text":"I kept trying after everyone else had packed up. Giving up on that project would've hurt more.","signals":{"persist":1},"source":"authored-single"}
+{"text":"Two failed attempts were enough for me. I'd rather put my energy into a different idea.","signals":{"persist":-1},"source":"authored-single"}
+{"text":"Once a project stalls I usually change course instead of pushing through.","signals":{"persist":-1},"source":"authored-single"}
+{"text":"I borrowed a church kitchen and reused jam jars to get the first batch out on almost no budget.","signals":{"resource":1},"source":"authored-single"}
+{"text":"We couldn't afford a stage so I built one from discarded pallets.","signals":{"resource":1},"source":"authored-single"}
+{"text":"I got the shoot done with a borrowed phone and a bedsheet for a backdrop.","signals":{"resource":1},"source":"authored-single"}
+{"text":"I prefer waiting for proper funding to piecing things together with whatever is lying around.","signals":{"resource":-1},"source":"authored-single"}
+{"text":"I won't start a production until I've secured all the equipment we need.","signals":{"resource":-1},"source":"authored-single"}
+{"text":"I negotiated our first wholesale contract with a grocer who wanted twice the usual discount.","signals":{"sales":1},"source":"authored-single"}
+{"text":"Last month I closed three deals and brought in enough revenue to cover the rent.","signals":{"sales":1},"source":"authored-single"}
+{"text":"I've sold refurbished instruments to schools for years, handling everything from quotes to signatures.","signals":{"sales":1},"source":"authored-single"}
+{"text":"I've never made a sale myself. My role ends before the buyer gets a quote.","signals":{"sales":-1},"source":"authored-single"}
+{"text":"Negotiating a contract would be a first for me.","signals":{"sales":-1},"source":"authored-single"}
+{"text":"I've been managing the cafe's cash flow since the owner went on leave.","signals":{"money":1},"source":"authored-single"}
+{"text":"At quarter end I handle the invoices and reconcile our bank accounts.","signals":{"money":1},"source":"authored-single"}
+{"text":"I set a budget for each production and check our profit margins after every run.","signals":{"money":1},"source":"authored-single"}
+{"text":"I've never been responsible for a business budget or payroll.","signals":{"money":-1},"source":"authored-single"}
+{"text":"I'm new to company finances. So far the accountant has handled every payment.","signals":{"money":-1},"source":"authored-single"}
+{"text":"I hired two part-time drivers last autumn and trained them on the routes.","signals":{"people":1},"source":"authored-single"}
+{"text":"I interviewed the candidates and made the final hiring decisions for our satellite office.","signals":{"people":1},"source":"authored-single"}
+{"text":"Over the years I've recruited everyone from junior designers to the head of production.","signals":{"people":1},"source":"authored-single"}
+{"text":"I have no hiring experience. Everyone on my team was already here when I arrived.","signals":{"people":-1},"source":"authored-single"}
+{"text":"This will be my first time interviewing someone for a job.","signals":{"people":-1},"source":"authored-single"}
+{"text":"I'm the one who decides which features make it into each release.","signals":{"product":1},"source":"authored-single"}
+{"text":"I owned the product roadmap from the first sketches through launch.","signals":{"product":1},"source":"authored-single"}
+{"text":"I cut two features from our last update after looking at how few subscribers used them.","signals":{"product":1},"source":"authored-single"}
+{"text":"I've never had a say in what goes into a product release.","signals":{"product":-1},"source":"authored-single"}
+{"text":"Product planning is new to me. Until now I only used the finished software.","signals":{"product":-1},"source":"authored-single"}
+{"text":"I arrange all the deliveries between our warehouse and the island shops.","signals":{"operations":1},"source":"authored-single"}
+{"text":"When a supplier misses a shipment it's my job to keep the packing line running.","signals":{"operations":1},"source":"authored-single"}
+{"text":"I took over production scheduling and logistics for three depots last year.","signals":{"operations":1},"source":"authored-single"}
+{"text":"I've never managed suppliers or shipping schedules myself.","signals":{"operations":-1},"source":"authored-single"}
+{"text":"Running day-to-day operations would be completely new territory for me.","signals":{"operations":-1},"source":"authored-single"}
+{"text":"I ran a small advertising campaign that filled every seat at the second show.","signals":{"marketing":1},"source":"authored-single"}
+{"text":"I look after branding and promotions for a chain of neighborhood bakeries.","signals":{"marketing":1},"source":"authored-single"}
+{"text":"I split our ad spend between radio and search and tracked which channel brought in bookings.","signals":{"marketing":1},"source":"authored-single"}
+{"text":"I've never put together a marketing campaign, even a small one.","signals":{"marketing":-1},"source":"authored-single"}
+{"text":"My next assignment will be my first try at promoting a business.","signals":{"marketing":-1},"source":"authored-single"}
+{"text":"I used to spend my mornings handling complaints about damaged parcels and issuing refunds.","signals":{"retention":1},"source":"authored-single"}
+{"text":"I took over support for existing customers and followed up on every unresolved ticket.","signals":{"retention":1},"source":"authored-single"}
+{"text":"I call subscribers who want to cancel and work out what it would take to keep them.","signals":{"retention":1},"source":"authored-single"}
+{"text":"I've never worked in customer support or handled a refund.","signals":{"retention":-1},"source":"authored-single"}
+{"text":"Dealing with customers after a sale would be a new responsibility for me.","signals":{"retention":-1},"source":"authored-single"}
+{"text":"I turned down a better offer because I want the freedom to decide when and how I work.","signals":{"autonomy":1},"source":"authored-single"}
+{"text":"Having the final say over my own day matters more to me than a fancy title.","signals":{"autonomy":1},"source":"authored-single"}
+{"text":"I chose freelance work mainly for the independence.","signals":{"autonomy":1},"source":"authored-single"}
+{"text":"I'd trade some independence for the feeling that I belong to a group.","signals":{"autonomy":-1},"source":"authored-single"}
+{"text":"Being part of a close team matters more to me than making every decision myself.","signals":{"autonomy":-1},"source":"authored-single"}
+{"text":"I cut my hours so I could be there for my kids after school.","signals":{"care":1},"source":"authored-single"}
+{"text":"Looking after my parents comes first, even when it means turning down extra work.","signals":{"care":1},"source":"authored-single"}
+{"text":"I moved back across town to help my sister with the baby. Family is my priority.","signals":{"care":1},"source":"authored-single"}
+{"text":"In our family I put a lot of value on everybody learning to manage for themselves.","signals":{"care":-1},"source":"authored-single"}
+{"text":"I'd rather give relatives room to sort out their own problems than take care of things for them.","signals":{"care":-1},"source":"authored-single"}
+{"text":"I argued for a lottery so everyone would get an equal shot at the limited spaces.","signals":{"fairness":1},"source":"authored-single"}
+{"text":"What bothers me is seeing two people held to different rules for the very same work.","signals":{"fairness":1},"source":"authored-single"}
+{"text":"I'd split the prize equally because even the quietest member deserves a fair share.","signals":{"fairness":1},"source":"authored-single"}
+{"text":"I think the biggest rewards should go to whoever contributed the most.","signals":{"fairness":-1},"source":"authored-single"}
+{"text":"If I had to choose I'd give the place to the strongest applicant rather than draw lots.","signals":{"fairness":-1},"source":"authored-single"}
+{"text":"A steady income and somewhere predictable to live are what I want most right now.","signals":{"security":1},"source":"authored-single"}
+{"text":"I picked the permanent contract for the stability it gives me.","signals":{"security":1},"source":"authored-single"}
+{"text":"Knowing where I'll be in a year is worth more to me than a pay rise.","signals":{"security":1},"source":"authored-single"}
+{"text":"I get bored with a predictable life. Change is what keeps me going.","signals":{"security":-1},"source":"authored-single"}
+{"text":"I'd happily move every few months if it meant I could keep having new experiences.","signals":{"security":-1},"source":"authored-single"}
+{"text":"I keep raising my targets because beating my own record matters a great deal to me.","signals":{"achievement":1},"source":"authored-single"}
+{"text":"I want to be the best in my trade and earn recognition from my peers.","signals":{"achievement":1},"source":"authored-single"}
+{"text":"Getting that award mattered more than I admitted. I'd worked toward it for years.","signals":{"achievement":1},"source":"authored-single"}
+{"text":"I'm content with the job I have and feel no urge to climb any higher.","signals":{"achievement":-1},"source":"authored-single"}
+{"text":"Chasing another medal doesn't appeal to me anymore. I'm happy where I am.","signals":{"achievement":-1},"source":"authored-single"}
+{"text":"I chose this job because I wanted my work to make everyday life easier for other people.","signals":{"purpose":1},"source":"authored-single"}
+{"text":"It's important to me that what I build has a positive impact beyond the company.","signals":{"purpose":1},"source":"authored-single"}
+{"text":"I've stayed in public transport because making the city accessible feels worth doing.","signals":{"purpose":1},"source":"authored-single"}
+{"text":"My personal goals come first when I'm choosing work. A wider social mission is a bonus.","signals":{"purpose":-1},"source":"authored-single"}
+{"text":"Honestly I'm doing this for my own satisfaction rather than a cause.","signals":{"purpose":-1},"source":"authored-single"}
+{"text":"I've seen what a handful of letters can change. I believe I can influence decisions around here.","signals":{"agency":1},"source":"authored-single"}
+{"text":"I figure my own choices have a lot to do with how things turn out.","signals":{"agency":1},"source":"authored-single"}
+{"text":"Even on a bad day I can usually find something I can do to shape the outcome.","signals":{"agency":1},"source":"authored-single"}
+{"text":"A lot of where I've ended up comes down to timing and luck.","signals":{"agency":-1},"source":"authored-single"}
+{"text":"My options depend much more on circumstances than on anything I do myself.","signals":{"agency":-1},"source":"authored-single"}
+{"text":"I usually take people at their word until they give me a reason to doubt them.","signals":{"trust":1},"source":"authored-single"}
+{"text":"I'll lend my tools to a new neighbor without worrying about getting them back.","signals":{"trust":1},"source":"authored-single"}
+{"text":"My first instinct is to assume the other person means well.","signals":{"trust":1},"source":"authored-single"}
+{"text":"I need to see someone follow through a few times before I rely on them.","signals":{"trust":-1},"source":"authored-single"}
+{"text":"I check references carefully because I'm slow to trust people I barely know.","signals":{"trust":-1},"source":"authored-single"}
+{"text":"I'm hopeful the town will bounce back, even with all the empty shopfronts.","signals":{"optimism":1},"source":"authored-single"}
+{"text":"When things go wrong I tend to expect they'll get better soon.","signals":{"optimism":1},"source":"authored-single"}
+{"text":"I still think our best years are ahead of us.","signals":{"optimism":1},"source":"authored-single"}
+{"text":"I keep my expectations low until I see signs that things are actually improving.","signals":{"optimism":-1},"source":"authored-single"}
+{"text":"People say it'll all work out. I'm much less confident about that.","signals":{"optimism":-1},"source":"authored-single"}
+{"text":"Hearing the night shift's version of events made me change my mind about the new rota.","signals":{"perspective":1},"source":"authored-single"}
+{"text":"I try to see the issue from several points of view before settling on a position.","signals":{"perspective":1},"source":"authored-single"}
+{"text":"I'll gladly reconsider a long-held opinion if someone gives me a good reason.","signals":{"perspective":1},"source":"authored-single"}
+{"text":"Once I've reached a conviction it takes an awful lot to change my mind.","signals":{"perspective":-1},"source":"authored-single"}
+{"text":"I tend to stick to my original view even when other people see things differently.","signals":{"perspective":-1},"source":"authored-single"}
+{"text":"I organized a street meeting so we could tackle the noise problem together.","signals":{"community":1},"source":"authored-single"}
+{"text":"We set up a shared neighborhood garden. I take my turn keeping it going.","signals":{"community":1},"source":"authored-single"}
+{"text":"I believe local problems are easier to solve when residents get together.","signals":{"community":1},"source":"authored-single"}
+{"text":"I'd sooner fix my own stretch of fence than get a neighborhood committee involved.","signals":{"community":-1},"source":"authored-single"}
+{"text":"I think we're better off taking individual responsibility than waiting for collective action.","signals":{"community":-1},"source":"authored-single"}
+{"text":"I want the trees we plant now to be useful to people living here fifty years from now.","signals":{"horizon":1},"source":"authored-single"}
+{"text":"I'm thinking about what these decisions will mean for my grandchildren's generation.","signals":{"horizon":1},"source":"authored-single"}
+{"text":"My planning horizon is measured in decades, even on a small project.","signals":{"horizon":1},"source":"authored-single"}
+{"text":"Getting through the next few weeks matters much more to me than a distant payoff.","signals":{"horizon":-1},"source":"authored-single"}
+{"text":"I make decisions based on what we need today. Ten years away feels too remote.","signals":{"horizon":-1},"source":"authored-single"}
+{"text":"I'm halfway through a biography of a lighthouse keeper and I can't put it down.","signals":{"reading":1},"source":"authored-single"}
+{"text":"I keep a paperback in my coat so I can sneak in a few pages while I wait.","signals":{"reading":1},"source":"authored-single"}
+{"text":"Every month I read a novel someone else in our book club has chosen.","signals":{"reading":1},"source":"authored-single"}
+{"text":"If there's a movie version I'll watch that instead of reading the book.","signals":{"reading":-1},"source":"authored-single"}
+{"text":"I've tried a few novels lately and I just don't enjoy reading for pleasure.","signals":{"reading":-1},"source":"authored-single"}
+{"text":"I go to matinees by myself because I love watching a live performance up close.","signals":{"arts":1},"source":"authored-single"}
+{"text":"I spent my day off wandering through a photography exhibition at the gallery.","signals":{"arts":1},"source":"authored-single"}
+{"text":"I keep an eye out for cheap concert tickets, especially chamber music.","signals":{"arts":1},"source":"authored-single"}
+{"text":"I get restless in museums and concert halls. I'd rather spend my free time elsewhere.","signals":{"arts":-1},"source":"authored-single"}
+{"text":"Live theater and art exhibitions have never really interested me.","signals":{"arts":-1},"source":"authored-single"}
+{"text":"I stay up far too late figuring out how stars form and why some explode.","signals":{"science":1},"source":"authored-single"}
+{"text":"What fascinates me about chemistry is how a tiny change in structure changes everything.","signals":{"science":1},"source":"authored-single"}
+{"text":"I keep going back to biology lectures because I want to understand how cells work.","signals":{"science":1},"source":"authored-single"}
+{"text":"I'm content knowing how to use the oven. The physics behind it doesn't interest me.","signals":{"science":-1},"source":"authored-single"}
+{"text":"Scientific explanations tend to lose me. I'd rather hear what works in practice.","signals":{"science":-1},"source":"authored-single"}
+{"text":"I got curious about the history of our street and ended up tracing it back three centuries.","signals":{"humanities":1},"source":"authored-single"}
+{"text":"I've been exploring different ideas about justice through ancient philosophy.","signals":{"humanities":1},"source":"authored-single"}
+{"text":"I spend hours wondering how past civilizations shaped the customs we still have today.","signals":{"humanities":1},"source":"authored-single"}
+{"text":"I prefer current affairs to history. What happened centuries ago rarely catches my interest.","signals":{"humanities":-1},"source":"authored-single"}
+{"text":"I'm much more interested in what's happening now than in old philosophical debates.","signals":{"humanities":-1},"source":"authored-single"}
+{"text":"At forty I signed up for an evening class because I wanted to learn something completely new.","signals":{"learning":1},"source":"authored-single"}
+{"text":"I taught myself video editing from scratch over a wet winter.","signals":{"learning":1},"source":"authored-single"}
+{"text":"I pick a new skill to work on whenever I finish a course.","signals":{"learning":1},"source":"authored-single"}
+{"text":"I'd rather put my existing skills to use than start another training course.","signals":{"learning":-1},"source":"authored-single"}
+{"text":"Learning something new feels like a chore lately. I'm sticking with what I already know.","signals":{"learning":-1},"source":"authored-single"}
+{"text":"I practice my Portuguese with the shopkeeper downstairs whenever the queue is short.","signals":{"languages":1},"source":"authored-single"}
+{"text":"I've been learning to speak Korean so I can follow the dialogue without subtitles.","signals":{"languages":1},"source":"authored-single"}
+{"text":"I keep a notebook of phrases in several languages and try them out on trips.","signals":{"languages":1},"source":"authored-single"}
+{"text":"I'm quite happy speaking one language. I don't want to study another.","signals":{"languages":-1},"source":"authored-single"}
+{"text":"I rely on translations because learning foreign languages doesn't appeal to me.","signals":{"languages":-1},"source":"authored-single"}
+{"text":"I listen to long documentary podcasts while I'm peeling potatoes for dinner.","signals":{"media":1},"source":"authored-single"}
+{"text":"I just finished a documentary series about life on cargo ships.","signals":{"media":1},"source":"authored-single"}
+{"text":"My usual walk to work lasts exactly one episode of my favorite interview show.","signals":{"media":1},"source":"authored-single"}
+{"text":"I'd choose a fictional drama over a documentary any night.","signals":{"media":-1},"source":"authored-single"}
+{"text":"I don't enjoy podcasts or filmed interviews. I prefer a good story made up from scratch.","signals":{"media":-1},"source":"authored-single"}
+{"text":"I check who paid for a study and compare the claims with other sources before trusting it.","signals":{"reasoning":1},"source":"authored-single"}
+{"text":"Before I repeated that number I went looking for the original records to verify it.","signals":{"reasoning":1},"source":"authored-single"}
+{"text":"I changed my estimate after weighing the evidence from three independent reports.","signals":{"reasoning":1},"source":"authored-single"}
+{"text":"I usually go with my gut instead of comparing every piece of evidence.","signals":{"reasoning":-1},"source":"authored-single"}
+{"text":"First impressions count for more with me than a stack of arguments and statistics.","signals":{"reasoning":-1},"source":"authored-single"}
+{"text":"I usually end up chatting to strangers while I volunteer at the soup kitchen. Both are pretty much my idea of a good evening.","signals":{"social":1,"helping":1},"source":"authored-survey-pair"}
+{"text":"I'll happily work a room full of new faces, but I'd hate a job where I had to spend all day helping people with their problems.","signals":{"social":1,"helping":-1},"source":"authored-survey-pair"}
+{"text":"I love helping out at the shelter. Afterwards I need the whole evening alone, even if it's been a really good shift.","signals":{"social":-1,"helping":1},"source":"authored-survey-pair"}
+{"text":"At a big event I look for a quiet job by myself. Crowds wear me out and I don't particularly want to be anyone's helper.","signals":{"social":-1,"helping":-1},"source":"authored-survey-pair"}
+{"text":"I come alive at trade fairs. Meeting new people is half the fun and talking skeptics into trying our idea is the other half.","signals":{"social":1,"enterprise":1},"source":"authored-survey-pair"}
+{"text":"Getting to know a roomful of strangers is fun for me. Having to sell them on something would ruin it.","signals":{"social":1,"enterprise":-1},"source":"authored-survey-pair"}
+{"text":"I find parties exhausting, weirdly enough. Put me across a desk from one hesitant buyer and I love trying to win them over.","signals":{"social":-1,"enterprise":1},"source":"authored-survey-pair"}
+{"text":"A quiet night on my own beats going to a reception. I like staying behind the scenes instead of pitching our work.","signals":{"social":-1,"enterprise":-1},"source":"authored-survey-pair"}
+{"text":"My week has a set rhythm. Friday mornings are for sorting receipts and updating those spreadsheets I secretly love.","signals":{"order":1,"systems":1},"source":"authored-survey-pair"}
+{"text":"I plan my days almost down to the minute, but maintaining records is a chore I happily leave to someone else.","signals":{"order":1,"systems":-1},"source":"authored-survey-pair"}
+{"text":"My evenings are totally spontaneous. Last night I found myself happily cataloging hundreds of old stamps at two in the morning.","signals":{"order":-1,"systems":1},"source":"authored-survey-pair"}
+{"text":"I'm much happier making things up as I go. I never enjoyed keeping orderly logs of what I'd done.","signals":{"order":-1,"systems":-1},"source":"authored-survey-pair"}
+{"text":"An unfamiliar musical scale will keep me busy for days. I love writing melodies that use sounds I've never heard before.","signals":{"open":1,"creative":1},"source":"authored-survey-pair"}
+{"text":"I seek out unfamiliar styles of music all the time. When I actually play I prefer a written arrangement to inventing my own.","signals":{"open":1,"creative":-1},"source":"authored-survey-pair"}
+{"text":"I'm most comfortable with familiar stories and settings. I draw a comic about the same little corner shop every week.","signals":{"open":-1,"creative":1},"source":"authored-survey-pair"}
+{"text":"I'll take a familiar pattern over a strange new idea. I enjoy following the instructions more than designing something original.","signals":{"open":-1,"creative":-1},"source":"authored-survey-pair"}
+{"text":"I love odd questions nobody else seems to ask. Lately I've been investigating why one side of our roof always dries first.","signals":{"open":1,"inquiry":1},"source":"authored-survey-pair"}
+{"text":"I jump at the chance to try unfamiliar techniques. I'd much rather apply one right away than research how it works.","signals":{"open":1,"inquiry":-1},"source":"authored-survey-pair"}
+{"text":"Give me a familiar problem over a novel idea any day. I've spent years studying the same colony of seabirds.","signals":{"open":-1,"inquiry":1},"source":"authored-survey-pair"}
+{"text":"I'd sooner stick to the method I'm used to. I'm happy applying it without investigating the underlying theory.","signals":{"open":-1,"inquiry":-1},"source":"authored-survey-pair"}
+{"text":"I stay calm even when something breaks minutes before we're due to open. Honestly I enjoy getting the toolbox out and fixing things myself.","signals":{"steady":1,"practical":1},"source":"authored-survey-pair"}
+{"text":"I hardly ever lose my cool over a breakdown. I like thinking through the mechanics on paper and hate getting under the hood.","signals":{"steady":1,"practical":-1},"source":"authored-survey-pair"}
+{"text":"The smallest setback can leave me rattled for hours. Repairing old radios with my hands is something I genuinely enjoy.","signals":{"steady":-1,"practical":1},"source":"authored-survey-pair"}
+{"text":"I'm easily flustered under pressure. Even on a good day I'd rather work out an idea on paper than build the thing myself.","signals":{"steady":-1,"practical":-1},"source":"authored-survey-pair"}
+{"text":"I volunteer on the welcome desk because I like helping people. I take extra time to put nervous newcomers at ease.","signals":{"warmth":1,"helping":1},"source":"authored-survey-pair"}
+{"text":"I try hard to listen and be considerate. Still, if it's a choice between helping at the front desk and a task of my own, I'll take the latter.","signals":{"warmth":1,"helping":-1},"source":"authored-survey-pair"}
+{"text":"I volunteer to help the neighborhood kids with their homework. I'm quite blunt about their mistakes, even when they don't like hearing it.","signals":{"warmth":-1,"helping":1},"source":"authored-survey-pair"}
+{"text":"I tend to say exactly what's wrong rather than soften the message. I'd rather work independently than spend the day helping others.","signals":{"warmth":-1,"helping":-1},"source":"authored-survey-pair"}
+{"text":"I study the patterns in old tide records and turn the changing intervals into music I compose for a string trio.","signals":{"inquiry":1,"creative":1},"source":"authored-survey-pair"}
+{"text":"I enjoy investigating how composers build tension. When I play, though, I'll follow the score rather than make up a single note.","signals":{"inquiry":1,"creative":-1},"source":"authored-survey-pair"}
+{"text":"I'm writing a comic about a baker. I love inventing scenes and would rather put a proven drawing technique to use than study how it works.","signals":{"inquiry":-1,"creative":1},"source":"authored-survey-pair"}
+{"text":"I prefer applying methods someone else has tested. I'm happiest reproducing an existing pattern exactly, without doing research or inventing new designs.","signals":{"inquiry":-1,"creative":-1},"source":"authored-survey-pair"}
+{"text":"Half the pleasure of investigating the migration is putting the sightings into a tidy database where I can find them again.","signals":{"inquiry":1,"systems":1},"source":"authored-survey-pair"}
+{"text":"I love digging into why our measurements disagree. I can't stand the record keeping, so my desk is a heap of loose sheets.","signals":{"inquiry":1,"systems":-1},"source":"authored-survey-pair"}
+{"text":"I'm really into sorting information and building indexes. I'd rather use a reliable system than investigate its theoretical basis.","signals":{"inquiry":-1,"systems":1},"source":"authored-survey-pair"}
+{"text":"I'd rather follow a practical recommendation than investigate the science behind it, and I'd rather improvise than maintain a filing system.","signals":{"inquiry":-1,"systems":-1},"source":"authored-survey-pair"}
+{"text":"I carve little animals from driftwood. Designing each creature is as satisfying as working the wood with my hands.","signals":{"practical":1,"creative":1},"source":"authored-survey-pair"}
+{"text":"I love working with wood, especially fitting the joints. I prefer building from someone else's drawings to inventing a design.","signals":{"practical":1,"creative":-1},"source":"authored-survey-pair"}
+{"text":"I've been writing songs for a puppet show. I love making up the lyrics but making the actual puppets by hand is a chore.","signals":{"practical":-1,"creative":1},"source":"authored-survey-pair"}
+{"text":"I'd rather think about a design than assemble it myself. And I'd much rather interpret an established piece than invent a new one.","signals":{"practical":-1,"creative":-1},"source":"authored-survey-pair"}
+{"text":"I led the night crew for a year. I liked getting everyone together to plan a lift more than making the call by myself.","signals":{"lead":1,"team":1},"source":"authored-multiple"}
+{"text":"I never wanted to manage the whole department. Showing a new hire how to handle their first tricky case, though, is something I love.","signals":{"lead":-1,"mentor":1},"source":"authored-multiple"}
+{"text":"It's funny, I do my best work with a partner and I still want to be completely alone after a day around people.","signals":{"team":1,"social":-1},"source":"authored-multiple"}
+{"text":"I save the mornings for coaching the trainees. On my own projects I insist on working solo.","signals":{"team":-1,"mentor":1},"source":"authored-multiple"}
+{"text":"The deadline came and went. I get so much more out of mastering a technique than finishing anything that I rarely get around to shipping.","signals":{"craft":1,"execute":-1},"source":"authored-multiple"}
+{"text":"The printers let us down so I switched to a digital edition and got the issue out before the first train left.","signals":{"execute":1,"adaptive":1},"source":"authored-multiple"}
+{"text":"Our plans change every hour backstage. I like improvising and I wouldn't want a strict schedule even if we could keep one.","signals":{"adaptive":1,"order":-1},"source":"authored-multiple"}
+{"text":"I listened to both partners for hours because I wanted them to feel heard. Then I helped them settle their dispute over the lease.","signals":{"mediate":1,"warmth":1},"source":"authored-multiple"}
+{"text":"We disagreed about the price. I told them bluntly why I thought it was wrong. I'd rather have it out in a debate than broker a compromise.","signals":{"mediate":-1,"warmth":-1},"source":"authored-multiple"}
+{"text":"Meeting strangers at lunch gives me a lift. Actually getting the job done is a different matter, I much prefer that on my own.","signals":{"social":1,"team":-1},"source":"authored-multiple"}
+{"text":"I took charge when the ferry broke down. I remember staying calm enough to keep giving clear instructions over all that noise.","signals":{"steady":1,"lead":1},"source":"authored-multiple"}
+{"text":"I get nervous if I think I've missed something, so I plan out every detail the evening before.","signals":{"steady":-1,"order":1},"source":"authored-multiple"}
+{"text":"I took a bus across the border for the weekend. I love visiting new places and trying food that seems completely strange to me.","signals":{"open":1,"travel":1},"source":"authored-multiple"}
+{"text":"I cycle out to the marshes for exercise. I always pack binoculars because I love watching the birds in the reeds.","signals":{"movement":1,"nature":1},"source":"authored-multiple"}
+{"text":"Nope, I'm not much for exercise. My idea of a treat is sitting outside under a tree watching the squirrels.","signals":{"movement":-1,"nature":1},"source":"authored-multiple"}
+{"text":"I taught myself a little Italian before a long train trip. Learning local phrases is my favorite part of exploring a new country.","signals":{"travel":1,"languages":1},"source":"authored-multiple"}
+{"text":"I love studying languages even though I have little interest in going abroad. My conversation group is two blocks away.","signals":{"travel":-1,"languages":1},"source":"authored-multiple"}
+{"text":"I started a repair business with a friend. I knew putting up my last six months of savings was a gamble and chose to do it anyway.","signals":{"initiative":1,"risk":1},"source":"authored-multiple"}
+{"text":"I launched a little subscription service on the side. I wouldn't risk a steady income for it, so I still have my regular job.","signals":{"initiative":1,"risk":-1},"source":"authored-multiple"}
+{"text":"We interviewed the drivers about what slowed them down. Then I tested a paper prototype of the new route screen with them.","signals":{"experiment":1,"opportunity":1},"source":"authored-multiple"}
+{"text":"I'll talk to potential customers for weeks about what they need, but I insist on finishing the plans before showing them a prototype.","signals":{"experiment":-1,"opportunity":1},"source":"authored-multiple"}
+{"text":"After the third rejection I kept going anyway. I borrowed a camera and made a trailer using the hallway as a set.","signals":{"persist":1,"resource":1},"source":"authored-multiple"}
+{"text":"I dropped my original idea pretty quickly once the trials stalled. Switching to a completely new approach was a relief.","signals":{"persist":-1,"adaptive":1},"source":"authored-multiple"}
+{"text":"I fixed the broken stands myself using scraps from a neighbor's workshop. I really enjoy doing repairs by hand on a tiny budget.","signals":{"resource":1,"practical":1},"source":"authored-multiple"}
+{"text":"I negotiated the café's first catering deal and spent the evening checking how much profit we'd have left after payroll.","signals":{"sales":1,"money":1},"source":"authored-multiple"}
+{"text":"I manage our cash flow and sign off on budgets. I've yet to sell a single thing to a customer myself.","signals":{"sales":-1,"money":1},"source":"authored-multiple"}
+{"text":"I got the buyer to sign a two-year contract, but I've never been in charge of the company's finances.","signals":{"sales":1,"money":-1},"source":"authored-multiple"}
+{"text":"I hired three assistants this season. I spend the last hour of each shift teaching them a technique I wish someone had shown me.","signals":{"people":1,"mentor":1},"source":"authored-multiple"}
+{"text":"I direct the warehouse team on busy nights. Recruitment happens elsewhere and I've never hired a person myself.","signals":{"people":-1,"lead":1},"source":"authored-multiple"}
+{"text":"I spent two years answering support tickets. Now I use those complaints to decide what goes into the next product update.","signals":{"product":1,"retention":1},"source":"authored-multiple"}
+{"text":"My job is to run the ad campaigns. I've never had any responsibility for choosing product features.","signals":{"product":-1,"marketing":1},"source":"authored-multiple"}
+{"text":"I handle shipments to all our stores. I really enjoy organizing the delivery records so I can find a missing crate in seconds.","signals":{"operations":1,"systems":1},"source":"authored-multiple"}
+{"text":"I designed the promotion for our winter sale, then negotiated a bulk order with the local hotel.","signals":{"marketing":1,"sales":1},"source":"authored-multiple"}
+{"text":"I deal with returns and issue refunds almost every day. Closing a sale would be a first for me.","signals":{"retention":1,"sales":-1},"source":"authored-multiple"}
+{"text":"Having the freedom to set my hours matters more to me than keeping a stable routine. I like the changes from week to week.","signals":{"autonomy":1,"security":-1},"source":"authored-multiple"}
+{"text":"We chose a steady income over better pay somewhere uncertain. I wanted to be around for my children every afternoon.","signals":{"care":1,"security":1},"source":"authored-multiple"}
+{"text":"I asked the neighborhood council to share the garden plots equally. We got the whole street together to work out the details.","signals":{"fairness":1,"community":1},"source":"authored-multiple"}
+{"text":"I want to be the best in the field. That doesn't mean I'd gamble my savings on a chance to get there.","signals":{"achievement":1,"risk":-1},"source":"authored-multiple"}
+{"text":"I volunteer with a group that repairs wheelchairs. I want the hours I put in to make life easier for somebody else.","signals":{"purpose":1,"helping":1},"source":"authored-multiple"}
+{"text":"I think we can change what happens on our street. I've been organizing neighbors to take turns maintaining the shared space.","signals":{"agency":1,"community":1},"source":"authored-multiple"}
+{"text":"I'm slow to trust anyone selling a miracle fix, so I look for independent evidence and compare sources first.","signals":{"trust":-1,"reasoning":1},"source":"authored-multiple"}
+{"text":"I think things will get better eventually, though I doubt there's much I can personally do to change the outcome.","signals":{"optimism":1,"agency":-1},"source":"authored-multiple"}
+{"text":"I used to be certain about it. Comparing the two original reports with a third source made me reconsider.","signals":{"perspective":1,"reasoning":1},"source":"authored-multiple"}
+{"text":"I love walking in this forest. I want the choices we make about it today to leave something for people a century from now.","signals":{"horizon":1,"nature":1},"source":"authored-multiple"}
+{"text":"I read a chapter of history most nights. Right now I'm fascinated by how medieval cities chose their leaders.","signals":{"reading":1,"humanities":1},"source":"authored-multiple"}
+{"text":"I rarely enjoy sitting down with a book. I'd much rather listen to a long interview or a documentary podcast.","signals":{"reading":-1,"media":1},"source":"authored-multiple"}
+{"text":"I go to the theater whenever I can. Lately I've started writing short scenes on the train home from each show.","signals":{"arts":1,"creative":1},"source":"authored-multiple"}
+{"text":"I'm fascinated by astronomy, so I've been teaching myself how to calculate a planet's orbit from scratch.","signals":{"science":1,"learning":1},"source":"authored-multiple"}
+{"text":"I took a class to learn furniture restoration. I love getting my hands on a real piece of wood after each lesson.","signals":{"learning":1,"practical":1},"source":"authored-multiple"}
+{"text":"I listen to documentary podcasts in French to practice the language. I like it when I finally understand a whole episode.","signals":{"languages":1,"media":1},"source":"authored-multiple"}
+{"text":"Another beginner course is the last thing I want. I'd much rather spend a year refining the one trade I already know.","signals":{"learning":-1,"craft":1},"source":"authored-multiple"}
+{"text":"I love science, especially finding out how sound travels. At work, though, I'd choose applying a known method over research every time.","signals":{"inquiry":-1,"science":1},"source":"authored-multiple"}
+{"text":"My roommate plays guitar at every party.","signals":{},"source":"authored-control"}
+{"text":"He says he hates working in teams.","signals":{},"source":"authored-control"}
+{"text":"My boss loves keeping meticulous spreadsheets.","signals":{},"source":"authored-control"}
+{"text":"The character in my story is a very cautious investor.","signals":{},"source":"authored-control"}
+{"text":"It's my sister who handles payroll.","signals":{},"source":"authored-control"}
+{"text":"We're talking about the neighbor, the one who travels every summer.","signals":{},"source":"authored-control"}
+{"text":"My dad used to coach a hockey team.","signals":{},"source":"authored-control"}
+{"text":"Our customers want more predictable delivery times.","signals":{},"source":"authored-control"}
+{"text":"She told me she didn't like meeting new people.","signals":{},"source":"authored-control"}
+{"text":"The guy next to me spent the whole flight reading.","signals":{},"source":"authored-control"}
+{"text":"Her job involves negotiating contracts with suppliers.","signals":{},"source":"authored-control"}
+{"text":"My flatmate spends every weekend repairing motorbikes.","signals":{},"source":"authored-control"}
+{"text":"They love taking risks when it's someone else's money.","signals":{},"source":"authored-control"}
+{"text":"You've got us mixed up. The architect is my partner.","signals":{},"source":"authored-control"}
+{"text":"Someone in the room wanted to launch a startup.","signals":{},"source":"authored-control"}
+{"text":"I heard them discussing how much they enjoy teaching.","signals":{},"source":"authored-control"}
+{"text":"He asked me whether I like to paint.","signals":{},"source":"authored-control"}
+{"text":"My colleague thinks I should apply for the leadership role.","signals":{},"source":"authored-control"}
+{"text":"I don't know if I'd enjoy teaching a class.","signals":{},"source":"authored-control"}
+{"text":"I have mixed feelings about traveling for work.","signals":{},"source":"authored-control"}
+{"text":"It's too early to tell whether I'll like the job.","signals":{},"source":"authored-control"}
+{"text":"I haven't decided how I feel about living alone.","signals":{},"source":"authored-control"}
+{"text":"I'd have to try public speaking before I could answer that.","signals":{},"source":"authored-control"}
+{"text":"I can't say whether I prefer group work or solo work.","signals":{},"source":"authored-control"}
+{"text":"It depends on who's there, honestly.","signals":{},"source":"authored-control"}
+{"text":"I'm still figuring out what I want from a career.","signals":{},"source":"authored-control"}
+{"text":"Maybe I'd like to work outdoors. Maybe not.","signals":{},"source":"authored-control"}
+{"text":"Ask me again once I've had a chance to think.","signals":{},"source":"authored-control"}
+{"text":"I don't hate doing research. That's all I'm saying.","signals":{},"source":"authored-control"}
+{"text":"I'm not sure I dislike being in charge either.","signals":{},"source":"authored-control"}
+{"text":"I never claimed to be comfortable taking those risks.","signals":{},"source":"authored-control"}
+{"text":"I don't remember telling you I was a musician.","signals":{},"source":"authored-control"}
+{"text":"No, I was quoting somebody else's answer.","signals":{},"source":"authored-control"}
+{"text":"That example was hypothetical. It hasn't happened to me.","signals":{},"source":"authored-control"}
+{"text":"If I ran the company, what would my job involve?","signals":{},"source":"authored-control"}
+{"text":"Imagine a team that works entirely without managers.","signals":{},"source":"authored-control"}
+{"text":"Suppose I were to hire someone. What would I need to know?","signals":{},"source":"authored-control"}
+{"text":"Would you say reading is better than watching a film?","signals":{},"source":"authored-control"}
+{"text":"Does every entrepreneur have to be good at sales?","signals":{},"source":"authored-control"}
+{"text":"What does a product manager actually do?","signals":{},"source":"authored-control"}
+{"text":"How many people can play on a basketball team?","signals":{},"source":"authored-control"}
+{"text":"Which languages are spoken in Switzerland?","signals":{},"source":"authored-control"}
+{"text":"Who composed the music for that opera?","signals":{},"source":"authored-control"}
+{"text":"Why do some birds leave the forest in winter?","signals":{},"source":"authored-control"}
+{"text":"Where did the first printing press appear?","signals":{},"source":"authored-control"}
+{"text":"How do I tell if an article has good evidence?","signals":{},"source":"authored-control"}
+{"text":"Can you explain the difference between revenue and profit?","signals":{},"source":"authored-control"}
+{"text":"Draw a flow from Research to Marketing and then Sales.","signals":{},"source":"authored-control"}
+{"text":"Move the customer service box above Operations.","signals":{},"source":"authored-control"}
+{"text":"The Arts and Science nodes should both be green.","signals":{},"source":"authored-control"}
+{"text":"Add an arrow from Team to Leader.","signals":{},"source":"authored-control"}
+{"text":"Rename the last step Personal Goals.","signals":{},"source":"authored-control"}
+{"text":"Put Finance and Hiring side by side.","signals":{},"source":"authored-control"}
+{"text":"Could you undo the change to my diagram?","signals":{},"source":"authored-control"}
+{"text":"I'd prefer to leave that part private.","signals":{},"source":"authored-control"}
+{"text":"Let's talk about a different subject.","signals":{},"source":"authored-control"}
+{"text":"Please don't draw conclusions from that last message.","signals":{},"source":"authored-control"}
+{"text":"Can we leave my family out of this?","signals":{},"source":"authored-control"}
+{"text":"You can skip that one.","signals":{},"source":"authored-control"}
+{"text":"I don't want a personality score for this.","signals":{},"source":"authored-control"}
+{"text":"Enough questions for now, thanks.","signals":{},"source":"authored-control"}
+{"text":"Let's go back to the drawing.","signals":{},"source":"authored-control"}
+{"text":"That's a little too personal for me.","signals":{},"source":"authored-control"}
+{"text":"Could you rephrase the question?","signals":{},"source":"authored-control"}
+{"text":"I meant the day before yesterday.","signals":{},"source":"authored-control"}
+{"text":"Ah, now I see what you meant.","signals":{},"source":"authored-control"}
+{"text":"Sorry, my keyboard froze halfway through.","signals":{},"source":"authored-control"}
+{"text":"Yes, that's the place I was talking about.","signals":{},"source":"authored-control"}
+{"text":"Tuesday, if I remember correctly.","signals":{},"source":"authored-control"}
+{"text":"I was at the station waiting for my bus.","signals":{},"source":"authored-control"}
+{"text":"Well, that was unexpected.","signals":{},"source":"authored-control"}
+{"text":"There's an open book on the table next to me.","signals":{},"source":"authored-control"}
+{"text":"I'm standing outside the concert hall right now.","signals":{},"source":"authored-control"}
+{"text":"The hockey game starts in ten minutes.","signals":{},"source":"authored-control"}
+{"text":"We got a message from the sales office.","signals":{},"source":"authored-control"}
+{"text":"The notice says the trip is fully booked.","signals":{},"source":"authored-control"}

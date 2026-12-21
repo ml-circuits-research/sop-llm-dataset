@@ -1,0 +1,18 @@
+{
+  "archive": "RIASEC_data12Dec2018.zip",
+  "rows": 98515,
+  "units": "Counts include distinct filtered response vectors away from both midpoints. Pearson r uses all rows, including zero scores.",
+  "quadrants": ["++", "+-", "-+", "--"],
+  "pairs": [
+    {"axes":["social","helping"],"r":0.2379,"counts":[33105,10256,23063,15918]},
+    {"axes":["social","enterprise"],"r":0.2242,"counts":[16497,26337,8578,30748]},
+    {"axes":["order","systems"],"r":0.1130,"counts":[21729,51234,2612,10502]},
+    {"axes":["open","creative"],"r":0.3207,"counts":[41728,37091,1743,5887]},
+    {"axes":["open","inquiry"],"r":0.1378,"counts":[43858,35120,3109,4470]},
+    {"axes":["steady","practical"],"r":0.0831,"counts":[9745,43862,3876,25677]},
+    {"axes":["warmth","helping"],"r":0.2633,"counts":[49263,16958,7100,7857]},
+    {"axes":["inquiry","creative"],"r":0.3303,"counts":[28945,19246,14859,27002]},
+    {"axes":["inquiry","systems"],"r":0.0744,"counts":[13867,34584,11378,30672]},
+    {"axes":["practical","creative"],"r":0.1947,"counts":[8335,6379,35847,40690]}
+  ]
+}
