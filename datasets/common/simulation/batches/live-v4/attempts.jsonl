@@ -1,0 +1,6 @@
+{"id":"brief-001","visitor":"adaptive-data-005","completed":true,"planned":12,"acceptedTurns":12,"hash":"6e7feb1ee782db8f4a2cbc97a4a564942e5054e0252436f3900ddbf6cf305417"}
+{"id":"brief-002","visitor":"adaptive-data-014","completed":true,"planned":14,"acceptedTurns":14,"hash":"7e6fe4c6428f4a046eae3b59ec28c46ff1709b42d4116efbd72f6d02cf26f8a1"}
+{"id":"brief-003","visitor":"adaptive-data-040","completed":false,"rejection":{"index":10,"reason":"Expected values to be strictly equal:\n+ actual - expected\n\n+ 'max_tokens'\n- 'end_turn'\n"},"planned":10,"acceptedTurns":9,"hash":"264e7c9ded2f424e552a39d247fa68e0d37abc4685c7dff1d7e6f16659b71ac1"}
+{"id":"brief-004","visitor":"adaptive-data-059","completed":false,"rejection":{"index":19,"reason":"The circuit failed the syntax check."},"planned":19,"acceptedTurns":18,"hash":"c3c917a098889809c7511ce35f040f12520126e76efb28dd08573c7d84fec27a"}
+{"id":"brief-005","visitor":"adaptive-data-093","completed":true,"planned":24,"acceptedTurns":24,"hash":"673524a0a5304f0f1cc090e6e049382a4b0b7840f6b712780839f4a8cb1e2f37"}
+{"id":"brief-006","visitor":"adaptive-data-215","completed":true,"planned":52,"acceptedTurns":52,"hash":"65ebbf80b86f96d78e547e48fefe7b5da1b650081827f5d6b47582a4348f58f3"}
