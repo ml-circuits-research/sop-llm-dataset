@@ -1,0 +1,756 @@
+{"text":"I run the second shift at a bottling plant.","signals":{"lead":1},"persona":"night-foreman"}
+{"text":"Eighteen people report to me during peak season.","signals":{"lead":1},"persona":"night-foreman"}
+{"text":"Come Sunday I draw up a rota and assign everyone a station.","signals":{"lead":1,"order":1},"persona":"night-foreman"}
+{"text":"Hiring sits with head office. I've never picked an employee.","signals":{"people":-1},"persona":"night-foreman"}
+{"text":"When there's a stoppage I'm the one deciding who stays and who goes home.","signals":{"lead":1},"persona":"night-foreman"}
+{"text":"I can keep a cool head with a thousand bottles backing up.","signals":{"steady":1},"persona":"night-foreman"}
+{"text":"I like being in charge, especially when we figure out the tricky bits together.","signals":{"lead":1,"team":1},"persona":"night-foreman"}
+{"text":"Me, a foreman? I'd miss actually doing the woodwork.","signals":{"lead":-1},"persona":"loft-carpenter"}
+{"text":"I build fitted cupboards for awkward spaces.","signals":{"practical":1},"persona":"loft-carpenter"}
+{"text":"Leave me alone with a job and let someone else manage the crew.","signals":{"lead":-1,"team":-1},"persona":"loft-carpenter"}
+{"text":"I've perfected a way of hanging a door on a crooked frame.","signals":{"craft":1},"persona":"loft-carpenter"}
+{"text":"Explaining it takes twice as long. I'd sooner do the job myself.","signals":{"mentor":-1},"persona":"loft-carpenter"}
+{"text":"There's another promotion going and I'm letting it pass.","signals":{"lead":-1},"persona":"loft-carpenter"}
+{"text":"I care about choosing my jobs more than what they call me.","signals":{"autonomy":1},"persona":"loft-carpenter"}
+{"text":"My producer and I work best in the same room.","signals":{"team":1},"persona":"radio-duo"}
+{"text":"We swap chairs every half hour so we both get a crack at the edit.","signals":{"team":1},"persona":"radio-duo"}
+{"text":"A busy studio party, though, wipes me out.","signals":{"social":-1},"persona":"radio-duo"}
+{"text":"There's this lovely moment when your half of an idea falls into place with theirs.","signals":{"team":1},"persona":"radio-duo"}
+{"text":"I write the little jingles between segments.","signals":{"creative":1},"persona":"radio-duo"}
+{"text":"Making up silly songs together is the highlight of my week.","signals":{"team":1,"creative":1},"persona":"radio-duo"}
+{"text":"I need to be on my own for the final mix.","signals":{"team":-1},"persona":"radio-duo"}
+{"text":"Nights suit me because I can run the ovens on my own.","signals":{"team":-1},"persona":"graveyard-baker"}
+{"text":"Once the shop opens I'll talk the customers' ears off.","signals":{"social":1},"persona":"graveyard-baker"}
+{"text":"I did try sharing a shift. Got less done with two of us.","signals":{"team":-1},"persona":"graveyard-baker"}
+{"text":"I bake whatever takes my fancy once the orders are out.","signals":{"order":-1},"persona":"graveyard-baker"}
+{"text":"Kneading the dough by hand is a pleasure.","signals":{"practical":1},"persona":"graveyard-baker"}
+{"text":"I'll happily meet ten new faces over coffee and still want the kitchen to myself.","signals":{"team":-1,"social":1},"persona":"graveyard-baker"}
+{"text":"My next move won't be to supervise a crew.","signals":{"lead":-1},"persona":"graveyard-baker"}
+{"text":"I specialize in oboe reeds, just that one tiny part.","signals":{"craft":1},"persona":"reed-maker"}
+{"text":"I shape the cane by hand with a very sharp knife.","signals":{"practical":1},"persona":"reed-maker"}
+{"text":"Been at this twenty years and I'm still refining the tip.","signals":{"craft":1},"persona":"reed-maker"}
+{"text":"I'll miss a deadline getting that last half millimeter just right.","signals":{"craft":1,"execute":-1},"persona":"reed-maker"}
+{"text":"I started measuring how the humidity changes the response.","signals":{"inquiry":1},"persona":"reed-maker"}
+{"text":"Getting the technique right matters more than how many I make.","signals":{"craft":1},"persona":"reed-maker"}
+{"text":"I'm taking a class in acoustics this winter.","signals":{"learning":1},"persona":"reed-maker"}
+{"text":"I like knowing a little about a ridiculous number of things.","signals":{"craft":-1},"persona":"floating-temp"}
+{"text":"Every Monday I get dropped into a different office and find my feet pretty quick.","signals":{"adaptive":1},"persona":"floating-temp"}
+{"text":"I deliberately choose short contracts so I can sample different trades.","signals":{"craft":-1},"persona":"floating-temp"}
+{"text":"Unfamiliar workplaces make me curious.","signals":{"open":1},"persona":"floating-temp"}
+{"text":"Once I know the basics I'd rather learn something else than go deep.","signals":{"craft":-1,"learning":1},"persona":"floating-temp"}
+{"text":"I start itching for a change after a month at one desk.","signals":{"security":-1},"persona":"floating-temp"}
+{"text":"I'm a generalist and I'd like to stay that way.","signals":{"craft":-1},"persona":"floating-temp"}
+{"text":"What's a poster worth if it doesn't make it onto a wall?","signals":{"execute":1},"persona":"festival-printer"}
+{"text":"I got all six editions printed and delivered by sunrise.","signals":{"execute":1},"persona":"festival-printer"}
+{"text":"My deadline goes on the calendar first, then I work backwards.","signals":{"order":1},"persona":"festival-printer"}
+{"text":"I borrowed a van to get the last batch there on time.","signals":{"execute":1,"resource":1},"persona":"festival-printer"}
+{"text":"Give me a stack of unfinished jobs and I'll see them through.","signals":{"execute":1},"persona":"festival-printer"}
+{"text":"I like printing someone else's artwork better than designing it.","signals":{"creative":-1},"persona":"festival-printer"}
+{"text":"Beating last year's turnaround is my goal.","signals":{"achievement":1},"persona":"festival-printer"}
+{"text":"There are about forty unfinished inventions in my drawers.","signals":{"execute":-1},"persona":"sketchbook-hoarder"}
+{"text":"The exciting bit for me is wondering what might be possible.","signals":{"execute":-1},"persona":"sketchbook-hoarder"}
+{"text":"I draw gadgets for imaginary kitchens.","signals":{"creative":1},"persona":"sketchbook-hoarder"}
+{"text":"Once I've sketched the idea I rarely feel any urge to finish it.","signals":{"execute":-1,"creative":1},"persona":"sketchbook-hoarder"}
+{"text":"I don't set a schedule for that stuff. I follow my mood.","signals":{"order":-1},"persona":"sketchbook-hoarder"}
+{"text":"I'm drawn to ideas that sound a little absurd.","signals":{"open":1},"persona":"sketchbook-hoarder"}
+{"text":"Someone else can take the thing across the finish line.","signals":{"execute":-1},"persona":"sketchbook-hoarder"}
+{"text":"I show new operators how to bring the lift in smoothly.","signals":{"mentor":1},"persona":"lift-instructor"}
+{"text":"My favorite moment is when a trainee spots a fault before I do.","signals":{"mentor":1},"persona":"lift-instructor"}
+{"text":"I remember how scary day one was and try to make them feel welcome.","signals":{"warmth":1},"persona":"lift-instructor"}
+{"text":"I switch teaching methods if the first explanation goes over their heads.","signals":{"mentor":1,"adaptive":1},"persona":"lift-instructor"}
+{"text":"On Saturdays I coach two apprentices through their practical exams.","signals":{"mentor":1},"persona":"lift-instructor"}
+{"text":"Teaching suits me better than being anybody's boss.","signals":{"lead":-1},"persona":"lift-instructor"}
+{"text":"I give free rides to people who can't get to the training ground.","signals":{"helping":1},"persona":"lift-instructor"}
+{"text":"I gave up my teaching hours to spend more time practicing.","signals":{"mentor":-1},"persona":"solo-viola"}
+{"text":"I'll play the same ten bars until the bow lands exactly right.","signals":{"craft":1},"persona":"solo-viola"}
+{"text":"Beginners deserve somebody who actually enjoys giving lessons. I don't.","signals":{"mentor":-1},"persona":"solo-viola"}
+{"text":"I'm at the opera at least twice a month.","signals":{"arts":1},"persona":"solo-viola"}
+{"text":"I'd sooner practice alone than coach a section.","signals":{"mentor":-1,"team":-1},"persona":"solo-viola"}
+{"text":"I stick to the written part, even at rehearsals.","signals":{"creative":-1},"persona":"solo-viola"}
+{"text":"They asked if I'd tutor again and I said I'd rather keep that time for myself.","signals":{"mentor":-1},"persona":"solo-viola"}
+{"text":"The crossing got cut short so I turned lunch into takeaway bags.","signals":{"adaptive":1},"persona":"ferry-cook"}
+{"text":"I love having to rethink a menu on five minutes' notice.","signals":{"adaptive":1},"persona":"ferry-cook"}
+{"text":"We rarely decide what to cook until we see the catch. I like that.","signals":{"order":-1},"persona":"ferry-cook"}
+{"text":"One broken grill and a borrowed camping stove got us through the weekend.","signals":{"resource":1},"persona":"ferry-cook"}
+{"text":"I'm calm when plans fall apart and quick to come up with another.","signals":{"adaptive":1,"steady":1},"persona":"ferry-cook"}
+{"text":"Switching from cooking to serving in the same hour suits me fine.","signals":{"adaptive":1},"persona":"ferry-cook"}
+{"text":"I spend my shore leave exploring whichever port we're in.","signals":{"travel":1},"persona":"ferry-cook"}
+{"text":"Same desk, same hours, same way of working. That's what suits me.","signals":{"adaptive":-1},"persona":"archive-booth"}
+{"text":"They keep changing the procedure just as I get comfortable with it. Drives me mad.","signals":{"adaptive":-1},"persona":"archive-booth"}
+{"text":"I sort the returns in a set order every morning.","signals":{"order":1},"persona":"archive-booth"}
+{"text":"It takes me ages to settle after a change of routine.","signals":{"adaptive":-1},"persona":"archive-booth"}
+{"text":"Cataloging old correspondence is my kind of fun.","signals":{"systems":1},"persona":"archive-booth"}
+{"text":"I value a stable job where the way we do things stays much the same.","signals":{"adaptive":-1,"security":1},"persona":"archive-booth"}
+{"text":"I'll stick to the familiar route home, thanks.","signals":{"open":-1},"persona":"archive-booth"}
+{"text":"The dancers and musicians were at odds so I helped them negotiate a truce.","signals":{"mediate":1},"persona":"backstage-union"}
+{"text":"Twice this month I've talked people into meeting halfway.","signals":{"mediate":1},"persona":"backstage-union"}
+{"text":"I'm careful to hear the quieter voices first.","signals":{"warmth":1},"persona":"backstage-union"}
+{"text":"I listen to each side privately before bringing them together to settle things.","signals":{"mediate":1,"warmth":1},"persona":"backstage-union"}
+{"text":"I seem to be the unofficial referee for the whole cast.","signals":{"mediate":1},"persona":"backstage-union"}
+{"text":"I'd hate to direct the show myself.","signals":{"lead":-1},"persona":"backstage-union"}
+{"text":"Nobody should get special treatment just because they're on the poster.","signals":{"fairness":1},"persona":"backstage-union"}
+{"text":"I like a good argument much more than trying to keep the peace.","signals":{"mediate":-1},"persona":"debate-club"}
+{"text":"If we disagree, let's put both cases on the table and debate them.","signals":{"mediate":-1},"persona":"debate-club"}
+{"text":"I can be pretty direct when I think an argument is weak.","signals":{"warmth":-1},"persona":"debate-club"}
+{"text":"I'm too blunt to enjoy playing peacemaker. I'd rather take a side.","signals":{"mediate":-1,"warmth":-1},"persona":"debate-club"}
+{"text":"Before a debate I check every figure against at least two sources.","signals":{"reasoning":1},"persona":"debate-club"}
+{"text":"I've changed sides after hearing a particularly convincing opponent.","signals":{"perspective":1},"persona":"debate-club"}
+{"text":"Looking for a compromise is the part I find least rewarding.","signals":{"mediate":-1},"persona":"debate-club"}
+{"text":"Waiting for the bus is my favorite excuse to strike up a conversation.","signals":{"social":1},"persona":"bus-stop"}
+{"text":"I met half my friends just talking to strangers in queues.","signals":{"social":1},"persona":"bus-stop"}
+{"text":"The longer the party goes on, the more awake I feel.","signals":{"social":1},"persona":"bus-stop"}
+{"text":"Some mornings, sure, I do want ten minutes of solitude.","signals":{"social":-1},"persona":"bus-stop"}
+{"text":"I love going somewhere new and getting to know whoever's sitting next to me.","signals":{"social":1,"travel":1},"persona":"bus-stop"}
+{"text":"I always try to draw the shy one into the conversation.","signals":{"warmth":1},"persona":"bus-stop"}
+{"text":"Working on a project is different. That's when I want to be alone.","signals":{"team":-1},"persona":"bus-stop"}
+{"text":"The best thing about the early swim is having the pool to myself.","signals":{"social":-1},"persona":"empty-pool"}
+{"text":"I swim a kilometer before breakfast most days.","signals":{"movement":1},"persona":"empty-pool"}
+{"text":"I'm quiet around new people and pretty happy that way.","signals":{"social":-1},"persona":"empty-pool"}
+{"text":"I like collaborating with a colleague but I find social gatherings exhausting.","signals":{"social":-1,"team":1},"persona":"empty-pool"}
+{"text":"My idea of recharging is an evening alone with the phone off.","signals":{"social":-1},"persona":"empty-pool"}
+{"text":"My friends are the ones who like big parties.","signals":{},"persona":"empty-pool"}
+{"text":"When the conversation gets crowded I tend to slip away early.","signals":{"social":-1},"persona":"empty-pool"}
+{"text":"I let people finish even when I can guess what they're about to say.","signals":{"warmth":1},"persona":"patient-reception"}
+{"text":"I'm usually the first to notice that someone needs a minute.","signals":{"warmth":1},"persona":"patient-reception"}
+{"text":"I pulled up a chair so the visitor wouldn't feel rushed.","signals":{"warmth":1},"persona":"patient-reception"}
+{"text":"My favorite part of reception is helping lost visitors find their way.","signals":{"helping":1},"persona":"patient-reception"}
+{"text":"Even after the fifth complaint I stay calm and listen sympathetically.","signals":{"warmth":1,"steady":1},"persona":"patient-reception"}
+{"text":"I've handled the complaints desk here for three years.","signals":{"retention":1},"persona":"patient-reception"}
+{"text":"I'd soften the wording if I thought it might embarrass someone.","signals":{"warmth":1},"persona":"patient-reception"}
+{"text":"My notes are blunt. I don't dress up criticism as praise.","signals":{"warmth":-1},"persona":"copy-chief"}
+{"text":"I point out a mistake the minute I see it, even in a crowded room.","signals":{"warmth":-1},"persona":"copy-chief"}
+{"text":"I oversee six copy editors on the sports desk.","signals":{"lead":1},"persona":"copy-chief"}
+{"text":"When I coach trainees I tell them exactly what they got wrong, no sugarcoating.","signals":{"warmth":-1,"mentor":1},"persona":"copy-chief"}
+{"text":"Some people prefer a gentle hint. I prefer straight talk.","signals":{"warmth":-1},"persona":"copy-chief"}
+{"text":"I won't print a claim without checking the original source.","signals":{"reasoning":1},"persona":"copy-chief"}
+{"text":"The editor upstairs says I'm too hard on him.","signals":{},"persona":"copy-chief"}
+{"text":"I make a packing list weeks before we go anywhere.","signals":{"order":1},"persona":"packed-bags"}
+{"text":"Even my free afternoons have a slot in the diary.","signals":{"order":1},"persona":"packed-bags"}
+{"text":"Every ticket goes in a folder in departure order.","signals":{"order":1},"persona":"packed-bags"}
+{"text":"I try to visit somewhere I've never been on every holiday.","signals":{"travel":1},"persona":"packed-bags"}
+{"text":"I keep a timetable for the trip and a spreadsheet of every booking.","signals":{"order":1,"systems":1},"persona":"packed-bags"}
+{"text":"One missed connection and I get pretty rattled.","signals":{"steady":-1},"persona":"packed-bags"}
+{"text":"Planning the day is almost as enjoyable as living it.","signals":{"order":1},"persona":"packed-bags"}
+{"text":"We flip a coin at each junction and see where we end up. That's my sort of trip.","signals":{"order":-1},"persona":"penny-walk"}
+{"text":"I never book the return leg until I feel like going home.","signals":{"order":-1},"persona":"penny-walk"}
+{"text":"I love wandering through unfamiliar seaside towns.","signals":{"travel":1},"persona":"penny-walk"}
+{"text":"A surprise detour into something unfamiliar beats a careful itinerary for me.","signals":{"order":-1,"open":1},"persona":"penny-walk"}
+{"text":"My calendar's blank on purpose.","signals":{"order":-1},"persona":"penny-walk"}
+{"text":"I can't be bothered to keep travel records.","signals":{"systems":-1},"persona":"penny-walk"}
+{"text":"If the place is full I just change direction and find another.","signals":{"adaptive":1},"persona":"penny-walk"}
+{"text":"You could set off every alarm in here and I'd still have a steady voice.","signals":{"steady":1},"persona":"control-room"}
+{"text":"I'm usually back to normal within minutes of a scare.","signals":{"steady":1},"persona":"control-room"}
+{"text":"I coordinate the overnight crew when there's an outage.","signals":{"lead":1},"persona":"control-room"}
+{"text":"Staying cool makes it easier for me to switch plans on short notice.","signals":{"steady":1,"adaptive":1},"persona":"control-room"}
+{"text":"I don't get worked up over a missed call.","signals":{"steady":1},"persona":"control-room"}
+{"text":"The last technician would worry about that for hours.","signals":{},"persona":"control-room"}
+{"text":"Under pressure I tend to slow down and think clearly.","signals":{"steady":1},"persona":"control-room"}
+{"text":"Even a tiny slip on stage can bother me for days.","signals":{"steady":-1},"persona":"opening-night"}
+{"text":"I get nervous long before the audience starts arriving.","signals":{"steady":-1},"persona":"opening-night"}
+{"text":"I go to plays on my nights off too.","signals":{"arts":1},"persona":"opening-night"}
+{"text":"I rehearse a precise routine because surprises make me jittery.","signals":{"steady":-1,"order":1},"persona":"opening-night"}
+{"text":"A harsh review really gets under my skin.","signals":{"steady":-1},"persona":"opening-night"}
+{"text":"I've had plenty of those reviews and kept auditioning anyway.","signals":{"persist":1},"persona":"opening-night"}
+{"text":"I haven't decided whether to go back next season.","signals":{},"persona":"opening-night"}
+{"text":"The ingredient I can't pronounce is usually the one I order.","signals":{"open":1},"persona":"strange-menus"}
+{"text":"I'm fascinated by people whose ideas are completely foreign to me.","signals":{"open":1},"persona":"strange-menus"}
+{"text":"We tried eating in total darkness. I'd do it again just for the novelty.","signals":{"open":1},"persona":"strange-menus"}
+{"text":"I signed up to learn a completely unfamiliar way of cooking out of curiosity.","signals":{"open":1,"learning":1},"persona":"strange-menus"}
+{"text":"I go abroad for a couple of weeks every spring.","signals":{"travel":1},"persona":"strange-menus"}
+{"text":"Rolling pasta by hand helps me unwind.","signals":{"practical":1},"persona":"strange-menus"}
+{"text":"I love being surprised by a flavor I wouldn't have thought to combine.","signals":{"open":1},"persona":"strange-menus"}
+{"text":"They don't even bring me a menu anymore. I'm happiest with what I know.","signals":{"open":-1},"persona":"regular-table"}
+{"text":"A new craze is usually my cue to stick with the old favorite.","signals":{"open":-1},"persona":"regular-table"}
+{"text":"I'd rather spend a holiday around here than go exploring abroad.","signals":{"travel":-1},"persona":"regular-table"}
+{"text":"I like familiar surroundings and find changes to my routine hard.","signals":{"open":-1,"adaptive":-1},"persona":"regular-table"}
+{"text":"Trying something just because it's different has never made sense to me.","signals":{"open":-1},"persona":"regular-table"}
+{"text":"I love chatting to whoever happens to be at the counter.","signals":{"social":1},"persona":"regular-table"}
+{"text":"I'm not sure I'd call myself adventurous.","signals":{},"persona":"regular-table"}
+{"text":"I spend Sundays truing wheels and patching tubes for the sheer pleasure of it.","signals":{"practical":1},"persona":"cycle-shed"}
+{"text":"Give me a seized bolt and a decent spanner and I'm in my element.","signals":{"practical":1},"persona":"cycle-shed"}
+{"text":"I built a tricycle from spare parts last spring.","signals":{"practical":1},"persona":"cycle-shed"}
+{"text":"I love repairing bikes by hand and do it for free at the youth club.","signals":{"practical":1,"helping":1},"persona":"cycle-shed"}
+{"text":"I ride to work for the exercise.","signals":{"movement":1},"persona":"cycle-shed"}
+{"text":"I don't need to research the theory if the usual fix works.","signals":{"inquiry":-1},"persona":"cycle-shed"}
+{"text":"The hands-on side is why I got into mechanics.","signals":{"practical":1},"persona":"cycle-shed"}
+{"text":"I'd rather model airflow on paper than get my hands dirty in a workshop.","signals":{"practical":-1},"persona":"airfoil"}
+{"text":"Building the physical wing is the part I'd happily skip.","signals":{"practical":-1},"persona":"airfoil"}
+{"text":"I'm researching how tiny dents change lift.","signals":{"inquiry":1},"persona":"airfoil"}
+{"text":"I prefer analyzing flight data to repairing an actual plane.","signals":{"practical":-1,"inquiry":1},"persona":"airfoil"}
+{"text":"My ideal afternoon involves equations, not power tools.","signals":{"practical":-1},"persona":"airfoil"}
+{"text":"Fluid dynamics is endlessly fascinating to me.","signals":{"science":1},"persona":"airfoil"}
+{"text":"The lab technician is brilliant at machining parts.","signals":{},"persona":"airfoil"}
+{"text":"I'm trying to work out why so many parcels vanish on the same stretch of road.","signals":{"inquiry":1},"persona":"lost-cargo"}
+{"text":"I compared six months of scan times to test a hunch.","signals":{"inquiry":1},"persona":"lost-cargo"}
+{"text":"That one outlier has kept me asking questions all week.","signals":{"inquiry":1},"persona":"lost-cargo"}
+{"text":"I enjoy building searchable records and analyzing them for hidden patterns.","signals":{"inquiry":1,"systems":1},"persona":"lost-cargo"}
+{"text":"I cross-checked the log against two independent records before drawing a conclusion.","signals":{"reasoning":1},"persona":"lost-cargo"}
+{"text":"I prefer to do the analysis without other people in the room.","signals":{"team":-1},"persona":"lost-cargo"}
+{"text":"Investigating an unexplained result is the best part of the job.","signals":{"inquiry":1},"persona":"lost-cargo"}
+{"text":"Give me a method that works and I'll put it to use. Research isn't for me.","signals":{"inquiry":-1},"persona":"practical-nurse"}
+{"text":"I'd pick a day on the ward over a month running studies.","signals":{"inquiry":-1},"persona":"practical-nurse"}
+{"text":"It's the chance to help people directly that keeps me coming back.","signals":{"helping":1},"persona":"practical-nurse"}
+{"text":"I like teaching new staff established procedures more than investigating new ones.","signals":{"inquiry":-1,"mentor":1},"persona":"practical-nurse"}
+{"text":"I leave the data analysis to the researchers and get on with applying the findings.","signals":{"inquiry":-1},"persona":"practical-nurse"}
+{"text":"I try to make people feel comfortable before asking anything personal.","signals":{"warmth":1},"persona":"practical-nurse"}
+{"text":"One of my colleagues is doing a doctorate.","signals":{},"persona":"practical-nurse"}
+{"text":"I draw a tiny cartoon on the back of every invoice.","signals":{"creative":1},"persona":"ink-stains"}
+{"text":"Been inventing characters for a graphic novel about a haunted laundromat.","signals":{"creative":1},"persona":"ink-stains"}
+{"text":"When I'm stuck I doodle until something funny turns up.","signals":{"creative":1},"persona":"ink-stains"}
+{"text":"I visit galleries to get ideas for my own paintings.","signals":{"creative":1,"arts":1},"persona":"ink-stains"}
+{"text":"The openings are too crowded for me.","signals":{"social":-1},"persona":"ink-stains"}
+{"text":"I started making little stop-motion films out of kitchen scraps.","signals":{"creative":1},"persona":"ink-stains"}
+{"text":"Do you know who invented stop motion?","signals":{},"persona":"ink-stains"}
+{"text":"Designing a new quilt from scratch holds no appeal for me.","signals":{"creative":-1},"persona":"quilt-kit"}
+{"text":"I do love stitching the pieces together by hand.","signals":{"practical":1},"persona":"quilt-kit"}
+{"text":"There are hundreds of traditional patterns. I'd rather reproduce those faithfully.","signals":{"creative":-1},"persona":"quilt-kit"}
+{"text":"We work together on a single quilt and I'm happy to follow the original design.","signals":{"creative":-1,"team":1},"persona":"quilt-kit"}
+{"text":"I don't want to put my own twist on every project.","signals":{"creative":-1},"persona":"quilt-kit"}
+{"text":"Getting the corners perfectly square has taken years of practice.","signals":{"craft":1},"persona":"quilt-kit"}
+{"text":"My daughter prefers to invent her own patterns.","signals":{},"persona":"quilt-kit"}
+{"text":"I give people a lift to appointments whenever I have a morning free.","signals":{"helping":1},"persona":"lift-share"}
+{"text":"The useful bit for me is making somebody else's day a little easier.","signals":{"helping":1},"persona":"lift-share"}
+{"text":"I signed up to volunteer at the information desk too.","signals":{"helping":1},"persona":"lift-share"}
+{"text":"Helping a stranger find their way feels good even though socializing wears me out.","signals":{"helping":1,"social":-1},"persona":"lift-share"}
+{"text":"I let people tell their story at their own pace.","signals":{"warmth":1},"persona":"lift-share"}
+{"text":"I save Fridays for looking after my folks.","signals":{"care":1},"persona":"lift-share"}
+{"text":"The minute someone asks for a hand I'm there.","signals":{"helping":1},"persona":"lift-share"}
+{"text":"I'd much rather be given a task of my own than be on hand to help people all day.","signals":{"helping":-1},"persona":"stockroom"}
+{"text":"I tried the volunteer desk and found I didn't enjoy that kind of helping role.","signals":{"helping":-1},"persona":"stockroom"}
+{"text":"I like keeping track of what's in each aisle.","signals":{"systems":1},"persona":"stockroom"}
+{"text":"Maintaining a tidy stock list suits me better than assisting shoppers.","signals":{"helping":-1,"systems":1},"persona":"stockroom"}
+{"text":"I'd swap out of the buddy program for a self-contained assignment in a heartbeat.","signals":{"helping":-1},"persona":"stockroom"}
+{"text":"I need a little peace after a crowded shift.","signals":{"social":-1},"persona":"stockroom"}
+{"text":"A friend of mine loves doing favors for people.","signals":{},"persona":"stockroom"}
+{"text":"I love the moment a doubtful audience starts nodding along.","signals":{"enterprise":1},"persona":"pitch-coach"}
+{"text":"Persuading a reluctant sponsor is a challenge I look forward to.","signals":{"enterprise":1},"persona":"pitch-coach"}
+{"text":"I once convinced the whole board to take a chance on an unknown designer.","signals":{"enterprise":1},"persona":"pitch-coach"}
+{"text":"I enjoy pitching ideas so much I coach other people on their presentations.","signals":{"enterprise":1,"mentor":1},"persona":"pitch-coach"}
+{"text":"I come home from networking nights full of energy.","signals":{"social":1},"persona":"pitch-coach"}
+{"text":"Oddly enough I've never closed an actual sale.","signals":{"sales":-1},"persona":"pitch-coach"}
+{"text":"Give me the hardest person in the room to win over.","signals":{"enterprise":1},"persona":"pitch-coach"}
+{"text":"I want to put the show together backstage, not sell the idea to a room.","signals":{"enterprise":-1},"persona":"quiet-producer"}
+{"text":"Talking someone into a decision makes me uncomfortable.","signals":{"enterprise":-1},"persona":"quiet-producer"}
+{"text":"I write most of the dialogue myself.","signals":{"creative":1},"persona":"quiet-producer"}
+{"text":"I'd rather stay out of the spotlight than work a crowd and try to persuade them.","signals":{"enterprise":-1,"social":-1},"persona":"quiet-producer"}
+{"text":"Last time I had to pitch I wished someone else would take over.","signals":{"enterprise":-1},"persona":"quiet-producer"}
+{"text":"I love working closely with the lighting crew.","signals":{"team":1},"persona":"quiet-producer"}
+{"text":"The producer before me could talk anyone into anything.","signals":{},"persona":"quiet-producer"}
+{"text":"I labeled every cable at home so I can trace it back to the right socket.","signals":{"systems":1},"persona":"serial-sorter"}
+{"text":"A messy folder of receipts is my idea of a good puzzle to sort out.","signals":{"systems":1},"persona":"serial-sorter"}
+{"text":"I made an index of every spare part in the shed.","signals":{"systems":1},"persona":"serial-sorter"}
+{"text":"I schedule an hour every week to organize my files and update the inventory.","signals":{"systems":1,"order":1},"persona":"serial-sorter"}
+{"text":"I like repairing small appliances.","signals":{"practical":1},"persona":"serial-sorter"}
+{"text":"I've built a database of all the repairs, right down to the fuse size.","signals":{"systems":1},"persona":"serial-sorter"}
+{"text":"Want to see how the index works?","signals":{},"persona":"serial-sorter"}
+{"text":"Keeping neat records takes the fun out of things for me.","signals":{"systems":-1},"persona":"field-notes"}
+{"text":"I tried tracking expenses once. I'd rather have a little flexibility.","signals":{"systems":-1},"persona":"field-notes"}
+{"text":"Spontaneous outings are the best ones.","signals":{"order":-1},"persona":"field-notes"}
+{"text":"I write poems on whatever comes to hand and hate having to catalog them.","signals":{"systems":-1,"creative":1},"persona":"field-notes"}
+{"text":"I avoid jobs that involve sorting and filing things all day.","signals":{"systems":-1},"persona":"field-notes"}
+{"text":"I'm always curious about strange new places.","signals":{"open":1},"persona":"field-notes"}
+{"text":"I don't know where I put the notebook.","signals":{},"persona":"field-notes"}
+{"text":"I've started playing football again after years on the sidelines.","signals":{"movement":1},"persona":"five-a-side"}
+{"text":"I get quite restless if I go a week without exercise.","signals":{"movement":1},"persona":"five-a-side"}
+{"text":"I run hills on Tuesday nights for fun.","signals":{"movement":1},"persona":"five-a-side"}
+{"text":"Training with the squad is the best part of playing sport for me.","signals":{"movement":1,"team":1},"persona":"five-a-side"}
+{"text":"I'd love to break my personal best over five kilometers.","signals":{"achievement":1},"persona":"five-a-side"}
+{"text":"Missing a penalty doesn't shake me for long.","signals":{"steady":1},"persona":"five-a-side"}
+{"text":"Even on holiday I pack my running shoes.","signals":{"movement":1},"persona":"five-a-side"}
+{"text":"On my days off I want to rest my legs, thanks.","signals":{"movement":-1},"persona":"porch-chair"}
+{"text":"A workout is just about the last thing I'd do for fun.","signals":{"movement":-1},"persona":"porch-chair"}
+{"text":"I can watch the birds in the yard for hours.","signals":{"nature":1},"persona":"porch-chair"}
+{"text":"A chair by the river with a view of the wildlife beats a long hike for me.","signals":{"movement":-1,"nature":1},"persona":"porch-chair"}
+{"text":"I don't enjoy playing sports, even the gentle ones.","signals":{"movement":-1},"persona":"porch-chair"}
+{"text":"A mystery novel usually keeps me company out there.","signals":{"reading":1},"persona":"porch-chair"}
+{"text":"My neighbor runs marathons.","signals":{},"persona":"porch-chair"}
+{"text":"I spend most low tides peering into rock pools.","signals":{"nature":1},"persona":"rock-pools"}
+{"text":"Put me outside near the water and I'm happy.","signals":{"nature":1},"persona":"rock-pools"}
+{"text":"I go out before dawn just to hear the birds wake up.","signals":{"nature":1},"persona":"rock-pools"}
+{"text":"I've been studying which crabs return to the same pool because I love watching wildlife.","signals":{"nature":1,"inquiry":1},"persona":"rock-pools"}
+{"text":"I prefer exploring the coast near home to going abroad.","signals":{"travel":-1},"persona":"rock-pools"}
+{"text":"Marine biology is my favorite subject.","signals":{"science":1},"persona":"rock-pools"}
+{"text":"Even on wet days I like getting out into the woods.","signals":{"nature":1},"persona":"rock-pools"}
+{"text":"My favorite thing about camping is getting back indoors.","signals":{"nature":-1},"persona":"glass-roof"}
+{"text":"I'd sooner spend a day in a museum than a day in the woods.","signals":{"nature":-1},"persona":"glass-roof"}
+{"text":"I've got a season pass to the modern art collection.","signals":{"arts":1},"persona":"glass-roof"}
+{"text":"I love exercise but prefer an indoor climbing wall to a mountainside.","signals":{"nature":-1,"movement":1},"persona":"glass-roof"}
+{"text":"People keep inviting me birdwatching and I'd much rather stay inside.","signals":{"nature":-1},"persona":"glass-roof"}
+{"text":"I'll give almost any new exhibition a go.","signals":{"open":1},"persona":"glass-roof"}
+{"text":"Are there any public gardens nearby?","signals":{},"persona":"glass-roof"}
+{"text":"If there's a cheap seat going somewhere I haven't been, I'm interested.","signals":{"travel":1},"persona":"cheap-flights"}
+{"text":"Last autumn I crossed three borders by bus just to explore.","signals":{"travel":1},"persona":"cheap-flights"}
+{"text":"I love that first walk through a city I don't know.","signals":{"travel":1},"persona":"cheap-flights"}
+{"text":"I go abroad as often as I can and rarely plan a route in advance.","signals":{"travel":1,"order":-1},"persona":"cheap-flights"}
+{"text":"I've been studying basic phrases in Croatian.","signals":{"languages":1},"persona":"cheap-flights"}
+{"text":"I make friends pretty easily in hostels.","signals":{"social":1},"persona":"cheap-flights"}
+{"text":"My next big trip is a slow journey across Japan.","signals":{"travel":1},"persona":"cheap-flights"}
+{"text":"My passport expired years ago and I have no urge to renew it.","signals":{"travel":-1},"persona":"home-port"}
+{"text":"There's nowhere I'd rather spend a holiday than right here in town.","signals":{"travel":-1},"persona":"home-port"}
+{"text":"I help organize our neighborhood street fair.","signals":{"community":1},"persona":"home-port"}
+{"text":"I'm fond of the woods behind our house and don't feel the need to travel farther.","signals":{"travel":-1,"nature":1},"persona":"home-port"}
+{"text":"Going away for weeks at a time just doesn't interest me.","signals":{"travel":-1},"persona":"home-port"}
+{"text":"Being near family is a big priority for me.","signals":{"care":1},"persona":"home-port"}
+{"text":"My partner went backpacking through Peru.","signals":{},"persona":"home-port"}
+{"text":"I got tired of waiting for a lunch spot to open and started my own cart.","signals":{"initiative":1},"persona":"first-cart"}
+{"text":"I was the one who spotted the empty pitch and got things moving.","signals":{"initiative":1},"persona":"first-cart"}
+{"text":"Nobody gave me a brief. I put the whole project in motion.","signals":{"initiative":1},"persona":"first-cart"}
+{"text":"I started out with a borrowed stove and a couple of secondhand pans.","signals":{"initiative":1,"resource":1},"persona":"first-cart"}
+{"text":"I negotiated a standing order with the garage next door.","signals":{"sales":1},"persona":"first-cart"}
+{"text":"I kept my day job because I wouldn't risk the rent money.","signals":{"risk":-1},"persona":"first-cart"}
+{"text":"I like getting things off the ground more than taking over an existing business.","signals":{"initiative":1},"persona":"first-cart"}
+{"text":"A clear assignment gets me going. Having to invent the project myself doesn't.","signals":{"initiative":-1},"persona":"brief-reader"}
+{"text":"I wait for a brief before I start work and prefer it that way.","signals":{"initiative":-1},"persona":"brief-reader"}
+{"text":"Hand me something half finished and I'll get it delivered.","signals":{"execute":1},"persona":"brief-reader"}
+{"text":"I'm a finisher. Give me a project someone else started and a deadline.","signals":{"initiative":-1,"execute":1},"persona":"brief-reader"}
+{"text":"I've no desire to launch a company of my own.","signals":{"initiative":-1},"persona":"brief-reader"}
+{"text":"I specialize in the final polish on audio recordings.","signals":{"craft":1},"persona":"brief-reader"}
+{"text":"My old studio started a new label.","signals":{},"persona":"brief-reader"}
+{"text":"I gave up a guaranteed route for a chance to buy my own van.","signals":{"risk":1},"persona":"unproven-route"}
+{"text":"It might flop, sure. I'm comfortable taking that chance.","signals":{"risk":1},"persona":"unproven-route"}
+{"text":"I put a big chunk of my savings into an untested idea.","signals":{"risk":1},"persona":"unproven-route"}
+{"text":"I'm willing to gamble on an uncertain income to work for myself.","signals":{"risk":1,"autonomy":1},"persona":"unproven-route"}
+{"text":"I handle the business accounts and set aside money for repairs.","signals":{"money":1},"persona":"unproven-route"}
+{"text":"I've got a good feeling about how it'll turn out.","signals":{"optimism":1},"persona":"unproven-route"}
+{"text":"I actually like having something riding on a decision.","signals":{"risk":1},"persona":"unproven-route"}
+{"text":"I'm not prepared to bet my savings on a business idea.","signals":{"risk":-1},"persona":"rainy-day"}
+{"text":"An uncertain payout puts me off even when the upside looks huge.","signals":{"risk":-1},"persona":"rainy-day"}
+{"text":"I value a steady paycheck above almost anything.","signals":{"security":1},"persona":"rainy-day"}
+{"text":"I set up a tiny weekend stall but I refuse to put my house on the line for it.","signals":{"risk":-1,"initiative":1},"persona":"rainy-day"}
+{"text":"I turned down a share in a startup. Too much of a gamble for me.","signals":{"risk":-1},"persona":"rainy-day"}
+{"text":"I've planned my expenses six months ahead.","signals":{"order":1},"persona":"rainy-day"}
+{"text":"Nobody knows what that investment will be worth.","signals":{},"persona":"rainy-day"}
+{"text":"We let a few kids try a cardboard version of the game first.","signals":{"experiment":1},"persona":"cardboard-controls"}
+{"text":"I built two rough prototypes to see which one people understood faster.","signals":{"experiment":1},"persona":"cardboard-controls"}
+{"text":"I'd rather run a small trial this afternoon than debate it for weeks.","signals":{"experiment":1},"persona":"cardboard-controls"}
+{"text":"I asked players where they got stuck and tested a new layout based on their answers.","signals":{"experiment":1,"opportunity":1},"persona":"cardboard-controls"}
+{"text":"Changing the rules on the fly comes naturally to me.","signals":{"adaptive":1},"persona":"cardboard-controls"}
+{"text":"I decide which features make it into the boxed version.","signals":{"product":1},"persona":"cardboard-controls"}
+{"text":"I keep one night a week for trying out half-baked ideas.","signals":{"experiment":1},"persona":"cardboard-controls"}
+{"text":"I'll draw every last detail before I even think about testing a prototype.","signals":{"experiment":-1},"persona":"blueprint"}
+{"text":"Showing a rough version to a customer makes me uncomfortable.","signals":{"experiment":-1},"persona":"blueprint"}
+{"text":"My plans include a timetable for each stage of the build.","signals":{"order":1},"persona":"blueprint"}
+{"text":"Quick trials feel too risky to me. I'd rather plan until I'm sure.","signals":{"experiment":-1,"risk":-1},"persona":"blueprint"}
+{"text":"I want a complete design before anybody builds a sample.","signals":{"experiment":-1},"persona":"blueprint"}
+{"text":"Getting the measurements exact is a point of pride for me.","signals":{"craft":1},"persona":"blueprint"}
+{"text":"Their engineering team made a test model already.","signals":{},"persona":"blueprint"}
+{"text":"I wander around the market asking stallholders what they wish they could do faster.","signals":{"opportunity":1},"persona":"market-walk"}
+{"text":"A customer kept asking for smaller quantities. That's where I saw an opening.","signals":{"opportunity":1},"persona":"market-walk"}
+{"text":"I want to know which problem people would actually pay to solve.","signals":{"opportunity":1},"persona":"market-walk"}
+{"text":"I analyze customer interviews to uncover needs the surveys missed.","signals":{"opportunity":1,"inquiry":1},"persona":"market-walk"}
+{"text":"I signed my first paying customer in March.","signals":{"sales":1},"persona":"market-walk"}
+{"text":"I like teaming up with a shop owner to work out a solution.","signals":{"team":1},"persona":"market-walk"}
+{"text":"Listening to buyers has changed what I think we should build.","signals":{"opportunity":1},"persona":"market-walk"}
+{"text":"I design for myself first and worry about demand later.","signals":{"opportunity":-1},"persona":"personal-edition"}
+{"text":"I don't ask customers what to make. I follow the idea in my head.","signals":{"opportunity":-1},"persona":"personal-edition"}
+{"text":"I illustrate imaginary maps of cities that never existed.","signals":{"creative":1},"persona":"personal-edition"}
+{"text":"I care more about creative freedom than meeting a buyer's wish list.","signals":{"opportunity":-1,"autonomy":1},"persona":"personal-edition"}
+{"text":"I'd carry on making the same thing even if nobody asked for it.","signals":{"opportunity":-1},"persona":"personal-edition"}
+{"text":"I've never actually sold a print.","signals":{"sales":-1},"persona":"personal-edition"}
+{"text":"Someone suggested doing a customer survey.","signals":{},"persona":"personal-edition"}
+{"text":"My first nine loaves came out like bricks. I kept baking.","signals":{"persist":1},"persona":"stubborn-starter"}
+{"text":"I went back to the same recipe after every failure.","signals":{"persist":1},"persona":"stubborn-starter"}
+{"text":"Four months later I'm still working on that starter.","signals":{"persist":1},"persona":"stubborn-starter"}
+{"text":"I tried a different flour in each batch and refused to quit after the bad ones.","signals":{"persist":1,"experiment":1},"persona":"stubborn-starter"}
+{"text":"Every ruined loaf bothers me more than I'd like to admit.","signals":{"steady":-1},"persona":"stubborn-starter"}
+{"text":"I want to win the bread competition this year.","signals":{"achievement":1},"persona":"stubborn-starter"}
+{"text":"I can be stubborn about seeing a difficult thing through.","signals":{"persist":1},"persona":"stubborn-starter"}
+{"text":"Once the first approach fails a couple of times I usually drop it.","signals":{"persist":-1},"persona":"second-plan"}
+{"text":"I'd rather try a different project than keep pushing a stalled one.","signals":{"persist":-1},"persona":"second-plan"}
+{"text":"I find it easy to move on when the circumstances change.","signals":{"adaptive":1},"persona":"second-plan"}
+{"text":"I abandon things pretty quickly when an intriguing new idea comes along.","signals":{"persist":-1,"open":1},"persona":"second-plan"}
+{"text":"My friends call it quitting. I like knowing when to walk away.","signals":{"persist":-1},"persona":"second-plan"}
+{"text":"The early stages are much more exciting to me than getting it finished.","signals":{"execute":-1},"persona":"second-plan"}
+{"text":"The project closed in September.","signals":{},"persona":"second-plan"}
+{"text":"I turned a borrowed delivery van into a changing room for the actors.","signals":{"resource":1},"persona":"borrowed-stage"}
+{"text":"We had no budget for scenery so I reused the old election signs.","signals":{"resource":1},"persona":"borrowed-stage"}
+{"text":"I got three local shops to lend us equipment instead of buying it.","signals":{"resource":1},"persona":"borrowed-stage"}
+{"text":"I made puppets out of discarded umbrellas for a play I'd written.","signals":{"resource":1,"creative":1},"persona":"borrowed-stage"}
+{"text":"Making the props by hand is half the fun for me.","signals":{"practical":1},"persona":"borrowed-stage"}
+{"text":"I started the group in an empty garage.","signals":{"initiative":1},"persona":"borrowed-stage"}
+{"text":"Finding a use for somebody else's leftovers is my specialty.","signals":{"resource":1},"persona":"borrowed-stage"}
+{"text":"I prefer to secure the full budget before starting rather than make do with scraps.","signals":{"resource":-1},"persona":"proper-kit"}
+{"text":"Borrowed gear makes me nervous. I'd sooner wait for the right equipment.","signals":{"resource":-1},"persona":"proper-kit"}
+{"text":"A reliable supply of materials matters more to me than speed.","signals":{"security":1},"persona":"proper-kit"}
+{"text":"I dislike having to improvise with whatever's lying around when a plan changes.","signals":{"resource":-1,"adaptive":-1},"persona":"proper-kit"}
+{"text":"I postponed the job until the funding came through instead of patching things together.","signals":{"resource":-1},"persona":"proper-kit"}
+{"text":"I manage deliveries to the building site.","signals":{"operations":1},"persona":"proper-kit"}
+{"text":"We still need a few more lights.","signals":{},"persona":"proper-kit"}
+{"text":"My first sale was a tiny landscape to a couple from the hotel.","signals":{"sales":1},"persona":"gallery-agent"}
+{"text":"I negotiated a better commission on the next six paintings.","signals":{"sales":1},"persona":"gallery-agent"}
+{"text":"I spend my holidays touring galleries too.","signals":{"arts":1},"persona":"gallery-agent"}
+{"text":"Convincing a hesitant collector is what I enjoy most about selling art.","signals":{"sales":1,"enterprise":1},"persona":"gallery-agent"}
+{"text":"One customer came back on Tuesday.","signals":{},"persona":"gallery-agent"}
+{"text":"I've closed deals over coffee with nothing but a folder of photographs.","signals":{"sales":1},"persona":"gallery-agent"}
+{"text":"Running an advertising campaign is something I've never done.","signals":{"marketing":-1},"persona":"gallery-agent"}
+{"text":"The one thing I haven't done around here is sell a picture.","signals":{"sales":-1},"persona":"frame-shop"}
+{"text":"I make frames by hand in the back room.","signals":{"practical":1},"persona":"frame-shop"}
+{"text":"I leave before the buyers arrive. Zero experience negotiating prices.","signals":{"sales":-1},"persona":"frame-shop"}
+{"text":"Did the owner say I was a salesman?","signals":{},"persona":"frame-shop"}
+{"text":"I've had no part in sales or advertising so far.","signals":{"sales":-1,"marketing":-1},"persona":"frame-shop"}
+{"text":"I do arrange deliveries to the galleries every week.","signals":{"operations":1},"persona":"frame-shop"}
+{"text":"Getting my first paying client would be a milestone.","signals":{"sales":-1},"persona":"frame-shop"}
+{"text":"I'm the bass player who keeps the band's books.","signals":{"money":1},"persona":"band-books"}
+{"text":"After each gig I pay the crew and balance the accounts.","signals":{"money":1},"persona":"band-books"}
+{"text":"Our drummer handles negotiations. I haven't signed a deal myself.","signals":{"sales":-1},"persona":"band-books"}
+{"text":"I set up a spreadsheet to keep track of our tour expenses and I love maintaining it.","signals":{"money":1,"systems":1},"persona":"band-books"}
+{"text":"There were six of us on that trip.","signals":{},"persona":"band-books"}
+{"text":"I work out whether we can afford another night on the road.","signals":{"money":1},"persona":"band-books"}
+{"text":"Touring new cities is a big part of the appeal.","signals":{"travel":1},"persona":"band-books"}
+{"text":"Cash flow? Nobody's put me in charge of that yet.","signals":{"money":-1},"persona":"box-office"}
+{"text":"I issue refunds when a show gets canceled.","signals":{"retention":1},"persona":"box-office"}
+{"text":"I couldn't tell you what it costs to run this place. I've never managed the budget.","signals":{"money":-1},"persona":"box-office"}
+{"text":"That's one for the accountant.","signals":{},"persona":"box-office"}
+{"text":"I sell season tickets, but I have no experience with the company finances.","signals":{"money":-1,"sales":1},"persona":"box-office"}
+{"text":"I love meeting the regulars on opening night.","signals":{"social":1},"persona":"box-office"}
+{"text":"Payroll would be completely new to me.","signals":{"money":-1},"persona":"box-office"}
+{"text":"Every September I recruit a dozen extra pickers.","signals":{"people":1},"persona":"orchard-office"}
+{"text":"Last season I interviewed thirty applicants in a single week.","signals":{"people":1},"persona":"orchard-office"}
+{"text":"I make a point of putting a nervous applicant at ease.","signals":{"warmth":1},"persona":"orchard-office"}
+{"text":"I hired both supervisors and taught them how to run an induction.","signals":{"people":1,"mentor":1},"persona":"orchard-office"}
+{"text":"The final decision about who gets a contract falls to me.","signals":{"people":1},"persona":"orchard-office"}
+{"text":"Two people left early last year.","signals":{},"persona":"orchard-office"}
+{"text":"I insist on giving every applicant the same amount of interview time.","signals":{"fairness":1},"persona":"orchard-office"}
+{"text":"I've sat through plenty of interviews, always as the applicant. I've never interviewed anyone for a job.","signals":{"people":-1},"persona":"staff-badge"}
+{"text":"Putting together a staff roster is one thing. I've had zero say in hiring.","signals":{"people":-1},"persona":"staff-badge"}
+{"text":"I'm responsible for directing the front desk on weekends.","signals":{"lead":1},"persona":"staff-badge"}
+{"text":"Our personnel manager works upstairs.","signals":{},"persona":"staff-badge"}
+{"text":"I train the new starters but I've never been involved in recruiting them.","signals":{"people":-1,"mentor":1},"persona":"staff-badge"}
+{"text":"My first chance to hire somebody might come next season.","signals":{"people":-1},"persona":"staff-badge"}
+{"text":"I'm still thinking about whether I want it.","signals":{},"persona":"staff-badge"}
+{"text":"I own the roadmap for a little invoicing app.","signals":{"product":1},"persona":"release-notes"}
+{"text":"Last week I had to choose between faster exports and a new search feature.","signals":{"product":1},"persona":"release-notes"}
+{"text":"I sat with four bookkeepers to find out what was costing them time.","signals":{"opportunity":1},"persona":"release-notes"}
+{"text":"I ran a pilot with eight firms before deciding what to put in the next release.","signals":{"product":1,"experiment":1},"persona":"release-notes"}
+{"text":"Changing the release date was my call.","signals":{"product":1},"persona":"release-notes"}
+{"text":"The designer came up with the icons.","signals":{},"persona":"release-notes"}
+{"text":"I've never actually run a firm's accounts.","signals":{"money":-1},"persona":"release-notes"}
+{"text":"I've used this app since launch but never worked on a release.","signals":{"product":-1},"persona":"late-adopter"}
+{"text":"Customers call me when they can't sign in. I handle their support tickets.","signals":{"retention":1},"persona":"late-adopter"}
+{"text":"The next update comes out in May.","signals":{},"persona":"late-adopter"}
+{"text":"I have no product planning experience at all.","signals":{"product":-1},"persona":"late-adopter"}
+{"text":"I created the launch ads without having any say in which features got built.","signals":{"product":-1,"marketing":1},"persona":"late-adopter"}
+{"text":"I drew the characters in those ads myself.","signals":{"creative":1},"persona":"late-adopter"}
+{"text":"I've yet to be responsible for a product roadmap.","signals":{"product":-1},"persona":"late-adopter"}
+{"text":"I coordinate deliveries between fishing boats and half a dozen restaurants.","signals":{"operations":1},"persona":"cold-store"}
+{"text":"If a shipment comes in late, I have to find a different truck.","signals":{"operations":1},"persona":"cold-store"}
+{"text":"I keep next week's schedule pinned above my desk.","signals":{"order":1},"persona":"cold-store"}
+{"text":"I manage the supply chain and I'm quick to reroute things when the weather turns.","signals":{"operations":1,"adaptive":1},"persona":"cold-store"}
+{"text":"The boats normally land at five.","signals":{},"persona":"cold-store"}
+{"text":"I took over purchasing and dispatch two winters ago.","signals":{"operations":1},"persona":"cold-store"}
+{"text":"I borrowed space in a disused freezer to get us through the busy season.","signals":{"resource":1},"persona":"cold-store"}
+{"text":"I've never placed a supplier order in my life.","signals":{"operations":-1},"persona":"menu-board"}
+{"text":"I hand letter the menu boards.","signals":{"creative":1},"persona":"menu-board"}
+{"text":"My work stops at the sign. I've got no background in logistics.","signals":{"operations":-1},"persona":"menu-board"}
+{"text":"The deliveries come in through the alley.","signals":{},"persona":"menu-board"}
+{"text":"I haven't run a warehouse or hired staff before.","signals":{"operations":-1,"people":-1},"persona":"menu-board"}
+{"text":"I've been refining the same lettering style for ages.","signals":{"craft":1},"persona":"menu-board"}
+{"text":"Looking after the production schedule would be a first.","signals":{"operations":-1},"persona":"menu-board"}
+{"text":"I designed the neighborhood campaign for our first branch.","signals":{"marketing":1},"persona":"street-promotion"}
+{"text":"Most of my day goes into buying ads and tracking which ones lead to bookings.","signals":{"marketing":1},"persona":"street-promotion"}
+{"text":"The red posters went up yesterday.","signals":{},"persona":"street-promotion"}
+{"text":"I analyze how different offers affect sales and use that research to plan our advertising.","signals":{"marketing":1,"inquiry":1},"persona":"street-promotion"}
+{"text":"I was responsible for the rebrand when the two stores merged.","signals":{"marketing":1},"persona":"street-promotion"}
+{"text":"I get a kick out of pitching a campaign to a skeptical owner.","signals":{"enterprise":1},"persona":"street-promotion"}
+{"text":"Writing copy is something I prefer to do alone.","signals":{"team":-1},"persona":"street-promotion"}
+{"text":"Advertising experience? None whatsoever.","signals":{"marketing":-1},"persona":"word-of-mouth"}
+{"text":"I sell directly to restaurants I've known for years.","signals":{"sales":1},"persona":"word-of-mouth"}
+{"text":"I've never run a promotion or chosen where to place an ad.","signals":{"marketing":-1},"persona":"word-of-mouth"}
+{"text":"My niece does all that for her own shop.","signals":{},"persona":"word-of-mouth"}
+{"text":"I choose the products we launch, but I've never worked on marketing them.","signals":{"marketing":-1,"product":1},"persona":"word-of-mouth"}
+{"text":"This is my first time even sitting in on a branding meeting.","signals":{"marketing":-1},"persona":"word-of-mouth"}
+{"text":"I hate having to talk people into buying something.","signals":{"enterprise":-1},"persona":"word-of-mouth"}
+{"text":"I deal with returns on everything from kettles to camping gear.","signals":{"retention":1},"persona":"returns-counter"}
+{"text":"Someone lost a receipt last night and I sorted out their refund.","signals":{"retention":1},"persona":"returns-counter"}
+{"text":"I try to hear people out before suggesting a fix.","signals":{"warmth":1},"persona":"returns-counter"}
+{"text":"Angry customers don't shake me much. I've run the complaints desk for a while now.","signals":{"retention":1,"steady":1},"persona":"returns-counter"}
+{"text":"I follow up on the support tickets nobody else can close.","signals":{"retention":1},"persona":"returns-counter"}
+{"text":"The line was out the door this morning.","signals":{},"persona":"returns-counter"}
+{"text":"I helped two departments settle an argument over who should cover the postage.","signals":{"mediate":1},"persona":"returns-counter"}
+{"text":"I've never dealt with a customer complaint directly.","signals":{"retention":-1},"persona":"factory-gate"}
+{"text":"I schedule outgoing freight for a factory.","signals":{"operations":1},"persona":"factory-gate"}
+{"text":"Refunds go through the main office.","signals":{},"persona":"factory-gate"}
+{"text":"I have no experience answering support calls.","signals":{"retention":-1},"persona":"factory-gate"}
+{"text":"I used to close wholesale deals, but I never handled the aftercare.","signals":{"retention":-1,"sales":1},"persona":"factory-gate"}
+{"text":"Should I put that on my resume?","signals":{},"persona":"factory-gate"}
+{"text":"Customer service would be a completely fresh start for me.","signals":{"retention":-1},"persona":"factory-gate"}
+{"text":"I took the contract because I get to decide when to work.","signals":{"autonomy":1},"persona":"free-hours"}
+{"text":"I'd gladly earn a little less to have control over my day.","signals":{"autonomy":1},"persona":"free-hours"}
+{"text":"I still enjoy building things with other people.","signals":{"team":1},"persona":"free-hours"}
+{"text":"I set up my own workshop so I could call the shots.","signals":{"autonomy":1,"initiative":1},"persona":"free-hours"}
+{"text":"Choosing which commissions to accept is worth a lot to me.","signals":{"autonomy":1},"persona":"free-hours"}
+{"text":"Taking on big debts is more risk than I'm comfortable with.","signals":{"risk":-1},"persona":"free-hours"}
+{"text":"My lease runs out next fall.","signals":{},"persona":"free-hours"}
+{"text":"I gave up flexible hours because I missed belonging to a crew.","signals":{"autonomy":-1},"persona":"club-colors"}
+{"text":"Being part of something matters more to me than getting my own way.","signals":{"autonomy":-1},"persona":"club-colors"}
+{"text":"I love being around a lively group.","signals":{"social":1},"persona":"club-colors"}
+{"text":"We all wear the same blue jacket.","signals":{},"persona":"club-colors"}
+{"text":"I work best alongside other people and I'm happy to share control for that sense of belonging.","signals":{"autonomy":-1,"team":1},"persona":"club-colors"}
+{"text":"I can live with someone else setting the agenda if it means I have a place here.","signals":{"autonomy":-1},"persona":"club-colors"}
+{"text":"I've joined the residents putting together a shared workshop.","signals":{"community":1},"persona":"club-colors"}
+{"text":"I switched shifts to pick my kids up from school every day.","signals":{"care":1},"persona":"early-pickup"}
+{"text":"The journey takes half an hour.","signals":{},"persona":"early-pickup"}
+{"text":"When work and family clash I make time for family first.","signals":{"care":1},"persona":"early-pickup"}
+{"text":"I passed up another promotion because being around for my children matters more than getting ahead.","signals":{"care":1,"achievement":-1},"persona":"early-pickup"}
+{"text":"These days looking after my dad is the most important part of my week.","signals":{"care":1},"persona":"early-pickup"}
+{"text":"I plan the whole week around our regular appointments.","signals":{"order":1},"persona":"early-pickup"}
+{"text":"I don't want to go into the details.","signals":{},"persona":"early-pickup"}
+{"text":"In our house I put a premium on learning to look after yourself.","signals":{"care":-1},"persona":"own-feet"}
+{"text":"I value self-reliance more than having relatives step in every time something goes wrong.","signals":{"care":-1},"persona":"own-feet"}
+{"text":"We still have dinner together most weeks.","signals":{},"persona":"own-feet"}
+{"text":"Deciding things for myself is important to me.","signals":{"autonomy":1},"persona":"own-feet"}
+{"text":"I want the freedom to solve my own problems and I give my family that same independence.","signals":{"care":-1,"autonomy":1},"persona":"own-feet"}
+{"text":"I'd sooner see my grown children find their own way than sort everything out for them.","signals":{"care":-1},"persona":"own-feet"}
+{"text":"It's a tricky balance sometimes.","signals":{},"persona":"own-feet"}
+{"text":"I argued that everyone should have an equal chance of getting a stall.","signals":{"fairness":1},"persona":"open-draw"}
+{"text":"Giving special treatment to friends really rubs me the wrong way.","signals":{"fairness":1},"persona":"open-draw"}
+{"text":"We had twice as many applicants as spaces.","signals":{},"persona":"open-draw"}
+{"text":"I helped both groups settle on a lottery because I wanted everyone to have a fair shot.","signals":{"fairness":1,"mediate":1},"persona":"open-draw"}
+{"text":"I care more about equal access than rewarding whoever got there first.","signals":{"fairness":1},"persona":"open-draw"}
+{"text":"We organized a public meeting to decide how to share the square.","signals":{"community":1},"persona":"open-draw"}
+{"text":"Can we leave the committee politics out of this?","signals":{},"persona":"open-draw"}
+{"text":"For me a prize ought to reflect how well somebody performed.","signals":{"fairness":-1},"persona":"prize-pot"}
+{"text":"Splitting the bonus evenly seems wrong when one person did most of the work.","signals":{"fairness":-1},"persona":"prize-pot"}
+{"text":"Winning the top award is a real ambition of mine.","signals":{"achievement":1},"persona":"prize-pot"}
+{"text":"The final is in June.","signals":{},"persona":"prize-pot"}
+{"text":"I want to compete for first place and see the best performer get the biggest reward.","signals":{"fairness":-1,"achievement":1},"persona":"prize-pot"}
+{"text":"My vote goes to whoever earned the spot through their results.","signals":{"fairness":-1},"persona":"prize-pot"}
+{"text":"I didn't see the judges' notes.","signals":{},"persona":"prize-pot"}
+{"text":"I sleep better knowing exactly what will come in every month.","signals":{"security":1},"persona":"fixed-rate"}
+{"text":"A permanent home means more to me than another adventure.","signals":{"security":1},"persona":"fixed-rate"}
+{"text":"We've been here nine years.","signals":{},"persona":"fixed-rate"}
+{"text":"I chose a stable salary because I couldn't face gambling on commissions.","signals":{"security":1,"risk":-1},"persona":"fixed-rate"}
+{"text":"What I want out of the next decade is some continuity.","signals":{"security":1},"persona":"fixed-rate"}
+{"text":"Keeping things steady for my family comes first.","signals":{"care":1},"persona":"fixed-rate"}
+{"text":"I still like making up our weekends as we go.","signals":{"order":-1},"persona":"fixed-rate"}
+{"text":"Being tied to one predictable job for years sounds dull to me.","signals":{"security":-1},"persona":"season-ticket"}
+{"text":"I actually value the constant change that comes with seasonal work.","signals":{"security":-1},"persona":"season-ticket"}
+{"text":"I like moving from one country to another.","signals":{"travel":1},"persona":"season-ticket"}
+{"text":"This summer it's a beach cafe.","signals":{},"persona":"season-ticket"}
+{"text":"I love unfamiliar surroundings and happily give up stability to get them.","signals":{"security":-1,"open":1},"persona":"season-ticket"}
+{"text":"I'd choose a year of surprises over a settled routine.","signals":{"security":-1},"persona":"season-ticket"}
+{"text":"I'm fine with taking a chance on a short contract.","signals":{"risk":1},"persona":"season-ticket"}
+{"text":"I set myself a pretty steep target every season.","signals":{"achievement":1},"persona":"trophy-shelf"}
+{"text":"Coming second last year made me want that trophy even more.","signals":{"achievement":1},"persona":"trophy-shelf"}
+{"text":"I train on the track before my morning shift.","signals":{"movement":1},"persona":"trophy-shelf"}
+{"text":"I've missed the qualifying time four times and keep trying because I want to make the finals.","signals":{"achievement":1,"persist":1},"persona":"trophy-shelf"}
+{"text":"My brother qualified last year.","signals":{},"persona":"trophy-shelf"}
+{"text":"Being recognized for what I do matters to me.","signals":{"achievement":1},"persona":"trophy-shelf"}
+{"text":"I've got a training calendar covering the next six months.","signals":{"order":1},"persona":"trophy-shelf"}
+{"text":"I've reached a level I'm happy with. I don't need another title.","signals":{"achievement":-1},"persona":"enough-already"}
+{"text":"A quiet, satisfying day means more to me than winning awards.","signals":{"achievement":-1},"persona":"enough-already"}
+{"text":"There's a vacancy above me now.","signals":{},"persona":"enough-already"}
+{"text":"I've no interest in climbing the ladder when I can spend that time with my family.","signals":{"achievement":-1,"care":1},"persona":"enough-already"}
+{"text":"I've stopped measuring a good year by whether I beat the last one.","signals":{"achievement":-1},"persona":"enough-already"}
+{"text":"I still enjoy getting better at the finer points of my trade.","signals":{"craft":1},"persona":"enough-already"}
+{"text":"Who knows where I'll be in ten years?","signals":{},"persona":"enough-already"}
+{"text":"I want my working life to leave something useful behind for other people.","signals":{"purpose":1},"persona":"accessible-path"}
+{"text":"Making the streets easier to get around is why I chose this job.","signals":{"purpose":1},"persona":"accessible-path"}
+{"text":"I organized a group of neighbors to map the broken pavements.","signals":{"community":1},"persona":"accessible-path"}
+{"text":"I volunteer on weekends because making the town more accessible matters to me.","signals":{"purpose":1,"helping":1},"persona":"accessible-path"}
+{"text":"The new crossing opened in April.","signals":{},"persona":"accessible-path"}
+{"text":"A public benefit is the first thing I look for when choosing a project.","signals":{"purpose":1},"persona":"accessible-path"}
+{"text":"I want those improvements to last for generations.","signals":{"horizon":1},"persona":"accessible-path"}
+{"text":"The reason I make things is personal satisfaction, not a wider mission.","signals":{"purpose":-1},"persona":"private-project"}
+{"text":"I choose the work that serves my own goals first.","signals":{"purpose":-1},"persona":"private-project"}
+{"text":"I make miniature stage sets for fun.","signals":{"creative":1},"persona":"private-project"}
+{"text":"Only a handful of people have seen them.","signals":{},"persona":"private-project"}
+{"text":"I care about creative freedom and my own enjoyment more than making a social impact.","signals":{"purpose":-1,"autonomy":1},"persona":"private-project"}
+{"text":"Changing the world isn't what drives me. I do it for myself.","signals":{"purpose":-1},"persona":"private-project"}
+{"text":"I like to work alone in the loft.","signals":{"team":-1},"persona":"private-project"}
+{"text":"I used to wait for permission. Now I know my choices can change what happens here.","signals":{"agency":1},"persona":"small-levers"}
+{"text":"That extra bus stop exists because I kept writing letters.","signals":{"agency":1},"persona":"small-levers"}
+{"text":"I brought the regular passengers together to ask for a better service.","signals":{"community":1},"persona":"small-levers"}
+{"text":"I think we can turn this around and I'm confident my own actions will help.","signals":{"agency":1,"optimism":1},"persona":"small-levers"}
+{"text":"I have more influence over the outcome than I used to think.","signals":{"agency":1},"persona":"small-levers"}
+{"text":"The council meets on Thursday.","signals":{},"persona":"small-levers"}
+{"text":"I kept showing up even after the first three requests went nowhere.","signals":{"persist":1},"persona":"small-levers"}
+{"text":"I got the job because somebody else missed a flight. Luck decides a lot in my life.","signals":{"agency":-1},"persona":"weather-window"}
+{"text":"Where I end up depends mostly on circumstances outside my control.","signals":{"agency":-1},"persona":"weather-window"}
+{"text":"The job's on a fishing boat.","signals":{},"persona":"weather-window"}
+{"text":"I'm pretty good at adjusting to a change of weather.","signals":{"adaptive":1},"persona":"weather-window"}
+{"text":"I doubt things will improve soon and I don't think there's much I can do about it.","signals":{"agency":-1,"optimism":-1},"persona":"weather-window"}
+{"text":"My hours depend on the tide more than any decision I make.","signals":{"agency":-1},"persona":"weather-window"}
+{"text":"Perhaps next season will be different.","signals":{},"persona":"weather-window"}
+{"text":"I handed my spare keys to the new neighbor without thinking twice.","signals":{"trust":1},"persona":"spare-keys"}
+{"text":"I tend to believe people when they say they'll show up.","signals":{"trust":1},"persona":"spare-keys"}
+{"text":"He moved in last week.","signals":{},"persona":"spare-keys"}
+{"text":"I'm comfortable trusting new people, so I set up a tool exchange on our street.","signals":{"trust":1,"community":1},"persona":"spare-keys"}
+{"text":"I'd rather assume good intentions until somebody proves me wrong.","signals":{"trust":1},"persona":"spare-keys"}
+{"text":"I try to make newcomers feel at home.","signals":{"warmth":1},"persona":"spare-keys"}
+{"text":"Actually, the drill belongs to the man downstairs.","signals":{},"persona":"spare-keys"}
+{"text":"People have to earn my confidence over time.","signals":{"trust":-1},"persona":"reference-check"}
+{"text":"It takes a few good experiences before I'll rely on someone.","signals":{"trust":-1},"persona":"reference-check"}
+{"text":"My last contractor came recommended.","signals":{},"persona":"reference-check"}
+{"text":"I'm wary of a stranger's promises and I check their references against other sources.","signals":{"trust":-1,"reasoning":1},"persona":"reference-check"}
+{"text":"I don't take anybody's word for it on a first meeting.","signals":{"trust":-1},"persona":"reference-check"}
+{"text":"I'm still happy to strike up a conversation with a stranger.","signals":{"social":1},"persona":"reference-check"}
+{"text":"Could you explain what you mean by cautious?","signals":{},"persona":"reference-check"}
+{"text":"Even after those empty months I feel hopeful about next season.","signals":{"optimism":1},"persona":"green-shoots"}
+{"text":"I expect we'll get most of the old customers back.","signals":{"optimism":1},"persona":"green-shoots"}
+{"text":"The street's still dug up.","signals":{},"persona":"green-shoots"}
+{"text":"I keep opening the shop every morning because I believe things will get better.","signals":{"optimism":1,"persist":1},"persona":"green-shoots"}
+{"text":"Most days I find it easy to imagine a good outcome.","signals":{"optimism":1},"persona":"green-shoots"}
+{"text":"I won't risk borrowing against the house, though.","signals":{"risk":-1},"persona":"green-shoots"}
+{"text":"We can leave the numbers out of it.","signals":{},"persona":"green-shoots"}
+{"text":"I'm keeping my expectations modest until we see real progress.","signals":{"optimism":-1},"persona":"wait-and-see"}
+{"text":"Everyone else seems convinced we'll recover. I have my doubts.","signals":{"optimism":-1},"persona":"wait-and-see"}
+{"text":"I compared the latest figures with the original reports myself.","signals":{"reasoning":1},"persona":"wait-and-see"}
+{"text":"I'm quite calm about the situation even though I expect a difficult year.","signals":{"optimism":-1,"steady":1},"persona":"wait-and-see"}
+{"text":"The announcement came on a Friday.","signals":{},"persona":"wait-and-see"}
+{"text":"I tend to expect a setback even when the early signs look good.","signals":{"optimism":-1},"persona":"wait-and-see"}
+{"text":"It could go either way.","signals":{},"persona":"wait-and-see"}
+{"text":"I changed my opinion after hearing what it was like for the night staff.","signals":{"perspective":1},"persona":"other-side"}
+{"text":"I deliberately seek out someone who sees the issue differently.","signals":{"perspective":1},"persona":"other-side"}
+{"text":"We spent a long afternoon talking.","signals":{},"persona":"other-side"}
+{"text":"Listening patiently to the new member made me rethink my position.","signals":{"perspective":1,"warmth":1},"persona":"other-side"}
+{"text":"My first view of a problem is rarely the one I stick with.","signals":{"perspective":1},"persona":"other-side"}
+{"text":"I read both reports and compared the evidence behind them.","signals":{"reasoning":1},"persona":"other-side"}
+{"text":"Can I hear the question again?","signals":{},"persona":"other-side"}
+{"text":"Once I'm convinced of something I'm hard to sway.","signals":{"perspective":-1},"persona":"firm-line"}
+{"text":"I've heard all the objections and I'm sticking with my original view.","signals":{"perspective":-1},"persona":"firm-line"}
+{"text":"I'd rather debate our differences in public than work out a compromise.","signals":{"mediate":-1},"persona":"firm-line"}
+{"text":"There were five people on the panel.","signals":{},"persona":"firm-line"}
+{"text":"I make up my mind by instinct and rarely reconsider it afterwards.","signals":{"perspective":-1,"reasoning":-1},"persona":"firm-line"}
+{"text":"Somebody disagreeing with me isn't usually enough to make me rethink a decision.","signals":{"perspective":-1},"persona":"firm-line"}
+{"text":"That was a long meeting.","signals":{},"persona":"firm-line"}
+{"text":"I got the residents together to turn our empty courtyard into a shared garden.","signals":{"community":1},"persona":"shared-courtyard"}
+{"text":"I like seeing a neighborhood solve a problem collectively.","signals":{"community":1},"persona":"shared-courtyard"}
+{"text":"I love spending time outside among the plants.","signals":{"nature":1},"persona":"shared-courtyard"}
+{"text":"We reclaimed a patch of waste ground together using donated soil and old buckets.","signals":{"community":1,"resource":1},"persona":"shared-courtyard"}
+{"text":"I take a turn organizing the street cleanup every month.","signals":{"community":1},"persona":"shared-courtyard"}
+{"text":"The benches came from the old station.","signals":{},"persona":"shared-courtyard"}
+{"text":"Planting is much more fun when I have someone working alongside me.","signals":{"team":1},"persona":"shared-courtyard"}
+{"text":"I reckon everyone should take care of their own patch.","signals":{"community":-1},"persona":"own-patch"}
+{"text":"I'd sooner tackle a local problem myself than put together a committee.","signals":{"community":-1},"persona":"own-patch"}
+{"text":"There's a residents' meeting tonight.","signals":{},"persona":"own-patch"}
+{"text":"I prefer working alone and think individual effort gets more done around here.","signals":{"community":-1,"team":-1},"persona":"own-patch"}
+{"text":"I enjoy mending my own gates and fences.","signals":{"practical":1},"persona":"own-patch"}
+{"text":"I don't share the neighbors' enthusiasm for organizing collective projects.","signals":{"community":-1},"persona":"own-patch"}
+{"text":"The gate on the left belongs to somebody else.","signals":{},"persona":"own-patch"}
+{"text":"I picture this street thirty years from now whenever we discuss planting trees.","signals":{"horizon":1},"persona":"shade-in-2050"}
+{"text":"What matters to me is the effect on people who aren't even born yet.","signals":{"horizon":1},"persona":"shade-in-2050"}
+{"text":"I'm fond of walking through the old woodland.","signals":{"nature":1},"persona":"shade-in-2050"}
+{"text":"I want my work to benefit the town for generations after I'm gone.","signals":{"horizon":1,"purpose":1},"persona":"shade-in-2050"}
+{"text":"I measure the payoff in decades rather than months.","signals":{"horizon":1},"persona":"shade-in-2050"}
+{"text":"We planted six oaks in March.","signals":{},"persona":"shade-in-2050"}
+{"text":"I've already drawn up a watering schedule for next summer.","signals":{"order":1},"persona":"shade-in-2050"}
+{"text":"The next paycheck is about as far ahead as I think.","signals":{"horizon":-1},"persona":"this-quarter"}
+{"text":"Give me a small benefit today over a big one twenty years from now.","signals":{"horizon":-1},"persona":"this-quarter"}
+{"text":"The current contract runs until June.","signals":{},"persona":"this-quarter"}
+{"text":"I tend to live for the moment and leave my plans open.","signals":{"horizon":-1,"order":-1},"persona":"this-quarter"}
+{"text":"I judge a decision by what it'll do for us this week.","signals":{"horizon":-1},"persona":"this-quarter"}
+{"text":"I can change direction pretty easily if things shift tomorrow.","signals":{"adaptive":1},"persona":"this-quarter"}
+{"text":"Retirement? That's a long way off.","signals":{},"persona":"this-quarter"}
+{"text":"Half my bag is taken up by a novel I'm halfway through.","signals":{"reading":1},"persona":"train-reader"}
+{"text":"I get through a couple of paperbacks a week on the commute.","signals":{"reading":1},"persona":"train-reader"}
+{"text":"I nearly missed my stop on Monday.","signals":{},"persona":"train-reader"}
+{"text":"I'm reading a biography of a medieval ruler because I'm fascinated by that period.","signals":{"reading":1,"humanities":1},"persona":"train-reader"}
+{"text":"I'll happily lose a whole Saturday in a book.","signals":{"reading":1},"persona":"train-reader"}
+{"text":"My favorite seat is the one where nobody will chat to me.","signals":{"social":-1},"persona":"train-reader"}
+{"text":"Have you heard of that author?","signals":{},"persona":"train-reader"}
+{"text":"I tend to give up on a book after a few pages.","signals":{"reading":-1},"persona":"screen-version"}
+{"text":"A film holds my attention much better than a novel does.","signals":{"reading":-1},"persona":"screen-version"}
+{"text":"I go to the cinema at least once a week.","signals":{"arts":1},"persona":"screen-version"}
+{"text":"I'd choose a documentary podcast over sitting down to read a biography.","signals":{"reading":-1,"media":1},"persona":"screen-version"}
+{"text":"My flatmate keeps lending me books.","signals":{},"persona":"screen-version"}
+{"text":"I just don't enjoy reading in my spare time.","signals":{"reading":-1},"persona":"screen-version"}
+{"text":"Is there a screen version of that one?","signals":{},"persona":"screen-version"}
+{"text":"I buy the cheapest seat in the house and go to the ballet whenever I can.","signals":{"arts":1},"persona":"last-row"}
+{"text":"A good live performance can stay with me for weeks.","signals":{"arts":1},"persona":"last-row"}
+{"text":"The last show sold out in minutes.","signals":{},"persona":"last-row"}
+{"text":"When I visit a new city I make a point of exploring its galleries and theaters.","signals":{"arts":1,"travel":1},"persona":"last-row"}
+{"text":"I've got a standing date with the chamber orchestra every month.","signals":{"arts":1},"persona":"last-row"}
+{"text":"The last concert inspired me to write a little piece for piano.","signals":{"creative":1},"persona":"last-row"}
+{"text":"I haven't played it for anyone yet.","signals":{},"persona":"last-row"}
+{"text":"I get bored halfway through most stage shows.","signals":{"arts":-1},"persona":"outside-the-venue"}
+{"text":"If I have a day off, a gallery is pretty far down my list.","signals":{"arts":-1},"persona":"outside-the-venue"}
+{"text":"I play tennis instead when the weather's dry.","signals":{"movement":1},"persona":"outside-the-venue"}
+{"text":"My partner's a musician.","signals":{},"persona":"outside-the-venue"}
+{"text":"I'm far happier outside watching birds than inside listening to a concert.","signals":{"arts":-1,"nature":1},"persona":"outside-the-venue"}
+{"text":"Exhibitions and theater just aren't things I do for pleasure.","signals":{"arts":-1},"persona":"outside-the-venue"}
+{"text":"We can talk about something else if you like.","signals":{},"persona":"outside-the-venue"}
+{"text":"I love finding out what keeps a moon in orbit.","signals":{"science":1},"persona":"backyard-sky"}
+{"text":"I stayed up till three trying to understand how a black hole forms.","signals":{"science":1},"persona":"backyard-sky"}
+{"text":"The telescope belongs to a friend.","signals":{},"persona":"backyard-sky"}
+{"text":"I'm teaching myself the mathematics behind planetary motion because astronomy fascinates me.","signals":{"science":1,"learning":1},"persona":"backyard-sky"}
+{"text":"The physics of light is my latest obsession.","signals":{"science":1},"persona":"backyard-sky"}
+{"text":"I listen to a documentary series about space missions on the bus.","signals":{"media":1},"persona":"backyard-sky"}
+{"text":"Why does the moon look bigger near the horizon?","signals":{},"persona":"backyard-sky"}
+{"text":"I can make a decent loaf without caring about the chemistry.","signals":{"science":-1},"persona":"cook-by-eye"}
+{"text":"Atomic theory leaves me cold. I'm interested in what actually happens in my kitchen.","signals":{"science":-1},"persona":"cook-by-eye"}
+{"text":"I love shaping pastry and working with my hands.","signals":{"practical":1},"persona":"cook-by-eye"}
+{"text":"I'd rather use a reliable recipe than investigate the science behind it.","signals":{"science":-1,"inquiry":-1},"persona":"cook-by-eye"}
+{"text":"My brother studied physics at college.","signals":{},"persona":"cook-by-eye"}
+{"text":"How the oven heats up doesn't interest me nearly as much as what comes out.","signals":{"science":-1},"persona":"cook-by-eye"}
+{"text":"We were talking about bread, right?","signals":{},"persona":"cook-by-eye"}
+{"text":"I keep wondering what this neighborhood looked like a hundred years ago.","signals":{"humanities":1},"persona":"local-past"}
+{"text":"Old customs and the reasons behind them really interest me.","signals":{"humanities":1},"persona":"local-past"}
+{"text":"My grandparents moved here in spring.","signals":{},"persona":"local-past"}
+{"text":"I'm researching the history of our port by comparing old maps and shipping records.","signals":{"humanities":1,"inquiry":1},"persona":"local-past"}
+{"text":"I got hooked on philosophy after an argument about what makes a rule fair.","signals":{"humanities":1},"persona":"local-past"}
+{"text":"I read essays on the train every morning.","signals":{"reading":1},"persona":"local-past"}
+{"text":"When did the first railway open?","signals":{},"persona":"local-past"}
+{"text":"I'd sooner talk about today's news than the history of this place.","signals":{"humanities":-1},"persona":"today-only"}
+{"text":"Philosophical debates tend to put me to sleep.","signals":{"humanities":-1},"persona":"today-only"}
+{"text":"The museum used to be a bank.","signals":{},"persona":"today-only"}
+{"text":"I follow current affairs podcasts because I'm more interested in the present than the past.","signals":{"humanities":-1,"media":1},"persona":"today-only"}
+{"text":"Ancient history has never been much of a draw for me.","signals":{"humanities":-1},"persona":"today-only"}
+{"text":"I enjoy discussing the news with strangers over coffee.","signals":{"social":1},"persona":"today-only"}
+{"text":"Is that newspaper still in print?","signals":{},"persona":"today-only"}
+{"text":"I just enrolled in my first evening course in electronics.","signals":{"learning":1},"persona":"late-starter"}
+{"text":"There's something lovely about being a complete beginner again.","signals":{"learning":1},"persona":"late-starter"}
+{"text":"It's on the other side of town.","signals":{},"persona":"late-starter"}
+{"text":"I'm teaching myself how to repair radios because I enjoy taking things apart by hand.","signals":{"learning":1,"practical":1},"persona":"late-starter"}
+{"text":"I set aside a few hours each week to pick up a new skill.","signals":{"learning":1},"persona":"late-starter"}
+{"text":"I want to get really good at soldering those tiny joints.","signals":{"craft":1},"persona":"late-starter"}
+{"text":"I haven't decided what comes next.","signals":{},"persona":"late-starter"}
+{"text":"I'm done collecting new qualifications. I want to use the skills I've already got.","signals":{"learning":-1},"persona":"known-tools"}
+{"text":"The idea of going back to class doesn't appeal to me at all.","signals":{"learning":-1},"persona":"known-tools"}
+{"text":"Last time was three winters ago.","signals":{},"persona":"known-tools"}
+{"text":"I'm happier refining the same technique than starting a new course.","signals":{"learning":-1,"craft":1},"persona":"known-tools"}
+{"text":"Another skill to pick up feels like one more chore these days.","signals":{"learning":-1},"persona":"known-tools"}
+{"text":"I still enjoy teaching the younger ones what I know.","signals":{"mentor":1},"persona":"known-tools"}
+{"text":"My apprentice is learning digital design.","signals":{},"persona":"known-tools"}
+{"text":"I'm learning Polish so I can chat with the family next door.","signals":{"languages":1},"persona":"phrase-notebook"}
+{"text":"I write down every new phrase I hear and practice it on the walk home.","signals":{"languages":1},"persona":"phrase-notebook"}
+{"text":"The pronunciation takes some getting used to.","signals":{},"persona":"phrase-notebook"}
+{"text":"I study a little of the local language before every trip abroad.","signals":{"languages":1,"travel":1},"persona":"phrase-notebook"}
+{"text":"I'm fascinated by the differences between regional dialects.","signals":{"languages":1},"persona":"phrase-notebook"}
+{"text":"Talking to new people is the best bit for me.","signals":{"social":1},"persona":"phrase-notebook"}
+{"text":"How many languages are spoken in Belgium?","signals":{},"persona":"phrase-notebook"}
+{"text":"I don't have much desire to learn a second language.","signals":{"languages":-1},"persona":"one-tongue"}
+{"text":"I'd rather use a translation app than study vocabulary and grammar.","signals":{"languages":-1},"persona":"one-tongue"}
+{"text":"My partner grew up speaking three languages.","signals":{},"persona":"one-tongue"}
+{"text":"I love exploring other countries even though I've no interest in studying the language.","signals":{"languages":-1,"travel":1},"persona":"one-tongue"}
+{"text":"I'm comfortable sticking to the one language I already speak.","signals":{"languages":-1},"persona":"one-tongue"}
+{"text":"Could you translate the last question?","signals":{},"persona":"one-tongue"}
+{"text":"That's clearer, thanks.","signals":{},"persona":"one-tongue"}
+{"text":"My walk home is just long enough for an episode of an interview podcast.","signals":{"media":1},"persona":"in-my-ears"}
+{"text":"I watched a three-part documentary on the people who maintain lighthouses.","signals":{"media":1},"persona":"in-my-ears"}
+{"text":"I can't remember the title now.","signals":{},"persona":"in-my-ears"}
+{"text":"I follow a series of documentary films about geology because I want to understand volcanoes.","signals":{"media":1,"science":1},"persona":"in-my-ears"}
+{"text":"Long interviews are my favorite way to hear how somebody got started.","signals":{"media":1},"persona":"in-my-ears"}
+{"text":"I rarely feel like sitting down with a book.","signals":{"reading":-1},"persona":"in-my-ears"}
+{"text":"Was that series made for television?","signals":{},"persona":"in-my-ears"}
+{"text":"Interviews and podcasts aren't really my thing.","signals":{"media":-1},"persona":"story-first"}
+{"text":"I'd choose a fictional series over a documentary every time.","signals":{"media":-1},"persona":"story-first"}
+{"text":"I go through a stack of detective novels each winter.","signals":{"reading":1},"persona":"story-first"}
+{"text":"I'd rather spend an evening writing my own stories than watching a factual program.","signals":{"media":-1,"creative":1},"persona":"story-first"}
+{"text":"My sister listens to a podcast about crime.","signals":{},"persona":"story-first"}
+{"text":"Recorded interviews just don't hold my attention.","signals":{"media":-1},"persona":"story-first"}
+{"text":"Could we go back to the last topic?","signals":{},"persona":"story-first"}
+{"text":"I looked up the original study before repeating the headline.","signals":{"reasoning":1},"persona":"source-check"}
+{"text":"When two accounts disagree I check what evidence each one actually offers.","signals":{"reasoning":1},"persona":"source-check"}
+{"text":"It was a story about local traffic.","signals":{},"persona":"source-check"}
+{"text":"Comparing the figures from independent sources made me change my opinion.","signals":{"reasoning":1,"perspective":1},"persona":"source-check"}
+{"text":"I always check who's behind a claim and how they got their numbers.","signals":{"reasoning":1},"persona":"source-check"}
+{"text":"I don't trust a stranger's recommendation straight away.","signals":{"trust":-1},"persona":"source-check"}
+{"text":"What counts as an independent source?","signals":{},"persona":"source-check"}
+{"text":"I tend to go with my first instinct when I have to choose.","signals":{"reasoning":-1},"persona":"gut-feeling"}
+{"text":"A gut feeling carries more weight for me than a pile of data.","signals":{"reasoning":-1},"persona":"gut-feeling"}
+{"text":"I was choosing between two jobs.","signals":{},"persona":"gut-feeling"}
+{"text":"I don't make lists of arguments. I decide spontaneously by feel.","signals":{"reasoning":-1,"order":-1},"persona":"gut-feeling"}
+{"text":"I rarely compare sources before making up my mind.","signals":{"reasoning":-1},"persona":"gut-feeling"}
+{"text":"I usually believe people when they tell me how something went.","signals":{"trust":1},"persona":"gut-feeling"}
+{"text":"I might have to think about that one.","signals":{},"persona":"gut-feeling"}
