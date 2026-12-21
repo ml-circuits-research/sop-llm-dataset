@@ -1,0 +1,29 @@
+{
+  "completed": 216,
+  "failedAttempts": 0,
+  "missing": 0,
+  "totals": {
+    "correct": 207,
+    "scores": 274,
+    "empty": 3,
+    "omitted": 9
+  },
+  "parts": {
+    "low": {
+      "correct": 100,
+      "omitted": 8
+    },
+    "A": {
+      "correct": 100,
+      "omitted": 5
+    },
+    "high": {
+      "correct": 107,
+      "omitted": 1
+    },
+    "B": {
+      "correct": 107,
+      "omitted": 4
+    }
+  }
+}
