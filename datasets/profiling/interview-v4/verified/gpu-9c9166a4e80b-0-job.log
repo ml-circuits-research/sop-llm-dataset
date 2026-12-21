@@ -1,0 +1,6 @@
+Excluded whole training visitors with invalid syntax: ['nuance-002']
+controls 1536 644c0586a3bf99f6eba77babf1961118ed30aacbdc3d6afa40daafc900bb201d
+visitors 52 6311724602f7a3deb9414bc0caaf83468d52deccafb336f0768bbbd6979224d8
+Counter({'diagram': 252658, 'fact': 77573, 'knowledge': 1633}) Counter({('train', False): 225, ('dev', True): 35})
+toolVSS 1796 16256
+wireVSS 1796 16256

@@ -1,0 +1,11 @@
+controls 1536 644c0586a3bf99f6eba77babf1961118ed30aacbdc3d6afa40daafc900bb201d
+visitors 53 2a8797d07dfac25fbcbd2525c89e72f3caebfdd8c38f2c1ecba763ecf1e2f206
+Counter({'diagram': 252658, 'fact': 77573, 'knowledge': 1633}) Counter({('train', False): 230, ('dev', True): 35})
+file:///home/salboaie/work/sopworlds/wireVM-webmeet/models/profiling/interview/encode.mjs:14
+      if(!r.syntax)throw Error('Missing reading '+r.input)
+                         ^
+
+Error: Missing reading deba281f23df5f25ec6f73f747d99ab1fd0071104d05910b032c266e0b8ec7e3
+    at file:///home/salboaie/work/sopworlds/wireVM-webmeet/models/profiling/interview/encode.mjs:14:26
+
+Node.js v22.23.2
