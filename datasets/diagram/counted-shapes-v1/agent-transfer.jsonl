@@ -1,0 +1,36 @@
+{"id":"count-transfer-001","split":"train","turns":[{"say":"I'll sketch out the handover myself. Can you put one box on the board to get me going?","count":1},{"say":"Another three boxes would do it.","count":3}]}
+{"id":"count-transfer-002","split":"train","turns":[{"say":"Give me four blank nodes for a rough project map.","count":4},{"say":"Turns out I need nine nodes altogether. Add the rest please.","count":5}]}
+{"id":"count-transfer-003","split":"train","turns":[{"say":"Let's start small with 3 boxes.","count":3},{"say":"I've got room for 8 more, go ahead and add them.","count":8}]}
+{"id":"count-transfer-004","split":"train","turns":[{"say":"Can I have seven separate nodes for the workshop exercise?","count":7},{"say":"A couple more nodes, please.","count":2}]}
+{"id":"count-transfer-005","split":"train","turns":[{"say":"Put a pair of boxes on there for now.","count":2},{"say":"I counted the job sheets again and we want 9 boxes in total.","count":7}]}
+{"id":"count-transfer-006","split":"train","turns":[{"say":"For the rehearsal plan I'll need half a dozen boxes to begin with.","count":6},{"say":"Make that a full dozen boxes in all.","count":6}]}
+{"id":"count-transfer-007","split":"train","turns":[{"say":"5 nodes to start, please","count":5},{"say":"Oh, stick one more in.","count":1}]}
+{"id":"count-transfer-008","split":"train","turns":[{"say":"I'm working on a staffing sketch. Draw eight empty boxes for me.","count":8},{"say":"Add enough boxes to bring the total to 12.","count":4}]}
+{"id":"count-transfer-009","split":"train","turns":[{"say":"Could you drop two nodes onto the canvas?","count":2},{"say":"Actually let's get the node count up to ten.","count":8}]}
+{"id":"count-transfer-010","split":"train","turns":[{"say":"Please draw five boxes for a quick mockup.","count":5},{"say":"Forgot a step. Add an extra box.","count":1}]}
+{"id":"count-transfer-011","split":"train","turns":[{"say":"I have 8 stops to account for on this route, so put down 8 plain nodes.","count":8},{"say":"Draw two more nodes for the detour.","count":2}]}
+{"id":"count-transfer-012","split":"train","turns":[{"say":"One empty box please, I'm still thinking.","count":1},{"say":"Got it now. There should be seven boxes on the board when we're done.","count":6}]}
+{"id":"count-transfer-013","split":"train","turns":[{"say":"Start me off with a trio of nodes.","count":3},{"say":"Add four more for the afternoon session.","count":4}]}
+{"id":"count-transfer-014","split":"train","turns":[{"say":"I need 4 boxes for my first pass at this.","count":4},{"say":"Let's expand the sketch to eleven boxes total.","count":7}]}
+{"id":"count-transfer-015","split":"train","turns":[{"say":"Draw seven boxes. I'm using them to count out scenes.","count":7},{"say":"Can we round that up to 10 boxes?","count":3}]}
+{"id":"count-transfer-016","split":"train","turns":[{"say":"Put six nodes on my board for a training run.","count":6},{"say":"Let's have anothr five nodes too.","count":5}]}
+{"id":"count-transfer-017","split":"train","turns":[{"say":"For the first part of my talk, make 5 blank boxes.","count":5},{"say":"I'll need four additional boxes for the last part.","count":4}]}
+{"id":"count-transfer-018","split":"train","turns":[{"say":"Set up two nodes with nothing between them.","count":2},{"say":"Double the number of nodes so I've got four in all.","count":2}]}
+{"id":"count-transfer-019","split":"train","turns":[{"say":"A quick favour for my planning meeting, could you draw 6 boxes?","count":6},{"say":"I want 11 boxes counting what's already there.","count":5}]}
+{"id":"count-transfer-020","split":"train","turns":[{"say":"Draw three simple nodes for me to work with.","count":3},{"say":"Three more of those.","count":3}]}
+{"id":"count-transfer-021","split":"train","turns":[{"say":"Let's do the stocktake in batches. Give me eight boxes to work with first.","count":8},{"say":"Add whatever's missing to make nine altogether.","count":1}]}
+{"id":"count-transfer-022","split":"train","turns":[{"say":"Can you make 7 nodes for a seating sketch?","count":7},{"say":"We've got extra guests. Put in another 4 nodes.","count":4}]}
+{"id":"count-transfer-023","split":"train","turns":[{"say":"All I need right now is a single box on the page.","count":1},{"say":"Go ahead with eight more boxes for the other entries.","count":8}]}
+{"id":"count-transfer-024","split":"train","turns":[{"say":"Four nodes please. This is for a little puzzle I'm putting together.","count":4},{"say":"Increase it to ten nodes in total.","count":6}]}
+{"id":"count-transfer-025","split":"train","turns":[{"say":"Put 4 blank boxes on the board for the outline.","count":4},{"say":"Hang on, I need 5 in all. Top it up please.","count":1}]}
+{"id":"count-transfer-026","split":"train","turns":[{"say":"Would you start my board with seven individual boxes?","count":7},{"say":"Add 2 more, I left out the weekend shifts.","count":2}]}
+{"id":"count-transfer-027","split":"train","turns":[{"say":"Make me a node to start the exercise.","count":1},{"say":"The class needs eight nodes altogether, including the one you just drew.","count":7}]}
+{"id":"count-transfer-028","split":"train","turns":[{"say":"Let's block out this little film with five boxes.","count":5},{"say":"Another six boxes should cover the rest of the shots.","count":6}]}
+{"id":"count-transfer-029","split":"train","turns":[{"say":"Can I get three empty nodes on screen?","count":3},{"say":"Please add 8 extra nodes while I check the figures.","count":8}]}
+{"id":"count-transfer-030","split":"train","turns":[{"say":"Six boxes for my draft timetable would be handy.","count":6},{"say":"I need to end up with ten boxes, can you get me there?","count":4}]}
+{"id":"count-transfer-031","split":"train","turns":[{"say":"Plase make two plain boxes for this diagram.","count":2},{"say":"Fill out the board to a total of seven boxes.","count":5}]}
+{"id":"count-transfer-032","split":"train","turns":[{"say":"We have eight rounds in our game. Show me one node for each round.","count":8},{"say":"Put in three more nodes for the playoffs.","count":3}]}
+{"id":"count-transfer-033","split":"train","turns":[{"say":"I'd like to begin with 3 separate boxes.","count":3},{"say":"Add a pair of extra boxes.","count":2}]}
+{"id":"count-transfer-034","split":"train","turns":[{"say":"Just draw 1 node for the moment.","count":1},{"say":"Make it two nodes all told.","count":1}]}
+{"id":"count-transfer-035","split":"train","turns":[{"say":"I'm working out a packing routine. Start my sketch with two boxes.","count":2},{"say":"Bring the toatl up to eight boxes please.","count":6}]}
+{"id":"count-transfer-036","split":"train","turns":[{"say":"Could you set out four nodes for the first bit of the exercise?","count":4},{"say":"Seven more nodes and I'll take it from there.","count":7}]}

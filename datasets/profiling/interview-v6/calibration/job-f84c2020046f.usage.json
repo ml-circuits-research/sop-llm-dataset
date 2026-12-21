@@ -1,0 +1,25 @@
+{
+  "id": "job-f84c2020046f",
+  "purpose": "review:directions-calibrate",
+  "state": "completed",
+  "usage": {
+    "requests": 216,
+    "ok": 216,
+    "errors": 0,
+    "cacheHits": 0,
+    "inTokens": 613550,
+    "outTokens": 711,
+    "usd": 0,
+    "lastError": null,
+    "lastErrorAt": null,
+    "byUpstream": {
+      "qwen": {
+        "requests": 216,
+        "ok": 216,
+        "errors": 0,
+        "usd": 0,
+        "credits": 0
+      }
+    }
+  }
+}
