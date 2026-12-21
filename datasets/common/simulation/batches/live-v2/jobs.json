@@ -1,0 +1,12 @@
+{
+  "author": "job-c12bee3fdee6",
+  "provider": "anthropic-opus",
+  "model": "claude-opus-5-5",
+  "style": "Use a natural conversational voice. Vary the length. A few words are often fine. For a story, give a real detail and stop before 50 words. Do not copy earlier messages. Avoid generic summaries or slogans.",
+  "rater": "job-474f755e43fd",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "profiles": "e5565f730f45b2d4644460086b0ec4ca7c7b02fa960c471d85c46be84e13fc7b",
+  "agenda": "d641d40375d0eda42da43d3b67b9179877f1015bf81266ab9c10fc2d2fe0753c",
+  "script": "cb775364ab7009ce49ac02b19a08200915aa89d7fbd5e959e0fe177a6a5fd595",
+  "total": 98
+}

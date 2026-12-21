@@ -11,7 +11,7 @@
   "authoring": "Opus and Qwen are the recorded interview authors. Codex wrote the offline sketch checks, scenarios and training fact selections. Opus writes each fresh live message and specifies its intended drawing effects.",
   "labels": "SOL sees the current reply without the private brief. Retain agreement on an intended direction. Direct labels require a matching source wire. Knowledge effects use the pinned training program. Every retained trajectory executes in the VM.",
   "costNote": "USD is the pworker meter. A zero for Opus does not establish that the provider charged nothing. Not a billing statement.",
-  "meterUSD": 4.0002200000000006,
+  "meterUSD": 4.442732,
   "jobs": {
     "job-136da51bf6c5": {
       "model": "claude-opus-5-5",
@@ -122,6 +122,28 @@
       "inTokens": 211663,
       "outTokens": 5214,
       "usd": 0.475466
+    },
+    "job-c12bee3fdee6": {
+      "model": "claude-opus-5-5",
+      "role": "visitor and drawing intent",
+      "state": "completed",
+      "requests": 94,
+      "ok": 94,
+      "errors": 0,
+      "inTokens": 240857,
+      "outTokens": 30230,
+      "usd": 0
+    },
+    "job-474f755e43fd": {
+      "model": "gpt-6.2-sol",
+      "role": "training rater",
+      "state": "completed",
+      "requests": 65,
+      "ok": 65,
+      "errors": 0,
+      "inTokens": 199306,
+      "outTokens": 4390,
+      "usd": 0.442512
     }
   },
   "authors": {
@@ -156,6 +178,33 @@
       "jobs": {
         "author": "job-2aed7ca035e0",
         "rater": "job-a1cfb51bdbbb"
+      }
+    },
+    "live-v2": {
+      "purpose": "joint visitor pilot",
+      "split": "train",
+      "modelDecisions": false,
+      "sessions": 6,
+      "accepted": 5,
+      "files": {
+        "attempts.jsonl": "58f14fe34393bd9b29e904d77f8164adf5ceed80de62c0cf576542386ad9e8c3",
+        "job-474f755e43fd.json": "38a7f4fb20ee8511fc4708fb6e5f71dd89067c41a38ed206fcdf130441ee8b47",
+        "job-474f755e43fd.jsonl": "70eb48de11e0c08d3e3f714355bf1332d47d34223ebebc799cecba4dbfc0860e",
+        "job-c12bee3fdee6.author.jsonl": "35bb180b3e8cac43a8b791d0552906bd158c5512106a709a4cf5f6d81b38b22d",
+        "jobs.json": "11392c00abe1f2ad4a53ca56771eeae760874ab62d2b9b472d04b9fc12652e07",
+        "live-001.json.gz": "4f6b693e66a8484ef364f49d86989d7d87762a5a4c8762fd46232f305a0091b7",
+        "live-002.json.gz": "3fbcaf92c501311a35259154ad4ae0d1e0b5fa128e35c80709dfaf3866599ead",
+        "live-003.json.gz": "83cd2dd64e69a9184276bd74ebf75425d8a685f6dcdfee54abbf6d60d4196bde",
+        "live-004.json.gz": "397a00dcce0e0dd2ffebc6f7140cbab2106e94014350fe088488978c6cd5e8d9",
+        "live-005.json.gz": "6577d5b6df9d89a11d62e62828b956043672c9bbffb9e74434d1c4399929edc8",
+        "live-006.json.gz": "08ddf3b37d63f9e6eb8f7d273cb0596d8c54a622ac716ec23865cd77c4be07d9",
+        "manifest.json": "85b88f054605883f6bc444ce14f182dcbaa93725ccf153468a3a094c578cf7c0",
+        "records.jsonl.gz": "3050f50883d54840f9741e233a9c9d5f57ae7b2ad3e4f03f9fd0639405bd34b1",
+        "requests.jsonl": "14cbead559ed36395996c693be416c7879b5c5b5fc6361d26c4b1a4913ec7037"
+      },
+      "jobs": {
+        "author": "job-c12bee3fdee6",
+        "rater": "job-474f755e43fd"
       }
     },
     "mixed-v1": {

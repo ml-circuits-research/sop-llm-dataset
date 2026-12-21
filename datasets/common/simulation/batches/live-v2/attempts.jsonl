@@ -1,0 +1,6 @@
+{"id":"live-001","visitor":"adaptive-data-005","completed":false,"rejection":{"index":6,"reason":"The circuit failed the syntax check."},"planned":10,"acceptedTurns":5,"hash":"50b010d853e5e6741adc0d1b4cb68526416e0ebb919757a20d47bf887b484ac0"}
+{"id":"live-002","visitor":"adaptive-data-014","completed":true,"planned":16,"acceptedTurns":16,"hash":"9e64f02f5dcef02e97759cbd8b713f3defe18d30823b00f8b41e70a1fff3ceac"}
+{"id":"live-003","visitor":"adaptive-data-040","completed":true,"planned":8,"acceptedTurns":8,"hash":"2bfea49271027e22a369a27af0bd15511ca09a7504ce89c23b7f16b3e37a721b"}
+{"id":"live-004","visitor":"adaptive-data-059","completed":true,"planned":14,"acceptedTurns":14,"hash":"8e4b02c76bd92ab010cb9804505b95d89d0eb9001364ed7bc828c7594557f8a1"}
+{"id":"live-005","visitor":"adaptive-data-093","completed":true,"planned":20,"acceptedTurns":20,"hash":"d03d929dabcc1799ba7a88e5d4a297f20121f9a3e951d5216dc1c1e001e4cfa6"}
+{"id":"live-006","visitor":"adaptive-data-215","completed":true,"planned":30,"acceptedTurns":30,"hash":"a6308bf2b1761028349acf0b93a10f3dc65ae8fce4fbaccf99cbde439e575ede"}
