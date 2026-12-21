@@ -1,0 +1,3462 @@
+{
+  "plan": "6c55f3d51e70422c6b2ab6031cc26890082a92f29e882155db07b2c1ec77b086",
+  "count": 432,
+  "rows": [
+    {
+      "id": "adaptive-data-136",
+      "wave": 0,
+      "axis": "team",
+      "side": 1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "af420985e1fda472c84435f50078e5d55d25fdab6cc584c54039a260fccf4b67"
+    },
+    {
+      "id": "adaptive-data-088",
+      "wave": 0,
+      "axis": "marketing",
+      "side": 1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "d9c82e8dd222dd11c8dda50428164ff30b9933b39734f58b7c232bbeb0d1af39"
+    },
+    {
+      "id": "adaptive-data-157",
+      "wave": 0,
+      "axis": "opportunity",
+      "side": 1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "968bd3f0eec413a3d721a9456e8d39f914484e909c610d401b7f06eb328e7951"
+    },
+    {
+      "id": "adaptive-transfer-064",
+      "wave": 0,
+      "axis": "opportunity",
+      "side": -1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "055a6b197f67b9cafc46da56cd6f3c3ed5150d1bc118a0a5c8d85c27a54011f5"
+    },
+    {
+      "id": "adaptive-transfer-118",
+      "wave": 0,
+      "axis": "practical",
+      "side": -1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "f4a3b98a5ba83595e43cad163fee3dc318402c1d51439b1db4eda73961f113ea"
+    },
+    {
+      "id": "adaptive-transfer-094",
+      "wave": 0,
+      "axis": "persist",
+      "side": 1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "97025556d7ae39cd77ad4270a82ae816c33a587a1e4d9b0f75d5d620f6ffddc3"
+    },
+    {
+      "id": "adaptive-transfer-090",
+      "wave": 0,
+      "axis": "risk",
+      "side": 1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "46d677e6d1660a02c5b9420ee2477254d3e490c2c6697d9975c1b7ff4e23e365"
+    },
+    {
+      "id": "adaptive-data-116",
+      "wave": 0,
+      "axis": "movement",
+      "side": 1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "57d0d9de3cfa60abe9a5a966da07735b5b9306421b6a9c5a23d3b35781784315"
+    },
+    {
+      "id": "adaptive-data-005",
+      "wave": 0,
+      "axis": "reasoning",
+      "side": -1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "b9ec5685e9f490e47b3eb3a28793ea0d3e426927fc16f73d8646346016388dfd"
+    },
+    {
+      "id": "adaptive-transfer-184",
+      "wave": 0,
+      "axis": "enterprise",
+      "side": 1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "58728cf3398995af76bbf971e527337302ef7e286f32fc57d0d782304a6ad395"
+    },
+    {
+      "id": "adaptive-data-009",
+      "wave": 0,
+      "axis": "money",
+      "side": 1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "b455877d0dfa76b8f648367a728122ede6da1c762b28bb6329fb17731c2cbe93"
+    },
+    {
+      "id": "adaptive-data-129",
+      "wave": 0,
+      "axis": "fairness",
+      "side": 1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "2a496d839679f21319a1e21ef3c3d31cc813164df20b67680ec0b769d63423ae"
+    },
+    {
+      "id": "adaptive-transfer-216",
+      "wave": 0,
+      "axis": "creative",
+      "side": 1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "05969e1df0396a56b2e97b20e436522cf63a7b4da43f156149b8a384f2ee0d06"
+    },
+    {
+      "id": "adaptive-transfer-023",
+      "wave": 0,
+      "axis": "craft",
+      "side": 1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "ebc2897e180b71277588a5b524630cbf9a6cbcaeb478486f2c3f29655f5448d6"
+    },
+    {
+      "id": "adaptive-transfer-181",
+      "wave": 0,
+      "axis": "warmth",
+      "side": -1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "5bc299dd79c40cdce5f0cbfbd8d2ea01b3c5c442eac0e15eaddda5b472514621"
+    },
+    {
+      "id": "adaptive-transfer-132",
+      "wave": 0,
+      "axis": "humanities",
+      "side": -1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "54cb78e23b1011a6b4f62c8f165a39dbd009a82a7afffc43dcb8bc9d4cac3c25"
+    },
+    {
+      "id": "adaptive-transfer-178",
+      "wave": 0,
+      "axis": "security",
+      "side": -1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "4d9435e7e0b1ada5c4380dee1b15fd9fc33789c9ba8bc0d2de304a4f0823923c"
+    },
+    {
+      "id": "adaptive-transfer-067",
+      "wave": 0,
+      "axis": "achievement",
+      "side": 1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "cc06bc913f114dbbbc9b19ff39d599f8cd2a1906f2c616ff8ea61e9f10f59273"
+    },
+    {
+      "id": "adaptive-data-020",
+      "wave": 0,
+      "axis": "purpose",
+      "side": 1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "44b653d4bb426ac648c5e2d2cceb5e67b4a844ce583cb58893bdcffd5292ebbe"
+    },
+    {
+      "id": "adaptive-data-206",
+      "wave": 0,
+      "axis": "care",
+      "side": -1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "29d92853c5153e9b3ae94e9aeedb018b1b848119032519121c38db2ac897a5c4"
+    },
+    {
+      "id": "adaptive-data-078",
+      "wave": 0,
+      "axis": "creative",
+      "side": -1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "cdee33a9f4dd8b5e3d93d79e872b300f461441576cdeab2fc2142bd257b8f996"
+    },
+    {
+      "id": "adaptive-data-056",
+      "wave": 0,
+      "axis": "team",
+      "side": -1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "d5b79bec65e2669bafb2a450d12b92ab84ae5376b45537d40b1947becda987ae"
+    },
+    {
+      "id": "adaptive-data-046",
+      "wave": 0,
+      "axis": "trust",
+      "side": -1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "ac5d24388aa61743e02a6f8b9ac83e0e1a826bc62af77157e3700e8fedd99a71"
+    },
+    {
+      "id": "adaptive-data-040",
+      "wave": 0,
+      "axis": "people",
+      "side": -1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "077a7c652437bd40d85c0a5065df726f1c432a95db7ca539ce16d032f4bcecad"
+    },
+    {
+      "id": "adaptive-data-049",
+      "wave": 0,
+      "axis": "marketing",
+      "side": -1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "dda4ad95e90a6e734526231cfe80e275dc77548821ae24b38a818fa0ee074d55"
+    },
+    {
+      "id": "adaptive-data-038",
+      "wave": 0,
+      "axis": "languages",
+      "side": 1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "9c2067963a159ae700448ba4582122aa060b76b67f3b93fe8f1e84def8a867f8"
+    },
+    {
+      "id": "adaptive-transfer-156",
+      "wave": 0,
+      "axis": "optimism",
+      "side": 1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "187055cb566a634aa22912d7cbe408f836771ed1319c4c8a1c194ea536ab9f17"
+    },
+    {
+      "id": "adaptive-data-014",
+      "wave": 0,
+      "axis": "care",
+      "side": 1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "5bad7d4708e640c99016c7e0573b2b22b30d120a2818e81dde368900df2eb762"
+    },
+    {
+      "id": "adaptive-transfer-111",
+      "wave": 0,
+      "axis": "nature",
+      "side": 1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "025278e6a64b87510af67b873c0d5f5507cb8baf3868414c97ac867023847d35"
+    },
+    {
+      "id": "adaptive-transfer-158",
+      "wave": 0,
+      "axis": "reading",
+      "side": 1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "69f1d11e28b82bfbb880d343ef4e6ae42c0be517d43f19eb4da8cc0066033280"
+    },
+    {
+      "id": "adaptive-data-160",
+      "wave": 0,
+      "axis": "resource",
+      "side": 1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "6f0d3c0a1b09867d0b43004c6b40869eabaa58262ee70cbaf0ad7866db1210f1"
+    },
+    {
+      "id": "adaptive-transfer-179",
+      "wave": 0,
+      "axis": "reading",
+      "side": -1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "975f422efc3267af2550d99b3448c62f8570e2376eda070e4754784694a71cf0"
+    },
+    {
+      "id": "adaptive-data-093",
+      "wave": 0,
+      "axis": "warmth",
+      "side": 1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "5584dd0b0b84dfe6e26b3256da430136e19909ad907334e3cf345e5cce4cd521"
+    },
+    {
+      "id": "adaptive-data-066",
+      "wave": 0,
+      "axis": "perspective",
+      "side": 1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "08dd97f5af7c44c86f2b274411e7421f616a7d71d703d83fcc10bd972523ae72"
+    },
+    {
+      "id": "adaptive-data-053",
+      "wave": 0,
+      "axis": "helping",
+      "side": 1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "d9c7573c7db682dcdde268efd09a136266ffa19e0908d52808865e26a2dd4c4c"
+    },
+    {
+      "id": "adaptive-data-137",
+      "wave": 0,
+      "axis": "trust",
+      "side": 1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "c386b34eb4974b5224592f5d1434da381a0313971e7ec1c9f8a3b57200a5d764"
+    },
+    {
+      "id": "adaptive-transfer-032",
+      "wave": 0,
+      "axis": "adaptive",
+      "side": 1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "afe0a366fd8923bbb2763d7a8b86314caab41075208018eba0186c0c4402ea02"
+    },
+    {
+      "id": "adaptive-transfer-196",
+      "wave": 0,
+      "axis": "reasoning",
+      "side": 1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "e02a60654868b98ac897f6f01cdd05a60402a5f44386861016e25f178e1a036d"
+    },
+    {
+      "id": "adaptive-transfer-123",
+      "wave": 0,
+      "axis": "humanities",
+      "side": 1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "ae4f6ab5b5cf04e929e1434acb1dea3557e25a851b280ea5a1004afafa1cb99c"
+    },
+    {
+      "id": "adaptive-data-081",
+      "wave": 0,
+      "axis": "sales",
+      "side": -1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "142d442a62fa61881968be021ec9dbb9cb9a21b08f8ef0bd012d912d4d3afc54"
+    },
+    {
+      "id": "adaptive-data-117",
+      "wave": 0,
+      "axis": "media",
+      "side": -1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "d7a629021d89a4fdc93f456b204b20afe505b4ffa6934ff5a17c0f9dac5a2ec1"
+    },
+    {
+      "id": "adaptive-data-151",
+      "wave": 0,
+      "axis": "product",
+      "side": -1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "0cbd32cbb86f5c2fb018c3cc5e8895fe23e990d273d77641428f93b6a6b0051e"
+    },
+    {
+      "id": "adaptive-data-109",
+      "wave": 0,
+      "axis": "inquiry",
+      "side": 1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "7ae36e2ae60203a0b3edc9e741686de5e3f7db895d0602f10b7e3722fec740c7"
+    },
+    {
+      "id": "adaptive-transfer-114",
+      "wave": 0,
+      "axis": "achievement",
+      "side": -1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "7e70cb1126787aa1ecd2ab05cb0cd6f365c04171de96ee82420b8b97da5df68c"
+    },
+    {
+      "id": "adaptive-transfer-105",
+      "wave": 0,
+      "axis": "lead",
+      "side": 1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "7c2d7013a6f9cfdc766f247ae394161927c3bb1e20a74e9dd8038b440c09d61e"
+    },
+    {
+      "id": "adaptive-data-002",
+      "wave": 0,
+      "axis": "community",
+      "side": -1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "a95f6775ecdc264b19a10a1a7dabe915f191e36f3d257850eb42e401eb398c3b"
+    },
+    {
+      "id": "adaptive-data-152",
+      "wave": 0,
+      "axis": "social",
+      "side": -1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "26efbb247930085a7690bc713c4ee87ad6060157faf96bfa1f098ea1e77de768"
+    },
+    {
+      "id": "adaptive-data-018",
+      "wave": 0,
+      "axis": "learning",
+      "side": -1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "f7e2e15bbc240999eef87dae09c072ff8d248a067a2f047b156d42d25c141589"
+    },
+    {
+      "id": "adaptive-transfer-133",
+      "wave": 0,
+      "axis": "adaptive",
+      "side": -1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "32100ab764bfe8df2eee4f9c0f3b733ecf5e19b3b0c9f734975f025426fc82cc"
+    },
+    {
+      "id": "adaptive-transfer-095",
+      "wave": 0,
+      "axis": "helping",
+      "side": -1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "c0b329970bc010f9aae645789b1b799eeb1e6fce352524daee18bed98dfc24c0"
+    },
+    {
+      "id": "adaptive-data-008",
+      "wave": 0,
+      "axis": "open",
+      "side": -1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "3d8c3274e71038d1b8a391e9d2bc889ac4fdb85d11f1762e4c697d5114e32fbf"
+    },
+    {
+      "id": "adaptive-data-084",
+      "wave": 0,
+      "axis": "community",
+      "side": 1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "275a82df8f11951d29b543c0c1a3742ec6fac6427a46aa1ccff884fc29a88c48"
+    },
+    {
+      "id": "adaptive-data-017",
+      "wave": 0,
+      "axis": "languages",
+      "side": -1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "5174cb9122e768554229c2a62a902f8f8127c4aca9db1d6aa75fe6b03ec4c9cb"
+    },
+    {
+      "id": "adaptive-data-215",
+      "wave": 0,
+      "axis": "optimism",
+      "side": -1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "39d722f52a64c5a40e54bf3e8abdd292fb1951af260ece9a13e6eccc3f35e9b2"
+    },
+    {
+      "id": "adaptive-transfer-153",
+      "wave": 0,
+      "axis": "autonomy",
+      "side": 1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "bad37774050438f37f8a9a32f6dedb7536cebcf7acbbf182c8f51bb74c761819"
+    },
+    {
+      "id": "adaptive-transfer-101",
+      "wave": 0,
+      "axis": "retention",
+      "side": -1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "eccdf7af2588054b5b72f5c4dd0173f1f4bfcb076b99782344ac31ff0c8eeeca"
+    },
+    {
+      "id": "adaptive-data-155",
+      "wave": 0,
+      "axis": "agency",
+      "side": 1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "243c8defd873f12a235b94d576db95a26cc3ea14d9fc9dab100e8a009fd04b2e"
+    },
+    {
+      "id": "adaptive-data-190",
+      "wave": 0,
+      "axis": "money",
+      "side": -1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "68bbb2b1916706e1d7c9977b66baf2cf872ca3f60d0a04fa5111e98458246a2e"
+    },
+    {
+      "id": "adaptive-transfer-006",
+      "wave": 0,
+      "axis": "initiative",
+      "side": -1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "82734da3b23f7da22302c5d92d717a8b95b7236cf0e5d019712b7bdca84f1ace"
+    },
+    {
+      "id": "adaptive-data-144",
+      "wave": 0,
+      "axis": "social",
+      "side": 1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "0ad41eb01c8d779adcf3543fc12866a69fe9d2783abb9e0f015cf5929e1a0c4b"
+    },
+    {
+      "id": "adaptive-transfer-197",
+      "wave": 0,
+      "axis": "travel",
+      "side": -1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "7138a76ee2d46c2dff903536df103bac243d1b1e5c445854beedb51f5e42116b"
+    },
+    {
+      "id": "adaptive-data-101",
+      "wave": 0,
+      "axis": "sales",
+      "side": 1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "da566c4732a7f00259892975023747029d9cb67266aa6499be062c8f0086e40f"
+    },
+    {
+      "id": "adaptive-transfer-142",
+      "wave": 0,
+      "axis": "media",
+      "side": 1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "caddd0f9383e96e63adddfb55ee2d1cf786891ece4df4531577f8c529cabb046"
+    },
+    {
+      "id": "adaptive-data-188",
+      "wave": 0,
+      "axis": "science",
+      "side": -1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "4f741a3ee9faf296bf28453b1d8e516c6177b69e801350714e941a8e7fc5d08a"
+    },
+    {
+      "id": "adaptive-transfer-005",
+      "wave": 0,
+      "axis": "steady",
+      "side": 1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "bf204e47a22cdccbcd74cb5a43ff6df2777e6ab60c437ccc090fb942949508a7"
+    },
+    {
+      "id": "adaptive-transfer-075",
+      "wave": 0,
+      "axis": "mediate",
+      "side": -1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "d124bfede7ebb106bb72917be4da0d37e5009df4eab442e69d681b3f2b709885"
+    },
+    {
+      "id": "adaptive-data-128",
+      "wave": 0,
+      "axis": "science",
+      "side": 1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "5942c045140458c91be8ba44fd9283efd7a785047888146e87e15ac246d3ab28"
+    },
+    {
+      "id": "adaptive-transfer-176",
+      "wave": 0,
+      "axis": "experiment",
+      "side": -1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "719b6233807ce4d831c91466b9dbc0ed41c1e0f4c981a273b937d3705ff9759b"
+    },
+    {
+      "id": "adaptive-data-123",
+      "wave": 0,
+      "axis": "operations",
+      "side": -1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "515d686e7373943e380ab199225cbc8861d46b36319f15079e56a81c38551d62"
+    },
+    {
+      "id": "adaptive-transfer-125",
+      "wave": 0,
+      "axis": "experiment",
+      "side": 1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "a80cfb0a13ee5d633a6208b2b899ce109d9a64e25ab0bd1b09cd983c2b86b92a"
+    },
+    {
+      "id": "adaptive-transfer-168",
+      "wave": 0,
+      "axis": "travel",
+      "side": 1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "3cccef12efb157f5a924165ff667d9955ad6f172c225591c6a1fae28adc38e59"
+    },
+    {
+      "id": "adaptive-transfer-186",
+      "wave": 0,
+      "axis": "resource",
+      "side": -1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "f71496766138a9efe85f365651354dd7e060a6166169ef3399dcfb96e94cb854"
+    },
+    {
+      "id": "adaptive-data-059",
+      "wave": 0,
+      "axis": "perspective",
+      "side": -1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "e51bdd3a483de54a3c0ab2cdc57adb662f08ae957cc979a20ad5d6484cf52c16"
+    },
+    {
+      "id": "adaptive-transfer-103",
+      "wave": 0,
+      "axis": "fairness",
+      "side": -1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "b6b4db60c38b3ce7e425f72aff9ab4aac15c33ace8f8b0fd00f46e2019a9f26a"
+    },
+    {
+      "id": "adaptive-data-183",
+      "wave": 0,
+      "axis": "purpose",
+      "side": -1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "d4833f34b7cc51f7e6367ad563ec0ddd3903a4c2f7a2102dca782550eba7ff5e"
+    },
+    {
+      "id": "adaptive-transfer-077",
+      "wave": 0,
+      "axis": "retention",
+      "side": 1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "6e75ba964e32d6d62cd4d117bdd320cf75de160fd9cf927cdfecc785e4819c47"
+    },
+    {
+      "id": "adaptive-data-079",
+      "wave": 0,
+      "axis": "nature",
+      "side": -1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "a4f92070d8d5ebbaa393f606de82a0b2cb34accf53a131691171c7863731f820"
+    },
+    {
+      "id": "adaptive-data-065",
+      "wave": 0,
+      "axis": "execute",
+      "side": 1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "343fc88286d8271d273a821da914dda66918983c5966d11c3130368a39c4c425"
+    },
+    {
+      "id": "adaptive-transfer-057",
+      "wave": 0,
+      "axis": "mediate",
+      "side": 1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "a11d16bb63100a6d33bf73a623736f718eabd8a92a43d300f55817e08a557474"
+    },
+    {
+      "id": "adaptive-transfer-150",
+      "wave": 0,
+      "axis": "inquiry",
+      "side": -1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "d0a2eb021c6e3e1528e6e968a4f11365b9178006f159f97b9e9901af26f249ab"
+    },
+    {
+      "id": "adaptive-data-052",
+      "wave": 0,
+      "axis": "persist",
+      "side": -1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "ffaf051064a3f1f319c362bee4daa6e29cff6af28ff76897c234b66981c288b5"
+    },
+    {
+      "id": "adaptive-data-011",
+      "wave": 0,
+      "axis": "systems",
+      "side": 1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "aa3922ae69413621d8ecde947a5d404bb730419dab6508b0284c9a22cc956f56"
+    },
+    {
+      "id": "adaptive-transfer-065",
+      "wave": 0,
+      "axis": "operations",
+      "side": 1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "5aec23677ca4f8e52e74b39a66022e373d31597b45cce196d74b80353d8bff9e"
+    },
+    {
+      "id": "adaptive-transfer-152",
+      "wave": 0,
+      "axis": "open",
+      "side": 1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "891d53152a915a7c1f7c83518f6de426f1277449378bd5ebaafa01be1b9be7c1"
+    },
+    {
+      "id": "adaptive-transfer-085",
+      "wave": 0,
+      "axis": "product",
+      "side": 1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "1266ca15b74bffe643e3a9117ec221cd299ce0def02a79125a6e9c5015e656c6"
+    },
+    {
+      "id": "adaptive-transfer-117",
+      "wave": 0,
+      "axis": "initiative",
+      "side": 1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "e77791be990b0c7c5d54cc0e9bd9b0b20637171e2235dad7f4fb227d88d52b1f"
+    },
+    {
+      "id": "adaptive-data-140",
+      "wave": 0,
+      "axis": "enterprise",
+      "side": -1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "813f49cb959a82e37c1fdf7d4ef1f082131a0bd50bc8efd2bc0852920985239e"
+    },
+    {
+      "id": "adaptive-data-069",
+      "wave": 0,
+      "axis": "risk",
+      "side": -1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "a032319cf478896004ec1a7ca04de868f01bca6e354a8e8743c2a4fb4041bfb5"
+    },
+    {
+      "id": "adaptive-transfer-210",
+      "wave": 0,
+      "axis": "arts",
+      "side": -1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "8a48f8731a4ed664f7bca15a95e1a58965e3b5495d51f82f0c7b6b201e7925ef"
+    },
+    {
+      "id": "adaptive-transfer-082",
+      "wave": 0,
+      "axis": "arts",
+      "side": 1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "11a819977e783c99266514b6bdc1bd0b7a6f6c4a6e75c199878f13277a1ef2e3"
+    },
+    {
+      "id": "adaptive-data-118",
+      "wave": 0,
+      "axis": "horizon",
+      "side": 1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "c723d33e2abb4434ffc7f6d1b9c973f7bf2ce876db7e74de1801ea4b04ecca9a"
+    },
+    {
+      "id": "adaptive-data-179",
+      "wave": 0,
+      "axis": "mentor",
+      "side": -1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "657965984786b5f40719e293c08527d08e03714ba1db74d8b847e3084581ca05"
+    },
+    {
+      "id": "adaptive-transfer-139",
+      "wave": 0,
+      "axis": "autonomy",
+      "side": -1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "782faee0afd9ec5fe127579ca32f3c2b8803b6f4ac9d7347db811b12348ddb05"
+    },
+    {
+      "id": "adaptive-transfer-008",
+      "wave": 0,
+      "axis": "people",
+      "side": 1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "fe61ae31d7ebc4e845976c8ede06350c94881b18d744cd6f8a7a62d834c6f375"
+    },
+    {
+      "id": "adaptive-data-080",
+      "wave": 0,
+      "axis": "order",
+      "side": -1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "e25d034e67d6fac80ce6d140c6b3c7d9e7fc46dcfb47ef0f51da1872d7a6d5ab"
+    },
+    {
+      "id": "adaptive-data-182",
+      "wave": 0,
+      "axis": "systems",
+      "side": -1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "8c56fd2f48e4affbd4d14f597b07c97d1e969422e58f2253e23f0c6427ac6d8e"
+    },
+    {
+      "id": "adaptive-data-003",
+      "wave": 0,
+      "axis": "horizon",
+      "side": -1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "a9d4356eed3fed5c6f8b9a9ce6775105fc32c40ea518d22ec2979b7e669e0778"
+    },
+    {
+      "id": "adaptive-data-132",
+      "wave": 0,
+      "axis": "lead",
+      "side": -1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "931fc0220c306243cfc2a55e5dcfaaa0da0cf35eeedced3c512db45cac3af064"
+    },
+    {
+      "id": "adaptive-transfer-122",
+      "wave": 0,
+      "axis": "craft",
+      "side": -1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "1cd1f395147a192698de77adc5b2d0509d716e137c35a68295ea3e539569cad0"
+    },
+    {
+      "id": "adaptive-data-110",
+      "wave": 0,
+      "axis": "agency",
+      "side": -1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "836f3602c38f74df143ca9540f25bf3682a794b59993b8302fc95dc6a3d9af2c"
+    },
+    {
+      "id": "adaptive-transfer-127",
+      "wave": 0,
+      "axis": "order",
+      "side": 1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "37d91e1e48c69b5bba4d9b539506c9b859cf913bc92a9c2cdfcc14b76a8f3e2b"
+    },
+    {
+      "id": "adaptive-transfer-015",
+      "wave": 0,
+      "axis": "learning",
+      "side": 1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "a6edfd06ffc04177721018a461fccbb469364092339f6fce3fe6e6670126c3a2"
+    },
+    {
+      "id": "adaptive-transfer-163",
+      "wave": 0,
+      "axis": "security",
+      "side": 1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "2678e465be03b9395d76b5b02bf3747ae9e8e389042ddfcca171543f708636e1"
+    },
+    {
+      "id": "adaptive-transfer-190",
+      "wave": 0,
+      "axis": "steady",
+      "side": -1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "d6846a02740d47f670b0c7b7396cb3783fa3bf1c7d45ea388b0eaf86986fec49"
+    },
+    {
+      "id": "adaptive-transfer-213",
+      "wave": 0,
+      "axis": "mentor",
+      "side": 1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "108253c90a30c797758856bc16f3dba18a1080733ff19336c18606c0e6b520e8"
+    },
+    {
+      "id": "adaptive-transfer-070",
+      "wave": 0,
+      "axis": "movement",
+      "side": -1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "aa89d1af920a8c2a4d147f80d834628fa01b02bfb2fe6ca885c38d40645195fa"
+    },
+    {
+      "id": "adaptive-data-163",
+      "wave": 0,
+      "axis": "execute",
+      "side": -1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "16dc1ff074a9dc50aa9d7e704538eff88e7621cd989a89be73f27bbabb8a63a9"
+    },
+    {
+      "id": "adaptive-transfer-059",
+      "wave": 0,
+      "axis": "practical",
+      "side": 1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "8d5b41491f362b0b30f3a4310eb1c74427446e2127fc5b20066c848716b6b907"
+    },
+    {
+      "id": "adaptive-transfer-027",
+      "wave": 1,
+      "axis": "product",
+      "side": -1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "0d264db7238250a2514a336a8e7b2e55bdcd81ca8a5ddf3e74074f01318cb437"
+    },
+    {
+      "id": "adaptive-transfer-209",
+      "wave": 1,
+      "axis": "security",
+      "side": -1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "1c9daec171e537fe0586a33031a9562fc80814b3a719a8bfb0d90c8c0b415b11"
+    },
+    {
+      "id": "adaptive-data-198",
+      "wave": 1,
+      "axis": "opportunity",
+      "side": 1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "6c5d9f927b1aad5247da66ed5f10ccb31556fc0cdccce9f553c959aa2657c74b"
+    },
+    {
+      "id": "adaptive-data-172",
+      "wave": 1,
+      "axis": "marketing",
+      "side": -1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "db7e0e5e0bbf069167807833bb63b73d4340c27912400b50edeb27c4089f881b"
+    },
+    {
+      "id": "adaptive-transfer-107",
+      "wave": 1,
+      "axis": "learning",
+      "side": -1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "ecf65a951650bcc8287d8f1b21b4b473ebbde9369a53687509ef92ef43aa38c7"
+    },
+    {
+      "id": "adaptive-transfer-167",
+      "wave": 1,
+      "axis": "care",
+      "side": -1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "04d9043a7bdab45095fdf2e4e0a4533ab2a8c3955d205416fb372bedbe07b2e6"
+    },
+    {
+      "id": "adaptive-transfer-215",
+      "wave": 1,
+      "axis": "order",
+      "side": 1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "67774577d8773749847d605a8b6b744211ee506579fc433824d22e3195d0c30d"
+    },
+    {
+      "id": "adaptive-transfer-004",
+      "wave": 1,
+      "axis": "purpose",
+      "side": -1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "e51e2656e9dbb9b7beda8973fbc7e370a33638aa0a6780c9ea2395fa8d99cc91"
+    },
+    {
+      "id": "adaptive-transfer-038",
+      "wave": 1,
+      "axis": "fairness",
+      "side": 1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "3d086de46c4dc24abbf47137e4146934cae60f72077dcb9c01878ad5079e6e70"
+    },
+    {
+      "id": "adaptive-data-147",
+      "wave": 1,
+      "axis": "perspective",
+      "side": 1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "a742b5be98d41c8d210c66b2b164524d1680029ed5de332ca81a2b1475e1f622"
+    },
+    {
+      "id": "adaptive-transfer-071",
+      "wave": 1,
+      "axis": "experiment",
+      "side": -1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "5bbaf47370218c64c62cbe65db5a285d2f2179b119eeea71d4db88128d39b26b"
+    },
+    {
+      "id": "adaptive-data-122",
+      "wave": 1,
+      "axis": "creative",
+      "side": 1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "45e4e9b08c6d337efe61a4d8832abb4faef118f4c7ff5dd0d94a6be141e582de"
+    },
+    {
+      "id": "adaptive-data-029",
+      "wave": 1,
+      "axis": "autonomy",
+      "side": 1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "0e2e43a5f1eceef77ef47a599cb695da87c48dfa7e21ab2ed47d351176a65af0"
+    },
+    {
+      "id": "adaptive-data-124",
+      "wave": 1,
+      "axis": "care",
+      "side": 1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "67e43daf3bd4c839176f34bd6313b4b4d5d069f02dc1e24a082be41b9e2065fe"
+    },
+    {
+      "id": "adaptive-data-068",
+      "wave": 1,
+      "axis": "trust",
+      "side": -1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "f458c97a39cf8379301f35adcebe1df5eb86b596a7185451e4d706f176f116fe"
+    },
+    {
+      "id": "adaptive-transfer-189",
+      "wave": 1,
+      "axis": "security",
+      "side": 1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "c2d2ea0408cef4be1ca9ba05e622f8aade39a97d015574d2e498276ae4ea20e2"
+    },
+    {
+      "id": "adaptive-data-142",
+      "wave": 1,
+      "axis": "social",
+      "side": 1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "2a88adf8f57c3179939a75be21934bd1e192d5f3ca38c6db164196077c1c5b52"
+    },
+    {
+      "id": "adaptive-data-186",
+      "wave": 1,
+      "axis": "horizon",
+      "side": -1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "2bb52fa23358b2cfa6025b7fade9a4ad1968920a4604693d7cdbc45385bb4516"
+    },
+    {
+      "id": "adaptive-transfer-112",
+      "wave": 1,
+      "axis": "experiment",
+      "side": 1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "c24b49cda3f995aa00adbbaf56980cd3f0d6f78b6d6f1577cf40c4eecba867b9"
+    },
+    {
+      "id": "adaptive-data-113",
+      "wave": 1,
+      "axis": "horizon",
+      "side": 1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "2f04654031108e87675ff0d0ee7f31fca03c73d901567b053fd9c4a35af28b14"
+    },
+    {
+      "id": "adaptive-data-177",
+      "wave": 1,
+      "axis": "risk",
+      "side": -1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "0fc3069f28d36da3be3fbf73c5d8d4733d2eb15ad3b581d53483a103cb3be2ab"
+    },
+    {
+      "id": "adaptive-transfer-046",
+      "wave": 1,
+      "axis": "languages",
+      "side": -1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "f3927364726431c45eb89cd5bb737d536d806cbc10044ea4a75d8647493964bb"
+    },
+    {
+      "id": "adaptive-transfer-124",
+      "wave": 1,
+      "axis": "sales",
+      "side": -1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "0d5cd77935401bb3076895b5c4a659a6eee6b2cb973a940cd77153a4a363b7b7"
+    },
+    {
+      "id": "adaptive-data-108",
+      "wave": 1,
+      "axis": "product",
+      "side": 1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "f45cffb9952a69f5593bc268d2a63167b60f25e32534733203b7b290d61402a4"
+    },
+    {
+      "id": "adaptive-data-146",
+      "wave": 1,
+      "axis": "trust",
+      "side": 1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "5854fb172abdb526910008dbd2036def0a9fba8ae1683b1e3ba117971af1ac82"
+    },
+    {
+      "id": "adaptive-data-030",
+      "wave": 1,
+      "axis": "autonomy",
+      "side": -1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "805376e6ec251a0c8ecfff29108ea557e33a2509f5f8be18735c63af3edce1e2"
+    },
+    {
+      "id": "adaptive-data-089",
+      "wave": 1,
+      "axis": "purpose",
+      "side": 1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "87fba875837a69f024d7cfe3c5c32d98b959735d5a6da44b632d35f3414fdd6b"
+    },
+    {
+      "id": "adaptive-data-102",
+      "wave": 1,
+      "axis": "money",
+      "side": -1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "bef56a6b9dad8b2809007f8f9c86733f4e1033afe55ba2af27fdafbada5bbac1"
+    },
+    {
+      "id": "adaptive-data-058",
+      "wave": 1,
+      "axis": "achievement",
+      "side": -1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "648e3fd9cf923576c9a7a3a53fcdafa47f8a24539504de4459cf26077cb15490"
+    },
+    {
+      "id": "adaptive-transfer-141",
+      "wave": 1,
+      "axis": "arts",
+      "side": -1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "4adf055ef0e1f661f14ae87d75513d8877f2bcf028c82e96d6687cd19a198a99"
+    },
+    {
+      "id": "adaptive-data-207",
+      "wave": 1,
+      "axis": "mediate",
+      "side": -1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "91a965299681756e1e86a7149fae2d8db790bedbbb68665605372bf359889e92"
+    },
+    {
+      "id": "adaptive-transfer-012",
+      "wave": 1,
+      "axis": "science",
+      "side": 1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "c6dd068661a5e1245471a3462569e05845097b89c644904c87fc0843ce7c32f4"
+    },
+    {
+      "id": "adaptive-transfer-115",
+      "wave": 1,
+      "axis": "nature",
+      "side": -1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "3704dd5d47a09c15d8b78397205360df033f5bf371692c472bffed1ede1ade16"
+    },
+    {
+      "id": "adaptive-transfer-086",
+      "wave": 1,
+      "axis": "open",
+      "side": 1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "a52df98b4428fbc909b748988ba5eb6769e31ae345059ee342bdf7a51423b93a"
+    },
+    {
+      "id": "adaptive-transfer-212",
+      "wave": 1,
+      "axis": "creative",
+      "side": -1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "bdcd8a81dc1c03283c011149144bdd3e2ca89ba9e7411d9b63c35c66b91aebde"
+    },
+    {
+      "id": "adaptive-transfer-072",
+      "wave": 1,
+      "axis": "reasoning",
+      "side": -1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "281cf5fe85a1f76eb1b62a09f3e23ca737176cd0d0b1dfc72dd46ef54abe5d15"
+    },
+    {
+      "id": "adaptive-data-045",
+      "wave": 1,
+      "axis": "steady",
+      "side": 1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "5746b5430146359cb7343946a864f510d206871af6f7f3c417fa662e2e507677"
+    },
+    {
+      "id": "adaptive-transfer-185",
+      "wave": 1,
+      "axis": "optimism",
+      "side": 1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "c6664d982f042f29808cae23dea4739c39cc6ec3bb46cb8dd9c10174b01eb7f8"
+    },
+    {
+      "id": "adaptive-transfer-021",
+      "wave": 1,
+      "axis": "initiative",
+      "side": 1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "6806d328434b2ae69d9f0dad530070849a50de2cceed06cc49ef0bb89e3d578b"
+    },
+    {
+      "id": "adaptive-transfer-091",
+      "wave": 1,
+      "axis": "social",
+      "side": -1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "9b4c1f7b3f993d058e6630dca8291adba2c2d46577854fb2fa8c24ebdf0f5dd4"
+    },
+    {
+      "id": "adaptive-data-012",
+      "wave": 1,
+      "axis": "money",
+      "side": 1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "16660d4460d7610948cfe249cef9264bae2af8f3600c17d977e8ad3dd712d8c1"
+    },
+    {
+      "id": "adaptive-data-107",
+      "wave": 1,
+      "axis": "agency",
+      "side": -1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "f704441f07cf537c1cc69860eee9a0277ae98a56f253b1b1b59f2f1e01e7fad8"
+    },
+    {
+      "id": "adaptive-transfer-074",
+      "wave": 1,
+      "axis": "people",
+      "side": 1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "bee560ab054b8221dee58b4941b97c8d7700fc1a030d9e2254b9383d1782466d"
+    },
+    {
+      "id": "adaptive-data-196",
+      "wave": 1,
+      "axis": "adaptive",
+      "side": 1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "516262a5d06399edb2253d4160d4b51006aef686b6acbb4b7e0a0b9d230cbbbc"
+    },
+    {
+      "id": "adaptive-transfer-092",
+      "wave": 1,
+      "axis": "inquiry",
+      "side": -1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "8ce476c6762d5025efab11789c855c52bd6dd3542ec9ead1301e4a0aef2d394d"
+    },
+    {
+      "id": "adaptive-transfer-160",
+      "wave": 1,
+      "axis": "learning",
+      "side": 1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "f1803171efed54a6247f20043a2337be28cb8046c5fb7168a5581bd9b11786ec"
+    },
+    {
+      "id": "adaptive-data-191",
+      "wave": 1,
+      "axis": "fairness",
+      "side": -1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "0f62a998284f995f25d1f88c00025c6fe9131872378fef0f7c52a3a25e2f3fdd"
+    },
+    {
+      "id": "adaptive-data-212",
+      "wave": 1,
+      "axis": "opportunity",
+      "side": -1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "f637158121923af4a5a5e86bb23ca56d7fa8a3f98dba9ec3420562ea448cc5c7"
+    },
+    {
+      "id": "adaptive-transfer-034",
+      "wave": 1,
+      "axis": "retention",
+      "side": 1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "21820a9ab33f7b80bafa11da9b3276b21215e30e38db05078ae7196cf1c8c01d"
+    },
+    {
+      "id": "adaptive-data-114",
+      "wave": 1,
+      "axis": "persist",
+      "side": -1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "2c89914b2657458c65e8611625fd81b53d176f6fa2fd73329d81b976385bd508"
+    },
+    {
+      "id": "adaptive-data-189",
+      "wave": 1,
+      "axis": "people",
+      "side": -1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "4a7114608586819183db1918bd82d2251ea4d01f47afc8804f7fe2b7af696e2b"
+    },
+    {
+      "id": "adaptive-transfer-205",
+      "wave": 1,
+      "axis": "operations",
+      "side": -1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "47f591a04297b24b9deec9c63c9aba772dba74ac2599e8f91ee52d1565910edf"
+    },
+    {
+      "id": "adaptive-data-195",
+      "wave": 1,
+      "axis": "resource",
+      "side": -1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "1f5ccf32e503f6e7e3334f3dec0f26742cd44296ff05e394d1ae4564b94f1041"
+    },
+    {
+      "id": "adaptive-transfer-113",
+      "wave": 1,
+      "axis": "nature",
+      "side": 1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "43e3cbbf3721d70254b464a9ae39a25ebe902cd52889946d1cd5095698f77017"
+    },
+    {
+      "id": "adaptive-data-125",
+      "wave": 1,
+      "axis": "craft",
+      "side": 1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "4f1a7754ceae47f6f45644c314e88ae7a34b359c527d3a95a7ccfdca9fa19a4a"
+    },
+    {
+      "id": "adaptive-data-150",
+      "wave": 1,
+      "axis": "perspective",
+      "side": -1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "8702d2c826157149f77b0b23e17cf8b7ea0191c2eb79308fcea1786f9961c470"
+    },
+    {
+      "id": "adaptive-data-042",
+      "wave": 1,
+      "axis": "travel",
+      "side": 1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "39a0b4c8f71718cae75a5661a04bdded0e8a9a9d527564d65283197505900cc6"
+    },
+    {
+      "id": "adaptive-transfer-172",
+      "wave": 1,
+      "axis": "lead",
+      "side": -1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "b2ce3918e314de378d1727c8e243bdcd76dff423235d50c9b1db7ffbea0babed"
+    },
+    {
+      "id": "adaptive-data-035",
+      "wave": 1,
+      "axis": "reading",
+      "side": 1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "6968b8059608fae30f262fb2fead6dbedd774e1ce07ea52326c83b581021d1ed"
+    },
+    {
+      "id": "adaptive-data-216",
+      "wave": 1,
+      "axis": "order",
+      "side": -1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "c47a3076cfceea12deac9111d0ae98b2e5a3147dc90bbb1ca8531c2e9df65229"
+    },
+    {
+      "id": "adaptive-data-203",
+      "wave": 1,
+      "axis": "execute",
+      "side": 1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "fdc76261e1521e4f31626905dd902f0abe64784f8ee4fa3b7cb3661e97eff32b"
+    },
+    {
+      "id": "adaptive-data-176",
+      "wave": 1,
+      "axis": "persist",
+      "side": 1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "d5e8628c3456206bbbda1ebc186239588a57b5b10f34382cb4ef21d3c222d34b"
+    },
+    {
+      "id": "adaptive-transfer-128",
+      "wave": 1,
+      "axis": "movement",
+      "side": 1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "3f1e92495bafea3f7f1b3dfaaec0e054bf580e9d66e085f4e04d5fe4a4393948"
+    },
+    {
+      "id": "adaptive-data-091",
+      "wave": 1,
+      "axis": "systems",
+      "side": -1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "fd836088a09211110f1bc21ed8304c1633b80fbcb1bba8b3e85b112505826249"
+    },
+    {
+      "id": "adaptive-data-039",
+      "wave": 1,
+      "axis": "science",
+      "side": -1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "68635a5791fd4f348fa30ca2b1804ee115ec0e8f8bf58f773dd66b00fd6d787d"
+    },
+    {
+      "id": "adaptive-data-087",
+      "wave": 1,
+      "axis": "helping",
+      "side": 1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "0c40ea3b416857a5c58221384d09c4aa136d53f7f1641abb9b12c758b8290ce9"
+    },
+    {
+      "id": "adaptive-data-096",
+      "wave": 1,
+      "axis": "inquiry",
+      "side": 1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "bed6351418f56d572e267fcaa2f96f91cfaf8d366c10811c8a19a5c3867d4c8b"
+    },
+    {
+      "id": "adaptive-transfer-145",
+      "wave": 1,
+      "axis": "execute",
+      "side": -1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "21c78d8f1a5d802ed89358b813f71a62e9bd523fa6c694487480fa711200353e"
+    },
+    {
+      "id": "adaptive-data-025",
+      "wave": 1,
+      "axis": "agency",
+      "side": 1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "56421d0edb8a2ec3076c6cb76645e83f23b7c8b546ba04cbbcf4121e48485476"
+    },
+    {
+      "id": "adaptive-data-115",
+      "wave": 1,
+      "axis": "warmth",
+      "side": 1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "ee9cdc3ec4c2b145c18db3781cefe54741ef623431ccc832531268f86ab5e8f7"
+    },
+    {
+      "id": "adaptive-transfer-116",
+      "wave": 1,
+      "axis": "mentor",
+      "side": -1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "53accdccb1c00adb43ed581cdac988f944bbce6188bfbf5104d932d71abbdba4"
+    },
+    {
+      "id": "adaptive-transfer-080",
+      "wave": 1,
+      "axis": "enterprise",
+      "side": -1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "d78d66668704d314976b217aa5162bdaf90b20f6b6fd649c57fdbfc8002c87ca"
+    },
+    {
+      "id": "adaptive-data-168",
+      "wave": 1,
+      "axis": "operations",
+      "side": 1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "39af9dcb40a7e1d9d5c136bb1404ea5d09a8be768a0b0573c51d2d1d610d9ed5"
+    },
+    {
+      "id": "adaptive-data-072",
+      "wave": 1,
+      "axis": "mentor",
+      "side": 1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "917c259d0bc1983e2bae9dd456e19058117e5e76b8b60f4d30f77276f1f61fc8"
+    },
+    {
+      "id": "adaptive-data-033",
+      "wave": 1,
+      "axis": "media",
+      "side": -1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "d611e45eec2fe48411c4932257ee8868e3f3744746f6b837f004fcce7df752f2"
+    },
+    {
+      "id": "adaptive-data-199",
+      "wave": 1,
+      "axis": "adaptive",
+      "side": -1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "75f7e9166cfe7d14b553b50c6f81bff21d076bba5927fba8fbfaffccec211c1e"
+    },
+    {
+      "id": "adaptive-data-162",
+      "wave": 1,
+      "axis": "team",
+      "side": -1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "564a859dccec0f47b6bb70e4fd1ab5abe3a7c5ecf183b0232549b764db5a873e"
+    },
+    {
+      "id": "adaptive-transfer-200",
+      "wave": 1,
+      "axis": "risk",
+      "side": 1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "14595be686a31f25dc9bb2cc7b260a41c6ccba4063016a7c6a21424f52fee8eb"
+    },
+    {
+      "id": "adaptive-transfer-199",
+      "wave": 1,
+      "axis": "lead",
+      "side": 1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "db811bc0c1ea8160445a3b59000352eff273b5923f8af7bef9f16e9455e28399"
+    },
+    {
+      "id": "adaptive-data-099",
+      "wave": 1,
+      "axis": "achievement",
+      "side": 1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "95b43c1db8d8b0cb3b221313ab47462cc95c7ef107c05835b7bb950fbe4eaa8c"
+    },
+    {
+      "id": "adaptive-data-026",
+      "wave": 1,
+      "axis": "retention",
+      "side": -1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "087da10d28a4f64275fedf2965e334da2f902f6e48358542012bd37c6b9c3783"
+    },
+    {
+      "id": "adaptive-data-057",
+      "wave": 1,
+      "axis": "warmth",
+      "side": -1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "b0137fbbeafbbe0b0fd324b4e14402f4b7adb28f9bcf4472784879944cc762b2"
+    },
+    {
+      "id": "adaptive-transfer-096",
+      "wave": 1,
+      "axis": "practical",
+      "side": 1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "f54df15bb8aa9df88f9c9b8b08c69ceeece1f9bf03112185885adbd974b6ac21"
+    },
+    {
+      "id": "adaptive-transfer-088",
+      "wave": 1,
+      "axis": "mediate",
+      "side": 1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "95a1be74f9d273c8284da4c4f9ed304eb728031f7f5e659b2c10cc8f893c0e40"
+    },
+    {
+      "id": "adaptive-transfer-018",
+      "wave": 1,
+      "axis": "resource",
+      "side": 1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "01f34eb1dd757f39629cc916396163edf2cbc8f777b93befd72ae3e21c0b52ec"
+    },
+    {
+      "id": "adaptive-transfer-206",
+      "wave": 1,
+      "axis": "enterprise",
+      "side": 1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "2d43b7fa3f6c695b797a6557409a56296b6238a866a6b4c1a24c2861efbe959f"
+    },
+    {
+      "id": "adaptive-data-197",
+      "wave": 1,
+      "axis": "optimism",
+      "side": -1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "8c5f852d3af1d982d9fe796df5ba1aaa6a2734240af8adbab359804210a05245"
+    },
+    {
+      "id": "adaptive-transfer-155",
+      "wave": 1,
+      "axis": "media",
+      "side": 1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "d2e99592bee5c22162e5257904960a3f5a116affcaf9d2b8962ff93dac99b282"
+    },
+    {
+      "id": "adaptive-transfer-063",
+      "wave": 1,
+      "axis": "team",
+      "side": 1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "3f3f2f36d4cff80153b5eea5b9833adfd3460f757e6f6563d28d30cc4be461ac"
+    },
+    {
+      "id": "adaptive-transfer-019",
+      "wave": 1,
+      "axis": "languages",
+      "side": 1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "d2c71526d660caae587d057e8a7a0c432b29d21b58edc08128566f84f0473b4e"
+    },
+    {
+      "id": "adaptive-data-130",
+      "wave": 1,
+      "axis": "travel",
+      "side": -1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "06ea6e13f3a86b08b6b0a1d115eb3287783689f964d3e3228be28c4611006e21"
+    },
+    {
+      "id": "adaptive-transfer-022",
+      "wave": 1,
+      "axis": "initiative",
+      "side": -1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "e579cb0120dc0972c004d55b7122458f15ed9885ab94fb69018825d8a10b934c"
+    },
+    {
+      "id": "adaptive-transfer-066",
+      "wave": 1,
+      "axis": "marketing",
+      "side": 1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "50724d61a1393c3c9a2cbc853c359d9f2d769a971f025333fabbb62702b500e8"
+    },
+    {
+      "id": "adaptive-data-165",
+      "wave": 1,
+      "axis": "reasoning",
+      "side": 1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "19213e208b6edfdde012c3297ea7ac692f824c387b1fa7508dd130107fa23103"
+    },
+    {
+      "id": "adaptive-transfer-026",
+      "wave": 1,
+      "axis": "open",
+      "side": -1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "3927bbf3de0013e63075aba945bfc2f76e799e16bc7b36342dbd7ad5478e34a9"
+    },
+    {
+      "id": "adaptive-transfer-203",
+      "wave": 1,
+      "axis": "community",
+      "side": -1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "1bbebc80a9fef6ebd886d546ffd6a5140ed87bb047e06827a5288a79f70c6fd7"
+    },
+    {
+      "id": "adaptive-transfer-109",
+      "wave": 1,
+      "axis": "humanities",
+      "side": 1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "0b914845d00a31456346fa14d0717199caa721c26dc7deb687362b03b771af88"
+    },
+    {
+      "id": "adaptive-transfer-099",
+      "wave": 1,
+      "axis": "movement",
+      "side": -1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "b3acaef8c7d932bf85841d1018a6ef87179bc5216e977e4faae37be10b1510d7"
+    },
+    {
+      "id": "adaptive-data-145",
+      "wave": 1,
+      "axis": "humanities",
+      "side": -1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "df026f5c602628ee6e83f979ccd8399e3839c5c547aa49501d0c301cbb44d608"
+    },
+    {
+      "id": "adaptive-data-161",
+      "wave": 1,
+      "axis": "practical",
+      "side": -1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "eca00732a804a699e7396d250d344dc3a5ac23c8e1ac22279c2a62dec6f8b0e4"
+    },
+    {
+      "id": "adaptive-data-184",
+      "wave": 1,
+      "axis": "helping",
+      "side": -1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "27a734915812d9823ca0a2a7876d981c859a858e1f53bc647f7255a9f4c55ae2"
+    },
+    {
+      "id": "adaptive-data-211",
+      "wave": 1,
+      "axis": "systems",
+      "side": 1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "f25fe59e0745c5a954ec8e1b57e91f9db59fdfdcec267f57a9f21530080be335"
+    },
+    {
+      "id": "adaptive-data-154",
+      "wave": 1,
+      "axis": "sales",
+      "side": 1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "fd05f1bde8be33d0dfc0aa4c2652a18e9f84137a2e46b2975d0b5ab7328eed3b"
+    },
+    {
+      "id": "adaptive-transfer-052",
+      "wave": 1,
+      "axis": "craft",
+      "side": -1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "54f0499c50a14edb3f091e91d702c880bae77711d9d86bce2c6075de3a47ebdf"
+    },
+    {
+      "id": "adaptive-transfer-068",
+      "wave": 1,
+      "axis": "arts",
+      "side": 1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "45949a032407a0bd7b4d8de12b578f97ce91cd161339a66a09dc9fb6b3ba413a"
+    },
+    {
+      "id": "adaptive-data-194",
+      "wave": 1,
+      "axis": "steady",
+      "side": -1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "a8f30649b1742a4d2ba1221e680a2f5e1e3209aba6261b2af586f9dd8bcdc5c8"
+    },
+    {
+      "id": "adaptive-data-187",
+      "wave": 1,
+      "axis": "reading",
+      "side": -1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "da29aeaf256f731ce56896d20e5931548995316bbf6bf62177db159273a410fe"
+    },
+    {
+      "id": "adaptive-data-085",
+      "wave": 1,
+      "axis": "community",
+      "side": 1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "7ee0ea022f8c537b0219e479499f04def00152d1adc9459e8abb12b650b65935"
+    },
+    {
+      "id": "adaptive-transfer-174",
+      "wave": 2,
+      "axis": "reasoning",
+      "side": -1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "97903dcd8a50a34226523e6db4163e4a8543daf37ec4397a51795a14bb679adb"
+    },
+    {
+      "id": "adaptive-data-061",
+      "wave": 2,
+      "axis": "inquiry",
+      "side": 1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "c70a8ca42c8b8d164d39c7a6de2d63367b3bcea5a044b3bf4b49e4a3cbe708b5"
+    },
+    {
+      "id": "adaptive-transfer-029",
+      "wave": 2,
+      "axis": "craft",
+      "side": -1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "c1297e641123b3908e9c2c12dab006125f7196ceaae37f3b3e685aae4e8ff5c6"
+    },
+    {
+      "id": "adaptive-data-016",
+      "wave": 2,
+      "axis": "languages",
+      "side": -1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "af3aaac50349198183acd9b70b5d2ff10d21686e0e22fa3d483423b603788f2a"
+    },
+    {
+      "id": "adaptive-transfer-154",
+      "wave": 2,
+      "axis": "risk",
+      "side": 1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "14617d41cfb003d0f043119d13b4f7edd4b07d46de9f6532ee47f5d7eb563d17"
+    },
+    {
+      "id": "adaptive-data-023",
+      "wave": 2,
+      "axis": "resource",
+      "side": -1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "4b44c90d8eda6669600c631220eb051de35a650aaf901645a1b2581a3e65bf7d"
+    },
+    {
+      "id": "adaptive-transfer-028",
+      "wave": 2,
+      "axis": "purpose",
+      "side": 1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "1ec21139c98d85cc8d15a85f99ddd58acf1dd42ed6994a4882a7f3ba5e66ca49"
+    },
+    {
+      "id": "adaptive-transfer-202",
+      "wave": 2,
+      "axis": "science",
+      "side": -1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "5a86a0295b3ae7c0b1406ac2533a00554bcfa0b85df57d3751356be5fc6acca4"
+    },
+    {
+      "id": "adaptive-data-094",
+      "wave": 2,
+      "axis": "product",
+      "side": -1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "7b59317baa8eae1180052d7314cdec09ea4651611a00c5214b6c10b7f0eb40e1"
+    },
+    {
+      "id": "adaptive-transfer-106",
+      "wave": 2,
+      "axis": "opportunity",
+      "side": -1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "2bef72603c0e04d9475d47dfe61112ed8e0dd67c0e3a72f0aff3ce4ef2eb6d05"
+    },
+    {
+      "id": "adaptive-transfer-007",
+      "wave": 2,
+      "axis": "perspective",
+      "side": 1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "67990e77398698b12bef2006c91f1baa2a238104b8c6a986f066d2267d6774a1"
+    },
+    {
+      "id": "adaptive-data-170",
+      "wave": 2,
+      "axis": "execute",
+      "side": 1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "9c9bd7668c790aef4280c7f1bc34472f4991ae741b58184798d2f8337df9ef4e"
+    },
+    {
+      "id": "adaptive-transfer-102",
+      "wave": 2,
+      "axis": "opportunity",
+      "side": 1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "c1689669d981b6ee5ecf3b5a9e3512d1176c36fd49b98be00bb6a4d783d0435a"
+    },
+    {
+      "id": "adaptive-transfer-214",
+      "wave": 2,
+      "axis": "inquiry",
+      "side": -1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "6e42be8d0af8505ae3f05c4673e67c5149333880de09ce2371b0a69e43d032e4"
+    },
+    {
+      "id": "adaptive-data-013",
+      "wave": 2,
+      "axis": "order",
+      "side": 1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "0315af0cd9ea9fa5209d7307f500ab20c5799e0db3a1a08c0dc9f76496430230"
+    },
+    {
+      "id": "adaptive-data-043",
+      "wave": 2,
+      "axis": "creative",
+      "side": -1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "5b16366e39af617b2facc5955baf1df48c9ab37d239f0d891178480402a016a1"
+    },
+    {
+      "id": "adaptive-transfer-170",
+      "wave": 2,
+      "axis": "team",
+      "side": 1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "f4125da019f96d7f782ed095479b40c6156f14a587c2779c0979aa6571a7c9a6"
+    },
+    {
+      "id": "adaptive-data-169",
+      "wave": 2,
+      "axis": "systems",
+      "side": -1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "90fcb96d351d2fcb5376701e673e5b126936d9b8d4fee724f74ddc3d418f38d0"
+    },
+    {
+      "id": "adaptive-transfer-157",
+      "wave": 2,
+      "axis": "open",
+      "side": 1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "79f45a39197d29f911d0856d1027ee8739a0334eddd8725dc07c00ba538b1b50"
+    },
+    {
+      "id": "adaptive-data-077",
+      "wave": 2,
+      "axis": "lead",
+      "side": 1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "126ec9829733b92ce7ae2d708c3e5cbcef5234385ab82914f09472216ab89a1d"
+    },
+    {
+      "id": "adaptive-data-055",
+      "wave": 2,
+      "axis": "fairness",
+      "side": -1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "e18698487aafd692e6c7ddc1cf8e7595b0ac29391d9da635539fd1cbc0b3757e"
+    },
+    {
+      "id": "adaptive-transfer-013",
+      "wave": 2,
+      "axis": "people",
+      "side": -1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "849fab8f133dcaaa5ca33db96832f429c1c0d2c4f6b67bceb56c085de38c81c8"
+    },
+    {
+      "id": "adaptive-transfer-192",
+      "wave": 2,
+      "axis": "mediate",
+      "side": -1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "d33ba1b84c2a2fbea8145ddeb347712f87f6a8f02b031af84982c281c49ace4f"
+    },
+    {
+      "id": "adaptive-data-010",
+      "wave": 2,
+      "axis": "team",
+      "side": -1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "1acd3c18a049364883964e7e090e9387925efe9f7671981b9ac9ee7097b75cad"
+    },
+    {
+      "id": "adaptive-data-209",
+      "wave": 2,
+      "axis": "science",
+      "side": 1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "4cc4d9622290811de305bed2180877bf79f3b8ffa24edcaa3bd09da4be8a3014"
+    },
+    {
+      "id": "adaptive-transfer-062",
+      "wave": 2,
+      "axis": "adaptive",
+      "side": 1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "4207a88b29bbf65272a8c184387c737d437eb970007d1661abb29b3bc35ab74c"
+    },
+    {
+      "id": "adaptive-transfer-081",
+      "wave": 2,
+      "axis": "care",
+      "side": 1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "8bf606aca0fb00cd9d5494b701a2e2980bb939bf0db5a0e59b17cb4c95117eb3"
+    },
+    {
+      "id": "adaptive-transfer-069",
+      "wave": 2,
+      "axis": "marketing",
+      "side": -1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "f2a06d49b70e512600b60a74fc88168e441d2781d4a4936e7495897515326107"
+    },
+    {
+      "id": "adaptive-data-021",
+      "wave": 2,
+      "axis": "experiment",
+      "side": 1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "3512a71fe934ae25bf287d800cdc3657211a36b2da77b9d30c9fbd5a928bfe6a"
+    },
+    {
+      "id": "adaptive-data-024",
+      "wave": 2,
+      "axis": "enterprise",
+      "side": 1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "920d96dedc54c734f4516906d43d402fa958414977d680dcec84bc6538a597ca"
+    },
+    {
+      "id": "adaptive-data-051",
+      "wave": 2,
+      "axis": "achievement",
+      "side": -1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "8dff01e7b3ee8bdc52986490b579065686abc98db1ec78fc7a42d2117414632c"
+    },
+    {
+      "id": "adaptive-data-047",
+      "wave": 2,
+      "axis": "agency",
+      "side": 1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "4cd448127869d686ecbb8d28c1068e3b673474f3ad0a5189d189a2830ac7aa03"
+    },
+    {
+      "id": "adaptive-transfer-129",
+      "wave": 2,
+      "axis": "warmth",
+      "side": -1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "5cd924705746be757bbbf549792503f991b493d9a82d96c1dd3686e350951014"
+    },
+    {
+      "id": "adaptive-data-156",
+      "wave": 2,
+      "axis": "purpose",
+      "side": -1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "7b9426011c584432798e0e54ddd4055acf3ccdf0ee5c719e416e48d756caa508"
+    },
+    {
+      "id": "adaptive-transfer-098",
+      "wave": 2,
+      "axis": "reasoning",
+      "side": 1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "d980e76f097b2f65422738fa266265d323a530f5fca20186a40bf40d3d180e6b"
+    },
+    {
+      "id": "adaptive-transfer-201",
+      "wave": 2,
+      "axis": "mediate",
+      "side": 1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "c0987805ad520ff7315b47eed420507e6c59a1c3dd422f4a00a1af63ae6c06fd"
+    },
+    {
+      "id": "adaptive-transfer-173",
+      "wave": 2,
+      "axis": "media",
+      "side": 1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "dfe0fe5f07ac1fd68b19756fbc40df7b48a62961902f03d630996cf04f471420"
+    },
+    {
+      "id": "adaptive-transfer-131",
+      "wave": 2,
+      "axis": "learning",
+      "side": 1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "a1f330dbdfff0d2470b0068ace94ab2425f8c9507e7046fdc903b85a28c599ab"
+    },
+    {
+      "id": "adaptive-transfer-073",
+      "wave": 2,
+      "axis": "initiative",
+      "side": 1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "51a7f7b6c2ce6c6afe02843f9bf47ca7789c81407451e27d498ea4e7f7b48aa9"
+    },
+    {
+      "id": "adaptive-transfer-144",
+      "wave": 2,
+      "axis": "lead",
+      "side": -1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "17a63f459731cde477d1b2da3f138bd33ce5d7ef2baaf01a19a99641fbe2d8c2"
+    },
+    {
+      "id": "adaptive-transfer-175",
+      "wave": 2,
+      "axis": "horizon",
+      "side": -1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "40e0a8063db9a887f1f5bf27004c8dbb929ffae35fba41aa089f97ba6ca0fb55"
+    },
+    {
+      "id": "adaptive-transfer-130",
+      "wave": 2,
+      "axis": "money",
+      "side": 1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "0c95504b37f6d374291997652850f6bed54178635eb9684d1d30967d8b13012b"
+    },
+    {
+      "id": "adaptive-transfer-177",
+      "wave": 2,
+      "axis": "craft",
+      "side": 1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "40af950b0e33da04d0b6f0f628efc5af3c7b76daf23e2dcb4be5490c9608976e"
+    },
+    {
+      "id": "adaptive-data-027",
+      "wave": 2,
+      "axis": "horizon",
+      "side": 1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "1bfbc1981dd69e82029390693945b51d0778882fe1a94d9b6d458175b81091e3"
+    },
+    {
+      "id": "adaptive-transfer-079",
+      "wave": 2,
+      "axis": "nature",
+      "side": -1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "e5322d40cc15f3f51d6017e73ff4e4094522678b08eee268d2abc27befc44b29"
+    },
+    {
+      "id": "adaptive-data-111",
+      "wave": 2,
+      "axis": "sales",
+      "side": -1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "a4a15e8eaf087e0c7d8ccf06d7327ec4d1633717db1374a2de1bf9792d24b6f4"
+    },
+    {
+      "id": "adaptive-data-112",
+      "wave": 2,
+      "axis": "optimism",
+      "side": -1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "700e463e8f2c0288310c9964db3a8fdeea5c67bc162d6fa6af0f1d8de8109745"
+    },
+    {
+      "id": "adaptive-transfer-040",
+      "wave": 2,
+      "axis": "experiment",
+      "side": -1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "f37abb1e410332136004f0709c0956bd1d8ffe95e06b2ab9172c5216e56e7416"
+    },
+    {
+      "id": "adaptive-transfer-137",
+      "wave": 2,
+      "axis": "languages",
+      "side": 1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "462a5f28e4f235d6be96ab763278c2591a0ca8eacc4eadb3b1e930d9f0200c2a"
+    },
+    {
+      "id": "adaptive-transfer-042",
+      "wave": 2,
+      "axis": "perspective",
+      "side": -1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "97e552ea3ed1af9a80e8495110c276fbcdc3b1bd2b144afba77bc55240a00f9b"
+    },
+    {
+      "id": "adaptive-data-050",
+      "wave": 2,
+      "axis": "marketing",
+      "side": 1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "e3a6714510e9dcbe9f9a0c5b81cbb79d147ce43530dbbe53d1d4dcb86e17a2a3"
+    },
+    {
+      "id": "adaptive-data-001",
+      "wave": 2,
+      "axis": "trust",
+      "side": 1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "6349f598a051d6ab18bd17faf1c9f59e6b113dcf04d6ec1d5c8844028f66b752"
+    },
+    {
+      "id": "adaptive-data-141",
+      "wave": 2,
+      "axis": "reading",
+      "side": 1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "d13b2d6521133942fa7091c77a47c5005676d5aa4d5c66a7c15340c1e516ffe0"
+    },
+    {
+      "id": "adaptive-transfer-148",
+      "wave": 2,
+      "axis": "operations",
+      "side": 1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "9c5ac1354cc4a63eec228e6f1e4a51979ef9611d1c05e2ebba5edd6f063a72b1"
+    },
+    {
+      "id": "adaptive-data-193",
+      "wave": 2,
+      "axis": "agency",
+      "side": -1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "a2ed736b4b5f21de8485adc0edbe1def53c3a6b7cc1848ed7ca42e617ed76bff"
+    },
+    {
+      "id": "adaptive-transfer-050",
+      "wave": 2,
+      "axis": "security",
+      "side": -1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "5c994b06595ae8b2895f2747b4255923891800df5a261fd91d0a38757601f61f"
+    },
+    {
+      "id": "adaptive-transfer-002",
+      "wave": 2,
+      "axis": "creative",
+      "side": 1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "5ec9c22b7cc9d39ccf7aba912ffb169f0a78b1c52454cea6753f411eb45181ad"
+    },
+    {
+      "id": "adaptive-data-034",
+      "wave": 2,
+      "axis": "fairness",
+      "side": 1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "cf1e347e1466f239777dd08a86a2027539bc614ba7e04929a9a0895ec09408db"
+    },
+    {
+      "id": "adaptive-transfer-204",
+      "wave": 2,
+      "axis": "mentor",
+      "side": -1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "23dbf009f4bdab9b88cfad9f02fee6382f08f14ba27c2aca8141ecfe71735871"
+    },
+    {
+      "id": "adaptive-transfer-183",
+      "wave": 2,
+      "axis": "autonomy",
+      "side": -1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "c8ad7cc0e7e834a7847320e6ccfa5631f2a067ec2f909730d5314042efd8fea2"
+    },
+    {
+      "id": "adaptive-transfer-084",
+      "wave": 2,
+      "axis": "money",
+      "side": -1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "f1db319945a90edd6e188ddf50981099035a5a57878421cf72a68a3ff720d68b"
+    },
+    {
+      "id": "adaptive-data-138",
+      "wave": 2,
+      "axis": "trust",
+      "side": -1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "4aaff9228ad3593be1ad2fb170b60fd1c110543503628ce299caf9c715eced33"
+    },
+    {
+      "id": "adaptive-data-028",
+      "wave": 2,
+      "axis": "practical",
+      "side": 1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "376c883bc1c9115c761b92865d6375a139b453b7359fb963772d29170d10bb74"
+    },
+    {
+      "id": "adaptive-transfer-087",
+      "wave": 2,
+      "axis": "community",
+      "side": 1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "373f1b5930ebae89979ac865e52dbc95fa2064aa853ab53093be0876c32d5641"
+    },
+    {
+      "id": "adaptive-data-004",
+      "wave": 2,
+      "axis": "community",
+      "side": -1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "4dc942d5f2906a46dad2b0c9cdd975457d35cd2659fa3373eeabca6d95430c5f"
+    },
+    {
+      "id": "adaptive-transfer-119",
+      "wave": 2,
+      "axis": "helping",
+      "side": 1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "2e9f4663f550f031347530f81cc491a5fe8749ff93d7a450c51e51ea5ef4b976"
+    },
+    {
+      "id": "adaptive-data-208",
+      "wave": 2,
+      "axis": "persist",
+      "side": 1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "f3ba6f4f675ae3b8990a27480c684d6f6ebdf206872fc3431797dd57a151f744"
+    },
+    {
+      "id": "adaptive-data-149",
+      "wave": 2,
+      "axis": "arts",
+      "side": -1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "2c771018a7e40c2675724541b0b525c9d112f4cda94cb0b3b0388f708a9ffe63"
+    },
+    {
+      "id": "adaptive-data-019",
+      "wave": 2,
+      "axis": "movement",
+      "side": -1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "7c77eee50ad4afdb506535d843e0563c2fb8241f243da521374974308c16f162"
+    },
+    {
+      "id": "adaptive-transfer-104",
+      "wave": 2,
+      "axis": "steady",
+      "side": 1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "3eb77a5c859a7112477573fe2d4abcb7f9e485a4e1a279cc925c7ebffd2963d4"
+    },
+    {
+      "id": "adaptive-data-104",
+      "wave": 2,
+      "axis": "operations",
+      "side": -1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "96e7ab820cc75996ed56036c9235611db2d12b8aefa78efa635af259e607ab64"
+    },
+    {
+      "id": "adaptive-transfer-211",
+      "wave": 2,
+      "axis": "care",
+      "side": -1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "32e474382d483a4876923121f9e7200d6b5f689c7ed22dc4d9fe9c88890cab02"
+    },
+    {
+      "id": "adaptive-data-214",
+      "wave": 2,
+      "axis": "travel",
+      "side": 1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "6fe4d46d1640eb372c107b23b946d8e26e2552af27685b8ffa837e9b9228d0f2"
+    },
+    {
+      "id": "adaptive-data-015",
+      "wave": 2,
+      "axis": "warmth",
+      "side": 1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "f56ddaa49f57e74e3672b8933778a1f9cd89b5b7fe77cd9b56db5425f0971ab7"
+    },
+    {
+      "id": "adaptive-transfer-194",
+      "wave": 2,
+      "axis": "people",
+      "side": 1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "23278c52938e4260e1100242ae63d51a233a32e45549f709aaab3accbb7b14ee"
+    },
+    {
+      "id": "adaptive-data-022",
+      "wave": 2,
+      "axis": "nature",
+      "side": 1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "9b12cc828f3178c4d5ccda5e9bae9a46dc54444a81087cfa4011c912a95a8de7"
+    },
+    {
+      "id": "adaptive-transfer-182",
+      "wave": 2,
+      "axis": "execute",
+      "side": -1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "190143856e6f63d8b8133bb82e3e8b8380c9f55fdadb06c65fddcb240ecb8e73"
+    },
+    {
+      "id": "adaptive-data-100",
+      "wave": 2,
+      "axis": "resource",
+      "side": 1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "955a96476177d519c438502101c8f0c21756148d0343bc36689fd7a81c68ac90"
+    },
+    {
+      "id": "adaptive-data-086",
+      "wave": 2,
+      "axis": "learning",
+      "side": -1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "58b739d94e6f0151f5991bde780df6967f80bfa6add401a312dc8a5438c8978c"
+    },
+    {
+      "id": "adaptive-transfer-135",
+      "wave": 2,
+      "axis": "initiative",
+      "side": -1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "e976fe1d5aac554d07dad3c34b1e314841a56f78c124716c5d0c4a74db3d4936"
+    },
+    {
+      "id": "adaptive-data-185",
+      "wave": 2,
+      "axis": "arts",
+      "side": 1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "d7acc1a3986d80dd01d1a01382bd1050e41aef39b58839590f6b2260786c9794"
+    },
+    {
+      "id": "adaptive-data-119",
+      "wave": 2,
+      "axis": "travel",
+      "side": -1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "37683fe0845a7b8e765704208d2352e2073cd2e93a5efd5c1cf7fc0cd5275993"
+    },
+    {
+      "id": "adaptive-data-153",
+      "wave": 2,
+      "axis": "retention",
+      "side": -1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "a13e39a3f6ebe87d8912cee7e9c84864dad8ea16972e709f76a184c177a7826f"
+    },
+    {
+      "id": "adaptive-data-073",
+      "wave": 2,
+      "axis": "media",
+      "side": -1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "1e3bd22b9e8f9761ae7e343eb40a586fd0298b7168216f6200488bd06ac1b668"
+    },
+    {
+      "id": "adaptive-transfer-093",
+      "wave": 2,
+      "axis": "mentor",
+      "side": 1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "07abeb69b9aedbeda75ebaf559708e2f3a94c5e70d3629d41c98c791f4802262"
+    },
+    {
+      "id": "adaptive-transfer-164",
+      "wave": 2,
+      "axis": "systems",
+      "side": 1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "7f4b81575d0973370224523e6f357b278161c833a7e22924829286d7986514fb"
+    },
+    {
+      "id": "adaptive-transfer-016",
+      "wave": 2,
+      "axis": "product",
+      "side": 1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "e39bfad85740c71f2d174ffe887f02ad5e7a7014a1170e6bcf9559245137eaf2"
+    },
+    {
+      "id": "adaptive-data-090",
+      "wave": 2,
+      "axis": "reading",
+      "side": -1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "09667698e8fe625c5f29a10f5b89a047ceddcb0b07ad82c25e76af9fe5f1d57c"
+    },
+    {
+      "id": "adaptive-data-074",
+      "wave": 2,
+      "axis": "helping",
+      "side": -1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "b86602939ca7546cf47fe545fa794ba97777c05bd5a91b33f7570ecaac281dd8"
+    },
+    {
+      "id": "adaptive-data-048",
+      "wave": 2,
+      "axis": "social",
+      "side": -1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "25f02c56d6d6a1a53f53fe8ce018cb14e66b65823228d6c65fc0a645981e928c"
+    },
+    {
+      "id": "adaptive-data-006",
+      "wave": 2,
+      "axis": "optimism",
+      "side": 1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "aac0412fb7cab58fa487c124456f41e076dcbcc4735c1c7d89227190bfc78070"
+    },
+    {
+      "id": "adaptive-transfer-207",
+      "wave": 2,
+      "axis": "security",
+      "side": 1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "39fd05b3b13b96424b2d1d821b24f59fe6849b44f44b2f0b3e1e813cc0c00b19"
+    },
+    {
+      "id": "adaptive-transfer-134",
+      "wave": 2,
+      "axis": "adaptive",
+      "side": -1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "9367e02b3852a29e03ac3c9e29a98a5bc734cd07d736f518056e5cc0026d89a7"
+    },
+    {
+      "id": "adaptive-transfer-011",
+      "wave": 2,
+      "axis": "humanities",
+      "side": 1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "d4dce3c5958915b4bdc098549698af4a902df0dad73b923526a1208fe114cca3"
+    },
+    {
+      "id": "adaptive-transfer-166",
+      "wave": 2,
+      "axis": "risk",
+      "side": -1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "3a18643d44a302c930241b9c7ce1ce44015bc1566b21ad58a6e8450fc065b076"
+    },
+    {
+      "id": "adaptive-data-173",
+      "wave": 2,
+      "axis": "retention",
+      "side": 1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "18a82e83e5601968a9fa6593d704ff10d656c408122d93995965894041fac93f"
+    },
+    {
+      "id": "adaptive-data-007",
+      "wave": 2,
+      "axis": "open",
+      "side": -1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "3b08a36220982572e1518c8f32b4682aac326dedfbc2b4167e529e0f4051bee6"
+    },
+    {
+      "id": "adaptive-data-098",
+      "wave": 2,
+      "axis": "movement",
+      "side": 1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "ee8d0f03f42639fbdf2a177721cd04bb6c93db96c169e7867e368e2f32ea3a12"
+    },
+    {
+      "id": "adaptive-transfer-187",
+      "wave": 2,
+      "axis": "social",
+      "side": 1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "0c605e0d43cf147641d452324ff256842b15d052a6ebd5cbd2b6016ddf07b6a1"
+    },
+    {
+      "id": "adaptive-transfer-089",
+      "wave": 2,
+      "axis": "order",
+      "side": -1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "784ec3cc5cacff81055e1101cea5923d5caa08677e306381a2da653ddefe4323"
+    },
+    {
+      "id": "adaptive-data-062",
+      "wave": 2,
+      "axis": "autonomy",
+      "side": 1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "07dc407d1cbf42dee2d80262fa4660242bd2cb3ffb818b01fa472ac7573eb077"
+    },
+    {
+      "id": "adaptive-data-127",
+      "wave": 2,
+      "axis": "persist",
+      "side": -1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "50d3d222cf0267dc3d410afc2d9adf6097ec42a9c9de22ffccab297230a3144a"
+    },
+    {
+      "id": "adaptive-data-095",
+      "wave": 2,
+      "axis": "steady",
+      "side": -1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "61ea7d3c8aaa921874f0029f666cb9e9117e6ddd2228939ff2abb5d34ad6c689"
+    },
+    {
+      "id": "adaptive-data-083",
+      "wave": 2,
+      "axis": "sales",
+      "side": 1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "407b564540e0665228659d0b13f56206fc586678ca3cf5fae5dee629cf4367bb"
+    },
+    {
+      "id": "adaptive-data-120",
+      "wave": 2,
+      "axis": "achievement",
+      "side": 1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "743450858317ae1d0d7df7a96fc16d6256960f391d332d7b7ac3e9cd303127a8"
+    },
+    {
+      "id": "adaptive-transfer-100",
+      "wave": 2,
+      "axis": "practical",
+      "side": -1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "ad79bf8626288cdc07f2745da6870bf341a1edb4122b0cccda45203571fce162"
+    },
+    {
+      "id": "adaptive-data-060",
+      "wave": 2,
+      "axis": "enterprise",
+      "side": -1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "1785079ba1d5c8370e00ad66f5a9e4fc0a7989aa8636ef276938b7d7207029f4"
+    },
+    {
+      "id": "adaptive-transfer-159",
+      "wave": 2,
+      "axis": "humanities",
+      "side": -1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "84fe8dc5ccb4f3c50a339753f572e17e56a180f4af19e2cff66b1691035cb2ee"
+    },
+    {
+      "id": "adaptive-data-201",
+      "wave": 3,
+      "axis": "practical",
+      "side": -1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "42549d0fd1fe562d2cb0f1094761639afac49e3e040fec24625feaa6803a21a1"
+    },
+    {
+      "id": "adaptive-transfer-097",
+      "wave": 3,
+      "axis": "risk",
+      "side": 1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "7ee9950398462c6a10698a0fa5ad9bb0428066ce300261731204c8fd8bf42f6c"
+    },
+    {
+      "id": "adaptive-data-202",
+      "wave": 3,
+      "axis": "science",
+      "side": 1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "683669033b8cbd4d8eea624574c895acf1f1b69363893688e9ea6b288e10dae3"
+    },
+    {
+      "id": "adaptive-transfer-055",
+      "wave": 3,
+      "axis": "trust",
+      "side": 1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "6c8888834f637b8f160c0e065744327a2f2e34b66ff9da612bfa404035bf3016"
+    },
+    {
+      "id": "adaptive-transfer-044",
+      "wave": 3,
+      "axis": "warmth",
+      "side": -1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "97075bd9cc151719c817d9b5b4040d561c715c49c7efe7d5de958d9d7528e2dd"
+    },
+    {
+      "id": "adaptive-transfer-165",
+      "wave": 3,
+      "axis": "helping",
+      "side": 1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "5556630acd3db108df8c7095a46d9b17423c88aa3efb248c80bb1d1892145ea0"
+    },
+    {
+      "id": "adaptive-transfer-051",
+      "wave": 3,
+      "axis": "movement",
+      "side": -1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "11548faf0c6de7a4e3231b4db17554bbea95c830a4429d6a980b8f8c3b380bd3"
+    },
+    {
+      "id": "adaptive-transfer-039",
+      "wave": 3,
+      "axis": "experiment",
+      "side": -1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "56f0cc0c1300607e899b749c96b7b5853f530c80f995a9053dbdb1ab7780fc66"
+    },
+    {
+      "id": "adaptive-transfer-049",
+      "wave": 3,
+      "axis": "optimism",
+      "side": -1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "6d0ff3e135381efb668979247149c96354a1f6e11dc5508c8d7cc4b52faef119"
+    },
+    {
+      "id": "adaptive-data-071",
+      "wave": 3,
+      "axis": "science",
+      "side": -1,
+      "prompt": "bf54adeec4cda2f95cacfe6717184f9c54250a88a908e461bfeef7bbadfe6d47",
+      "background": "ff383430e91c5da3fa748c1c598dc8c198927700d89fa0bc802c1ea32b66f322"
+    },
+    {
+      "id": "adaptive-transfer-180",
+      "wave": 3,
+      "axis": "operations",
+      "side": 1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "e6941f0feb34d68269cad7b480caef36f126b8ba5d054496ac7adae54c36223a"
+    },
+    {
+      "id": "adaptive-data-067",
+      "wave": 3,
+      "axis": "autonomy",
+      "side": -1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "ea3e1dd1e0f3f50aabaec36f106bd8d025984a3dac0e72509c3f6e09b8ecf75e"
+    },
+    {
+      "id": "adaptive-data-036",
+      "wave": 3,
+      "axis": "travel",
+      "side": 1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "4a2110513e832bd792320130b53287cfda25a3e9c021badfc378e968317010ac"
+    },
+    {
+      "id": "adaptive-transfer-009",
+      "wave": 3,
+      "axis": "systems",
+      "side": -1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "b14f335664e2af5eff2d813d09d5961efaaf410b672d77e3455ffc1c6e6a5f59"
+    },
+    {
+      "id": "adaptive-transfer-024",
+      "wave": 3,
+      "axis": "persist",
+      "side": -1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "ab2dd479fca9551e6073afea603611e0972c081f60601242f875f3d2366c7a3a"
+    },
+    {
+      "id": "adaptive-data-126",
+      "wave": 3,
+      "axis": "care",
+      "side": 1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "1b62d10cde6b2c7749a88cd4417708ae7a76a86a86a4c07e292d21e921c7b878"
+    },
+    {
+      "id": "adaptive-transfer-195",
+      "wave": 3,
+      "axis": "arts",
+      "side": -1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "a10213948a27cf8950206ab7549a74e98086b25dd8b6e77359d9860f68d908fd"
+    },
+    {
+      "id": "adaptive-data-054",
+      "wave": 3,
+      "axis": "fairness",
+      "side": -1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "b715b0e2b4a4f6725c4bb5bb5513436fee2241dd27120d45bbf3f1cc6ca1ce82"
+    },
+    {
+      "id": "adaptive-data-158",
+      "wave": 3,
+      "axis": "perspective",
+      "side": 1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "e1b8a2660152e6153b64b20ec2e082933b7f0497d1a716ba564ce30beb576263"
+    },
+    {
+      "id": "adaptive-data-064",
+      "wave": 3,
+      "axis": "execute",
+      "side": -1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "294de6e4bd98b70ba240475187fbe2bbd65f64231e6083be4683c1706e6a9dfa"
+    },
+    {
+      "id": "adaptive-transfer-037",
+      "wave": 3,
+      "axis": "nature",
+      "side": -1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "ffef674d75ce15d14518fefdd042524f110f2d5fde394998015bb3619ca2868e"
+    },
+    {
+      "id": "adaptive-transfer-151",
+      "wave": 3,
+      "axis": "order",
+      "side": 1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "9b1955a15b0937166ca2a15d97106d80c015ed6771d7be77ebc60fb27bfcf5e5"
+    },
+    {
+      "id": "adaptive-data-204",
+      "wave": 3,
+      "axis": "money",
+      "side": -1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "76b5e70fdd360761b6cced855bd4a14a391b0082bab5975be512e20ee24d1e8a"
+    },
+    {
+      "id": "adaptive-data-134",
+      "wave": 3,
+      "axis": "movement",
+      "side": 1,
+      "prompt": "2272c589f2fc1f312423c28afc7bf04b18d015f83bb04438f077a366c8f1352b",
+      "background": "1f3302e5620085fd1dfa4d688b7b486a752e3363a385a81ef67688a7dac979d4"
+    },
+    {
+      "id": "adaptive-transfer-056",
+      "wave": 3,
+      "axis": "people",
+      "side": 1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "50fd9886f3741aa043fe0bff6a3bae7772ae44bfdd387ccef83983d3a250f333"
+    },
+    {
+      "id": "adaptive-transfer-147",
+      "wave": 3,
+      "axis": "persist",
+      "side": 1,
+      "prompt": "d019037ed210d988b09cf3f5e41d699fddd99c608f03e1a7e3ee0260b7e20745",
+      "background": "4bd6e5fd2bf13ccbd22c686e64b135f23befd784e60e54e570067b352250d06c"
+    },
+    {
+      "id": "adaptive-data-135",
+      "wave": 3,
+      "axis": "steady",
+      "side": -1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "f9ffe464d3c1536ab6b5a5430b63ddeaa05963013db32af9d7808a3f1115e0cd"
+    },
+    {
+      "id": "adaptive-data-031",
+      "wave": 3,
+      "axis": "product",
+      "side": -1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "1e339aab4a57ac2ddca179620ee216418ed53a5956e93faeeb2194aea7063f4a"
+    },
+    {
+      "id": "adaptive-transfer-003",
+      "wave": 3,
+      "axis": "reading",
+      "side": -1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "51671dbb3fa4007c3345235a98634ab28c8714444178054a9ce14ce34184c563"
+    },
+    {
+      "id": "adaptive-transfer-053",
+      "wave": 3,
+      "axis": "execute",
+      "side": 1,
+      "prompt": "8d3c8c9b822d0136ae9ac1f203908eab544a50bc5c7b4dd35e259312acfdc7b8",
+      "background": "9c1579952a546c4f709c820c60dfae755dc32f2b078536bc62d76c4cc039629d"
+    },
+    {
+      "id": "adaptive-transfer-035",
+      "wave": 3,
+      "axis": "marketing",
+      "side": 1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "1febd3576b2f74bf614398a29f5034d1361b537a7e389b6f97da00edfdddd82c"
+    },
+    {
+      "id": "adaptive-data-037",
+      "wave": 3,
+      "axis": "product",
+      "side": 1,
+      "prompt": "1dfdba375b9bba4f89300fd5807b4a2a65268e200522c5594ebb0eb99adbdab7",
+      "background": "ba56b72f0f3ca47c09d93d30f509cc38cb55d4230503a6cfa060b73514aa03c7"
+    },
+    {
+      "id": "adaptive-transfer-060",
+      "wave": 3,
+      "axis": "inquiry",
+      "side": 1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "3edafc1b2d43ea83c6a725204e02c6361e6788674845f29b6b59b62288037050"
+    },
+    {
+      "id": "adaptive-data-076",
+      "wave": 3,
+      "axis": "mentor",
+      "side": -1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "841ee43c5a2e6afe6993d403982e27236368c1aebcd8f87256d2b1962556ef6e"
+    },
+    {
+      "id": "adaptive-transfer-191",
+      "wave": 3,
+      "axis": "community",
+      "side": -1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "8c68a767cd8b349c448819c0e589dd657ad1ea9b714c7189efe050b0b70797dc"
+    },
+    {
+      "id": "adaptive-transfer-193",
+      "wave": 3,
+      "axis": "operations",
+      "side": -1,
+      "prompt": "6bf1f73ef15787d20479c23d162930a1d793d052b5fad6d41ff52ecefb8e25cb",
+      "background": "6884f86d36bb67c801665da62bf9d1ca2189399dc61fa874e68da710129d0641"
+    },
+    {
+      "id": "adaptive-transfer-162",
+      "wave": 3,
+      "axis": "enterprise",
+      "side": -1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "0dbad5377aa90e28b2c02c1c74bd7741e789641a3012a9cb09daa30594337efb"
+    },
+    {
+      "id": "adaptive-data-044",
+      "wave": 3,
+      "axis": "arts",
+      "side": 1,
+      "prompt": "414dd5d3e9ed150f714c2d8997ac9c3e4cdfc0b8e5406495b467cc7c1c686695",
+      "background": "93223f9680975ddabc685772e6fea9db249eef8a1bfb66b446f8b2a7c95acb46"
+    },
+    {
+      "id": "adaptive-transfer-048",
+      "wave": 3,
+      "axis": "social",
+      "side": 1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "b11df1d15d7bc218bfdb23434397b923db629420f28260e9f67ff73678512edf"
+    },
+    {
+      "id": "adaptive-data-166",
+      "wave": 3,
+      "axis": "open",
+      "side": 1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "e6a0c51191db96add784b65eef4504fd82eff77833a820f3fe1b98bbcc8565d7"
+    },
+    {
+      "id": "adaptive-data-082",
+      "wave": 3,
+      "axis": "initiative",
+      "side": 1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "81f06b3d44e2b54449cfcff8ea3607c1fc983205ed85de87c7a5fb809006bfab"
+    },
+    {
+      "id": "adaptive-data-174",
+      "wave": 3,
+      "axis": "retention",
+      "side": -1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "4da0e2ebdbcd4c14d5a887da1abcb864a9eff74c775d9f11c78c262b428f27d5"
+    },
+    {
+      "id": "adaptive-data-041",
+      "wave": 3,
+      "axis": "adaptive",
+      "side": -1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "fe662bf37ab0636b8f2f2a860fc1164bfc24bd4fddc8daf3c2a183a4be383693"
+    },
+    {
+      "id": "adaptive-transfer-036",
+      "wave": 3,
+      "axis": "horizon",
+      "side": -1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "2f89ee7d44c4f2a47584a405dd3aa220bc013c9120bf3665beaffe15211f3654"
+    },
+    {
+      "id": "adaptive-data-171",
+      "wave": 3,
+      "axis": "purpose",
+      "side": -1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "ad5763af7cdacdabc244143e01ae3081e5fe21c0c1a6d83c09fde2b5cc395f20"
+    },
+    {
+      "id": "adaptive-transfer-188",
+      "wave": 3,
+      "axis": "trust",
+      "side": -1,
+      "prompt": "b1fe01f867c275697f6779a6ab8247fc6a2faba86db590ee3f9f0bfdf843ca6b",
+      "background": "c2070178762fe2501c6c9a813e3cb67218fd150ac106ba5fd4c861d0f64232fa"
+    },
+    {
+      "id": "adaptive-data-159",
+      "wave": 3,
+      "axis": "optimism",
+      "side": 1,
+      "prompt": "b57b969d903909a1df63d82c7bc388b2191c236e328ed23aae3fba5286a4a99a",
+      "background": "d19cd21d079c43a80a2712f3f2093f480b65fefc64bfc2570d783425915ab95f"
+    },
+    {
+      "id": "adaptive-transfer-045",
+      "wave": 3,
+      "axis": "mediate",
+      "side": 1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "7d595fea4a7ec54a8df8ace845f3cc2befe9af54f8b80c7dd34fc7c9907b9260"
+    },
+    {
+      "id": "adaptive-data-131",
+      "wave": 3,
+      "axis": "craft",
+      "side": -1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "b11fc80ef57226deff4d0d1c5ce2955d1343c9144ea1748d4aeee9df0bfd6100"
+    },
+    {
+      "id": "adaptive-transfer-058",
+      "wave": 3,
+      "axis": "mediate",
+      "side": -1,
+      "prompt": "c1a03b8cb377589a7cac2a05c9245cad0b012a41eb31a97be0030db30259a205",
+      "background": "023ce5144bc0e1f12e856b80e05f181d5791d87a9e8c034806d71b18605df316"
+    },
+    {
+      "id": "adaptive-data-164",
+      "wave": 3,
+      "axis": "agency",
+      "side": -1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "a19b6130ec041fd812cc811bfbfab674d6a8a56a76a2a056b60d0332acd76233"
+    },
+    {
+      "id": "adaptive-transfer-146",
+      "wave": 3,
+      "axis": "resource",
+      "side": 1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "27dc463276ef921bea7102008b34829a4724338fa49eb6099c81fb29f638cc2d"
+    },
+    {
+      "id": "adaptive-transfer-198",
+      "wave": 3,
+      "axis": "community",
+      "side": 1,
+      "prompt": "cea7db72f4e2388f28ca63fb4459e398d0fcddb74d068a64ec79f832daa18498",
+      "background": "db4d0d4daf06d94eae27a3ca5530a3b988927d5b2fe7a47a7e53b916363d2216"
+    },
+    {
+      "id": "adaptive-data-181",
+      "wave": 3,
+      "axis": "helping",
+      "side": -1,
+      "prompt": "0ab11bf3e1adcb57ff43e7130327555e28e6de31ff9aeaa63008301a80bcda2e",
+      "background": "9634159af40dd64c5e4a764e934688779cfb6c16d98f494cea2869c68589c402"
+    },
+    {
+      "id": "adaptive-data-180",
+      "wave": 3,
+      "axis": "team",
+      "side": 1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "265850b0d312fcad9d8967a8be3f05e3a0db34b77d496aa13e2c8d7c6fc16865"
+    },
+    {
+      "id": "adaptive-data-092",
+      "wave": 3,
+      "axis": "purpose",
+      "side": 1,
+      "prompt": "9f8f31cdcde6f807d7c26e7f0e35a71de6fb11b695308792dd885b5c3d83fde7",
+      "background": "c12319c582bce3c6c614f07ed5ab8c73d5415d176a5be60755f3dbb31e5a9d3d"
+    },
+    {
+      "id": "adaptive-data-210",
+      "wave": 3,
+      "axis": "languages",
+      "side": 1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "9d0098360ec294e733d6b2cfbaf45380ed53a977c8f5a654c0b1ab5207179ce3"
+    },
+    {
+      "id": "adaptive-transfer-031",
+      "wave": 3,
+      "axis": "learning",
+      "side": 1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "032fdedd0b8e446eff204a479ea97dc7d21710f8052519cdf57b6c62ac527e78"
+    },
+    {
+      "id": "adaptive-data-139",
+      "wave": 3,
+      "axis": "care",
+      "side": -1,
+      "prompt": "34dbd083b68e141109e36008a1c9219b3ff100afdcac50da76b1a69a0959626e",
+      "background": "420abc95586d02ef1e6dc29cdef6c4a95730d8980ff63e51a89cd6284eb17abf"
+    },
+    {
+      "id": "adaptive-transfer-120",
+      "wave": 3,
+      "axis": "creative",
+      "side": -1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "09c57883a5958421d3f4ab042acedacc45fe8848f1e33a5b6704e4e84c30f662"
+    },
+    {
+      "id": "adaptive-data-105",
+      "wave": 3,
+      "axis": "reasoning",
+      "side": -1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "63a41b59b0c1185bf9c4451dc06288c5d1a231a56d91f882850f859e71843242"
+    },
+    {
+      "id": "adaptive-transfer-208",
+      "wave": 3,
+      "axis": "sales",
+      "side": -1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "4d2e0b59ab59e023c4f455da69178e56437e2fe5bf51652b8c409d11fee1e164"
+    },
+    {
+      "id": "adaptive-data-192",
+      "wave": 3,
+      "axis": "lead",
+      "side": 1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "437b4aef453f4c3fdbfbf1a3f8b131842730fc2f6429b048089800d6fd3631ae"
+    },
+    {
+      "id": "adaptive-data-106",
+      "wave": 3,
+      "axis": "social",
+      "side": -1,
+      "prompt": "149e54faee4e6f373aa2443e611b07444c8100015ca3fa6df12ed8f919e88734",
+      "background": "ef2dd236e41dabf0ccf92120be67704fe41c98ec283e3b38b13d58c56cb89b82"
+    },
+    {
+      "id": "adaptive-transfer-054",
+      "wave": 3,
+      "axis": "people",
+      "side": -1,
+      "prompt": "74ad11af05023a0b07ee447a9a03ef724294c70b2c029ce2282c37ed1533ea8d",
+      "background": "4aff0b0d9622137ca41c7289737d7f6a25ce65b1d6cbfbe043edf72cc9653166"
+    },
+    {
+      "id": "adaptive-data-175",
+      "wave": 3,
+      "axis": "mentor",
+      "side": 1,
+      "prompt": "8681fa39ed51c7040f095497ebf4be8d396c0b75b71412e9dd9f3250940ccfc0",
+      "background": "917cdee977cd51b690767711f9973fbebcdf83771f4c495e3f01023288303f62"
+    },
+    {
+      "id": "adaptive-transfer-017",
+      "wave": 3,
+      "axis": "practical",
+      "side": 1,
+      "prompt": "722b3de8738315b5da2ba08b0a7119d331e46608a07f375723fe700d2d43d80b",
+      "background": "e053134a901b7d3f6d8df421938837723861792c55770cce75463dd5402cf129"
+    },
+    {
+      "id": "adaptive-transfer-110",
+      "wave": 3,
+      "axis": "risk",
+      "side": -1,
+      "prompt": "01ba986fb58148a4a7d6763cdaebcc72aefca5a3c7e99eecee2a9966036a3ac8",
+      "background": "fad75ff7fe00d7dad18e1ef086a41a7bd0e534280bd105e43f66eb5995a30476"
+    },
+    {
+      "id": "adaptive-transfer-043",
+      "wave": 3,
+      "axis": "reading",
+      "side": 1,
+      "prompt": "14fcf89084711eaf2cc7e4345bf090262c55845d732bd8efca1b06d769db6a50",
+      "background": "33264bcf14d2066346b1fb608d6d24fa0ea18fc51143ad6103e3ba8956054e38"
+    },
+    {
+      "id": "adaptive-transfer-169",
+      "wave": 3,
+      "axis": "fairness",
+      "side": 1,
+      "prompt": "077fd7f7155f263f96c80a2c4343459022d56cfad5fe1d53a49be4347ce5ac00",
+      "background": "7f7fc2d535f7e1b8e8fd683849bc174a2102af8fb2499fa1ba5f74d5a09dbc66"
+    },
+    {
+      "id": "adaptive-transfer-014",
+      "wave": 3,
+      "axis": "travel",
+      "side": -1,
+      "prompt": "4a5c7bf19b9b644a132db8b60f22f0adba14464911c8a325afe7e08c1066866f",
+      "background": "4c3aed9b10f8eb00d1c226a8a43b8a04b4f54ebe8afa0c5aa5842b7db41352e4"
+    },
+    {
+      "id": "adaptive-data-133",
+      "wave": 3,
+      "axis": "systems",
+      "side": 1,
+      "prompt": "96a9a5bfe13f9b5b432e5748d0a97eb1960b9c7ceed55d4b195ad3259f666982",
+      "background": "a4f5e507de7d06561aa4bc8111326ca4f38d0910d2094e4e00017aeef6d3c150"
+    },
+    {
+      "id": "adaptive-data-075",
+      "wave": 3,
+      "axis": "security",
+      "side": -1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "d54535521b029e990a0be593d452d4b9f1970d442476b01e059e34270f2884d3"
+    },
+    {
+      "id": "adaptive-data-148",
+      "wave": 3,
+      "axis": "reasoning",
+      "side": 1,
+      "prompt": "4529259997bae40794dffad0cfacd240403c6ef9b7438d4e1663077022e5430d",
+      "background": "f0fe216dad1adaefae6dfe00379dbc91362bdcc64337f9dfa10a0433893d8aba"
+    },
+    {
+      "id": "adaptive-transfer-136",
+      "wave": 3,
+      "axis": "opportunity",
+      "side": -1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "15b405256bcbd69b66e67cdb13319f9a3e2ed9dc65faa35577b8f41773c9485f"
+    },
+    {
+      "id": "adaptive-data-103",
+      "wave": 3,
+      "axis": "inquiry",
+      "side": -1,
+      "prompt": "c3e6e3c1d519b665094c636778a04ed39760fb71ba777da96a0aef2dec6a9547",
+      "background": "5a8290361c2bbad7fd927606124206024ac3c7c224686940bd15b1244fc6f5aa"
+    },
+    {
+      "id": "adaptive-transfer-010",
+      "wave": 3,
+      "axis": "media",
+      "side": -1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "0ae1089c97d2cb7a5cb88e84173df7febe7d5f0777637fef7aa5a2d6ead2f802"
+    },
+    {
+      "id": "adaptive-transfer-108",
+      "wave": 3,
+      "axis": "nature",
+      "side": 1,
+      "prompt": "31fd6056de5d6b0b832cda01eec00189c1d9d5dae746d5a14d9d779c52191ad3",
+      "background": "6757b7f5946061e609009100e7f4781107ab7e3d6502f15bbe40f98843f537a5"
+    },
+    {
+      "id": "adaptive-data-213",
+      "wave": 3,
+      "axis": "sales",
+      "side": 1,
+      "prompt": "11f68ed39251233aecb8786de2c09c03ada6861c512fdf06d52574d56fc28156",
+      "background": "46ec81bce6ccf829213bc7587aaf64238d0f4b72e97b509564752d6e7aae53d4"
+    },
+    {
+      "id": "adaptive-transfer-001",
+      "wave": 3,
+      "axis": "marketing",
+      "side": -1,
+      "prompt": "7b043e5fb9eae2e200207f869b7d368a099e77b775f495fa4b441124abc614fa",
+      "background": "40c11cd60c672f6a9d00cd19f00c37e7f6c050ca90808bdcbb74f9035ef51330"
+    },
+    {
+      "id": "adaptive-data-205",
+      "wave": 3,
+      "axis": "money",
+      "side": 1,
+      "prompt": "077b11a30e10e2b2f6880d993aa33a61b19931b1ebc549966bc12eba5a278f88",
+      "background": "b49fc0c5d415dfedbf12501951e531c8645069e65d29c814cc131e595922adc7"
+    },
+    {
+      "id": "adaptive-data-070",
+      "wave": 3,
+      "axis": "horizon",
+      "side": 1,
+      "prompt": "b97b6181a1beabab9d5c79ab352284c25712d7de1d0c8ccef18ef088e4d03195",
+      "background": "c22118d644f4cbaed28546d935d655ebd57bd9482dc8aede31b37e04ab01ee5e"
+    },
+    {
+      "id": "adaptive-data-097",
+      "wave": 3,
+      "axis": "retention",
+      "side": 1,
+      "prompt": "be5fb006aa4b24d096c1f54357979efcd5b601d0a45fb55f97558d8b0734aca9",
+      "background": "eb5d287062757c9af2d58d135b7bb934a4aee0476d8d8f78e6c1a91001abeae4"
+    },
+    {
+      "id": "adaptive-transfer-047",
+      "wave": 3,
+      "axis": "security",
+      "side": 1,
+      "prompt": "159d161323c0e6f6a335e9fb9c7ac6df8471ef71ccc62cf5521fc0a7564ef78e",
+      "background": "c9febdeffebaf91e8aa332ae1fc99649b685a46259d007e9eb8e698c4609dc22"
+    },
+    {
+      "id": "adaptive-transfer-076",
+      "wave": 3,
+      "axis": "enterprise",
+      "side": 1,
+      "prompt": "8eaf4d748cd5a5538c2ce3b0960df9552d804d65f468af641be7fd5c340dcbd7",
+      "background": "7c362f108d3b29807e9a52cc11c2022c62ee55aeabd92d24c7ab106698d903b6"
+    },
+    {
+      "id": "adaptive-transfer-149",
+      "wave": 3,
+      "axis": "experiment",
+      "side": 1,
+      "prompt": "13026bb33af12a01c6da529c7a20ea69417930d9f74ceb7072d599ec1e7fa2ef",
+      "background": "4b223100786f63a2fbf8fca3dd137f3a1918700cc424dccfce32336c86338b8b"
+    },
+    {
+      "id": "adaptive-transfer-171",
+      "wave": 3,
+      "axis": "warmth",
+      "side": 1,
+      "prompt": "dd82f709d06ee2091f4fcb0fa05fbdd0f1dafabb80b78274740460dfeb1aa48b",
+      "background": "9d436112a37c3c8361a021c0094bce9270068fc82206c816ffaec9a40c3bbf83"
+    },
+    {
+      "id": "adaptive-data-167",
+      "wave": 3,
+      "axis": "achievement",
+      "side": 1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "6dcb7cb52e9c0287bdaf0e18dcd1d2675d035a6f909e996001826213b9379234"
+    },
+    {
+      "id": "adaptive-data-032",
+      "wave": 3,
+      "axis": "creative",
+      "side": 1,
+      "prompt": "780ae7a828d695670355ff813cf288d5a6f9d765bdbc1af22dea2e78d19b4f98",
+      "background": "5fea7574d42052071da77b9cf226c7d9f604555d72398dc83cf0bab693b379db"
+    },
+    {
+      "id": "adaptive-transfer-121",
+      "wave": 3,
+      "axis": "perspective",
+      "side": -1,
+      "prompt": "185477bd6f626627f5e149060e18d12f94fcc37d9820e8a96e634f8a2475c0ff",
+      "background": "ba8dd1fca11eb8f0c9fc6b1a4994d146e87aaeb0cf049db2d341381214e6fb18"
+    },
+    {
+      "id": "adaptive-data-143",
+      "wave": 3,
+      "axis": "achievement",
+      "side": -1,
+      "prompt": "e3a58b6a2d6da574db8047a70a793cb60b9aaf58ffe4f806604eb4d711028cf6",
+      "background": "be57f5ab1a4100cf51606b8bcf60fbdaa0bfc713844bdd547ee12146e5e62854"
+    },
+    {
+      "id": "adaptive-transfer-030",
+      "wave": 3,
+      "axis": "agency",
+      "side": 1,
+      "prompt": "3d275abf07177277565548c20eedda3834d1e5456731ba10ff9f0cc231e876b4",
+      "background": "ffc69b77ffd50992ce96536f1f4a38f222e52ed36e195b543cb20996e55e41c6"
+    },
+    {
+      "id": "adaptive-transfer-033",
+      "wave": 3,
+      "axis": "learning",
+      "side": -1,
+      "prompt": "909f4a2d6bcf1e83657a9c5c89d4e9b133e64b7b4d097fcab82e43854587b284",
+      "background": "8b27e82c6384339066a4fb9aaae3616818a26c26eda5c323961e303556a9fce0"
+    },
+    {
+      "id": "adaptive-transfer-138",
+      "wave": 3,
+      "axis": "languages",
+      "side": -1,
+      "prompt": "d4d28783ae5e4e124d7c623f9df41d91741b19306ba979f9fd6fcd5ea297661c",
+      "background": "971899958b5e26257b552bc944280908886714aa73319566aabd1075a51d1db1"
+    },
+    {
+      "id": "adaptive-transfer-126",
+      "wave": 3,
+      "axis": "resource",
+      "side": -1,
+      "prompt": "59000a4eaee84de5af3820e26f4614d0096195d3e83d9dc5dc87390ead7cb354",
+      "background": "44176dece533467925bb1b97f4b0cafd59df0ebd97ea6982899db518508a8d81"
+    },
+    {
+      "id": "adaptive-data-178",
+      "wave": 3,
+      "axis": "steady",
+      "side": 1,
+      "prompt": "ef96bde198cba09431ee47abe7779269459adcb0182427486a4972cbc35e85b7",
+      "background": "819b06786927ab20be041e80b1db6d5fdb870aeae96bd1bcfa9c1dfd5b6941cb"
+    },
+    {
+      "id": "adaptive-transfer-061",
+      "wave": 3,
+      "axis": "order",
+      "side": -1,
+      "prompt": "64d730b2eb8b0923f41444ce84b8d2d8c115600d8b7bef36e807900b4d074881",
+      "background": "c6375a87ebc54c497d1d3df8185dd58bdd4a4bec04fea248bd449317c8fcc972"
+    },
+    {
+      "id": "adaptive-data-121",
+      "wave": 3,
+      "axis": "team",
+      "side": -1,
+      "prompt": "ae62788130e93b4a99234885f77d5edd1e20c0d3fbe6b61ed203e70d621b3002",
+      "background": "3d3cc746a657050e54be7648168f58c2952ee78c85cb21001ba7fba199ddc517"
+    },
+    {
+      "id": "adaptive-transfer-041",
+      "wave": 3,
+      "axis": "opportunity",
+      "side": 1,
+      "prompt": "d57cfc76b843f2a45ffa8e4a96393ae692f710c5bf4b297460651e9b7fa56d0b",
+      "background": "782d5ca7f4a8a9ca6ae0ddef74724c4e422ffe15c7c1a2c91b8dd16b3d3e265d"
+    },
+    {
+      "id": "adaptive-data-063",
+      "wave": 3,
+      "axis": "autonomy",
+      "side": 1,
+      "prompt": "5898901f432ba87684c5ceb48c61f24727c426e4257333ce3f64e96037870a56",
+      "background": "a34bd79c9051121e11733cfef1395195a0af75c0008286bf8fb3ab7119fac751"
+    },
+    {
+      "id": "adaptive-transfer-140",
+      "wave": 3,
+      "axis": "media",
+      "side": 1,
+      "prompt": "efaa2b4074121503da3781881e7443ac6395c3414b402d1c03101a1ef3109c68",
+      "background": "72827dcd3602620c4b9989da2845bfb43260b8d60aef915b3bb2c005d21b7542"
+    },
+    {
+      "id": "adaptive-transfer-083",
+      "wave": 3,
+      "axis": "lead",
+      "side": -1,
+      "prompt": "4abeb02524982f500f3fc4aeee414a95ba3ca94d016ff146730bcfed4a4fdc72",
+      "background": "c834e56d6ff53330c98bc369e7390882961fa1651719eb129404366230bd301c"
+    },
+    {
+      "id": "adaptive-transfer-161",
+      "wave": 3,
+      "axis": "initiative",
+      "side": -1,
+      "prompt": "2ac9c9aeb51608084a3e17af7046751faf00ad5097f177804591809cd4b47b50",
+      "background": "31f29a32d28f587e2a0b474c678aaf6aaff0d08e85cc67838dd092f5d2d2f9cf"
+    },
+    {
+      "id": "adaptive-data-200",
+      "wave": 3,
+      "axis": "open",
+      "side": -1,
+      "prompt": "563be7045e0dd49cafe9dc20acd130a0b2913d6fe0f8fd51c0e58cf760a4a3f6",
+      "background": "3d8c9f3c5fceedc23f7f01f261a932fbb43abe66ba1b81d26bcc1b74d50e0a8b"
+    },
+    {
+      "id": "adaptive-transfer-025",
+      "wave": 3,
+      "axis": "craft",
+      "side": 1,
+      "prompt": "6951a4df9614d94067a785ac325d4f52c297340fa90e65411c725031b754789d",
+      "background": "9454e6315e37171e8a57c53d5000ce1c73a3bc5ab2cecb298dd219fe3a852208"
+    },
+    {
+      "id": "adaptive-transfer-020",
+      "wave": 3,
+      "axis": "humanities",
+      "side": 1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "0a56a7801bdb97ba94f96274ef1f078a78191e2177ddbfda6fd0e37cf0fc8822"
+    },
+    {
+      "id": "adaptive-transfer-078",
+      "wave": 3,
+      "axis": "adaptive",
+      "side": 1,
+      "prompt": "48eb409871ceb4c02ad67278dd5df2f501769814e45e510e91f6cbbd18ac3ea2",
+      "background": "f7687b3a48d45ee2d80a9fbcc4556f6c0621a1e9369919be3562d48e6984c79c"
+    },
+    {
+      "id": "adaptive-transfer-143",
+      "wave": 3,
+      "axis": "humanities",
+      "side": -1,
+      "prompt": "b6279c7c2b9183cdb0afa171427ac4305a4eb7a2aeccd032034eb58b07ad8b83",
+      "background": "9d09dc5ed02080d8f189d296cf71bb7a020a01967ca322bbc8bf8af93c3b4c5b"
+    }
+  ]
+}
