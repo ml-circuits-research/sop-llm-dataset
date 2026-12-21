@@ -1,0 +1,238 @@
+{
+  "rejections": {
+    "disagree": 29,
+    "missingExactWire": 1
+  },
+  "replies": 225,
+  "direct": 232,
+  "inferred": 232,
+  "empty": 5,
+  "perReply": 2.062222222222222,
+  "missing": [
+    "helping",
+    "movement",
+    "nature",
+    "product",
+    "perspective",
+    "arts",
+    "humanities"
+  ],
+  "counts": {
+    "lead": {
+      "low": 2,
+      "high": 8
+    },
+    "team": {
+      "low": 4,
+      "high": 11
+    },
+    "craft": {
+      "low": 2,
+      "high": 6
+    },
+    "execute": {
+      "low": 4,
+      "high": 9
+    },
+    "mentor": {
+      "low": 3,
+      "high": 3
+    },
+    "adaptive": {
+      "low": 5,
+      "high": 10
+    },
+    "mediate": {
+      "low": 5,
+      "high": 3
+    },
+    "social": {
+      "low": 2,
+      "high": 3
+    },
+    "warmth": {
+      "low": 3,
+      "high": 6
+    },
+    "order": {
+      "low": 8,
+      "high": 10
+    },
+    "steady": {
+      "low": 3,
+      "high": 1
+    },
+    "open": {
+      "low": 4,
+      "high": 6
+    },
+    "practical": {
+      "low": 1,
+      "high": 18
+    },
+    "inquiry": {
+      "low": 2,
+      "high": 12
+    },
+    "creative": {
+      "low": 1,
+      "high": 13
+    },
+    "helping": {
+      "low": 0,
+      "high": 7
+    },
+    "enterprise": {
+      "low": 3,
+      "high": 7
+    },
+    "systems": {
+      "low": 1,
+      "high": 9
+    },
+    "movement": {
+      "low": 0,
+      "high": 15
+    },
+    "nature": {
+      "low": 0,
+      "high": 4
+    },
+    "travel": {
+      "low": 3,
+      "high": 4
+    },
+    "initiative": {
+      "low": 3,
+      "high": 8
+    },
+    "risk": {
+      "low": 2,
+      "high": 3
+    },
+    "experiment": {
+      "low": 2,
+      "high": 6
+    },
+    "opportunity": {
+      "low": 2,
+      "high": 3
+    },
+    "persist": {
+      "low": 4,
+      "high": 4
+    },
+    "resource": {
+      "low": 3,
+      "high": 9
+    },
+    "sales": {
+      "low": 4,
+      "high": 6
+    },
+    "money": {
+      "low": 1,
+      "high": 4
+    },
+    "people": {
+      "low": 2,
+      "high": 5
+    },
+    "product": {
+      "low": 0,
+      "high": 2
+    },
+    "operations": {
+      "low": 1,
+      "high": 12
+    },
+    "marketing": {
+      "low": 1,
+      "high": 2
+    },
+    "retention": {
+      "low": 1,
+      "high": 4
+    },
+    "autonomy": {
+      "low": 1,
+      "high": 6
+    },
+    "care": {
+      "low": 1,
+      "high": 5
+    },
+    "fairness": {
+      "low": 3,
+      "high": 3
+    },
+    "security": {
+      "low": 2,
+      "high": 4
+    },
+    "achievement": {
+      "low": 2,
+      "high": 6
+    },
+    "purpose": {
+      "low": 2,
+      "high": 6
+    },
+    "agency": {
+      "low": 3,
+      "high": 15
+    },
+    "trust": {
+      "low": 5,
+      "high": 1
+    },
+    "optimism": {
+      "low": 1,
+      "high": 2
+    },
+    "perspective": {
+      "low": 0,
+      "high": 6
+    },
+    "community": {
+      "low": 1,
+      "high": 15
+    },
+    "horizon": {
+      "low": 3,
+      "high": 3
+    },
+    "reading": {
+      "low": 2,
+      "high": 3
+    },
+    "arts": {
+      "low": 0,
+      "high": 3
+    },
+    "science": {
+      "low": 1,
+      "high": 6
+    },
+    "humanities": {
+      "low": 0,
+      "high": 3
+    },
+    "learning": {
+      "low": 3,
+      "high": 5
+    },
+    "languages": {
+      "low": 1,
+      "high": 5
+    },
+    "media": {
+      "low": 2,
+      "high": 5
+    },
+    "reasoning": {
+      "low": 1,
+      "high": 13
+    }
+  }
+}

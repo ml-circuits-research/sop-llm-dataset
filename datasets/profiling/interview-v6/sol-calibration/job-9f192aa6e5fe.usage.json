@@ -1,0 +1,25 @@
+{
+  "id": "job-9f192aa6e5fe",
+  "purpose": "sop:profile-calibrate",
+  "state": "completed",
+  "usage": {
+    "requests": 1,
+    "ok": 1,
+    "errors": 0,
+    "cacheHits": 0,
+    "inTokens": 3010,
+    "outTokens": 34,
+    "usd": 0.00636,
+    "lastError": null,
+    "lastErrorAt": null,
+    "byUpstream": {
+      "openai-sol": {
+        "requests": 1,
+        "ok": 1,
+        "errors": 0,
+        "usd": 0.00636,
+        "credits": 0
+      }
+    }
+  }
+}

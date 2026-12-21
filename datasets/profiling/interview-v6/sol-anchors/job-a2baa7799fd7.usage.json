@@ -1,0 +1,25 @@
+{
+  "id": "job-a2baa7799fd7",
+  "purpose": "sop:profile-train",
+  "state": "completed",
+  "usage": {
+    "requests": 225,
+    "ok": 225,
+    "errors": 0,
+    "cacheHits": 0,
+    "inTokens": 686063,
+    "outTokens": 15360,
+    "usd": 1.525726,
+    "lastError": null,
+    "lastErrorAt": null,
+    "byUpstream": {
+      "openai-sol": {
+        "requests": 225,
+        "ok": 225,
+        "errors": 0,
+        "usd": 1.525726,
+        "credits": 0
+      }
+    }
+  }
+}
