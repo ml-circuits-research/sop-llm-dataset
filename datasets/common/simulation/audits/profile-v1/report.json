@@ -1,0 +1,1660 @@
+{
+  "cohort": "profile-v1",
+  "unit": "whole fictional visitor",
+  "wave": 0,
+  "decisions": "archived teaching labels",
+  "jobs": {
+    "job-85111f74fbfa": {
+      "job": "job-85111f74fbfa",
+      "author": "qwen4-35b-a3b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "rater": "job-ad23ac3abff8",
+      "raterModel": "gpt-6.2-sol",
+      "calibration": "job-9f192aa6e5fe",
+      "ratings": 11,
+      "authorStops": null,
+      "sessions": 4,
+      "accepted": 1,
+      "scheduledWithoutAttempt": []
+    },
+    "job-3137c0c89d2b": {
+      "job": "job-3137c0c89d2b",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "rater": "job-25490d524477",
+      "raterModel": "gpt-6.2-sol",
+      "calibration": "job-9f192aa6e5fe",
+      "ratings": 6,
+      "authorStops": {
+        "end_turn": 6,
+        "max_tokens": 1
+      },
+      "sessions": 1,
+      "accepted": 1,
+      "scheduledWithoutAttempt": [
+        "adaptive-data-116",
+        "adaptive-transfer-090"
+      ]
+    },
+    "job-c26e88e55545": {
+      "job": "job-c26e88e55545",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "rater": "job-b43a1f45ff7c",
+      "raterModel": "gpt-6.2-sol",
+      "calibration": "job-9f192aa6e5fe",
+      "ratings": 10,
+      "authorStops": {
+        "end_turn": 11
+      },
+      "sessions": 3,
+      "accepted": 2,
+      "scheduledWithoutAttempt": []
+    },
+    "job-136da51bf6c5": {
+      "job": "job-136da51bf6c5",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "rater": "job-43dc2d350334",
+      "raterModel": "gpt-6.2-sol",
+      "calibration": "job-9f192aa6e5fe",
+      "ratings": 493,
+      "authorStops": {
+        "end_turn": 495
+      },
+      "sessions": 100,
+      "accepted": 98,
+      "scheduledWithoutAttempt": []
+    }
+  },
+  "byAuthor": {
+    "claude-opus-5-5": {
+      "visitors": 104,
+      "attempts": 105,
+      "accepted": 101,
+      "interrupted": 1,
+      "writerRequests": 513,
+      "replies": 512,
+      "readerFailures": 3,
+      "readerSuccess": 509,
+      "sessionLengths": {
+        "1": 2,
+        "4": 1,
+        "5": 101
+      },
+      "discardedReadable": 4,
+      "discardedObservations": 3,
+      "archivedReplies": 505,
+      "archivedObservations": 371,
+      "readerErrors": {
+        "The circuit failed the syntax check.": 3
+      },
+      "retained": {
+        "replies": 505,
+        "distinctReplies": 505,
+        "visitorWords": {
+          "min": 16,
+          "median": 43,
+          "p95": 51,
+          "max": 61,
+          "mean": 42.7089
+        },
+        "calls": 1381,
+        "decisionsIncludingStop": 1886,
+        "startPositions": {
+          "min": 107,
+          "median": 232,
+          "p95": 340,
+          "max": 378,
+          "mean": 232.604
+        },
+        "stopPositions": {
+          "min": 125,
+          "median": 254,
+          "p95": 362,
+          "max": 397,
+          "mean": 252.6891
+        },
+        "stopExceeds": {
+          "256": 244,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "retained": 371,
+        "stated": 253,
+        "inferred": 118,
+        "noObservation": 156,
+        "noObservationWhenAbsenceRequested": 42,
+        "absenceRequested": 42,
+        "observationsPerReply": {
+          "0": 156,
+          "1": 327,
+          "2": 22
+        },
+        "meanObservations": 0.73465,
+        "meanStated": 0.50099,
+        "meanInferred": 0.23366,
+        "proposals": 972,
+        "rejected": {
+          "disagree": 36,
+          "missingExactWire": 2,
+          "noReference": 563
+        }
+      }
+    },
+    "qwen4-35b-a3b": {
+      "visitors": 4,
+      "attempts": 4,
+      "accepted": 1,
+      "interrupted": 0,
+      "writerRequests": 14,
+      "replies": 14,
+      "readerFailures": 3,
+      "readerSuccess": 11,
+      "sessionLengths": {
+        "1": 1,
+        "3": 1,
+        "5": 2
+      },
+      "discardedReadable": 6,
+      "discardedObservations": 1,
+      "archivedReplies": 5,
+      "archivedObservations": 2,
+      "readerErrors": {
+        "The circuit failed the syntax check.": 1,
+        "no circuit: no legal move": 2
+      },
+      "retained": {
+        "replies": 5,
+        "distinctReplies": 5,
+        "visitorWords": {
+          "min": 158,
+          "median": 195,
+          "p95": 205,
+          "max": 205,
+          "mean": 185.6
+        },
+        "calls": 12,
+        "decisionsIncludingStop": 17,
+        "startPositions": {
+          "min": 429,
+          "median": 777,
+          "p95": 1097,
+          "max": 1097,
+          "mean": 763.8
+        },
+        "stopPositions": {
+          "min": 449,
+          "median": 797,
+          "p95": 1120,
+          "max": 1120,
+          "mean": 784.0
+        },
+        "stopExceeds": {
+          "256": 5,
+          "512": 4,
+          "1024": 1,
+          "2048": 0,
+          "4096": 0
+        },
+        "retained": 2,
+        "stated": 2,
+        "inferred": 0,
+        "noObservation": 3,
+        "noObservationWhenAbsenceRequested": 1,
+        "absenceRequested": 1,
+        "observationsPerReply": {
+          "0": 3,
+          "1": 2
+        },
+        "meanObservations": 0.4,
+        "meanStated": 0.4,
+        "meanInferred": 0.0,
+        "proposals": 19,
+        "rejected": {
+          "disagree": 3,
+          "noReference": 14
+        }
+      }
+    }
+  },
+  "attempts": {
+    "visitors": 108,
+    "attempts": 109,
+    "accepted": 102,
+    "interrupted": 1,
+    "writerRequests": 527,
+    "replies": 526,
+    "readerFailures": 6,
+    "readerSuccess": 520,
+    "sessionLengths": {
+      "1": 3,
+      "3": 1,
+      "4": 1,
+      "5": 103
+    },
+    "discardedReadable": 10,
+    "discardedObservations": 4,
+    "archivedReplies": 510,
+    "archivedObservations": 373
+  },
+  "authorInterruptions": [
+    {
+      "job": "job-3137c0c89d2b",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-transfer-094",
+      "turn": 2,
+      "reason": "Expected values to be strictly equal:\n+ actual - expected\n\n+ 'max_tokens'\n- 'end_turn'\n",
+      "retryAccepted": true
+    }
+  ],
+  "readerFailures": [
+    {
+      "job": "job-85111f74fbfa",
+      "author": "qwen4-35b-a3b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-136",
+      "turn": 1,
+      "reason": "no circuit: no legal move",
+      "input": "f3ef7a53d46359d0777b84a46193e8ed13338e85b526b5564aa41a3a719e33e5"
+    },
+    {
+      "job": "job-85111f74fbfa",
+      "author": "qwen4-35b-a3b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-088",
+      "turn": 3,
+      "reason": "no circuit: no legal move",
+      "input": "3dc24900f650d5ecb8e852c0c16dbbd7fd9dee2cbbfedd871de39c3aabe0b0f6"
+    },
+    {
+      "job": "job-85111f74fbfa",
+      "author": "qwen4-35b-a3b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-157",
+      "turn": 5,
+      "reason": "The circuit failed the syntax check.",
+      "input": "ac2c87ff22505c02d2f997a768f668eb788413e64e9d53e5ef3989051a79a5a0"
+    },
+    {
+      "job": "job-c26e88e55545",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-116",
+      "turn": 1,
+      "reason": "The circuit failed the syntax check.",
+      "input": "976aedbf35628371da8ce1b00f9013d98114dfee6a376153cb580321bda03109"
+    },
+    {
+      "job": "job-136da51bf6c5",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-transfer-077",
+      "turn": 4,
+      "reason": "The circuit failed the syntax check.",
+      "input": "5397151c4ae3335ab232283259432bea1e149e6d118ad6a01fe43fb26af82419"
+    },
+    {
+      "job": "job-136da51bf6c5",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-transfer-213",
+      "turn": 1,
+      "reason": "The circuit failed the syntax check.",
+      "input": "96e0dd0bfdfcb27a206a8da37d0172cba409920d0c965b3bb4f569b832ec2a3b"
+    }
+  ],
+  "discardedSessions": [
+    {
+      "job": "job-85111f74fbfa",
+      "author": "qwen4-35b-a3b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-136",
+      "accepted": false,
+      "interrupted": false,
+      "requested": 1,
+      "replies": 1,
+      "readable": 0,
+      "observations": 0
+    },
+    {
+      "job": "job-85111f74fbfa",
+      "author": "qwen4-35b-a3b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-088",
+      "accepted": false,
+      "interrupted": false,
+      "requested": 3,
+      "replies": 3,
+      "readable": 2,
+      "observations": 0
+    },
+    {
+      "job": "job-85111f74fbfa",
+      "author": "qwen4-35b-a3b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-157",
+      "accepted": false,
+      "interrupted": false,
+      "requested": 5,
+      "replies": 5,
+      "readable": 4,
+      "observations": 1
+    },
+    {
+      "job": "job-3137c0c89d2b",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-transfer-094",
+      "accepted": false,
+      "interrupted": true,
+      "requested": 2,
+      "replies": 1,
+      "readable": 1,
+      "observations": 0
+    },
+    {
+      "job": "job-c26e88e55545",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-data-116",
+      "accepted": false,
+      "interrupted": false,
+      "requested": 1,
+      "replies": 1,
+      "readable": 0,
+      "observations": 0
+    },
+    {
+      "job": "job-136da51bf6c5",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-transfer-077",
+      "accepted": false,
+      "interrupted": false,
+      "requested": 4,
+      "replies": 4,
+      "readable": 3,
+      "observations": 3
+    },
+    {
+      "job": "job-136da51bf6c5",
+      "author": "claude-opus-5-5",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "visitor": "adaptive-transfer-213",
+      "accepted": false,
+      "interrupted": false,
+      "requested": 1,
+      "replies": 1,
+      "readable": 0,
+      "observations": 0
+    }
+  ],
+  "acceptedLength": {
+    "5": 102
+  },
+  "retained": {
+    "replies": 510,
+    "distinctReplies": 510,
+    "visitorWords": {
+      "min": 16,
+      "median": 43,
+      "p95": 52,
+      "max": 205,
+      "mean": 44.1098
+    },
+    "calls": 1393,
+    "decisionsIncludingStop": 1903,
+    "startPositions": {
+      "min": 107,
+      "median": 233,
+      "p95": 344,
+      "max": 1097,
+      "mean": 237.8118
+    },
+    "stopPositions": {
+      "min": 125,
+      "median": 254,
+      "p95": 364,
+      "max": 1120,
+      "mean": 257.898
+    },
+    "stopExceeds": {
+      "256": 249,
+      "512": 4,
+      "1024": 1,
+      "2048": 0,
+      "4096": 0
+    },
+    "retained": 373,
+    "stated": 255,
+    "inferred": 118,
+    "noObservation": 159,
+    "noObservationWhenAbsenceRequested": 43,
+    "absenceRequested": 43,
+    "observationsPerReply": {
+      "0": 159,
+      "1": 329,
+      "2": 22
+    },
+    "meanObservations": 0.73137,
+    "meanStated": 0.5,
+    "meanInferred": 0.23137,
+    "proposals": 991,
+    "rejected": {
+      "disagree": 39,
+      "missingExactWire": 2,
+      "noReference": 577
+    }
+  },
+  "byTurn": {
+    "1": {
+      "replies": 102,
+      "distinctReplies": 102,
+      "visitorWords": {
+        "min": 35,
+        "median": 44,
+        "p95": 55,
+        "max": 171,
+        "mean": 46.3627
+      },
+      "calls": 282,
+      "decisionsIncludingStop": 384,
+      "startPositions": {
+        "min": 107,
+        "median": 142,
+        "p95": 169,
+        "max": 429,
+        "mean": 146.5
+      },
+      "stopPositions": {
+        "min": 125,
+        "median": 162,
+        "p95": 190,
+        "max": 449,
+        "mean": 166.3333
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "retained": 78,
+      "stated": 55,
+      "inferred": 23,
+      "noObservation": 29,
+      "noObservationWhenAbsenceRequested": 0,
+      "absenceRequested": 0,
+      "observationsPerReply": {
+        "0": 29,
+        "1": 68,
+        "2": 5
+      },
+      "meanObservations": 0.76471,
+      "meanStated": 0.53922,
+      "meanInferred": 0.22549,
+      "proposals": 238,
+      "rejected": {
+        "disagree": 13,
+        "missingExactWire": 1,
+        "noReference": 146
+      }
+    },
+    "2": {
+      "replies": 102,
+      "distinctReplies": 102,
+      "visitorWords": {
+        "min": 20,
+        "median": 43,
+        "p95": 49,
+        "max": 158,
+        "mean": 43.1275
+      },
+      "calls": 279,
+      "decisionsIncludingStop": 381,
+      "startPositions": {
+        "min": 115,
+        "median": 187,
+        "p95": 209,
+        "max": 560,
+        "mean": 187.7549
+      },
+      "stopPositions": {
+        "min": 136,
+        "median": 208,
+        "p95": 231,
+        "max": 577,
+        "mean": 207.8627
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "retained": 75,
+      "stated": 42,
+      "inferred": 33,
+      "noObservation": 32,
+      "noObservationWhenAbsenceRequested": 12,
+      "absenceRequested": 12,
+      "observationsPerReply": {
+        "0": 32,
+        "1": 65,
+        "2": 5
+      },
+      "meanObservations": 0.73529,
+      "meanStated": 0.41176,
+      "meanInferred": 0.32353,
+      "proposals": 192,
+      "rejected": {
+        "disagree": 7,
+        "noReference": 110
+      }
+    },
+    "3": {
+      "replies": 102,
+      "distinctReplies": 102,
+      "visitorWords": {
+        "min": 18,
+        "median": 43,
+        "p95": 53,
+        "max": 195,
+        "mean": 44.4314
+      },
+      "calls": 278,
+      "decisionsIncludingStop": 380,
+      "startPositions": {
+        "min": 150,
+        "median": 236,
+        "p95": 267,
+        "max": 777,
+        "mean": 239.3529
+      },
+      "stopPositions": {
+        "min": 171,
+        "median": 255,
+        "p95": 285,
+        "max": 797,
+        "mean": 259.6176
+      },
+      "stopExceeds": {
+        "256": 48,
+        "512": 1,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "retained": 74,
+      "stated": 55,
+      "inferred": 19,
+      "noObservation": 33,
+      "noObservationWhenAbsenceRequested": 6,
+      "absenceRequested": 6,
+      "observationsPerReply": {
+        "0": 33,
+        "1": 64,
+        "2": 5
+      },
+      "meanObservations": 0.72549,
+      "meanStated": 0.53922,
+      "meanInferred": 0.18627,
+      "proposals": 199,
+      "rejected": {
+        "disagree": 9,
+        "missingExactWire": 1,
+        "noReference": 115
+      }
+    },
+    "4": {
+      "replies": 102,
+      "distinctReplies": 102,
+      "visitorWords": {
+        "min": 16,
+        "median": 43,
+        "p95": 49,
+        "max": 199,
+        "mean": 42.8137
+      },
+      "calls": 274,
+      "decisionsIncludingStop": 376,
+      "startPositions": {
+        "min": 206,
+        "median": 277,
+        "p95": 313,
+        "max": 956,
+        "mean": 282.4608
+      },
+      "stopPositions": {
+        "min": 221,
+        "median": 296,
+        "p95": 336,
+        "max": 977,
+        "mean": 302.5392
+      },
+      "stopExceeds": {
+        "256": 97,
+        "512": 1,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "retained": 70,
+      "stated": 50,
+      "inferred": 20,
+      "noObservation": 35,
+      "noObservationWhenAbsenceRequested": 14,
+      "absenceRequested": 14,
+      "observationsPerReply": {
+        "0": 35,
+        "1": 64,
+        "2": 3
+      },
+      "meanObservations": 0.68627,
+      "meanStated": 0.4902,
+      "meanInferred": 0.19608,
+      "proposals": 187,
+      "rejected": {
+        "disagree": 3,
+        "noReference": 114
+      }
+    },
+    "5": {
+      "replies": 102,
+      "distinctReplies": 102,
+      "visitorWords": {
+        "min": 22,
+        "median": 42,
+        "p95": 52,
+        "max": 205,
+        "mean": 43.8137
+      },
+      "calls": 280,
+      "decisionsIncludingStop": 382,
+      "startPositions": {
+        "min": 241,
+        "median": 326,
+        "p95": 357,
+        "max": 1097,
+        "mean": 332.9902
+      },
+      "stopPositions": {
+        "min": 266,
+        "median": 346,
+        "p95": 378,
+        "max": 1120,
+        "mean": 353.1373
+      },
+      "stopExceeds": {
+        "256": 102,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "retained": 76,
+      "stated": 53,
+      "inferred": 23,
+      "noObservation": 30,
+      "noObservationWhenAbsenceRequested": 11,
+      "absenceRequested": 11,
+      "observationsPerReply": {
+        "0": 30,
+        "1": 68,
+        "2": 4
+      },
+      "meanObservations": 0.7451,
+      "meanStated": 0.51961,
+      "meanInferred": 0.22549,
+      "proposals": 175,
+      "rejected": {
+        "disagree": 7,
+        "noReference": 92
+      }
+    }
+  },
+  "turnsWithoutObservations": {
+    "adaptive-transfer-184": [
+      3
+    ],
+    "adaptive-data-009": [
+      3,
+      5
+    ],
+    "adaptive-data-129": [
+      3,
+      5
+    ],
+    "adaptive-transfer-023": [
+      2
+    ],
+    "adaptive-transfer-132": [
+      1,
+      3,
+      4
+    ],
+    "adaptive-transfer-178": [
+      3
+    ],
+    "adaptive-transfer-067": [
+      4
+    ],
+    "adaptive-data-020": [
+      1,
+      2,
+      5
+    ],
+    "adaptive-data-206": [
+      1,
+      3,
+      4
+    ],
+    "adaptive-data-078": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "adaptive-data-056": [
+      5
+    ],
+    "adaptive-data-046": [
+      2,
+      3,
+      4
+    ],
+    "adaptive-data-040": [
+      3,
+      5
+    ],
+    "adaptive-data-049": [
+      1,
+      4
+    ],
+    "adaptive-data-038": [
+      4,
+      5
+    ],
+    "adaptive-transfer-156": [
+      1
+    ],
+    "adaptive-data-014": [
+      2,
+      4
+    ],
+    "adaptive-transfer-111": [
+      2,
+      4,
+      5
+    ],
+    "adaptive-data-160": [
+      2,
+      3
+    ],
+    "adaptive-transfer-179": [
+      3
+    ],
+    "adaptive-data-093": [
+      4,
+      5
+    ],
+    "adaptive-data-066": [
+      2
+    ],
+    "adaptive-data-053": [
+      2,
+      3
+    ],
+    "adaptive-data-137": [
+      2
+    ],
+    "adaptive-transfer-032": [
+      4
+    ],
+    "adaptive-transfer-196": [
+      4
+    ],
+    "adaptive-transfer-123": [
+      3
+    ],
+    "adaptive-data-081": [
+      1
+    ],
+    "adaptive-data-151": [
+      2,
+      4
+    ],
+    "adaptive-data-109": [
+      3,
+      4
+    ],
+    "adaptive-transfer-114": [
+      3
+    ],
+    "adaptive-transfer-105": [
+      2,
+      3,
+      5
+    ],
+    "adaptive-data-002": [
+      1
+    ],
+    "adaptive-data-152": [
+      2
+    ],
+    "adaptive-data-018": [
+      1,
+      3,
+      5
+    ],
+    "adaptive-transfer-095": [
+      1,
+      3,
+      4
+    ],
+    "adaptive-data-084": [
+      1
+    ],
+    "adaptive-data-017": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "adaptive-data-215": [
+      1
+    ],
+    "adaptive-data-155": [
+      2,
+      5
+    ],
+    "adaptive-data-190": [
+      2
+    ],
+    "adaptive-transfer-006": [
+      2,
+      5
+    ],
+    "adaptive-data-144": [
+      4
+    ],
+    "adaptive-transfer-197": [
+      1,
+      2
+    ],
+    "adaptive-data-101": [
+      2,
+      3
+    ],
+    "adaptive-transfer-142": [
+      5
+    ],
+    "adaptive-data-188": [
+      1,
+      3
+    ],
+    "adaptive-transfer-005": [
+      4
+    ],
+    "adaptive-transfer-075": [
+      1
+    ],
+    "adaptive-data-128": [
+      4,
+      5
+    ],
+    "adaptive-transfer-176": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "adaptive-data-123": [
+      5
+    ],
+    "adaptive-transfer-125": [
+      1,
+      3
+    ],
+    "adaptive-transfer-168": [
+      4
+    ],
+    "adaptive-transfer-186": [
+      3
+    ],
+    "adaptive-data-059": [
+      1
+    ],
+    "adaptive-transfer-103": [
+      2
+    ],
+    "adaptive-data-183": [
+      1
+    ],
+    "adaptive-data-065": [
+      5
+    ],
+    "adaptive-transfer-057": [
+      3
+    ],
+    "adaptive-transfer-150": [
+      2,
+      4,
+      5
+    ],
+    "adaptive-data-052": [
+      1,
+      5
+    ],
+    "adaptive-data-011": [
+      5
+    ],
+    "adaptive-transfer-065": [
+      1
+    ],
+    "adaptive-transfer-152": [
+      2
+    ],
+    "adaptive-transfer-085": [
+      1,
+      3,
+      5
+    ],
+    "adaptive-transfer-117": [
+      2,
+      4
+    ],
+    "adaptive-data-140": [
+      1,
+      3,
+      4
+    ],
+    "adaptive-data-069": [
+      1,
+      4
+    ],
+    "adaptive-transfer-210": [
+      2,
+      4,
+      5
+    ],
+    "adaptive-transfer-082": [
+      2,
+      4
+    ],
+    "adaptive-data-118": [
+      3,
+      5
+    ],
+    "adaptive-data-179": [
+      2,
+      4
+    ],
+    "adaptive-transfer-139": [
+      3
+    ],
+    "adaptive-transfer-008": [
+      3,
+      4
+    ],
+    "adaptive-data-080": [
+      2,
+      4
+    ],
+    "adaptive-data-182": [
+      1,
+      2
+    ],
+    "adaptive-data-003": [
+      2,
+      5
+    ],
+    "adaptive-data-132": [
+      5
+    ],
+    "adaptive-data-110": [
+      1,
+      5
+    ],
+    "adaptive-transfer-015": [
+      3,
+      4
+    ],
+    "adaptive-transfer-163": [
+      1,
+      4
+    ],
+    "adaptive-transfer-070": [
+      2,
+      4
+    ],
+    "adaptive-transfer-059": [
+      5
+    ],
+    "adaptive-transfer-118": [
+      1,
+      3,
+      4,
+      5
+    ],
+    "adaptive-transfer-064": [
+      1,
+      2,
+      3
+    ],
+    "adaptive-transfer-094": [
+      4
+    ],
+    "adaptive-transfer-090": [
+      1,
+      2
+    ]
+  },
+  "afterFirst": {
+    "replies": {
+      "count": 408,
+      "total": 510,
+      "share": 0.8
+    },
+    "calls": {
+      "count": 1111,
+      "total": 1393,
+      "share": 0.797559
+    },
+    "decisionsIncludingStop": {
+      "count": 1519,
+      "total": 1903,
+      "share": 0.798213
+    },
+    "retained": {
+      "count": 295,
+      "total": 373,
+      "share": 0.790885
+    }
+  },
+  "directions": {
+    "lead": {
+      "low": 3,
+      "neutral": 0,
+      "high": 3,
+      "stated": 6,
+      "inferred": 0
+    },
+    "team": {
+      "low": 1,
+      "neutral": 0,
+      "high": 7,
+      "stated": 7,
+      "inferred": 1
+    },
+    "craft": {
+      "low": 8,
+      "neutral": 0,
+      "high": 5,
+      "stated": 11,
+      "inferred": 2
+    },
+    "execute": {
+      "low": 6,
+      "neutral": 0,
+      "high": 4,
+      "stated": 10,
+      "inferred": 0
+    },
+    "mentor": {
+      "low": 4,
+      "neutral": 0,
+      "high": 7,
+      "stated": 11,
+      "inferred": 0
+    },
+    "adaptive": {
+      "low": 5,
+      "neutral": 0,
+      "high": 4,
+      "stated": 6,
+      "inferred": 3
+    },
+    "mediate": {
+      "low": 2,
+      "neutral": 0,
+      "high": 5,
+      "stated": 5,
+      "inferred": 2
+    },
+    "social": {
+      "low": 5,
+      "neutral": 0,
+      "high": 9,
+      "stated": 11,
+      "inferred": 3
+    },
+    "warmth": {
+      "low": 9,
+      "neutral": 0,
+      "high": 7,
+      "stated": 10,
+      "inferred": 6
+    },
+    "order": {
+      "low": 11,
+      "neutral": 0,
+      "high": 5,
+      "stated": 12,
+      "inferred": 4
+    },
+    "steady": {
+      "low": 11,
+      "neutral": 0,
+      "high": 7,
+      "stated": 10,
+      "inferred": 8
+    },
+    "open": {
+      "low": 8,
+      "neutral": 0,
+      "high": 4,
+      "stated": 3,
+      "inferred": 9
+    },
+    "practical": {
+      "low": 0,
+      "neutral": 0,
+      "high": 3,
+      "stated": 1,
+      "inferred": 2
+    },
+    "inquiry": {
+      "low": 3,
+      "neutral": 0,
+      "high": 4,
+      "stated": 4,
+      "inferred": 3
+    },
+    "creative": {
+      "low": 2,
+      "neutral": 0,
+      "high": 7,
+      "stated": 8,
+      "inferred": 1
+    },
+    "helping": {
+      "low": 1,
+      "neutral": 0,
+      "high": 5,
+      "stated": 5,
+      "inferred": 1
+    },
+    "enterprise": {
+      "low": 6,
+      "neutral": 0,
+      "high": 3,
+      "stated": 5,
+      "inferred": 4
+    },
+    "systems": {
+      "low": 0,
+      "neutral": 0,
+      "high": 2,
+      "stated": 2,
+      "inferred": 0
+    },
+    "movement": {
+      "low": 1,
+      "neutral": 0,
+      "high": 5,
+      "stated": 3,
+      "inferred": 3
+    },
+    "nature": {
+      "low": 2,
+      "neutral": 0,
+      "high": 6,
+      "stated": 5,
+      "inferred": 3
+    },
+    "travel": {
+      "low": 1,
+      "neutral": 0,
+      "high": 7,
+      "stated": 3,
+      "inferred": 5
+    },
+    "initiative": {
+      "low": 3,
+      "neutral": 0,
+      "high": 6,
+      "stated": 8,
+      "inferred": 1
+    },
+    "risk": {
+      "low": 1,
+      "neutral": 0,
+      "high": 1,
+      "stated": 0,
+      "inferred": 2
+    },
+    "experiment": {
+      "low": 3,
+      "neutral": 0,
+      "high": 2,
+      "stated": 1,
+      "inferred": 4
+    },
+    "opportunity": {
+      "low": 0,
+      "neutral": 0,
+      "high": 1,
+      "stated": 1,
+      "inferred": 0
+    },
+    "persist": {
+      "low": 4,
+      "neutral": 0,
+      "high": 3,
+      "stated": 6,
+      "inferred": 1
+    },
+    "resource": {
+      "low": 5,
+      "neutral": 0,
+      "high": 5,
+      "stated": 10,
+      "inferred": 0
+    },
+    "sales": {
+      "low": 4,
+      "neutral": 0,
+      "high": 2,
+      "stated": 3,
+      "inferred": 3
+    },
+    "money": {
+      "low": 3,
+      "neutral": 0,
+      "high": 4,
+      "stated": 4,
+      "inferred": 3
+    },
+    "people": {
+      "low": 4,
+      "neutral": 0,
+      "high": 1,
+      "stated": 4,
+      "inferred": 1
+    },
+    "product": {
+      "low": 2,
+      "neutral": 0,
+      "high": 0,
+      "stated": 2,
+      "inferred": 0
+    },
+    "operations": {
+      "low": 1,
+      "neutral": 0,
+      "high": 2,
+      "stated": 2,
+      "inferred": 1
+    },
+    "marketing": {
+      "low": 3,
+      "neutral": 0,
+      "high": 1,
+      "stated": 1,
+      "inferred": 3
+    },
+    "retention": {
+      "low": 1,
+      "neutral": 0,
+      "high": 2,
+      "stated": 3,
+      "inferred": 0
+    },
+    "autonomy": {
+      "low": 2,
+      "neutral": 0,
+      "high": 5,
+      "stated": 4,
+      "inferred": 3
+    },
+    "care": {
+      "low": 0,
+      "neutral": 0,
+      "high": 4,
+      "stated": 3,
+      "inferred": 1
+    },
+    "fairness": {
+      "low": 3,
+      "neutral": 0,
+      "high": 5,
+      "stated": 5,
+      "inferred": 3
+    },
+    "security": {
+      "low": 2,
+      "neutral": 0,
+      "high": 3,
+      "stated": 2,
+      "inferred": 3
+    },
+    "achievement": {
+      "low": 2,
+      "neutral": 0,
+      "high": 2,
+      "stated": 2,
+      "inferred": 2
+    },
+    "purpose": {
+      "low": 1,
+      "neutral": 0,
+      "high": 2,
+      "stated": 1,
+      "inferred": 2
+    },
+    "agency": {
+      "low": 1,
+      "neutral": 0,
+      "high": 3,
+      "stated": 2,
+      "inferred": 2
+    },
+    "trust": {
+      "low": 3,
+      "neutral": 0,
+      "high": 3,
+      "stated": 3,
+      "inferred": 3
+    },
+    "optimism": {
+      "low": 0,
+      "neutral": 0,
+      "high": 2,
+      "stated": 1,
+      "inferred": 1
+    },
+    "perspective": {
+      "low": 0,
+      "neutral": 0,
+      "high": 2,
+      "stated": 2,
+      "inferred": 0
+    },
+    "community": {
+      "low": 1,
+      "neutral": 0,
+      "high": 0,
+      "stated": 0,
+      "inferred": 1
+    },
+    "horizon": {
+      "low": 3,
+      "neutral": 0,
+      "high": 2,
+      "stated": 5,
+      "inferred": 0
+    },
+    "reading": {
+      "low": 2,
+      "neutral": 0,
+      "high": 5,
+      "stated": 6,
+      "inferred": 1
+    },
+    "arts": {
+      "low": 5,
+      "neutral": 0,
+      "high": 8,
+      "stated": 8,
+      "inferred": 5
+    },
+    "science": {
+      "low": 1,
+      "neutral": 0,
+      "high": 5,
+      "stated": 2,
+      "inferred": 4
+    },
+    "humanities": {
+      "low": 1,
+      "neutral": 0,
+      "high": 4,
+      "stated": 2,
+      "inferred": 3
+    },
+    "learning": {
+      "low": 4,
+      "neutral": 0,
+      "high": 2,
+      "stated": 4,
+      "inferred": 2
+    },
+    "languages": {
+      "low": 1,
+      "neutral": 0,
+      "high": 6,
+      "stated": 5,
+      "inferred": 2
+    },
+    "media": {
+      "low": 7,
+      "neutral": 0,
+      "high": 1,
+      "stated": 7,
+      "inferred": 1
+    },
+    "reasoning": {
+      "low": 4,
+      "neutral": 0,
+      "high": 4,
+      "stated": 8,
+      "inferred": 0
+    }
+  },
+  "missingDirections": [
+    "practical.low",
+    "systems.low",
+    "opportunity.low",
+    "product.high",
+    "care.low",
+    "optimism.low",
+    "perspective.low",
+    "community.high"
+  ],
+  "noScores": [],
+  "bySituation": {
+    "Arts, performance and media": {
+      "visitors": 12,
+      "accepted": 12,
+      "readerFailures": 0,
+      "attemptedShare": 0.111111,
+      "acceptedShare": 0.117647,
+      "replies": 60,
+      "observations": 40
+    },
+    "Community and shared spaces": {
+      "visitors": 8,
+      "accepted": 8,
+      "readerFailures": 0,
+      "attemptedShare": 0.074074,
+      "acceptedShare": 0.078431,
+      "replies": 40,
+      "observations": 31
+    },
+    "Employment and working hours": {
+      "visitors": 12,
+      "accepted": 12,
+      "readerFailures": 0,
+      "attemptedShare": 0.111111,
+      "acceptedShare": 0.117647,
+      "replies": 60,
+      "observations": 44
+    },
+    "Family, care and memories": {
+      "visitors": 19,
+      "accepted": 18,
+      "readerFailures": 1,
+      "attemptedShare": 0.175926,
+      "acceptedShare": 0.176471,
+      "replies": 90,
+      "observations": 65
+    },
+    "Household and housing": {
+      "visitors": 10,
+      "accepted": 10,
+      "readerFailures": 0,
+      "attemptedShare": 0.092593,
+      "acceptedShare": 0.098039,
+      "replies": 50,
+      "observations": 38
+    },
+    "Research, archives and heritage": {
+      "visitors": 8,
+      "accepted": 7,
+      "readerFailures": 1,
+      "attemptedShare": 0.074074,
+      "acceptedShare": 0.068627,
+      "replies": 35,
+      "observations": 28
+    },
+    "Small business and trade": {
+      "visitors": 19,
+      "accepted": 17,
+      "readerFailures": 2,
+      "attemptedShare": 0.175926,
+      "acceptedShare": 0.166667,
+      "replies": 85,
+      "observations": 60
+    },
+    "Sport, travel and recreation": {
+      "visitors": 13,
+      "accepted": 11,
+      "readerFailures": 2,
+      "attemptedShare": 0.12037,
+      "acceptedShare": 0.107843,
+      "replies": 55,
+      "observations": 42
+    },
+    "Teaching and study": {
+      "visitors": 7,
+      "accepted": 7,
+      "readerFailures": 0,
+      "attemptedShare": 0.064815,
+      "acceptedShare": 0.068627,
+      "replies": 35,
+      "observations": 25
+    }
+  },
+  "development": {
+    "visitors": 108,
+    "authors": {
+      "dev-a.jsonl": {
+        "visitors": 36,
+        "replies": 180
+      },
+      "dev-b.jsonl": {
+        "visitors": 36,
+        "replies": 180
+      },
+      "dev-c.jsonl": {
+        "visitors": 36,
+        "replies": 180
+      }
+    },
+    "replies": 540,
+    "readerAttempts": {
+      "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c": 540
+    },
+    "readerFailures": [
+      {
+        "id": "dev-023",
+        "turn": 3,
+        "input": "26ede4fdd586b084ae26d9310fe7bdf3cf7802cdc4f3f0ee8600ef318ec9587b",
+        "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "syntax": null,
+        "error": "The circuit failed the syntax check."
+      },
+      {
+        "id": "dev-047",
+        "turn": 1,
+        "input": "9a402a33d1fe8966e7fa3f383d6c0b07efea4152f93412e209a5006980ee111a",
+        "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "syntax": null,
+        "error": "The circuit failed the syntax check."
+      }
+    ]
+  },
+  "sharedVisitorIDs": 0,
+  "sharedQuestionTexts": 54,
+  "overlap": {
+    "trainReplies": 510,
+    "trainDistinct": 510,
+    "trainDistinctPatterns": 509,
+    "trainShort": 0,
+    "development": {
+      "replies": 540,
+      "distinct": 540,
+      "distinctPatterns": 540,
+      "exactMatches": 0,
+      "samePattern": 0
+    },
+    "developmentShort": {
+      "replies": 0,
+      "distinct": 0,
+      "distinctPatterns": 0,
+      "exactMatches": 0,
+      "samePattern": 0
+    }
+  },
+  "limitations": [
+    "Question bank permutations and intended poles were assigned before writing.",
+    "SOL saw the current reply and public definitions, without the actual prompt or private brief.",
+    "No policy or reader is run by this audit. Results describe stored training labels and traces.",
+    "Situation groups are editorial judgements by a Codex agent. No sealed data are used."
+  ],
+  "inputsSha256": {
+    "sop-llm-dataset/datasets/common/simulation/audits/profile-v1/situations.jsonl": "5913d8ee4b7dd2216c2376093f5bc0cf67fcf79990a4faa73e0bd9ebe0057206",
+    "sop-llm-dataset/datasets/common/simulation/batches/profile-v1/manifest.json": "05780c5baf138fe6bcbfb5900c582da89fa90b4befcb4590a0b7a9d78375dd21",
+    "sop-llm-dataset/datasets/common/simulation/batches/profile-v1/records.jsonl.gz": "e56d95149143a9736a96468e8288dd6b77c2e843adcd76fbe4f00c2a75ec874b",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-136da51bf6c5.author.jsonl": "73d3012551814af22157b8b60ae2f0c7cb6fe64e879e0428380591850c368c47",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-136da51bf6c5.json": "530a48b624cad2595a277ee9ce954b39884b0d7367ecfab40cc9745347cbecdc",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-136da51bf6c5.sessions.jsonl": "f6f0ccb7366bb7050d1ed2c632b3c667a344cf067aa64f732518300262937be2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-136da51bf6c5.turns.jsonl": "09173c37edf952741d94b731cb837fd3a3b45f04291f18d825e0bdcbc1e600a3",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-25490d524477.json": "a815544667e199abd1edc65395c3da0d805e626e0f58fd7051dd46606101ca93",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-25490d524477.jsonl": "a2116176c8d1fd2ad2c90a000e40c80a7b8108de91dc8c5e049d3baf87e76874",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-3137c0c89d2b.attempts.jsonl": "22a5e3ca794e607232ca93152cc2316ea88cefa20fa0a3d4d93406b5319dbc1b",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-3137c0c89d2b.author.jsonl": "bd5fbe74d530bd14ae2310a983754ab4fe0fb8e5f0417d3f9efc9ae6c91ab169",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-3137c0c89d2b.json": "e85c5077668835e35efe4f59083194538374fb83053e4c631538b541e7a9fa14",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-3137c0c89d2b.sessions.jsonl": "4ffd6038cd506b4da39faaaf2a3a1f31d26fd9b5d5b1efcf507a3819831222cf",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-3137c0c89d2b.turns.jsonl": "4d68654b8083b2a663e66f06a510d34d2555063a969ddb93ca0005bcfc24a665",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-43dc2d350334.json": "90e813ae8af5c04383eff2771ea4735821c572a9249d1d04706a515bfa3d7d72",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-43dc2d350334.jsonl": "5c81d21c18ac9c60c28ac56e1cae54eb27c74e3e11e4f4d7517b65a3578e4510",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-85111f74fbfa.json": "56a268abf94951a01c9004a2aa50bf9295af499c6d7f54d24f4bb4c5b53ac466",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-85111f74fbfa.sessions.jsonl": "b653c4f7ed4b0a99729b191544b0ba70f21f67efba1fbfee5b7c04091be7fd8c",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-85111f74fbfa.turns.jsonl": "e2716d7f524888510a42eb7a66c0ad8172d1a0c94b37fdfe7f7adef7743b2b34",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-ad23ac3abff8.json": "f6eef65b524060108c9ad47ef0245cf061cacc648e9a8cfb8938a7a7f1692934",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-ad23ac3abff8.jsonl": "31528e2a04d750889147e51357439a2b075fdec13561c0e3fdab4d27d0f759d9",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-b43a1f45ff7c.json": "ccec1c34569c956ccb9460ea1d9256f86f88c4703b9b5610fe5b474565f8c67e",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-b43a1f45ff7c.jsonl": "a2cbffbd32cb965a81125ed83eaa2394bebd96b5d0eec6f8ad00681e9fb1a009",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-c26e88e55545.author.jsonl": "aace8b83858e33277f48edf5a9c84c8584b399396256ba0ae197f27a3cc4a1fe",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-c26e88e55545.json": "4b44cb38afaf354218a62d385a51926cd7ae3281bcae1ea1a55fffc15fe4a3ae",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-c26e88e55545.sessions.jsonl": "af921c76410804b7474d64f65f9cb0f504261af6f1ff0ebf8a40a907b57c4236",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-c26e88e55545.turns.jsonl": "48d1413e50524f3c0f004a3f06b5c199bbb3ebb7d5951a7e682f42e73ff37866",
+    "sop-llm-dataset/datasets/profiling/interview-v6/briefs/starts.json": "d976b4d683593537e14caa9622096c00669c39bb59c4a7ea2b20402e2a9e93a5",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/balanced.jsonl": "0bcce6eedd0b2c9804588daf4067870c4d0429fc52ee657b8102051ce3a38fe2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-a.jsonl": "f3067b4718aaf94453074ea13748c1e2a1e6656be5216eed19ec9e2754b64ca2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-b.jsonl": "3ee5cc2f55e76ece56aecdac944e354cd1dc8f89674b4cd045b2d2e6b86419b5",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-c.jsonl": "fe28dca273d1eba1629f2725c45d1811cae40fdac6ec75fb5ef66533edeb9dfb",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/readings/rvss.jsonl": "9e9d92e06b51ad492a6b672c9c6a271df92a6fb043853c5e923cb53fcabab90b",
+    "sop-llm-dataset/worlds/profiling/discovery/axes.json": "20b6e5db9979a7e79392c73a5f4403fe538db723d04fe0fe1e582a22ade3ab93",
+    "wireVM-webmeet/models/splits.json": "b821a84177ab15bb77a199e817fb52c32867e1ee2d05f773a7a9124463fe3a44",
+    "wireVM-webmeet/tools/pattern-overlap.py": "36983803a511b28edfcca157a9202ef15f71ad205cf7fd17d66bfdcce2640d86"
+  }
+}

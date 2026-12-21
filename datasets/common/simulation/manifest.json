@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "split": "train",
+  "trainingSplit": "wireVM-webmeet/models/splits.json",
+  "fictional": true,
+  "dataSeed": 731,
+  "authorSeeds": "Seed 731 orders briefs, poles and public questions. Opus does not expose a deterministic generation seed. Preserve completions.",
+  "sources": "../../profiling/interview-v6/adaptive",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "assignment": "An adaptive visitor keeps its training split in every derivative. No assembled replay is a completed live simulation.",
+  "authoring": "Opus and Qwen are the recorded interview authors. Codex wrote the offline sketch checks, scenarios and training fact selections. Opus writes each fresh live message and specifies its intended drawing effects.",
+  "labels": "SOL sees the current reply without the private brief. Retain agreement on an intended direction. Direct labels require a matching source wire. Knowledge effects use the pinned training program. Every retained trajectory executes in the VM.",
+  "costNote": "USD is the pworker meter. A zero for Opus does not establish that the provider charged nothing. Not a billing statement.",
+  "meterUSD": 3.524754,
+  "jobs": {
+    "job-136da51bf6c5": {
+      "model": "claude-opus-5-5",
+      "role": "visitor",
+      "state": "completed",
+      "requests": 495,
+      "ok": 495,
+      "errors": 0,
+      "inTokens": 345290,
+      "outTokens": 100677,
+      "usd": 0
+    },
+    "job-25490d524477": {
+      "model": "gpt-6.2-sol",
+      "role": "training rater",
+      "state": "failed",
+      "requests": 6,
+      "ok": 6,
+      "errors": 0,
+      "inTokens": 18349,
+      "outTokens": 325,
+      "usd": 0.039948
+    },
+    "job-3137c0c89d2b": {
+      "model": "claude-opus-5-5",
+      "role": "visitor",
+      "state": "failed",
+      "requests": 7,
+      "ok": 7,
+      "errors": 0,
+      "inTokens": 3933,
+      "outTokens": 1319,
+      "usd": 0
+    },
+    "job-43dc2d350334": {
+      "model": "gpt-6.2-sol",
+      "role": "training rater",
+      "state": "completed",
+      "requests": 493,
+      "ok": 493,
+      "errors": 0,
+      "inTokens": 1508339,
+      "outTokens": 31500,
+      "usd": 3.331678
+    },
+    "job-85111f74fbfa": {
+      "model": "qwen4-35b-a3b",
+      "role": "visitor",
+      "state": "completed",
+      "requests": 14,
+      "ok": 14,
+      "errors": 0,
+      "inTokens": 8280,
+      "outTokens": 2891,
+      "usd": 0
+    },
+    "job-ad23ac3abff8": {
+      "model": "gpt-6.2-sol",
+      "role": "training rater",
+      "state": "completed",
+      "requests": 11,
+      "ok": 11,
+      "errors": 0,
+      "inTokens": 35355,
+      "outTokens": 1369,
+      "usd": 0.0844
+    },
+    "job-b43a1f45ff7c": {
+      "model": "gpt-6.2-sol",
+      "role": "training rater",
+      "state": "completed",
+      "requests": 10,
+      "ok": 10,
+      "errors": 0,
+      "inTokens": 30624,
+      "outTokens": 748,
+      "usd": 0.068728
+    },
+    "job-c26e88e55545": {
+      "model": "claude-opus-5-5",
+      "role": "visitor",
+      "state": "completed",
+      "requests": 11,
+      "ok": 11,
+      "errors": 0,
+      "inTokens": 7501,
+      "outTokens": 2363,
+      "usd": 0
+    }
+  },
+  "authors": {
+    "knowledge-pilot.jsonl": "869e1193b7f0762390dd1dc019fc4efd300ea9990c1ddadabb396847ca0b2cc2",
+    "live-pilot.jsonl": "edef4bc400b7fe740fe8e451ee7d9e63d21ec8e7d572fcfc8539ba10afd56baa",
+    "pilot-a.jsonl": "f28e9e05b1664be1acdcf5d191a065b784e03858a72a647b303408f007d33e2b",
+    "readings.jsonl": "133d725f8aee07a1a118902897ce3957c8fdb0a21870c1cfd25b4838b887a314"
+  },
+  "batches": {
+    "mixed-v1": {
+      "purpose": "assembled replay only",
+      "split": "train",
+      "modelDecisions": false,
+      "sessions": 6,
+      "accepted": 0,
+      "files": {
+        "manifest.json": "df8c18f3bd057d4ae697e3728d648149fe2d78ac961f0dbe5809fb697986f567",
+        "records.jsonl.gz": "005f85a517ff8a2389143792e64348aab3d6e38c4dfad1124ef3e201d5528d6a"
+      }
+    },
+    "mixed-v2": {
+      "purpose": "assembled replay only",
+      "split": "train",
+      "modelDecisions": false,
+      "sessions": 6,
+      "accepted": 6,
+      "files": {
+        "example.json": "f558933c8f3c69f1e7bef108adaae1a3c871177344365abd1e711366ec59ed49",
+        "manifest.json": "173a0f820c8c4bc157daacc73aa075e8deac0c80e98634a0369b61ba7d76e3ea",
+        "records.jsonl.gz": "6b4999ab7d9faa0adfff99c566b91c6c90e84d428eb2fed2e8404d572281df56"
+      }
+    },
+    "profile-v1": {
+      "purpose": "profile training",
+      "split": "train",
+      "modelDecisions": false,
+      "sessions": 102,
+      "accepted": 102,
+      "files": {
+        "example.json": "fb80888288cb8f9bd4517961e1f6f881a5ab72ddfd5ff7190e538c9936a08ae2",
+        "manifest.json": "05780c5baf138fe6bcbfb5900c582da89fa90b4befcb4590a0b7a9d78375dd21",
+        "records.jsonl.gz": "e56d95149143a9736a96468e8288dd6b77c2e843adcd76fbe4f00c2a75ec874b"
+      }
+    }
+  }
+}
