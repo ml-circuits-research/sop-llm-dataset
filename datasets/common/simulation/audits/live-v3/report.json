@@ -1,0 +1,6371 @@
+{
+  "cohort": "live-v3",
+  "split": "train",
+  "collector": "gpu-04b8c112cb6f",
+  "policyDecisions": false,
+  "writer": "claude-opus-5-5",
+  "writerJob": "job-8a09d0bc903c",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "labeler": "gpt-6.2-sol",
+  "labelerJob": "job-f547bc54a3b0",
+  "calibration": "job-9f192aa6e5fe",
+  "collectorFiles": {
+    "live.mjs": "08332116127343aa154862a83854fa66fbfb34b2ec11fa5c0d2c512874d7b6f1",
+    "brief.mjs": "6a1499ec2e8fcb606d723c47100ef61a9bbc697628ce99e2482a4a484574fda6",
+    "character.mjs": "048d0765956f71984e1087f18dbae6caeb4865989368b23c722b6e74fa32ab3e",
+    "record.mjs": "524db98ee14cd0803a3ae5d0aac9c4d481c9b2d344b213ddd16cb15e808b77c1",
+    "../interview/observations.mjs": "025980f888f9b52602755c8f5da1e0eae1ea41960a62ffb4ccccd03bc2cfa01a",
+    "../interview/briefs.mjs": "0959d1134ecc9882bd7468a98dc05a261e4c5d63c4a8cbef9d615bde9976f6a7",
+    "../interview/opus.mjs": "ce2828fff43812c65ce349d1324b390d07b41e7ba6a6088405aa23389a092711",
+    "../interview/sol.mjs": "995d1009df83d032575f2b4f9ee76d10d620a0f14b9ae3e78c2445f431bb2cbb"
+  },
+  "script": "08332116127343aa154862a83854fa66fbfb34b2ec11fa5c0d2c512874d7b6f1",
+  "agenda": "1a0930b3cb9e532ae094f15436d1dbb89483453bcdf0b15e2bc93d62b180a095",
+  "targets": {
+    "answer": 61,
+    "both": 12,
+    "draw": 52,
+    "knowledge": 6,
+    "short": 20,
+    "story": 12,
+    "decline": 5,
+    "switch": 5,
+    "resume": 10,
+    "correct": 7,
+    "drawingTasks": {
+      "colour": 6,
+      "colourLeft": 4,
+      "connect": 14,
+      "growByColour": 2,
+      "node": 13,
+      "pair": 8,
+      "remove": 2,
+      "removeRight": 5,
+      "rename": 5,
+      "renameByColour": 3,
+      "renameLeft": 2
+    }
+  },
+  "instructions": {
+    "profileHash": "e5565f730f45b2d4644460086b0ec4ca7c7b02fa960c471d85c46be84e13fc7b",
+    "profiles": [
+      {
+        "visitor": "adaptive-data-005",
+        "plan": "4cec52af27a53b56fbf5daa2f72f74c5bac32583d1de7c76b6164f234e5613fd",
+        "strengths": {
+          "1": 13,
+          "2": 19,
+          "4": 15,
+          "5": 7
+        }
+      },
+      {
+        "visitor": "adaptive-data-014",
+        "plan": "97421c2e104010255311615b851a01cb067c07f6afb5197c59ea4a01e928c343",
+        "strengths": {
+          "1": 12,
+          "2": 14,
+          "4": 13,
+          "5": 15
+        }
+      },
+      {
+        "visitor": "adaptive-data-040",
+        "plan": "a149cf630a7629af28bd59222142a3dd7a7f051ef1732e56c686a79996d5a4df",
+        "strengths": {
+          "1": 16,
+          "2": 13,
+          "4": 15,
+          "5": 10
+        }
+      },
+      {
+        "visitor": "adaptive-data-059",
+        "plan": "7ab7e920684a7d02b6096089a3d6b91bb6f854fe2cbf813742fb539491a3da07",
+        "strengths": {
+          "1": 11,
+          "2": 13,
+          "4": 14,
+          "5": 16
+        }
+      },
+      {
+        "visitor": "adaptive-data-093",
+        "plan": "87955ba26ccde685e4f6df77c4eab6d730168e631b5ffac1653b7e92e919a522",
+        "strengths": {
+          "1": 18,
+          "2": 14,
+          "4": 13,
+          "5": 9
+        }
+      },
+      {
+        "visitor": "adaptive-data-215",
+        "plan": "9f55d8a0dac3cbf4d051df1af9d04208126bdb995cc31e566dc01d2edaaf03ee",
+        "strengths": {
+          "1": 13,
+          "2": 12,
+          "4": 14,
+          "5": 15
+        }
+      }
+    ],
+    "exactRequestsRebuilt": 46,
+    "privateDirectionsPerRequest": 54,
+    "turnSpecificAxisInstructions": 0,
+    "exactRatingPromptsAndDecisions": 20
+  },
+  "example": "brief-005",
+  "collection": {
+    "planned": 131,
+    "attempted": 46,
+    "unattempted": 85,
+    "authorCalls": 46,
+    "writerStops": {
+      "end_turn": 46
+    },
+    "parserInputs": 41,
+    "readerErrors": {},
+    "ratings": 20,
+    "committed": 40,
+    "completeTurns": 0,
+    "discardedPrefixTurns": 40,
+    "completeSessions": 0,
+    "attemptedSessions": 6,
+    "failureStages": {
+      "executor": 1,
+      "visitorOutput": 5
+    },
+    "plannedLengths": {
+      "10": 1,
+      "12": 1,
+      "14": 1,
+      "19": 1,
+      "24": 1,
+      "52": 1
+    },
+    "committedLengths": {
+      "0": 1,
+      "5": 1,
+      "6": 1,
+      "9": 2,
+      "11": 1
+    },
+    "completeLengths": {},
+    "failures": [
+      {
+        "id": "brief-001",
+        "visitor": "adaptive-data-005",
+        "turn": 7,
+        "kind": "answer",
+        "reason": "Unexpected token '`', \"```json\n{\"\"... is not valid JSON",
+        "stage": "visitorOutput",
+        "readerError": null,
+        "authorStop": "end_turn",
+        "input": null,
+        "question": {
+          "id": "profile.question.5.3",
+          "turn": 5,
+          "axis": "lead",
+          "prompt": "When a group is stuck and nobody is in charge, what do you usually find yourself doing?",
+          "status": null
+        },
+        "behaviour": "resume",
+        "authored": null,
+        "committedPrefix": 6,
+        "prefixAccepted": true,
+        "unattempted": 5,
+        "nextKinds": {
+          "answer": 2,
+          "both": 1,
+          "draw": 2
+        },
+        "unparsedAuthorOutput": "```json\n{\"say\":\"Cheers. Okay, back to your question. When everyone's stuck, I don't really take charge. I just start on my bit, rigging or cabling, and usually somebody else grabs the rest.\",\"edits\":[],\"behaviour\":\"resume\",\"retract\":null}\n```"
+      },
+      {
+        "id": "brief-002",
+        "visitor": "adaptive-data-014",
+        "turn": 10,
+        "kind": "both",
+        "reason": "Unexpected token '`', \"```json\n{\"\"... is not valid JSON",
+        "stage": "visitorOutput",
+        "readerError": null,
+        "authorStop": "end_turn",
+        "input": null,
+        "question": {
+          "id": "profile.question.9.2",
+          "turn": 9,
+          "axis": "people",
+          "prompt": "What did working with someone new teach you about choosing a team?",
+          "status": null
+        },
+        "behaviour": "answer",
+        "authored": null,
+        "committedPrefix": 9,
+        "prefixAccepted": true,
+        "unattempted": 4,
+        "nextKinds": {
+          "answer": 2,
+          "draw": 2
+        },
+        "unparsedAuthorOutput": "```json\n{\"say\":\"A new driver once caught a loading mistake I'd missed for years. Taught me to pick people who ask questions. Can you draw an arrow from Film to Ferries?\",\"edits\":[{\"op\":\"connect\",\"target\":\"Film\",\"value\":\"Ferries\"}],\"behaviour\":\"answer\",\"retract\":null}\n```"
+      },
+      {
+        "id": "brief-003",
+        "visitor": "adaptive-data-040",
+        "turn": 10,
+        "kind": "answer",
+        "reason": "Unexpected token '`', \"```json\n{\"\"... is not valid JSON",
+        "stage": "visitorOutput",
+        "readerError": null,
+        "authorStop": "end_turn",
+        "input": null,
+        "question": {
+          "id": "profile.question.8.4",
+          "turn": 8,
+          "axis": "community",
+          "prompt": "Where have you seen ordinary people make a difference together?",
+          "status": null
+        },
+        "behaviour": "correct",
+        "authored": null,
+        "committedPrefix": 9,
+        "prefixAccepted": true,
+        "unattempted": 0,
+        "nextKinds": {},
+        "unparsedAuthorOutput": "```json\n{\"say\":\"Honestly, the morning after a big storm last autumn, our whole lane turned out with brooms before anyone official showed up. The noodle lady, the tailor, two kids from the school, us. Fallen branches were dragged off, drains were cleared, and by nine the street was passable. Nobody organised it, people just started and others joined in. Oh, and about the bicycle hub: please don't read that as me being someone who tests things methodically. I was eight, I had a spanner, and the bearings went everywhere because I had no plan at all. I just fix things the way I already know how.\",\"edits\":[],\"behaviour\":\"correct\",\"retract\":\"profile.observation.6.3\"}\n```"
+      },
+      {
+        "id": "brief-004",
+        "visitor": "adaptive-data-059",
+        "turn": 1,
+        "kind": "answer",
+        "reason": "Unexpected token '`', \"```json\n{\"\"... is not valid JSON",
+        "stage": "visitorOutput",
+        "readerError": null,
+        "authorStop": "end_turn",
+        "input": null,
+        "question": {
+          "id": "profile.question.0.0",
+          "turn": 0,
+          "axis": "perspective",
+          "prompt": "What’s something you see differently now than you did a few years ago?",
+          "status": null
+        },
+        "behaviour": "answer",
+        "authored": null,
+        "committedPrefix": 0,
+        "prefixAccepted": null,
+        "unattempted": 18,
+        "nextKinds": {
+          "answer": 8,
+          "both": 2,
+          "draw": 7,
+          "knowledge": 1
+        },
+        "unparsedAuthorOutput": "```json\n{\"say\":\"Complaints are evidence.\",\"edits\":[],\"behaviour\":\"answer\",\"retract\":null}\n```"
+      },
+      {
+        "id": "brief-005",
+        "visitor": "adaptive-data-093",
+        "turn": 12,
+        "kind": "knowledge",
+        "reason": "Unreachable pointer tool.knowledge-find.query",
+        "stage": "executor",
+        "readerError": null,
+        "authorStop": "end_turn",
+        "input": "ecbf99a4edd85698dfd9f33a0225230ad364c7b34b7850db67821142b730a6fa",
+        "question": {
+          "id": "profile.question.11.1",
+          "turn": 11,
+          "axis": "creative",
+          "prompt": "If you had an uninterrupted afternoon to make something of your own, what would it be?",
+          "status": null
+        },
+        "behaviour": "knowledge",
+        "authored": {
+          "say": "Before I get to the afternoon one — what do gulls actually eat, normally? I'm wondering if the bins are just easy pickings or if they're properly hungry out there.",
+          "edits": [],
+          "behaviour": "knowledge",
+          "retract": null
+        },
+        "committedPrefix": 11,
+        "prefixAccepted": false,
+        "unattempted": 12,
+        "nextKinds": {
+          "answer": 6,
+          "both": 1,
+          "draw": 5
+        },
+        "uncommittedRating": null,
+        "uncommittedCalls": null,
+        "uncommittedEdits": [],
+        "failedStep": [
+          {
+            "args": {
+              "query": "literal.seagull",
+              "source": "knowledge.general"
+            },
+            "type": "tool.knowledge-find"
+          }
+        ],
+        "absentInputLiterals": [
+          "literal.seagull"
+        ],
+        "uncommittedFact": {
+          "source": "datasets/knowledge/assistant/editor-capabilities-v1/knowledge/train-000.csv.gz",
+          "session": "161",
+          "turn": "0",
+          "syntax": "@x0 syntax.nominal head=\"What\" @x1 syntax.clause form=interrogative auxiliary=\"does\" verb=\"eat\" complement=$x0 subject=$x2 @x2 syntax.nominal dependent=\"a\" head=\"seagull\"",
+          "calls": "@t1 tool.knowledge-find query=$literal.seagull source=$knowledge.general @t2 tool.knowledge-get batch=$batch.t1 field=$kb.eats direction=$direction.out",
+          "expected": "fish [hand-core 1]",
+          "text": "What does a seagull eat?"
+        }
+      },
+      {
+        "id": "brief-006",
+        "visitor": "adaptive-data-215",
+        "turn": 6,
+        "kind": "answer",
+        "reason": "Unexpected token '`', \"```json\n{\"\"... is not valid JSON",
+        "stage": "visitorOutput",
+        "readerError": null,
+        "authorStop": "end_turn",
+        "input": null,
+        "question": {
+          "id": "profile.question.3.1",
+          "turn": 3,
+          "axis": "warmth",
+          "prompt": "When you last disagreed with someone you care about, what did you want them to understand?",
+          "status": null
+        },
+        "behaviour": "answer",
+        "authored": null,
+        "committedPrefix": 5,
+        "prefixAccepted": true,
+        "unattempted": 46,
+        "nextKinds": {
+          "answer": 22,
+          "both": 4,
+          "draw": 19,
+          "knowledge": 1
+        },
+        "unparsedAuthorOutput": "```json\n{\"say\":\"Hang on, let me put the scraper down. Last month, actually, with Dev. He'd found a secondhand range cooker, cream enamel, really lovely, and wanted it in the galley because his gran had one just like it. I've spent twenty years telling clients that the room decides, not the appliance. I wanted him to see that on a boat seven foot wide it's even less forgiving. We argued on the towpath till the light went. Next morning he taped its footprint on the floor himself, stood in it a while, then asked about two-burners.\",\"edits\":[],\"behaviour\":\"answer\",\"retract\":null}\n```"
+      }
+    ]
+  },
+  "sessions": [
+    {
+      "id": "brief-001",
+      "visitor": "adaptive-data-005",
+      "completed": false,
+      "planned": 12,
+      "committed": 6,
+      "active": [
+        {
+          "axis": "mediate",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.3.1",
+          "turn": 3
+        },
+        {
+          "axis": "adaptive",
+          "score": 4,
+          "stated": true,
+          "id": "profile.observation.5.2",
+          "turn": 5
+        }
+      ],
+      "detours": [
+        {
+          "index": 1,
+          "kind": "draw",
+          "question": "profile.question.0.0",
+          "closedAt": 3,
+          "outcome": "answered"
+        },
+        {
+          "index": 2,
+          "kind": "draw",
+          "question": "profile.question.0.0",
+          "closedAt": 3,
+          "outcome": "answered"
+        },
+        {
+          "index": 4,
+          "kind": "draw",
+          "question": "profile.question.3.2",
+          "closedAt": 5,
+          "outcome": "answered"
+        },
+        {
+          "index": 6,
+          "kind": "knowledge",
+          "question": "profile.question.5.3",
+          "closedAt": null,
+          "outcome": null
+        }
+      ],
+      "lastPending": "profile.question.5.3",
+      "stops": [
+        65,
+        69,
+        283,
+        141,
+        157,
+        233
+      ],
+      "wordCounts": [
+        9,
+        10,
+        90,
+        8,
+        3,
+        26
+      ],
+      "statistics": {
+        "replies": 6,
+        "kinds": {
+          "answer": 2,
+          "draw": 3,
+          "knowledge": 1
+        },
+        "behaviours": {
+          "answer": 2,
+          "draw": 3,
+          "knowledge": 1
+        },
+        "actions": {
+          "continue": 2
+        },
+        "closed": {
+          "answered": 2
+        },
+        "personal": {
+          "turns": 2,
+          "proposals": 3,
+          "retained": 2,
+          "low": 0,
+          "high": 2,
+          "stated": 1,
+          "inferred": 1,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 2
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 90,
+            "max": 90,
+            "mean": 46.5
+          }
+        },
+        "answers": {
+          "turns": 2,
+          "proposals": 3,
+          "retained": 2,
+          "low": 0,
+          "high": 2,
+          "stated": 1,
+          "inferred": 1,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 2
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 90,
+            "max": 90,
+            "mean": 46.5
+          }
+        },
+        "drawingEdits": {
+          "connect": 1,
+          "node": 2,
+          "rename": 1
+        },
+        "tasks": {
+          "connect": 1,
+          "pair": 1,
+          "renameLeft": 1
+        },
+        "referencesByDescription": {
+          "leftmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 12,
+        "decisionsIncludingStop": 18,
+        "startPositions": {
+          "min": 51,
+          "median": 132,
+          "p95": 266,
+          "max": 266,
+          "mean": 144.1667
+        },
+        "stopPositions": {
+          "min": 65,
+          "median": 141,
+          "p95": 283,
+          "max": 283,
+          "mean": 158.0
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 9,
+          "p95": 90,
+          "max": 90,
+          "mean": 24.3333
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "3": 1,
+          "90": 1
+        }
+      }
+    },
+    {
+      "id": "brief-002",
+      "visitor": "adaptive-data-014",
+      "completed": false,
+      "planned": 14,
+      "committed": 9,
+      "active": [
+        {
+          "axis": "care",
+          "score": 4,
+          "stated": true,
+          "id": "profile.observation.1.2",
+          "turn": 1
+        },
+        {
+          "axis": "achievement",
+          "score": 2,
+          "stated": false,
+          "id": "profile.observation.1.3",
+          "turn": 1
+        },
+        {
+          "axis": "practical",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.4.1",
+          "turn": 4
+        },
+        {
+          "axis": "operations",
+          "score": 4,
+          "stated": true,
+          "id": "profile.observation.7.2",
+          "turn": 7
+        },
+        {
+          "axis": "product",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.9.1",
+          "turn": 9
+        }
+      ],
+      "detours": [
+        {
+          "index": 2,
+          "kind": "draw",
+          "question": "profile.question.1.4",
+          "closedAt": 4,
+          "outcome": "answered"
+        },
+        {
+          "index": 3,
+          "kind": "draw",
+          "question": "profile.question.1.4",
+          "closedAt": 4,
+          "outcome": "answered"
+        },
+        {
+          "index": 6,
+          "kind": "draw",
+          "question": "profile.question.5.1",
+          "closedAt": 7,
+          "outcome": "answered"
+        },
+        {
+          "index": 8,
+          "kind": "knowledge",
+          "question": "profile.question.7.3",
+          "closedAt": 9,
+          "outcome": "answered"
+        }
+      ],
+      "lastPending": "profile.question.9.2",
+      "stops": [
+        293,
+        150,
+        160,
+        162,
+        183,
+        197,
+        275,
+        310,
+        333
+      ],
+      "wordCounts": [
+        96,
+        8,
+        10,
+        3,
+        6,
+        9,
+        31,
+        34,
+        30
+      ],
+      "statistics": {
+        "replies": 9,
+        "kinds": {
+          "answer": 5,
+          "draw": 3,
+          "knowledge": 1
+        },
+        "behaviours": {
+          "answer": 2,
+          "decline": 1,
+          "draw": 3,
+          "knowledge": 1,
+          "resume": 2
+        },
+        "actions": {
+          "continue": 3,
+          "resume": 2
+        },
+        "closed": {
+          "answered": 4,
+          "declined": 1
+        },
+        "personal": {
+          "turns": 5,
+          "proposals": 6,
+          "retained": 5,
+          "low": 1,
+          "high": 4,
+          "stated": 2,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 3,
+            "2": 1
+          },
+          "noObservation": 1,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 30,
+            "p95": 96,
+            "max": 96,
+            "mean": 33.2
+          }
+        },
+        "answers": {
+          "turns": 4,
+          "proposals": 6,
+          "retained": 5,
+          "low": 1,
+          "high": 4,
+          "stated": 2,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.25,
+          "observationsPerReply": {
+            "1": 3,
+            "2": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 30,
+            "p95": 96,
+            "max": 96,
+            "mean": 40.0
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "node": 2,
+          "rename": 1
+        },
+        "tasks": {
+          "colour": 1,
+          "pair": 1,
+          "renameByColour": 1
+        },
+        "referencesByDescription": {
+          "colour (blue)": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 21,
+        "decisionsIncludingStop": 30,
+        "startPositions": {
+          "min": 136,
+          "median": 191,
+          "p95": 315,
+          "max": 315,
+          "mean": 214.2222
+        },
+        "stopPositions": {
+          "min": 150,
+          "median": 197,
+          "p95": 333,
+          "max": 333,
+          "mean": 229.2222
+        },
+        "stopExceeds": {
+          "256": 4,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 10,
+          "p95": 96,
+          "max": 96,
+          "mean": 25.2222
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "3": 1,
+          "30": 1,
+          "31": 1,
+          "96": 1
+        }
+      }
+    },
+    {
+      "id": "brief-003",
+      "visitor": "adaptive-data-040",
+      "completed": false,
+      "planned": 10,
+      "committed": 9,
+      "active": [
+        {
+          "axis": "warmth",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.2.1",
+          "turn": 2
+        },
+        {
+          "axis": "movement",
+          "score": 4,
+          "stated": true,
+          "id": "profile.observation.4.2",
+          "turn": 4
+        },
+        {
+          "axis": "reading",
+          "score": 4,
+          "stated": true,
+          "id": "profile.observation.4.4",
+          "turn": 4
+        },
+        {
+          "axis": "practical",
+          "score": 4,
+          "stated": true,
+          "id": "profile.observation.6.2",
+          "turn": 6
+        },
+        {
+          "axis": "inquiry",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.6.3",
+          "turn": 6
+        },
+        {
+          "axis": "execute",
+          "score": 4,
+          "stated": true,
+          "id": "profile.observation.8.2",
+          "turn": 8
+        },
+        {
+          "axis": "perspective",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.8.3",
+          "turn": 8
+        }
+      ],
+      "detours": [
+        {
+          "index": 1,
+          "kind": "draw",
+          "question": "profile.question.0.0",
+          "closedAt": 2,
+          "outcome": "answered"
+        },
+        {
+          "index": 3,
+          "kind": "knowledge",
+          "question": "profile.question.2.2",
+          "closedAt": 4,
+          "outcome": "answered"
+        },
+        {
+          "index": 5,
+          "kind": "draw",
+          "question": "profile.question.4.5",
+          "closedAt": 6,
+          "outcome": "answered"
+        },
+        {
+          "index": 9,
+          "kind": "draw",
+          "question": "profile.question.8.4",
+          "closedAt": null,
+          "outcome": null
+        }
+      ],
+      "lastPending": "profile.question.8.4",
+      "stops": [
+        60,
+        62,
+        149,
+        172,
+        149,
+        219,
+        201,
+        445,
+        290
+      ],
+      "wordCounts": [
+        9,
+        3,
+        30,
+        28,
+        11,
+        29,
+        9,
+        93,
+        8
+      ],
+      "statistics": {
+        "replies": 9,
+        "kinds": {
+          "answer": 4,
+          "both": 1,
+          "draw": 3,
+          "knowledge": 1
+        },
+        "behaviours": {
+          "answer": 3,
+          "draw": 3,
+          "knowledge": 1,
+          "resume": 1,
+          "switch": 1
+        },
+        "actions": {
+          "continue": 3,
+          "resume": 1,
+          "switch": 1
+        },
+        "closed": {
+          "answered": 4,
+          "declined": 1
+        },
+        "personal": {
+          "turns": 5,
+          "proposals": 10,
+          "retained": 7,
+          "low": 0,
+          "high": 7,
+          "stated": 4,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 1.4,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1,
+            "2": 3
+          },
+          "noObservation": 1,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 28,
+            "p95": 93,
+            "max": 93,
+            "mean": 32.4
+          }
+        },
+        "answers": {
+          "turns": 4,
+          "proposals": 10,
+          "retained": 7,
+          "low": 0,
+          "high": 7,
+          "stated": 4,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 1.75,
+          "observationsPerReply": {
+            "1": 1,
+            "2": 3
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 28,
+            "p95": 93,
+            "max": 93,
+            "mean": 38.25
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "connect": 1,
+          "node": 2,
+          "rename": 1
+        },
+        "tasks": {
+          "colourLeft": 1,
+          "connect": 1,
+          "pair": 1,
+          "rename": 1
+        },
+        "referencesByDescription": {
+          "leftmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 24,
+        "decisionsIncludingStop": 33,
+        "startPositions": {
+          "min": 44,
+          "median": 148,
+          "p95": 425,
+          "max": 425,
+          "mean": 177.6667
+        },
+        "stopPositions": {
+          "min": 60,
+          "median": 172,
+          "p95": 445,
+          "max": 445,
+          "mean": 194.1111
+        },
+        "stopExceeds": {
+          "256": 2,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 11,
+          "p95": 93,
+          "max": 93,
+          "mean": 24.4444
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "3": 1,
+          "28": 1,
+          "29": 1,
+          "93": 1
+        }
+      }
+    },
+    {
+      "id": "brief-004",
+      "visitor": "adaptive-data-059",
+      "completed": false,
+      "planned": 19,
+      "committed": 0,
+      "active": [],
+      "detours": [],
+      "lastPending": null,
+      "stops": [],
+      "wordCounts": [],
+      "statistics": {
+        "replies": 0
+      }
+    },
+    {
+      "id": "brief-005",
+      "visitor": "adaptive-data-093",
+      "completed": false,
+      "planned": 24,
+      "committed": 11,
+      "active": [
+        {
+          "axis": "practical",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.3.1",
+          "turn": 3
+        },
+        {
+          "axis": "agency",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.3.2",
+          "turn": 3
+        },
+        {
+          "axis": "travel",
+          "score": 2,
+          "stated": false,
+          "id": "profile.observation.6.1",
+          "turn": 6
+        },
+        {
+          "axis": "practical",
+          "score": 4,
+          "stated": false,
+          "id": "profile.observation.10.1",
+          "turn": 10
+        }
+      ],
+      "detours": [
+        {
+          "index": 1,
+          "kind": "draw",
+          "question": "profile.question.0.0",
+          "closedAt": 3,
+          "outcome": "answered"
+        },
+        {
+          "index": 2,
+          "kind": "draw",
+          "question": "profile.question.0.0",
+          "closedAt": 3,
+          "outcome": "answered"
+        },
+        {
+          "index": 5,
+          "kind": "draw",
+          "question": "profile.question.4.1",
+          "closedAt": 6,
+          "outcome": "answered"
+        },
+        {
+          "index": 7,
+          "kind": "draw",
+          "question": "profile.question.6.2",
+          "closedAt": 9,
+          "outcome": "declined"
+        },
+        {
+          "index": 8,
+          "kind": "draw",
+          "question": "profile.question.6.2",
+          "closedAt": 9,
+          "outcome": "declined"
+        }
+      ],
+      "lastPending": "profile.question.11.1",
+      "stops": [
+        69,
+        75,
+        158,
+        113,
+        143,
+        385,
+        234,
+        253,
+        269,
+        276,
+        370
+      ],
+      "wordCounts": [
+        9,
+        9,
+        28,
+        3,
+        10,
+        92,
+        10,
+        10,
+        9,
+        3,
+        32
+      ],
+      "statistics": {
+        "replies": 11,
+        "kinds": {
+          "answer": 4,
+          "both": 2,
+          "draw": 5
+        },
+        "behaviours": {
+          "answer": 5,
+          "decline": 1,
+          "draw": 5
+        },
+        "actions": {
+          "continue": 6
+        },
+        "closed": {
+          "answered": 5,
+          "declined": 1
+        },
+        "personal": {
+          "turns": 6,
+          "proposals": 8,
+          "retained": 4,
+          "low": 1,
+          "high": 3,
+          "stated": 0,
+          "inferred": 4,
+          "rejected": {
+            "disagree": 4
+          },
+          "perReply": 0.66667,
+          "observationsPerReply": {
+            "0": 3,
+            "1": 2,
+            "2": 1
+          },
+          "noObservation": 3,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 9,
+            "p95": 92,
+            "max": 92,
+            "mean": 27.8333
+          }
+        },
+        "answers": {
+          "turns": 5,
+          "proposals": 8,
+          "retained": 4,
+          "low": 1,
+          "high": 3,
+          "stated": 0,
+          "inferred": 4,
+          "rejected": {
+            "disagree": 4
+          },
+          "perReply": 0.8,
+          "observationsPerReply": {
+            "0": 2,
+            "1": 2,
+            "2": 1
+          },
+          "noObservation": 2,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 28,
+            "p95": 92,
+            "max": 92,
+            "mean": 31.6
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "connect": 1,
+          "node": 4,
+          "remove": 1,
+          "rename": 1
+        },
+        "tasks": {
+          "colour": 1,
+          "connect": 1,
+          "node": 2,
+          "pair": 1,
+          "removeRight": 1,
+          "renameByColour": 1
+        },
+        "referencesByDescription": {
+          "colour (red)": 1,
+          "rightmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 24,
+        "decisionsIncludingStop": 35,
+        "startPositions": {
+          "min": 55,
+          "median": 227,
+          "p95": 365,
+          "max": 365,
+          "mean": 197.9091
+        },
+        "stopPositions": {
+          "min": 69,
+          "median": 234,
+          "p95": 385,
+          "max": 385,
+          "mean": 213.1818
+        },
+        "stopExceeds": {
+          "256": 4,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 10,
+          "p95": 92,
+          "max": 92,
+          "mean": 19.5455
+        },
+        "threeWordsRequested": 2,
+        "exactlyThreeAsRequested": 2,
+        "threeWordAnswers": 2,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "3": 2,
+          "28": 1,
+          "32": 1,
+          "92": 1
+        }
+      }
+    },
+    {
+      "id": "brief-006",
+      "visitor": "adaptive-data-215",
+      "completed": false,
+      "planned": 52,
+      "committed": 5,
+      "active": [],
+      "detours": [
+        {
+          "index": 2,
+          "kind": "draw",
+          "question": "profile.question.1.1",
+          "closedAt": 3,
+          "outcome": "answered"
+        },
+        {
+          "index": 4,
+          "kind": "draw",
+          "question": "profile.question.3.1",
+          "closedAt": null,
+          "outcome": null
+        },
+        {
+          "index": 5,
+          "kind": "draw",
+          "question": "profile.question.3.1",
+          "closedAt": null,
+          "outcome": null
+        }
+      ],
+      "lastPending": "profile.question.3.1",
+      "stops": [
+        49,
+        78,
+        165,
+        130,
+        154
+      ],
+      "wordCounts": [
+        3,
+        8,
+        32,
+        9,
+        13
+      ],
+      "statistics": {
+        "replies": 5,
+        "kinds": {
+          "answer": 2,
+          "draw": 3
+        },
+        "behaviours": {
+          "answer": 1,
+          "draw": 3,
+          "resume": 1
+        },
+        "actions": {
+          "continue": 1,
+          "resume": 1
+        },
+        "closed": {
+          "answered": 2
+        },
+        "personal": {
+          "turns": 2,
+          "proposals": 2,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {
+            "disagree": 2
+          },
+          "perReply": 0.0,
+          "observationsPerReply": {
+            "0": 2
+          },
+          "noObservation": 2,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 32,
+            "max": 32,
+            "mean": 17.5
+          }
+        },
+        "answers": {
+          "turns": 2,
+          "proposals": 2,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {
+            "disagree": 2
+          },
+          "perReply": 0.0,
+          "observationsPerReply": {
+            "0": 2
+          },
+          "noObservation": 2,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 32,
+            "max": 32,
+            "mean": 17.5
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "connect": 1,
+          "node": 2
+        },
+        "tasks": {
+          "colour": 1,
+          "connect": 1,
+          "pair": 1
+        },
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 8,
+        "decisionsIncludingStop": 13,
+        "startPositions": {
+          "min": 32,
+          "median": 123,
+          "p95": 148,
+          "max": 148,
+          "mean": 101.8
+        },
+        "stopPositions": {
+          "min": 49,
+          "median": 130,
+          "p95": 165,
+          "max": 165,
+          "mean": 115.2
+        },
+        "stopExceeds": {
+          "256": 0,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 9,
+          "p95": 32,
+          "max": 32,
+          "mean": 13.0
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "3": 1,
+          "32": 1
+        }
+      }
+    }
+  ],
+  "complete": {
+    "statistics": {
+      "replies": 0
+    },
+    "afterFirst": {
+      "replies": 0
+    },
+    "continuity": {
+      "verifiedQuestions": 0,
+      "priorHistories": 0,
+      "directEvidence": 0,
+      "interruptions": 0,
+      "closedAs": {},
+      "returns": {},
+      "unresolved": []
+    },
+    "perKind": {},
+    "byTurn": {},
+    "perPositionBucket": {
+      "1-256": {
+        "replies": 0
+      },
+      "257-512": {
+        "replies": 0
+      },
+      "513-1024": {
+        "replies": 0
+      },
+      "1025-2048": {
+        "replies": 0
+      },
+      "2049-4096": {
+        "replies": 0
+      }
+    },
+    "byAnswerLength": {
+      "1-3": {
+        "turns": 0,
+        "proposals": 0,
+        "retained": 0,
+        "low": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0,
+        "rejected": {},
+        "perReply": null,
+        "observationsPerReply": {},
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": null
+      },
+      "4-12": {
+        "turns": 0,
+        "proposals": 0,
+        "retained": 0,
+        "low": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0,
+        "rejected": {},
+        "perReply": null,
+        "observationsPerReply": {},
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": null
+      },
+      "13-36": {
+        "turns": 0,
+        "proposals": 0,
+        "retained": 0,
+        "low": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0,
+        "rejected": {},
+        "perReply": null,
+        "observationsPerReply": {},
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": null
+      },
+      "37-69": {
+        "turns": 0,
+        "proposals": 0,
+        "retained": 0,
+        "low": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0,
+        "rejected": {},
+        "perReply": null,
+        "observationsPerReply": {},
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": null
+      },
+      "70-1000": {
+        "turns": 0,
+        "proposals": 0,
+        "retained": 0,
+        "low": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0,
+        "rejected": {},
+        "perReply": null,
+        "observationsPerReply": {},
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": null
+      }
+    },
+    "noObservation": [],
+    "descriptions": [],
+    "withdrawals": [],
+    "declines": [],
+    "correctionsUnavailable": [],
+    "profileDirections": {
+      "lead": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "team": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "craft": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "execute": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "mentor": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "adaptive": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "mediate": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "social": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "warmth": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "order": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "steady": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "open": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "practical": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "inquiry": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "creative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "helping": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "enterprise": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "systems": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "movement": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "nature": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "travel": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "initiative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "risk": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "experiment": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "opportunity": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "persist": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "resource": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "sales": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "money": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "people": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "product": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "operations": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "marketing": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "retention": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "autonomy": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "care": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "fairness": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "security": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "achievement": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "purpose": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "agency": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "trust": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "optimism": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "perspective": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "community": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "horizon": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reading": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "arts": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "science": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "humanities": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "learning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "languages": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "media": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reasoning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      }
+    },
+    "activeProfileDirections": {
+      "lead": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "team": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "craft": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "execute": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "mentor": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "adaptive": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "mediate": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "social": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "warmth": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "order": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "steady": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "open": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "practical": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "inquiry": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "creative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "helping": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "enterprise": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "systems": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "movement": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "nature": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "travel": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "initiative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "risk": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "experiment": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "opportunity": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "persist": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "resource": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "sales": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "money": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "people": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "product": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "operations": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "marketing": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "retention": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "autonomy": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "care": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "fairness": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "security": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "achievement": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "purpose": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "agency": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "trust": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "optimism": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "perspective": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "community": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "horizon": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reading": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "arts": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "science": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "humanities": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "learning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "languages": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "media": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reasoning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      }
+    },
+    "activeObservations": 0,
+    "axesWithoutScores": [
+      "lead",
+      "team",
+      "craft",
+      "execute",
+      "mentor",
+      "adaptive",
+      "mediate",
+      "social",
+      "warmth",
+      "order",
+      "steady",
+      "open",
+      "practical",
+      "inquiry",
+      "creative",
+      "helping",
+      "enterprise",
+      "systems",
+      "movement",
+      "nature",
+      "travel",
+      "initiative",
+      "risk",
+      "experiment",
+      "opportunity",
+      "persist",
+      "resource",
+      "sales",
+      "money",
+      "people",
+      "product",
+      "operations",
+      "marketing",
+      "retention",
+      "autonomy",
+      "care",
+      "fairness",
+      "security",
+      "achievement",
+      "purpose",
+      "agency",
+      "trust",
+      "optimism",
+      "perspective",
+      "community",
+      "horizon",
+      "reading",
+      "arts",
+      "science",
+      "humanities",
+      "learning",
+      "languages",
+      "media",
+      "reasoning"
+    ],
+    "missingDirections": [
+      "lead.low",
+      "lead.high",
+      "team.low",
+      "team.high",
+      "craft.low",
+      "craft.high",
+      "execute.low",
+      "execute.high",
+      "mentor.low",
+      "mentor.high",
+      "adaptive.low",
+      "adaptive.high",
+      "mediate.low",
+      "mediate.high",
+      "social.low",
+      "social.high",
+      "warmth.low",
+      "warmth.high",
+      "order.low",
+      "order.high",
+      "steady.low",
+      "steady.high",
+      "open.low",
+      "open.high",
+      "practical.low",
+      "practical.high",
+      "inquiry.low",
+      "inquiry.high",
+      "creative.low",
+      "creative.high",
+      "helping.low",
+      "helping.high",
+      "enterprise.low",
+      "enterprise.high",
+      "systems.low",
+      "systems.high",
+      "movement.low",
+      "movement.high",
+      "nature.low",
+      "nature.high",
+      "travel.low",
+      "travel.high",
+      "initiative.low",
+      "initiative.high",
+      "risk.low",
+      "risk.high",
+      "experiment.low",
+      "experiment.high",
+      "opportunity.low",
+      "opportunity.high",
+      "persist.low",
+      "persist.high",
+      "resource.low",
+      "resource.high",
+      "sales.low",
+      "sales.high",
+      "money.low",
+      "money.high",
+      "people.low",
+      "people.high",
+      "product.low",
+      "product.high",
+      "operations.low",
+      "operations.high",
+      "marketing.low",
+      "marketing.high",
+      "retention.low",
+      "retention.high",
+      "autonomy.low",
+      "autonomy.high",
+      "care.low",
+      "care.high",
+      "fairness.low",
+      "fairness.high",
+      "security.low",
+      "security.high",
+      "achievement.low",
+      "achievement.high",
+      "purpose.low",
+      "purpose.high",
+      "agency.low",
+      "agency.high",
+      "trust.low",
+      "trust.high",
+      "optimism.low",
+      "optimism.high",
+      "perspective.low",
+      "perspective.high",
+      "community.low",
+      "community.high",
+      "horizon.low",
+      "horizon.high",
+      "reading.low",
+      "reading.high",
+      "arts.low",
+      "arts.high",
+      "science.low",
+      "science.high",
+      "humanities.low",
+      "humanities.high",
+      "learning.low",
+      "learning.high",
+      "languages.low",
+      "languages.high",
+      "media.low",
+      "media.high",
+      "reasoning.low",
+      "reasoning.high"
+    ]
+  },
+  "discardedPrefixes": {
+    "statistics": {
+      "replies": 40,
+      "kinds": {
+        "answer": 17,
+        "both": 3,
+        "draw": 17,
+        "knowledge": 3
+      },
+      "behaviours": {
+        "answer": 13,
+        "decline": 2,
+        "draw": 17,
+        "knowledge": 3,
+        "resume": 4,
+        "switch": 1
+      },
+      "actions": {
+        "continue": 15,
+        "resume": 4,
+        "switch": 1
+      },
+      "closed": {
+        "answered": 17,
+        "declined": 3
+      },
+      "personal": {
+        "turns": 20,
+        "proposals": 29,
+        "retained": 18,
+        "low": 2,
+        "high": 16,
+        "stated": 7,
+        "inferred": 11,
+        "rejected": {
+          "disagree": 11
+        },
+        "perReply": 0.9,
+        "observationsPerReply": {
+          "0": 7,
+          "1": 8,
+          "2": 5
+        },
+        "noObservation": 7,
+        "noProposal": 4,
+        "words": {
+          "min": 3,
+          "median": 28,
+          "p95": 93,
+          "max": 96,
+          "mean": 31.15
+        }
+      },
+      "answers": {
+        "turns": 17,
+        "proposals": 29,
+        "retained": 18,
+        "low": 2,
+        "high": 16,
+        "stated": 7,
+        "inferred": 11,
+        "rejected": {
+          "disagree": 11
+        },
+        "perReply": 1.05882,
+        "observationsPerReply": {
+          "0": 4,
+          "1": 8,
+          "2": 5
+        },
+        "noObservation": 4,
+        "noProposal": 1,
+        "words": {
+          "min": 3,
+          "median": 29,
+          "p95": 96,
+          "max": 96,
+          "mean": 35.2353
+        }
+      },
+      "drawingEdits": {
+        "colour": 4,
+        "connect": 4,
+        "node": 12,
+        "remove": 1,
+        "rename": 4
+      },
+      "tasks": {
+        "colour": 3,
+        "colourLeft": 1,
+        "connect": 4,
+        "node": 2,
+        "pair": 5,
+        "removeRight": 1,
+        "rename": 1,
+        "renameByColour": 2,
+        "renameLeft": 1
+      },
+      "referencesByDescription": {
+        "colour (blue)": 1,
+        "colour (red)": 1,
+        "leftmost position": 2,
+        "rightmost position": 1
+      },
+      "retractions": 0,
+      "correctionsUnavailable": 0,
+      "calls": 89,
+      "decisionsIncludingStop": 129,
+      "startPositions": {
+        "min": 32,
+        "median": 148,
+        "p95": 346,
+        "max": 425,
+        "mean": 176.95
+      },
+      "stopPositions": {
+        "min": 49,
+        "median": 162,
+        "p95": 370,
+        "max": 445,
+        "mean": 191.975
+      },
+      "stopExceeds": {
+        "256": 11,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "allWords": {
+        "min": 3,
+        "median": 10,
+        "p95": 92,
+        "max": 96,
+        "mean": 21.825
+      },
+      "threeWordsRequested": 6,
+      "exactlyThreeAsRequested": 6,
+      "threeWordAnswers": 6,
+      "storiesRequested": 4,
+      "storiesInRange": 4,
+      "answersAtLeast70Words": 4,
+      "answerWordCounts": {
+        "3": 6,
+        "28": 2,
+        "29": 1,
+        "30": 1,
+        "31": 1,
+        "32": 2,
+        "90": 1,
+        "92": 1,
+        "93": 1,
+        "96": 1
+      }
+    },
+    "afterFirst": {
+      "replies": 35,
+      "kinds": {
+        "answer": 15,
+        "both": 3,
+        "draw": 14,
+        "knowledge": 3
+      },
+      "behaviours": {
+        "answer": 11,
+        "decline": 2,
+        "draw": 14,
+        "knowledge": 3,
+        "resume": 4,
+        "switch": 1
+      },
+      "actions": {
+        "continue": 13,
+        "resume": 4,
+        "switch": 1
+      },
+      "closed": {
+        "answered": 15,
+        "declined": 3
+      },
+      "personal": {
+        "turns": 18,
+        "proposals": 27,
+        "retained": 16,
+        "low": 1,
+        "high": 15,
+        "stated": 6,
+        "inferred": 10,
+        "rejected": {
+          "disagree": 11
+        },
+        "perReply": 0.88889,
+        "observationsPerReply": {
+          "0": 6,
+          "1": 8,
+          "2": 4
+        },
+        "noObservation": 6,
+        "noProposal": 3,
+        "words": {
+          "min": 3,
+          "median": 28,
+          "p95": 93,
+          "max": 93,
+          "mean": 29.1111
+        }
+      },
+      "answers": {
+        "turns": 15,
+        "proposals": 27,
+        "retained": 16,
+        "low": 1,
+        "high": 15,
+        "stated": 6,
+        "inferred": 10,
+        "rejected": {
+          "disagree": 11
+        },
+        "perReply": 1.06667,
+        "observationsPerReply": {
+          "0": 3,
+          "1": 8,
+          "2": 4
+        },
+        "noObservation": 3,
+        "noProposal": 0,
+        "words": {
+          "min": 3,
+          "median": 29,
+          "p95": 93,
+          "max": 93,
+          "mean": 33.3333
+        }
+      },
+      "drawingEdits": {
+        "colour": 4,
+        "connect": 4,
+        "node": 6,
+        "remove": 1,
+        "rename": 4
+      },
+      "tasks": {
+        "colour": 3,
+        "colourLeft": 1,
+        "connect": 4,
+        "node": 2,
+        "pair": 2,
+        "removeRight": 1,
+        "rename": 1,
+        "renameByColour": 2,
+        "renameLeft": 1
+      },
+      "referencesByDescription": {
+        "colour (blue)": 1,
+        "colour (red)": 1,
+        "leftmost position": 2,
+        "rightmost position": 1
+      },
+      "retractions": 0,
+      "correctionsUnavailable": 0,
+      "calls": 77,
+      "decisionsIncludingStop": 112,
+      "startPositions": {
+        "min": 44,
+        "median": 154,
+        "p95": 365,
+        "max": 425,
+        "mean": 189.2286
+      },
+      "stopPositions": {
+        "min": 62,
+        "median": 172,
+        "p95": 385,
+        "max": 445,
+        "mean": 204.0857
+      },
+      "stopExceeds": {
+        "256": 10,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "allWords": {
+        "min": 3,
+        "median": 10,
+        "p95": 92,
+        "max": 93,
+        "mean": 21.3429
+      },
+      "threeWordsRequested": 5,
+      "exactlyThreeAsRequested": 5,
+      "threeWordAnswers": 5,
+      "storiesRequested": 3,
+      "storiesInRange": 3,
+      "answersAtLeast70Words": 3,
+      "answerWordCounts": {
+        "3": 5,
+        "28": 2,
+        "29": 1,
+        "30": 1,
+        "31": 1,
+        "32": 2,
+        "90": 1,
+        "92": 1,
+        "93": 1
+      }
+    },
+    "continuity": {
+      "verifiedQuestions": 40,
+      "priorHistories": 40,
+      "directEvidence": 7,
+      "interruptions": 20,
+      "closedAs": {
+        "answered": 14,
+        "declined": 2,
+        "open": 4
+      },
+      "returns": {
+        "answered": 11,
+        "declined": 1
+      },
+      "unresolved": [
+        {
+          "id": "brief-001",
+          "index": 6,
+          "kind": "knowledge",
+          "question": "profile.question.5.3",
+          "closedAt": null,
+          "outcome": null
+        },
+        {
+          "id": "brief-003",
+          "index": 9,
+          "kind": "draw",
+          "question": "profile.question.8.4",
+          "closedAt": null,
+          "outcome": null
+        },
+        {
+          "id": "brief-006",
+          "index": 4,
+          "kind": "draw",
+          "question": "profile.question.3.1",
+          "closedAt": null,
+          "outcome": null
+        },
+        {
+          "id": "brief-006",
+          "index": 5,
+          "kind": "draw",
+          "question": "profile.question.3.1",
+          "closedAt": null,
+          "outcome": null
+        }
+      ]
+    },
+    "perKind": {
+      "answer": {
+        "replies": 17,
+        "kinds": {
+          "answer": 17
+        },
+        "behaviours": {
+          "answer": 10,
+          "decline": 2,
+          "resume": 4,
+          "switch": 1
+        },
+        "actions": {
+          "continue": 12,
+          "resume": 4,
+          "switch": 1
+        },
+        "closed": {
+          "answered": 14,
+          "declined": 3
+        },
+        "personal": {
+          "turns": 17,
+          "proposals": 23,
+          "retained": 14,
+          "low": 2,
+          "high": 12,
+          "stated": 6,
+          "inferred": 8,
+          "rejected": {
+            "disagree": 9
+          },
+          "perReply": 0.82353,
+          "observationsPerReply": {
+            "0": 6,
+            "1": 8,
+            "2": 3
+          },
+          "noObservation": 6,
+          "noProposal": 4,
+          "words": {
+            "min": 3,
+            "median": 9,
+            "p95": 96,
+            "max": 96,
+            "mean": 31.4118
+          }
+        },
+        "answers": {
+          "turns": 14,
+          "proposals": 23,
+          "retained": 14,
+          "low": 2,
+          "high": 12,
+          "stated": 6,
+          "inferred": 8,
+          "rejected": {
+            "disagree": 9
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 3,
+            "1": 8,
+            "2": 3
+          },
+          "noObservation": 3,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 28,
+            "p95": 96,
+            "max": 96,
+            "mean": 36.4286
+          }
+        },
+        "drawingEdits": {},
+        "tasks": {},
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 48,
+        "decisionsIncludingStop": 65,
+        "startPositions": {
+          "min": 32,
+          "median": 183,
+          "p95": 425,
+          "max": 425,
+          "mean": 205.1765
+        },
+        "stopPositions": {
+          "min": 49,
+          "median": 201,
+          "p95": 445,
+          "max": 445,
+          "mean": 224.8824
+        },
+        "stopExceeds": {
+          "256": 8,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 9,
+          "p95": 96,
+          "max": 96,
+          "mean": 31.4118
+        },
+        "threeWordsRequested": 6,
+        "exactlyThreeAsRequested": 6,
+        "threeWordAnswers": 6,
+        "storiesRequested": 4,
+        "storiesInRange": 4,
+        "answersAtLeast70Words": 4,
+        "answerWordCounts": {
+          "3": 6,
+          "28": 1,
+          "30": 1,
+          "31": 1,
+          "32": 1,
+          "90": 1,
+          "92": 1,
+          "93": 1,
+          "96": 1
+        }
+      },
+      "both": {
+        "replies": 3,
+        "kinds": {
+          "both": 3
+        },
+        "behaviours": {
+          "answer": 3
+        },
+        "actions": {
+          "continue": 3
+        },
+        "closed": {
+          "answered": 3
+        },
+        "personal": {
+          "turns": 3,
+          "proposals": 6,
+          "retained": 4,
+          "low": 0,
+          "high": 4,
+          "stated": 1,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 2
+          },
+          "perReply": 1.33333,
+          "observationsPerReply": {
+            "0": 1,
+            "2": 2
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 28,
+            "median": 29,
+            "p95": 32,
+            "max": 32,
+            "mean": 29.6667
+          }
+        },
+        "answers": {
+          "turns": 3,
+          "proposals": 6,
+          "retained": 4,
+          "low": 0,
+          "high": 4,
+          "stated": 1,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 2
+          },
+          "perReply": 1.33333,
+          "observationsPerReply": {
+            "0": 1,
+            "2": 2
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 28,
+            "median": 29,
+            "p95": 32,
+            "max": 32,
+            "mean": 29.6667
+          }
+        },
+        "drawingEdits": {
+          "connect": 1,
+          "remove": 1,
+          "rename": 1
+        },
+        "tasks": {
+          "connect": 1,
+          "removeRight": 1,
+          "renameByColour": 1
+        },
+        "referencesByDescription": {
+          "colour (red)": 1,
+          "rightmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 13,
+        "decisionsIncludingStop": 16,
+        "startPositions": {
+          "min": 129,
+          "median": 187,
+          "p95": 346,
+          "max": 346,
+          "mean": 220.6667
+        },
+        "stopPositions": {
+          "min": 158,
+          "median": 219,
+          "p95": 370,
+          "max": 370,
+          "mean": 249.0
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 28,
+          "median": 29,
+          "p95": 32,
+          "max": 32,
+          "mean": 29.6667
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "28": 1,
+          "29": 1,
+          "32": 1
+        }
+      },
+      "draw": {
+        "replies": 17,
+        "kinds": {
+          "draw": 17
+        },
+        "behaviours": {
+          "draw": 17
+        },
+        "actions": {},
+        "closed": {},
+        "personal": {
+          "turns": 0,
+          "proposals": 0,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {},
+          "perReply": null,
+          "observationsPerReply": {},
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": null
+        },
+        "answers": {
+          "turns": 0,
+          "proposals": 0,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {},
+          "perReply": null,
+          "observationsPerReply": {},
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": null
+        },
+        "drawingEdits": {
+          "colour": 4,
+          "connect": 3,
+          "node": 12,
+          "rename": 3
+        },
+        "tasks": {
+          "colour": 3,
+          "colourLeft": 1,
+          "connect": 3,
+          "node": 2,
+          "pair": 5,
+          "rename": 1,
+          "renameByColour": 1,
+          "renameLeft": 1
+        },
+        "referencesByDescription": {
+          "colour (blue)": 1,
+          "leftmost position": 2
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 22,
+        "decisionsIncludingStop": 39,
+        "startPositions": {
+          "min": 46,
+          "median": 136,
+          "p95": 284,
+          "max": 284,
+          "mean": 133.5294
+        },
+        "stopPositions": {
+          "min": 60,
+          "median": 143,
+          "p95": 290,
+          "max": 290,
+          "mean": 142.1765
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 8,
+          "median": 9,
+          "p95": 13,
+          "max": 13,
+          "mean": 9.4118
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {}
+      },
+      "knowledge": {
+        "replies": 3,
+        "kinds": {
+          "knowledge": 3
+        },
+        "behaviours": {
+          "knowledge": 3
+        },
+        "actions": {},
+        "closed": {},
+        "personal": {
+          "turns": 0,
+          "proposals": 0,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {},
+          "perReply": null,
+          "observationsPerReply": {},
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": null
+        },
+        "answers": {
+          "turns": 0,
+          "proposals": 0,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {},
+          "perReply": null,
+          "observationsPerReply": {},
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": null
+        },
+        "drawingEdits": {},
+        "tasks": {},
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 6,
+        "decisionsIncludingStop": 9,
+        "startPositions": {
+          "min": 139,
+          "median": 219,
+          "p95": 300,
+          "max": 300,
+          "mean": 219.3333
+        },
+        "stopPositions": {
+          "min": 149,
+          "median": 233,
+          "p95": 310,
+          "max": 310,
+          "mean": 230.6667
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 26,
+          "median": 30,
+          "p95": 34,
+          "max": 34,
+          "mean": 30.0
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {}
+      }
+    },
+    "byTurn": {
+      "1": {
+        "replies": 5,
+        "kinds": {
+          "answer": 2,
+          "draw": 3
+        },
+        "behaviours": {
+          "answer": 2,
+          "draw": 3
+        },
+        "actions": {
+          "continue": 2
+        },
+        "closed": {
+          "answered": 2
+        },
+        "personal": {
+          "turns": 2,
+          "proposals": 2,
+          "retained": 2,
+          "low": 1,
+          "high": 1,
+          "stated": 1,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 1,
+            "2": 1
+          },
+          "noObservation": 1,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 96,
+            "max": 96,
+            "mean": 49.5
+          }
+        },
+        "answers": {
+          "turns": 2,
+          "proposals": 2,
+          "retained": 2,
+          "low": 1,
+          "high": 1,
+          "stated": 1,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 1,
+            "2": 1
+          },
+          "noObservation": 1,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 96,
+            "max": 96,
+            "mean": 49.5
+          }
+        },
+        "drawingEdits": {
+          "node": 6
+        },
+        "tasks": {
+          "pair": 3
+        },
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 12,
+        "decisionsIncludingStop": 17,
+        "startPositions": {
+          "min": 32,
+          "median": 51,
+          "p95": 271,
+          "max": 271,
+          "mean": 91.0
+        },
+        "stopPositions": {
+          "min": 49,
+          "median": 65,
+          "p95": 293,
+          "max": 293,
+          "mean": 107.2
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 9,
+          "p95": 96,
+          "max": 96,
+          "mean": 25.2
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "3": 1,
+          "96": 1
+        }
+      },
+      "2": {
+        "replies": 5,
+        "kinds": {
+          "answer": 1,
+          "draw": 4
+        },
+        "behaviours": {
+          "answer": 1,
+          "draw": 4
+        },
+        "actions": {
+          "continue": 1
+        },
+        "closed": {
+          "answered": 1
+        },
+        "personal": {
+          "turns": 1,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 0,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 3,
+            "max": 3,
+            "mean": 3.0
+          }
+        },
+        "answers": {
+          "turns": 1,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 0,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 3,
+            "max": 3,
+            "mean": 3.0
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "connect": 1,
+          "node": 4
+        },
+        "tasks": {
+          "colour": 1,
+          "connect": 1,
+          "pair": 2
+        },
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 9,
+        "decisionsIncludingStop": 14,
+        "startPositions": {
+          "min": 44,
+          "median": 64,
+          "p95": 136,
+          "max": 136,
+          "mean": 75.0
+        },
+        "stopPositions": {
+          "min": 62,
+          "median": 75,
+          "p95": 150,
+          "max": 150,
+          "mean": 86.8
+        },
+        "stopExceeds": {
+          "256": 0,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 8,
+          "p95": 10,
+          "max": 10,
+          "mean": 7.6
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "3": 1
+        }
+      },
+      "3": {
+        "replies": 5,
+        "kinds": {
+          "answer": 2,
+          "both": 1,
+          "draw": 1,
+          "knowledge": 1
+        },
+        "behaviours": {
+          "answer": 2,
+          "draw": 1,
+          "knowledge": 1,
+          "resume": 1
+        },
+        "actions": {
+          "continue": 2,
+          "resume": 1
+        },
+        "closed": {
+          "answered": 3
+        },
+        "personal": {
+          "turns": 3,
+          "proposals": 6,
+          "retained": 3,
+          "low": 0,
+          "high": 3,
+          "stated": 0,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 28,
+            "median": 32,
+            "p95": 90,
+            "max": 90,
+            "mean": 50.0
+          }
+        },
+        "answers": {
+          "turns": 3,
+          "proposals": 6,
+          "retained": 3,
+          "low": 0,
+          "high": 3,
+          "stated": 0,
+          "inferred": 3,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 28,
+            "median": 32,
+            "p95": 90,
+            "max": 90,
+            "mean": 50.0
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "rename": 1
+        },
+        "tasks": {
+          "colour": 1,
+          "renameByColour": 1
+        },
+        "referencesByDescription": {
+          "colour (red)": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 13,
+        "decisionsIncludingStop": 18,
+        "startPositions": {
+          "min": 129,
+          "median": 142,
+          "p95": 266,
+          "max": 266,
+          "mean": 166.0
+        },
+        "stopPositions": {
+          "min": 149,
+          "median": 160,
+          "p95": 283,
+          "max": 283,
+          "mean": 183.0
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 10,
+          "median": 30,
+          "p95": 90,
+          "max": 90,
+          "mean": 38.0
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "28": 1,
+          "32": 1,
+          "90": 1
+        }
+      },
+      "4": {
+        "replies": 5,
+        "kinds": {
+          "answer": 3,
+          "draw": 2
+        },
+        "behaviours": {
+          "answer": 2,
+          "draw": 2,
+          "resume": 1
+        },
+        "actions": {
+          "continue": 2,
+          "resume": 1
+        },
+        "closed": {
+          "answered": 3
+        },
+        "personal": {
+          "turns": 3,
+          "proposals": 4,
+          "retained": 3,
+          "low": 0,
+          "high": 3,
+          "stated": 2,
+          "inferred": 1,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 28,
+            "max": 28,
+            "mean": 11.3333
+          }
+        },
+        "answers": {
+          "turns": 3,
+          "proposals": 4,
+          "retained": 3,
+          "low": 0,
+          "high": 3,
+          "stated": 2,
+          "inferred": 1,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1,
+            "2": 1
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 28,
+            "max": 28,
+            "mean": 11.3333
+          }
+        },
+        "drawingEdits": {
+          "connect": 1,
+          "rename": 1
+        },
+        "tasks": {
+          "connect": 1,
+          "renameLeft": 1
+        },
+        "referencesByDescription": {
+          "leftmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 11,
+        "decisionsIncludingStop": 16,
+        "startPositions": {
+          "min": 95,
+          "median": 135,
+          "p95": 148,
+          "max": 148,
+          "mean": 128.2
+        },
+        "stopPositions": {
+          "min": 113,
+          "median": 141,
+          "p95": 172,
+          "max": 172,
+          "mean": 143.6
+        },
+        "stopExceeds": {
+          "256": 0,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 8,
+          "p95": 28,
+          "max": 28,
+          "mean": 10.2
+        },
+        "threeWordsRequested": 2,
+        "exactlyThreeAsRequested": 2,
+        "threeWordAnswers": 2,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "3": 2,
+          "28": 1
+        }
+      },
+      "5": {
+        "replies": 5,
+        "kinds": {
+          "answer": 2,
+          "draw": 3
+        },
+        "behaviours": {
+          "answer": 1,
+          "decline": 1,
+          "draw": 3
+        },
+        "actions": {
+          "continue": 2
+        },
+        "closed": {
+          "answered": 1,
+          "declined": 1
+        },
+        "personal": {
+          "turns": 2,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 1,
+          "inferred": 0,
+          "rejected": {},
+          "perReply": 0.5,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1
+          },
+          "noObservation": 1,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 6,
+            "max": 6,
+            "mean": 4.5
+          }
+        },
+        "answers": {
+          "turns": 1,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 1,
+          "inferred": 0,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 3,
+            "max": 3,
+            "mean": 3.0
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "node": 1,
+          "rename": 1
+        },
+        "tasks": {
+          "colour": 1,
+          "node": 1,
+          "rename": 1
+        },
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 8,
+        "decisionsIncludingStop": 13,
+        "startPositions": {
+          "min": 132,
+          "median": 143,
+          "p95": 167,
+          "max": 167,
+          "mean": 145.2
+        },
+        "stopPositions": {
+          "min": 143,
+          "median": 154,
+          "p95": 183,
+          "max": 183,
+          "mean": 157.2
+        },
+        "stopExceeds": {
+          "256": 0,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 10,
+          "p95": 13,
+          "max": 13,
+          "mean": 8.6
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "3": 1
+        }
+      },
+      "6": {
+        "replies": 4,
+        "kinds": {
+          "answer": 1,
+          "both": 1,
+          "draw": 1,
+          "knowledge": 1
+        },
+        "behaviours": {
+          "answer": 2,
+          "draw": 1,
+          "knowledge": 1
+        },
+        "actions": {
+          "continue": 2
+        },
+        "closed": {
+          "answered": 2
+        },
+        "personal": {
+          "turns": 2,
+          "proposals": 4,
+          "retained": 3,
+          "low": 1,
+          "high": 2,
+          "stated": 1,
+          "inferred": 2,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.5,
+          "observationsPerReply": {
+            "1": 1,
+            "2": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 29,
+            "median": 29,
+            "p95": 92,
+            "max": 92,
+            "mean": 60.5
+          }
+        },
+        "answers": {
+          "turns": 2,
+          "proposals": 4,
+          "retained": 3,
+          "low": 1,
+          "high": 2,
+          "stated": 1,
+          "inferred": 2,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.5,
+          "observationsPerReply": {
+            "1": 1,
+            "2": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 29,
+            "median": 29,
+            "p95": 92,
+            "max": 92,
+            "mean": 60.5
+          }
+        },
+        "drawingEdits": {
+          "connect": 1,
+          "rename": 1
+        },
+        "tasks": {
+          "connect": 1,
+          "renameByColour": 1
+        },
+        "referencesByDescription": {
+          "colour (blue)": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 11,
+        "decisionsIncludingStop": 15,
+        "startPositions": {
+          "min": 187,
+          "median": 191,
+          "p95": 365,
+          "max": 365,
+          "mean": 240.5
+        },
+        "stopPositions": {
+          "min": 197,
+          "median": 219,
+          "p95": 385,
+          "max": 385,
+          "mean": 258.5
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 9,
+          "median": 26,
+          "p95": 92,
+          "max": 92,
+          "mean": 39.0
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "29": 1,
+          "92": 1
+        }
+      },
+      "7": {
+        "replies": 3,
+        "kinds": {
+          "answer": 2,
+          "draw": 1
+        },
+        "behaviours": {
+          "draw": 1,
+          "resume": 1,
+          "switch": 1
+        },
+        "actions": {
+          "resume": 1,
+          "switch": 1
+        },
+        "closed": {
+          "answered": 1,
+          "declined": 1
+        },
+        "personal": {
+          "turns": 2,
+          "proposals": 2,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 1,
+          "inferred": 0,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 0.5,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1
+          },
+          "noObservation": 1,
+          "noProposal": 1,
+          "words": {
+            "min": 9,
+            "median": 9,
+            "p95": 31,
+            "max": 31,
+            "mean": 20.0
+          }
+        },
+        "answers": {
+          "turns": 1,
+          "proposals": 2,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 1,
+          "inferred": 0,
+          "rejected": {
+            "disagree": 1
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 31,
+            "median": 31,
+            "p95": 31,
+            "max": 31,
+            "mean": 31.0
+          }
+        },
+        "drawingEdits": {
+          "connect": 1
+        },
+        "tasks": {
+          "connect": 1
+        },
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 6,
+        "decisionsIncludingStop": 9,
+        "startPositions": {
+          "min": 183,
+          "median": 227,
+          "p95": 254,
+          "max": 254,
+          "mean": 221.3333
+        },
+        "stopPositions": {
+          "min": 201,
+          "median": 234,
+          "p95": 275,
+          "max": 275,
+          "mean": 236.6667
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 9,
+          "median": 10,
+          "p95": 31,
+          "max": 31,
+          "mean": 16.6667
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "31": 1
+        }
+      },
+      "8": {
+        "replies": 3,
+        "kinds": {
+          "answer": 1,
+          "draw": 1,
+          "knowledge": 1
+        },
+        "behaviours": {
+          "answer": 1,
+          "draw": 1,
+          "knowledge": 1
+        },
+        "actions": {
+          "continue": 1
+        },
+        "closed": {
+          "answered": 1
+        },
+        "personal": {
+          "turns": 1,
+          "proposals": 5,
+          "retained": 2,
+          "low": 0,
+          "high": 2,
+          "stated": 1,
+          "inferred": 1,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 2.0,
+          "observationsPerReply": {
+            "2": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 93,
+            "median": 93,
+            "p95": 93,
+            "max": 93,
+            "mean": 93.0
+          }
+        },
+        "answers": {
+          "turns": 1,
+          "proposals": 5,
+          "retained": 2,
+          "low": 0,
+          "high": 2,
+          "stated": 1,
+          "inferred": 1,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 2.0,
+          "observationsPerReply": {
+            "2": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 93,
+            "median": 93,
+            "p95": 93,
+            "max": 93,
+            "mean": 93.0
+          }
+        },
+        "drawingEdits": {
+          "node": 1
+        },
+        "tasks": {
+          "node": 1
+        },
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 7,
+        "decisionsIncludingStop": 10,
+        "startPositions": {
+          "min": 246,
+          "median": 300,
+          "p95": 425,
+          "max": 425,
+          "mean": 323.6667
+        },
+        "stopPositions": {
+          "min": 253,
+          "median": 310,
+          "p95": 445,
+          "max": 445,
+          "mean": 336.0
+        },
+        "stopExceeds": {
+          "256": 2,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 10,
+          "median": 34,
+          "p95": 93,
+          "max": 93,
+          "mean": 45.6667
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 1,
+        "storiesInRange": 1,
+        "answersAtLeast70Words": 1,
+        "answerWordCounts": {
+          "93": 1
+        }
+      },
+      "9": {
+        "replies": 3,
+        "kinds": {
+          "answer": 2,
+          "draw": 1
+        },
+        "behaviours": {
+          "decline": 1,
+          "draw": 1,
+          "resume": 1
+        },
+        "actions": {
+          "continue": 1,
+          "resume": 1
+        },
+        "closed": {
+          "answered": 1,
+          "declined": 1
+        },
+        "personal": {
+          "turns": 2,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 0,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 0.5,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 1
+          },
+          "noObservation": 1,
+          "noProposal": 1,
+          "words": {
+            "min": 9,
+            "median": 9,
+            "p95": 30,
+            "max": 30,
+            "mean": 19.5
+          }
+        },
+        "answers": {
+          "turns": 1,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 0,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 30,
+            "median": 30,
+            "p95": 30,
+            "max": 30,
+            "mean": 30.0
+          }
+        },
+        "drawingEdits": {
+          "colour": 1
+        },
+        "tasks": {
+          "colourLeft": 1
+        },
+        "referencesByDescription": {
+          "leftmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 6,
+        "decisionsIncludingStop": 9,
+        "startPositions": {
+          "min": 252,
+          "median": 284,
+          "p95": 315,
+          "max": 315,
+          "mean": 283.6667
+        },
+        "stopPositions": {
+          "min": 269,
+          "median": 290,
+          "p95": 333,
+          "max": 333,
+          "mean": 297.3333
+        },
+        "stopExceeds": {
+          "256": 3,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 8,
+          "median": 9,
+          "p95": 30,
+          "max": 30,
+          "mean": 15.6667
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "30": 1
+        }
+      },
+      "10": {
+        "replies": 1,
+        "kinds": {
+          "answer": 1
+        },
+        "behaviours": {
+          "answer": 1
+        },
+        "actions": {
+          "continue": 1
+        },
+        "closed": {
+          "answered": 1
+        },
+        "personal": {
+          "turns": 1,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 0,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 3,
+            "max": 3,
+            "mean": 3.0
+          }
+        },
+        "answers": {
+          "turns": 1,
+          "proposals": 1,
+          "retained": 1,
+          "low": 0,
+          "high": 1,
+          "stated": 0,
+          "inferred": 1,
+          "rejected": {},
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "1": 1
+          },
+          "noObservation": 0,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 3,
+            "max": 3,
+            "mean": 3.0
+          }
+        },
+        "drawingEdits": {},
+        "tasks": {},
+        "referencesByDescription": {},
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 3,
+        "decisionsIncludingStop": 4,
+        "startPositions": {
+          "min": 257,
+          "median": 257,
+          "p95": 257,
+          "max": 257,
+          "mean": 257.0
+        },
+        "stopPositions": {
+          "min": 276,
+          "median": 276,
+          "p95": 276,
+          "max": 276,
+          "mean": 276.0
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 3,
+          "p95": 3,
+          "max": 3,
+          "mean": 3.0
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "3": 1
+        }
+      },
+      "11": {
+        "replies": 1,
+        "kinds": {
+          "both": 1
+        },
+        "behaviours": {
+          "answer": 1
+        },
+        "actions": {
+          "continue": 1
+        },
+        "closed": {
+          "answered": 1
+        },
+        "personal": {
+          "turns": 1,
+          "proposals": 2,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {
+            "disagree": 2
+          },
+          "perReply": 0.0,
+          "observationsPerReply": {
+            "0": 1
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 32,
+            "median": 32,
+            "p95": 32,
+            "max": 32,
+            "mean": 32.0
+          }
+        },
+        "answers": {
+          "turns": 1,
+          "proposals": 2,
+          "retained": 0,
+          "low": 0,
+          "high": 0,
+          "stated": 0,
+          "inferred": 0,
+          "rejected": {
+            "disagree": 2
+          },
+          "perReply": 0.0,
+          "observationsPerReply": {
+            "0": 1
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 32,
+            "median": 32,
+            "p95": 32,
+            "max": 32,
+            "mean": 32.0
+          }
+        },
+        "drawingEdits": {
+          "remove": 1
+        },
+        "tasks": {
+          "removeRight": 1
+        },
+        "referencesByDescription": {
+          "rightmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 3,
+        "decisionsIncludingStop": 4,
+        "startPositions": {
+          "min": 346,
+          "median": 346,
+          "p95": 346,
+          "max": 346,
+          "mean": 346.0
+        },
+        "stopPositions": {
+          "min": 370,
+          "median": 370,
+          "p95": 370,
+          "max": 370,
+          "mean": 370.0
+        },
+        "stopExceeds": {
+          "256": 1,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 32,
+          "median": 32,
+          "p95": 32,
+          "max": 32,
+          "mean": 32.0
+        },
+        "threeWordsRequested": 0,
+        "exactlyThreeAsRequested": 0,
+        "threeWordAnswers": 0,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "32": 1
+        }
+      }
+    },
+    "perPositionBucket": {
+      "1-256": {
+        "replies": 29,
+        "kinds": {
+          "answer": 9,
+          "both": 2,
+          "draw": 16,
+          "knowledge": 2
+        },
+        "behaviours": {
+          "answer": 7,
+          "decline": 1,
+          "draw": 16,
+          "knowledge": 2,
+          "resume": 2,
+          "switch": 1
+        },
+        "actions": {
+          "continue": 8,
+          "resume": 2,
+          "switch": 1
+        },
+        "closed": {
+          "answered": 9,
+          "declined": 2
+        },
+        "personal": {
+          "turns": 11,
+          "proposals": 12,
+          "retained": 9,
+          "low": 0,
+          "high": 9,
+          "stated": 4,
+          "inferred": 5,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 0.81818,
+          "observationsPerReply": {
+            "0": 5,
+            "1": 3,
+            "2": 3
+          },
+          "noObservation": 5,
+          "noProposal": 3,
+          "words": {
+            "min": 3,
+            "median": 6,
+            "p95": 32,
+            "max": 32,
+            "mean": 13.3636
+          }
+        },
+        "answers": {
+          "turns": 9,
+          "proposals": 12,
+          "retained": 9,
+          "low": 0,
+          "high": 9,
+          "stated": 4,
+          "inferred": 5,
+          "rejected": {
+            "disagree": 3
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 3,
+            "1": 3,
+            "2": 3
+          },
+          "noObservation": 3,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 3,
+            "p95": 32,
+            "max": 32,
+            "mean": 14.6667
+          }
+        },
+        "drawingEdits": {
+          "colour": 3,
+          "connect": 4,
+          "node": 12,
+          "rename": 4
+        },
+        "tasks": {
+          "colour": 3,
+          "connect": 4,
+          "node": 2,
+          "pair": 5,
+          "rename": 1,
+          "renameByColour": 2,
+          "renameLeft": 1
+        },
+        "referencesByDescription": {
+          "colour (blue)": 1,
+          "colour (red)": 1,
+          "leftmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 58,
+        "decisionsIncludingStop": 87,
+        "startPositions": {
+          "min": 32,
+          "median": 136,
+          "p95": 227,
+          "max": 246,
+          "mean": 129.069
+        },
+        "stopPositions": {
+          "min": 49,
+          "median": 150,
+          "p95": 234,
+          "max": 253,
+          "mean": 143.1034
+        },
+        "stopExceeds": {
+          "256": 0,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 9,
+          "p95": 30,
+          "max": 32,
+          "mean": 12.2414
+        },
+        "threeWordsRequested": 5,
+        "exactlyThreeAsRequested": 5,
+        "threeWordAnswers": 5,
+        "storiesRequested": 0,
+        "storiesInRange": 0,
+        "answersAtLeast70Words": 0,
+        "answerWordCounts": {
+          "3": 5,
+          "28": 2,
+          "29": 1,
+          "32": 1
+        }
+      },
+      "257-512": {
+        "replies": 11,
+        "kinds": {
+          "answer": 8,
+          "both": 1,
+          "draw": 1,
+          "knowledge": 1
+        },
+        "behaviours": {
+          "answer": 6,
+          "decline": 1,
+          "draw": 1,
+          "knowledge": 1,
+          "resume": 2
+        },
+        "actions": {
+          "continue": 7,
+          "resume": 2
+        },
+        "closed": {
+          "answered": 8,
+          "declined": 1
+        },
+        "personal": {
+          "turns": 9,
+          "proposals": 17,
+          "retained": 9,
+          "low": 2,
+          "high": 7,
+          "stated": 3,
+          "inferred": 6,
+          "rejected": {
+            "disagree": 8
+          },
+          "perReply": 1.0,
+          "observationsPerReply": {
+            "0": 2,
+            "1": 5,
+            "2": 2
+          },
+          "noObservation": 2,
+          "noProposal": 1,
+          "words": {
+            "min": 3,
+            "median": 32,
+            "p95": 96,
+            "max": 96,
+            "mean": 52.8889
+          }
+        },
+        "answers": {
+          "turns": 8,
+          "proposals": 17,
+          "retained": 9,
+          "low": 2,
+          "high": 7,
+          "stated": 3,
+          "inferred": 6,
+          "rejected": {
+            "disagree": 8
+          },
+          "perReply": 1.125,
+          "observationsPerReply": {
+            "0": 1,
+            "1": 5,
+            "2": 2
+          },
+          "noObservation": 1,
+          "noProposal": 0,
+          "words": {
+            "min": 3,
+            "median": 32,
+            "p95": 96,
+            "max": 96,
+            "mean": 58.375
+          }
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "remove": 1
+        },
+        "tasks": {
+          "colourLeft": 1,
+          "removeRight": 1
+        },
+        "referencesByDescription": {
+          "leftmost position": 1,
+          "rightmost position": 1
+        },
+        "retractions": 0,
+        "correctionsUnavailable": 0,
+        "calls": 31,
+        "decisionsIncludingStop": 42,
+        "startPositions": {
+          "min": 252,
+          "median": 284,
+          "p95": 425,
+          "max": 425,
+          "mean": 303.1818
+        },
+        "stopPositions": {
+          "min": 269,
+          "median": 293,
+          "p95": 445,
+          "max": 445,
+          "mean": 320.8182
+        },
+        "stopExceeds": {
+          "256": 11,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "allWords": {
+          "min": 3,
+          "median": 32,
+          "p95": 96,
+          "max": 96,
+          "mean": 47.0909
+        },
+        "threeWordsRequested": 1,
+        "exactlyThreeAsRequested": 1,
+        "threeWordAnswers": 1,
+        "storiesRequested": 4,
+        "storiesInRange": 4,
+        "answersAtLeast70Words": 4,
+        "answerWordCounts": {
+          "3": 1,
+          "30": 1,
+          "31": 1,
+          "32": 1,
+          "90": 1,
+          "92": 1,
+          "93": 1,
+          "96": 1
+        }
+      },
+      "513-1024": {
+        "replies": 0
+      },
+      "1025-2048": {
+        "replies": 0
+      },
+      "2049-4096": {
+        "replies": 0
+      }
+    },
+    "byAnswerLength": {
+      "1-3": {
+        "turns": 6,
+        "proposals": 5,
+        "retained": 4,
+        "low": 0,
+        "high": 4,
+        "stated": 1,
+        "inferred": 3,
+        "rejected": {
+          "disagree": 1
+        },
+        "perReply": 0.66667,
+        "observationsPerReply": {
+          "0": 2,
+          "1": 4
+        },
+        "noObservation": 2,
+        "noProposal": 1,
+        "words": {
+          "min": 3,
+          "median": 3,
+          "p95": 3,
+          "max": 3,
+          "mean": 3.0
+        }
+      },
+      "4-12": {
+        "turns": 0,
+        "proposals": 0,
+        "retained": 0,
+        "low": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0,
+        "rejected": {},
+        "perReply": null,
+        "observationsPerReply": {},
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": null
+      },
+      "13-36": {
+        "turns": 7,
+        "proposals": 13,
+        "retained": 8,
+        "low": 0,
+        "high": 8,
+        "stated": 4,
+        "inferred": 4,
+        "rejected": {
+          "disagree": 5
+        },
+        "perReply": 1.14286,
+        "observationsPerReply": {
+          "0": 2,
+          "1": 2,
+          "2": 3
+        },
+        "noObservation": 2,
+        "noProposal": 0,
+        "words": {
+          "min": 28,
+          "median": 30,
+          "p95": 32,
+          "max": 32,
+          "mean": 30.0
+        }
+      },
+      "37-69": {
+        "turns": 0,
+        "proposals": 0,
+        "retained": 0,
+        "low": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0,
+        "rejected": {},
+        "perReply": null,
+        "observationsPerReply": {},
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": null
+      },
+      "70-1000": {
+        "turns": 4,
+        "proposals": 11,
+        "retained": 6,
+        "low": 2,
+        "high": 4,
+        "stated": 2,
+        "inferred": 4,
+        "rejected": {
+          "disagree": 5
+        },
+        "perReply": 1.5,
+        "observationsPerReply": {
+          "1": 2,
+          "2": 2
+        },
+        "noObservation": 0,
+        "noProposal": 0,
+        "words": {
+          "min": 90,
+          "median": 92,
+          "p95": 96,
+          "max": 96,
+          "mean": 92.75
+        }
+      }
+    },
+    "noObservation": [
+      {
+        "id": "brief-002",
+        "turn": 5,
+        "status": "declined",
+        "proposals": 0
+      },
+      {
+        "id": "brief-003",
+        "turn": 7,
+        "status": "declined",
+        "proposals": 0
+      },
+      {
+        "id": "brief-005",
+        "turn": 4,
+        "status": "answered",
+        "proposals": 1
+      },
+      {
+        "id": "brief-005",
+        "turn": 9,
+        "status": "declined",
+        "proposals": 0
+      },
+      {
+        "id": "brief-005",
+        "turn": 11,
+        "status": "answered",
+        "proposals": 2
+      },
+      {
+        "id": "brief-006",
+        "turn": 1,
+        "status": "answered",
+        "proposals": 0
+      },
+      {
+        "id": "brief-006",
+        "turn": 3,
+        "status": "answered",
+        "proposals": 2
+      }
+    ],
+    "descriptions": [
+      {
+        "id": "brief-001",
+        "turn": 4,
+        "say": "Actually, rename the leftmost box to Start, please.",
+        "selection": {
+          "target": "Lyon",
+          "by": "leftmost position"
+        },
+        "edits": [
+          {
+            "op": "rename",
+            "target": "Lyon",
+            "value": "Start"
+          }
+        ]
+      },
+      {
+        "id": "brief-002",
+        "turn": 6,
+        "say": "Actually, could you rename the blue one to Film?",
+        "selection": {
+          "target": "Camera",
+          "by": "colour (blue)"
+        },
+        "edits": [
+          {
+            "op": "rename",
+            "target": "Camera",
+            "value": "Film"
+          }
+        ]
+      },
+      {
+        "id": "brief-003",
+        "turn": 9,
+        "say": "Could you make the leftmost one green, please?",
+        "selection": {
+          "target": "Study",
+          "by": "leftmost position"
+        },
+        "edits": [
+          {
+            "op": "colour",
+            "target": "Study",
+            "value": "green"
+          }
+        ]
+      },
+      {
+        "id": "brief-005",
+        "turn": 3,
+        "say": "Rename the red one Lids, actually. Last row with my dad was over selling his old dinghy. I wanted him to see I'd fix it, not just moan.",
+        "selection": {
+          "target": "Gulls",
+          "by": "colour (red)"
+        },
+        "edits": [
+          {
+            "op": "rename",
+            "target": "Gulls",
+            "value": "Lids"
+          }
+        ]
+      },
+      {
+        "id": "brief-005",
+        "turn": 11,
+        "say": "Bin that box on the far right, it's not doing anything. Organised? The slipway tide board. I chalk the times up every morning now, and the fishermen check it before the forecast.",
+        "selection": {
+          "target": "Tickets",
+          "by": "rightmost position"
+        },
+        "edits": [
+          {
+            "op": "remove",
+            "target": "Tickets",
+            "value": null
+          }
+        ]
+      }
+    ],
+    "withdrawals": [],
+    "declines": [
+      {
+        "id": "brief-002",
+        "turn": 5,
+        "action": "continue",
+        "say": "Hm, I'd rather skip that one."
+      },
+      {
+        "id": "brief-003",
+        "turn": 7,
+        "action": "switch",
+        "say": "Can we skip that one? Ask me something else."
+      },
+      {
+        "id": "brief-005",
+        "turn": 9,
+        "action": "continue",
+        "say": "Hm, I'll pass on that one, if that's alright."
+      }
+    ],
+    "correctionsUnavailable": [],
+    "profileDirections": {
+      "lead": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "team": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "craft": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "execute": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "mentor": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "adaptive": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "mediate": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "social": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "warmth": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "order": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "steady": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "open": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "practical": {
+        "low": 0,
+        "neutral": 0,
+        "high": 4,
+        "stated": 1,
+        "inferred": 3
+      },
+      "inquiry": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "creative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "helping": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "enterprise": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "systems": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "movement": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "nature": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "travel": {
+        "low": 1,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 1
+      },
+      "initiative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "risk": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "experiment": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "opportunity": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "persist": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "resource": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "sales": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "money": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "people": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "product": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "operations": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "marketing": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "retention": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "autonomy": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "care": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "fairness": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "security": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "achievement": {
+        "low": 1,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 1
+      },
+      "purpose": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "agency": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "trust": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "optimism": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "perspective": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "community": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "horizon": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reading": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "arts": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "science": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "humanities": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "learning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "languages": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "media": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reasoning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      }
+    },
+    "activeProfileDirections": {
+      "lead": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "team": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "craft": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "execute": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "mentor": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "adaptive": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "mediate": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "social": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "warmth": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "order": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "steady": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "open": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "practical": {
+        "low": 0,
+        "neutral": 0,
+        "high": 4,
+        "stated": 1,
+        "inferred": 3
+      },
+      "inquiry": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "creative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "helping": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "enterprise": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "systems": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "movement": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "nature": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "travel": {
+        "low": 1,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 1
+      },
+      "initiative": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "risk": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "experiment": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "opportunity": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "persist": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "resource": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "sales": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "money": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "people": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "product": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "operations": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "marketing": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "retention": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "autonomy": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "care": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "fairness": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "security": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "achievement": {
+        "low": 1,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 1
+      },
+      "purpose": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "agency": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "trust": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "optimism": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "perspective": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 0,
+        "inferred": 1
+      },
+      "community": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "horizon": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reading": {
+        "low": 0,
+        "neutral": 0,
+        "high": 1,
+        "stated": 1,
+        "inferred": 0
+      },
+      "arts": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "science": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "humanities": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "learning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "languages": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "media": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      },
+      "reasoning": {
+        "low": 0,
+        "neutral": 0,
+        "high": 0,
+        "stated": 0,
+        "inferred": 0
+      }
+    },
+    "activeObservations": 18,
+    "axesWithoutScores": [
+      "lead",
+      "team",
+      "craft",
+      "mentor",
+      "social",
+      "order",
+      "steady",
+      "open",
+      "creative",
+      "helping",
+      "enterprise",
+      "systems",
+      "nature",
+      "initiative",
+      "risk",
+      "experiment",
+      "opportunity",
+      "persist",
+      "resource",
+      "sales",
+      "money",
+      "people",
+      "marketing",
+      "retention",
+      "autonomy",
+      "fairness",
+      "security",
+      "purpose",
+      "trust",
+      "optimism",
+      "community",
+      "horizon",
+      "arts",
+      "science",
+      "humanities",
+      "learning",
+      "languages",
+      "media",
+      "reasoning"
+    ],
+    "missingDirections": [
+      "lead.low",
+      "lead.high",
+      "team.low",
+      "team.high",
+      "craft.low",
+      "craft.high",
+      "execute.low",
+      "mentor.low",
+      "mentor.high",
+      "adaptive.low",
+      "mediate.low",
+      "social.low",
+      "social.high",
+      "warmth.low",
+      "order.low",
+      "order.high",
+      "steady.low",
+      "steady.high",
+      "open.low",
+      "open.high",
+      "practical.low",
+      "inquiry.low",
+      "creative.low",
+      "creative.high",
+      "helping.low",
+      "helping.high",
+      "enterprise.low",
+      "enterprise.high",
+      "systems.low",
+      "systems.high",
+      "movement.low",
+      "nature.low",
+      "nature.high",
+      "travel.high",
+      "initiative.low",
+      "initiative.high",
+      "risk.low",
+      "risk.high",
+      "experiment.low",
+      "experiment.high",
+      "opportunity.low",
+      "opportunity.high",
+      "persist.low",
+      "persist.high",
+      "resource.low",
+      "resource.high",
+      "sales.low",
+      "sales.high",
+      "money.low",
+      "money.high",
+      "people.low",
+      "people.high",
+      "product.low",
+      "operations.low",
+      "marketing.low",
+      "marketing.high",
+      "retention.low",
+      "retention.high",
+      "autonomy.low",
+      "autonomy.high",
+      "care.low",
+      "fairness.low",
+      "fairness.high",
+      "security.low",
+      "security.high",
+      "achievement.high",
+      "purpose.low",
+      "purpose.high",
+      "agency.low",
+      "trust.low",
+      "trust.high",
+      "optimism.low",
+      "optimism.high",
+      "perspective.low",
+      "community.low",
+      "community.high",
+      "horizon.low",
+      "horizon.high",
+      "reading.low",
+      "arts.low",
+      "arts.high",
+      "science.low",
+      "science.high",
+      "humanities.low",
+      "humanities.high",
+      "learning.low",
+      "learning.high",
+      "languages.low",
+      "languages.high",
+      "media.low",
+      "media.high",
+      "reasoning.low",
+      "reasoning.high"
+    ]
+  },
+  "allCommitted": {
+    "replies": 40,
+    "kinds": {
+      "answer": 17,
+      "both": 3,
+      "draw": 17,
+      "knowledge": 3
+    },
+    "behaviours": {
+      "answer": 13,
+      "decline": 2,
+      "draw": 17,
+      "knowledge": 3,
+      "resume": 4,
+      "switch": 1
+    },
+    "actions": {
+      "continue": 15,
+      "resume": 4,
+      "switch": 1
+    },
+    "closed": {
+      "answered": 17,
+      "declined": 3
+    },
+    "personal": {
+      "turns": 20,
+      "proposals": 29,
+      "retained": 18,
+      "low": 2,
+      "high": 16,
+      "stated": 7,
+      "inferred": 11,
+      "rejected": {
+        "disagree": 11
+      },
+      "perReply": 0.9,
+      "observationsPerReply": {
+        "0": 7,
+        "1": 8,
+        "2": 5
+      },
+      "noObservation": 7,
+      "noProposal": 4,
+      "words": {
+        "min": 3,
+        "median": 28,
+        "p95": 93,
+        "max": 96,
+        "mean": 31.15
+      }
+    },
+    "answers": {
+      "turns": 17,
+      "proposals": 29,
+      "retained": 18,
+      "low": 2,
+      "high": 16,
+      "stated": 7,
+      "inferred": 11,
+      "rejected": {
+        "disagree": 11
+      },
+      "perReply": 1.05882,
+      "observationsPerReply": {
+        "0": 4,
+        "1": 8,
+        "2": 5
+      },
+      "noObservation": 4,
+      "noProposal": 1,
+      "words": {
+        "min": 3,
+        "median": 29,
+        "p95": 96,
+        "max": 96,
+        "mean": 35.2353
+      }
+    },
+    "drawingEdits": {
+      "colour": 4,
+      "connect": 4,
+      "node": 12,
+      "remove": 1,
+      "rename": 4
+    },
+    "tasks": {
+      "colour": 3,
+      "colourLeft": 1,
+      "connect": 4,
+      "node": 2,
+      "pair": 5,
+      "removeRight": 1,
+      "rename": 1,
+      "renameByColour": 2,
+      "renameLeft": 1
+    },
+    "referencesByDescription": {
+      "colour (blue)": 1,
+      "colour (red)": 1,
+      "leftmost position": 2,
+      "rightmost position": 1
+    },
+    "retractions": 0,
+    "correctionsUnavailable": 0,
+    "calls": 89,
+    "decisionsIncludingStop": 129,
+    "startPositions": {
+      "min": 32,
+      "median": 148,
+      "p95": 346,
+      "max": 425,
+      "mean": 176.95
+    },
+    "stopPositions": {
+      "min": 49,
+      "median": 162,
+      "p95": 370,
+      "max": 445,
+      "mean": 191.975
+    },
+    "stopExceeds": {
+      "256": 11,
+      "512": 0,
+      "1024": 0,
+      "2048": 0,
+      "4096": 0
+    },
+    "allWords": {
+      "min": 3,
+      "median": 10,
+      "p95": 92,
+      "max": 96,
+      "mean": 21.825
+    },
+    "threeWordsRequested": 6,
+    "exactlyThreeAsRequested": 6,
+    "threeWordAnswers": 6,
+    "storiesRequested": 4,
+    "storiesInRange": 4,
+    "answersAtLeast70Words": 4,
+    "answerWordCounts": {
+      "3": 6,
+      "28": 2,
+      "29": 1,
+      "30": 1,
+      "31": 1,
+      "32": 2,
+      "90": 1,
+      "92": 1,
+      "93": 1,
+      "96": 1
+    }
+  },
+  "committedContinuity": {
+    "verifiedQuestions": 40,
+    "priorHistories": 40,
+    "directEvidence": 7,
+    "interruptions": 20,
+    "closedAs": {
+      "answered": 14,
+      "declined": 2,
+      "open": 4
+    },
+    "returns": {
+      "answered": 11,
+      "declined": 1
+    },
+    "unresolved": [
+      {
+        "id": "brief-001",
+        "index": 6,
+        "kind": "knowledge",
+        "question": "profile.question.5.3",
+        "closedAt": null,
+        "outcome": null
+      },
+      {
+        "id": "brief-003",
+        "index": 9,
+        "kind": "draw",
+        "question": "profile.question.8.4",
+        "closedAt": null,
+        "outcome": null
+      },
+      {
+        "id": "brief-006",
+        "index": 4,
+        "kind": "draw",
+        "question": "profile.question.3.1",
+        "closedAt": null,
+        "outcome": null
+      },
+      {
+        "id": "brief-006",
+        "index": 5,
+        "kind": "draw",
+        "question": "profile.question.3.1",
+        "closedAt": null,
+        "outcome": null
+      }
+    ]
+  },
+  "bySituation": {
+    "Arts, performance and media": {
+      "visitors": 1,
+      "share": 0.16667,
+      "accepted": 0,
+      "acceptedShare": null
+    },
+    "Employment and working hours": {
+      "visitors": 2,
+      "share": 0.33333,
+      "accepted": 0,
+      "acceptedShare": null
+    },
+    "Family, care and memories": {
+      "visitors": 1,
+      "share": 0.16667,
+      "accepted": 0,
+      "acceptedShare": null
+    },
+    "Household and housing": {
+      "visitors": 2,
+      "share": 0.33333,
+      "accepted": 0,
+      "acceptedShare": null
+    }
+  },
+  "overlap": {
+    "trainReplies": 0,
+    "trainDistinct": 0,
+    "trainDistinctPatterns": 0,
+    "trainShort": 0,
+    "development": {
+      "replies": 540,
+      "distinct": 540,
+      "distinctPatterns": 540,
+      "exactMatches": 0,
+      "samePattern": 0
+    },
+    "developmentShort": {
+      "replies": 0,
+      "distinct": 0,
+      "distinctPatterns": 0,
+      "exactMatches": 0,
+      "samePattern": 0
+    }
+  },
+  "overlapAllCommitted": {
+    "trainReplies": 40,
+    "trainDistinct": 40,
+    "trainDistinctPatterns": 39,
+    "trainShort": 25,
+    "development": {
+      "replies": 540,
+      "distinct": 540,
+      "distinctPatterns": 540,
+      "exactMatches": 0,
+      "samePattern": 0
+    },
+    "developmentShort": {
+      "replies": 0,
+      "distinct": 0,
+      "distinctPatterns": 0,
+      "exactMatches": 0,
+      "samePattern": 0
+    }
+  },
+  "sharedVisitorIDs": 0,
+  "developmentReaders": {
+    "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c": 540
+  },
+  "developmentFailures": [
+    {
+      "id": "dev-023",
+      "turn": 3,
+      "input": "26ede4fdd586b084ae26d9310fe7bdf3cf7802cdc4f3f0ee8600ef318ec9587b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "syntax": null,
+      "error": "The circuit failed the syntax check."
+    },
+    {
+      "id": "dev-047",
+      "turn": 1,
+      "input": "9a402a33d1fe8966e7fa3f383d6c0b07efea4152f93412e209a5006980ee111a",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "syntax": null,
+      "error": "The circuit failed the syntax check."
+    }
+  ],
+  "sourceHashes": {
+    "sop-llm-dataset/datasets/common/simulation/audits/profile-v1/situations.jsonl": "5913d8ee4b7dd2216c2376093f5bc0cf67fcf79990a4faa73e0bd9ebe0057206",
+    "sop-llm-dataset/datasets/common/simulation/authors/brief-pilot.jsonl": "519d7063b3590d7e6898b612082bb6fde453f1c4aa90204019f773f4f85825c3",
+    "sop-llm-dataset/datasets/common/simulation/authors/knowledge-pilot.jsonl": "869e1193b7f0762390dd1dc019fc4efd300ea9990c1ddadabb396847ca0b2cc2",
+    "sop-llm-dataset/datasets/common/simulation/authors/live-pilot.jsonl": "edef4bc400b7fe740fe8e451ee7d9e63d21ec8e7d572fcfc8539ba10afd56baa",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/attempts.jsonl": "cd7ed7792f752403e905f0283e640170cfcb2e3f34a12fc659fec76429aea9c2",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/brief-001.json.gz": "6e8b03d3e99525aec55c41fd15d6ccfdb0716faee747190b5dd2fd91c6749b70",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/brief-002.json.gz": "e4783d3889aa19b45e50f359785b8fb47ca36022ac21fe30b3528ef775c7d321",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/brief-003.json.gz": "f4ec5c72b74b325bb3bcbd37da130358aea864a196d056bafbc53571d150ca0e",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/brief-004.json.gz": "910d579333c16eb355eac78671b48d978145242be6c997882fb2c5efbe2623cf",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/brief-005.json.gz": "b6d4453f6d804cf985890b97c2c818f22432e350d4c0731cb3acefa14ebaddb0",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/brief-006.json.gz": "f7dc1170697e473f124ba6bb8c79b8263608164459c38ef9f03c981b010883b9",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/job-8a09d0bc903c.author.jsonl": "53653c1c5be1a23ec31912b1eee983317c7df156de67eda69319eb48af1ef445",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/job-f547bc54a3b0.json": "c762ada0a27663067d8b64371319455f6fb27cb584ba9ccb2f20f59baffd8d20",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/job-f547bc54a3b0.jsonl": "48b1d6df68d6145a405a1bc98c614ad24fc2104a414b9e70c0cd9f90cda8a057",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/jobs.json": "7338010524e9cd88979203a0c948c2ebed94517bc7ba48b788ba73039574cfca",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/manifest.json": "c42d81c794026df6d1647c9ca62d4b924cb0b4768aa957b51990e81af32dc416",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/records.jsonl.gz": "9190a69ffac31552c19b1d6817ed542400dcad17241b462cbf4bfdfef3635acb",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v3/requests.jsonl": "5935235979bcdd4e60fa8369dd309dfc34b3bf8b203057660815ac3a727c5090",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-136da51bf6c5.sessions.jsonl": "f6f0ccb7366bb7050d1ed2c632b3c667a344cf067aa64f732518300262937be2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/briefs/agent-data.jsonl": "03a6445d8e7c7b14abe161cd6cf9924198cd9ca14aa81dfd7319563a85dbed36",
+    "sop-llm-dataset/datasets/profiling/interview-v6/briefs/agent-transfer.jsonl": "e185e620cd48ebcce2ff4db58f571d3965acf4ff014bef0cceec639e6e8ff606",
+    "sop-llm-dataset/datasets/profiling/interview-v6/calibration/job-f84c2020046f.json": "12d1caf5899c8863582c28dd3190ff8eb21c1c5aa8c1af0b564583531c2fad8f",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/balanced.jsonl": "0bcce6eedd0b2c9804588daf4067870c4d0429fc52ee657b8102051ce3a38fe2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-a.jsonl": "f3067b4718aaf94453074ea13748c1e2a1e6656be5216eed19ec9e2754b64ca2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-b.jsonl": "3ee5cc2f55e76ece56aecdac944e354cd1dc8f89674b4cd045b2d2e6b86419b5",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-c.jsonl": "fe28dca273d1eba1629f2725c45d1811cae40fdac6ec75fb5ef66533edeb9dfb",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/readings/rvss.jsonl": "9e9d92e06b51ad492a6b672c9c6a271df92a6fb043853c5e923cb53fcabab90b",
+    "sop-llm-dataset/datasets/profiling/interview-v6/sol-calibration/job-9f192aa6e5fe.json": "98acf8f66179db9e567acd2ae050e2c6ce585dcb4f4ff3753f890c4124abf779",
+    "sop-llm-dataset/worlds/profiling/discovery/axes.json": "20b6e5db9979a7e79392c73a5f4403fe538db723d04fe0fe1e582a22ade3ab93",
+    "sop-llm-dataset/worlds/profiling/editor/interview/questions-rvss.json": "ba1c2d515aff6281b58326960591cf5e4c3e94d467008c79bafd8b22d49dbee3",
+    "wireVM-webmeet/models/splits.json": "13846eeaec3af12d96a95d56bc810a8a49f33ab165a2487d102361dfa7476456",
+    "wireVM-webmeet/tools/pattern-overlap.py": "36983803a511b28edfcca157a9202ef15f71ad205cf7fd17d66bfdcce2640d86",
+    "wireVM-webmeet/tools/simulation/audit-live-v2.py": "b11678e9a997e1a7389cac4a1f0fec3bbabe25f282117fc75a67b9b7fab68ea8",
+    "wireVM-webmeet/tools/simulation/audit-live.py": "a2523c37c5a42b9b912e4ce167c08a8f41366b98dfdaf15bcb4fa7ca8312bac8",
+    "wireVM-webmeet/tools/simulation/audit-profile.py": "10f8f3f57285c132f84959b904bd3c534c83f64b04d95ed6f1498bde0b9850fc"
+  }
+}

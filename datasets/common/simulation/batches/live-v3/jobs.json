@@ -1,0 +1,25 @@
+{
+  "design": "brief",
+  "author": "job-8a09d0bc903c",
+  "provider": "anthropic-opus",
+  "model": "claude-opus-5-5",
+  "style": "Use a natural conversational voice. Vary the rhythm. Keep continuity with your earlier messages without quoting them. Avoid slogans and neatly wrapped conclusions.",
+  "rater": "job-f547bc54a3b0",
+  "files": {
+    "live.mjs": "08332116127343aa154862a83854fa66fbfb34b2ec11fa5c0d2c512874d7b6f1",
+    "brief.mjs": "6a1499ec2e8fcb606d723c47100ef61a9bbc697628ce99e2482a4a484574fda6",
+    "character.mjs": "048d0765956f71984e1087f18dbae6caeb4865989368b23c722b6e74fa32ab3e",
+    "record.mjs": "524db98ee14cd0803a3ae5d0aac9c4d481c9b2d344b213ddd16cb15e808b77c1",
+    "../interview/observations.mjs": "025980f888f9b52602755c8f5da1e0eae1ea41960a62ffb4ccccd03bc2cfa01a",
+    "../interview/briefs.mjs": "0959d1134ecc9882bd7468a98dc05a261e4c5d63c4a8cbef9d615bde9976f6a7",
+    "../interview/opus.mjs": "ce2828fff43812c65ce349d1324b390d07b41e7ba6a6088405aa23389a092711",
+    "../interview/sol.mjs": "995d1009df83d032575f2b4f9ee76d10d620a0f14b9ae3e78c2445f431bb2cbb"
+  },
+  "raterContext": "question-and-reply",
+  "reference": "complete-profile",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "profiles": "e5565f730f45b2d4644460086b0ec4ca7c7b02fa960c471d85c46be84e13fc7b",
+  "agenda": "1a0930b3cb9e532ae094f15436d1dbb89483453bcdf0b15e2bc93d62b180a095",
+  "script": "08332116127343aa154862a83854fa66fbfb34b2ec11fa5c0d2c512874d7b6f1",
+  "total": 131
+}
