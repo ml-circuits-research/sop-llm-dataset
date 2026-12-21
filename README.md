@@ -18,7 +18,7 @@ The same five modules appear under each root and in wireVM-webmeet/wireVMTools. 
 
 The [assembly map](schemas/common/assembly.json) records how to join declarations that used to mix several modules. The training loader checks the exact original schema and menu digests in memory. The [world inventory](schemas/common/worlds/MANIFEST.tsv) maps original source names to their physical destinations. The [SQLite catalog](worlds/common/catalog) is shared, while knowledge owns the tools that query it. Do not duplicate facts in profiling.
 
-From an adjacent wireVM-webmeet checkout run `python3 models/training/data.py` to validate the full stream. The active trainer uses the JavaScript executor. Old reports, proposals, owner verdicts and archived experiments are excluded unless explicitly admitted by a versioned manifest. Keep attribution and source licenses with the data.
+From an adjacent wireVM-webmeet checkout run `python3 models/common/training/data.py` to validate the full stream. The active trainer uses the JavaScript executor. Old reports, proposals, owner verdicts and archived experiments are excluded unless explicitly admitted by a versioned manifest. Keep attribution and source licenses with the data.
 
 ## Historical experiments and attribution
 
