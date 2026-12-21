@@ -1,0 +1,4 @@
+{
+  "affirm": ["I like {}", "I enjoy {}", "I absolutely love {}", "I have experience {}", "I spent years {}", "I kept {}", "I feel comfortable {}", "I often find myself {}"],
+  "deny": ["I do not like {}", "I don't enjoy {}", "I really hate {}", "I have no experience {}", "I never tried {}", "I stopped {}", "I am uncomfortable {}", "I avoid {}"]
+}

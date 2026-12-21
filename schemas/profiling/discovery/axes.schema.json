@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Discovery chart groups",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "name", "summary", "axes"],
+    "properties": {
+      "id": {"$ref": "#/$defs/id"},
+      "name": {"$ref": "#/$defs/text"},
+      "summary": {"$ref": "#/$defs/text"},
+      "axes": {"type": "array", "minItems": 3, "items": {"$ref": "#/$defs/axis"}}
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z][a-z0-9-]*$"},
+    "text": {"type": "string", "minLength": 1},
+    "examples": {
+      "type": "array", "minItems": 2, "maxItems": 2, "uniqueItems": true,
+      "items": {"$ref": "#/$defs/text"}
+    },
+    "axis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "low", "question", "highExamples", "lowExamples", "topics"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "name": {"$ref": "#/$defs/text"},
+        "low": {"$ref": "#/$defs/text"},
+        "question": {"type": "string", "pattern": "[?]$"},
+        "highExamples": {"$ref": "#/$defs/examples"},
+        "lowExamples": {"$ref": "#/$defs/examples"},
+        "topics": {
+          "type": "array", "minItems": 4, "maxItems": 4, "uniqueItems": true,
+          "items": {"$ref": "#/$defs/text"}
+        }
+      }
+    }
+  }
+}

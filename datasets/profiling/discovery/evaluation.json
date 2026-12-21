@@ -1,0 +1,59 @@
+{
+  "ratings": {
+    "adults": {
+      "riasec": 98515,
+      "big5": 15637
+    },
+    "train": 97029,
+    "heldOut": 17123,
+    "seed": 518,
+    "metrics": {
+      "observed_5": {
+        "rmse": 22.425,
+        "meanBaseline": 25.826,
+        "targets": 85615
+      },
+      "unseen_5": {
+        "rmse": 22.634,
+        "meanBaseline": 23.612,
+        "targets": 88482
+      },
+      "observed_10": {
+        "rmse": 22.384,
+        "meanBaseline": 26.157,
+        "targets": 159350
+      },
+      "unseen_10": {
+        "rmse": 21.841,
+        "meanBaseline": 23.637,
+        "targets": 14747
+      }
+    }
+  },
+  "sentenceProbe": {
+    "people": 816,
+    "meanBaselineRMSE": 0.7929,
+    "textRMSE": 0.7747,
+    "r": {
+      "EX": 0.245,
+      "NR": 0.118,
+      "OP": 0.272,
+      "AG": 0.316,
+      "CN": 0.081
+    }
+  },
+  "scope": "Ratings RMSE uses a 0–100 scale on masked inventory answers. The sentence probe uses the original trait score scale. Neither experiment measures the accuracy of a conversation.",
+  "semanticTraining": {
+    "acts": 749,
+    "contrasts": 2944
+  },
+  "authoredExamples": {
+    "file": "examples.test.json",
+    "targetAndSign": 20,
+    "labelled": 26,
+    "noScore": 6,
+    "controls": 6,
+    "additionalUnlabelled": 7,
+    "scope": "Each input in a fresh game. Only one target per positive or negative example is labelled. Additional outputs have not been judged."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "source": "https://openpsychometrics.org/_rawdata/",
+  "archives": [
+    {
+      "file": "BIG5.zip",
+      "sha256": "67953298d75d3279d0486e7f4ec0195efc26a9e790b15e511cbcf4551751ba53",
+      "url": "https://openpsychometrics.org/_rawdata/BIG5.zip",
+      "usage": "rating relationships"
+    },
+    {
+      "file": "RIASEC_data12Dec2018.zip",
+      "sha256": "d3d76b9b6e315b0f1d1b558d383c1e6abee8f469cc7ff6d42da8adee1ead3c08",
+      "url": "https://openpsychometrics.org/_rawdata/RIASEC_data12Dec2018.zip",
+      "usage": "rating relationships"
+    },
+    {
+      "file": "SENTANCES1.zip",
+      "sha256": "4fbec208ad17a71b6a7f366a81f1cdceeef52c626a520d92593baed071fa152e",
+      "url": "https://openpsychometrics.org/_rawdata/SENTANCES1.zip",
+      "usage": "text evaluation only"
+    }
+  ],
+  "encoder": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license": "Apache-2.0"
+  },
+  "note": "The source archives stay outside all three repositories. Only item ratings enter the relationship network. The age and timing fields are used for filtering. Free responses are used only in a separate cross-validation experiment."
+}
