@@ -181,6 +181,7 @@
   },
   "authors": {
     "brief-pilot.jsonl": "519d7063b3590d7e6898b612082bb6fde453f1c4aa90204019f773f4f85825c3",
+    "characters-pilot.jsonl": "a4e31375fdd94750bbcd8e878f6e1e987054af7220093bcdc7a7aa4100c6a488",
     "knowledge-pilot.jsonl": "869e1193b7f0762390dd1dc019fc4efd300ea9990c1ddadabb396847ca0b2cc2",
     "live-pilot.jsonl": "edef4bc400b7fe740fe8e451ee7d9e63d21ec8e7d572fcfc8539ba10afd56baa",
     "pilot-a.jsonl": "f28e9e05b1664be1acdcf5d191a065b784e03858a72a647b303408f007d33e2b",
