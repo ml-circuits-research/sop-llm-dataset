@@ -1,0 +1,33 @@
+{
+  "schemas/tools/editor.sop": [
+    "schemas/misc/tools/reply.sop",
+    "schemas/diagram/tools/editor.sop"
+  ],
+  "schemas/worlds/editor/dialogue.sop": [
+    "schemas/misc/worlds/editor/speech.sop",
+    "schemas/profiling/worlds/editor/dialogue.sop"
+  ],
+  "schemas/worlds/editor/session.sop": [
+    "schemas/common/worlds/editor/clock.sop",
+    "schemas/diagram/worlds/editor/session.sop",
+    "schemas/profiling/worlds/editor/session.sop",
+    "schemas/common/worlds/editor/session.sop"
+  ],
+  "worlds/editor/catalog.sop": [
+    "worlds/diagram/editor/values.sop",
+    "worlds/misc/editor/choices.sop",
+    "worlds/diagram/editor/catalog.sop"
+  ],
+  "worlds/editor/effects.sop": [
+    "worlds/profiling/editor/effects.sop",
+    "worlds/misc/editor/effects.sop",
+    "worlds/diagram/editor/effects.sop",
+    "worlds/common/editor/effects.sop"
+  ],
+  "worlds/editor/state.sop": [
+    "worlds/common/editor/clock.sop",
+    "worlds/diagram/editor/state.sop",
+    "worlds/profiling/editor/state.sop",
+    "worlds/common/editor/state.sop"
+  ]
+}

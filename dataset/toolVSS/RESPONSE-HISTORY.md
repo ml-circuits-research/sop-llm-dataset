@@ -1,7 +1,0 @@
-# Reaction and output capacity study
-
-These tables adapt [SODA by Kim et al., Allen Institute for AI](https://huggingface.co/datasets/allenai/soda/tree/fdc848ab0183208ea7808206c91c724414d0a071). The original [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) terms and [attribution](../../README.md#attribution) apply. SODA dialogues are synthetic.
-
-The response-history train, dev and test indexes preserve module, conversation ID and the zero-based question position of alternating four-turn sequences. The target is the reaction family from an observed first sentence in the existing certified inventory. The pair and prior columns are truncated SHA-256 fingerprints for repeated-input diagnostics only. The inventory flag refers to the final sentence of the intervening question. Join to the archived SOP readings by the supplied coordinates. The predictions modules include both classifiers and the intervention with a shuffled preceding message wherever applicable.
-
-The long input table stores the rVSS turns for the frozen E66 20-dialogue panel. The two capacity tables add the real response text, the selected family and the results of inspecting memory and inference on independent forks. Isolated rows use the E75 sample. No external service was attached. See the [code, evidence and limitations](https://github.com/ml-circuits-research/sop-wireVM/tree/main/experiments/e79_prior_statement).

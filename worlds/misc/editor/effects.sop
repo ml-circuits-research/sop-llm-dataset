@@ -1,0 +1,2 @@
+@out.reply state.effect call="tool.dialog-reply" must="channel.turn" must="vm.result" many="syntax.clause" many="syntax.nominal" many="syntax.coordination" many="syntax.relation"
+

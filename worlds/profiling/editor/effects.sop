@@ -1,0 +1,11 @@
+# Registered result contracts. Each declared call must be covered exactly once.
+@out.entity state.effect call="tool.dialog-relate" call="tool.dialog-find" must="dialog.subject"
+@out.resolve state.effect call="tool.dialog-resolve" must="dialog.subject" must="dialog.binding"
+@out.address state.effect call="tool.dialog-field" must="dialog.address"
+@out.resume state.effect call="tool.dialog-pick" call="tool.dialog-pending" must="dialog.subject" must="dialog.address"
+@out.owner state.effect call="tool.dialog-owner" must="dialog.finding"
+@out.find state.effect call="tool.dialog-read" call="tool.dialog-test" must="dialog.finding" writes="memory"
+@out.remember state.effect call="tool.dialog-write" must="vm.result" may="dialog.finding" writes="memory"
+@out.correct state.effect call="tool.dialog-correct" call="tool.dialog-deny" must="dialog.finding" must="vm.result" writes="memory"
+@out.ask state.effect call="tool.dialog-ask" must="vm.result" writes="memory"
+@out.report state.effect call="tool.dialog-report" must="vm.result"

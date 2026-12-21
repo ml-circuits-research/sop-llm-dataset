@@ -1,0 +1,1 @@
+@out.halt state.effect call="tool.halt" writes="clock"

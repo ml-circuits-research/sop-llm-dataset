@@ -1,0 +1,7 @@
+# Persistent state profile. Load with drawing.sop and dialogue.sop.
+# draw.view in storage records explicit extents (zero means automatic).
+# Policy and render observations continue to report computed extents.
+@host.clock core.type of=host.clock closed=true
+@host.clock.turn core.slot of=host.clock key=turn kind=integer min=0 required=true
+@host.clock.last core.slot of=host.clock key=last kind=string required=true
+@host.clock.version core.slot of=host.clock key=version enum=one required=true

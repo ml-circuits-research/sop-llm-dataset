@@ -1,0 +1,2 @@
+# Write scopes on the same graph. A type belongs to one scope.
+@scope.clock state.scope module=host name="clock" type="host.clock"

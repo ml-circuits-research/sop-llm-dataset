@@ -1,0 +1,9 @@
+# Call signatures. World declarations live in schemas/worlds/editor/.
+
+@tool.dialog-resolve core.type of=tool.dialog-resolve extends=tool.call closed=true
+@tool.dialog-resolve.mention core.slot of=tool.dialog-resolve key=mention kind=ref to=vm.value required=true present=true
+@tool.dialog-resolve.mention.param tool.param twire="tool.dialog-resolve" key="mention" position=1 accepts=wire
+
+@tool.dialog-pick core.type of=tool.dialog-pick extends=tool.call closed=true
+@tool.dialog-pick.choice core.slot of=tool.dialog-pick key=choice kind=ref to=vm.value required=true present=true
+@tool.dialog-pick.choice.param tool.param twire="tool.dialog-pick" key="choice" position=1 accepts=wire

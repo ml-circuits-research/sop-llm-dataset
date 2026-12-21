@@ -1,0 +1,1 @@
+@scope.memory state.scope module=dialogue name="memory" type="dialog.entity" type="dialog.claim" type="dialog.mention" type="dialog.topic" type="dialog.question" type="dialog.clarify"

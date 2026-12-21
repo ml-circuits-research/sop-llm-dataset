@@ -1,0 +1,10 @@
+@draw.canvas core.type of=draw.canvas closed=true
+@draw.canvas.serial core.slot of=draw.canvas key=serial kind=integer min=0 required=true
+@draw.canvas.revision core.slot of=draw.canvas key=revision kind=ref to=draw.revision required=true present=true
+@draw.layout core.type of=draw.layout closed=true
+@draw.layout.axis core.slot of=draw.layout key=axis kind=string required=true
+@draw.layout.manual core.slot of=draw.layout key=manual enum=true enum=false required=true
+@draw.layout.order core.slot of=draw.layout key=order kind=ref to=draw.node many=true
+
+# The ledger keeps assertions, corrections and denials in wire order. Identity
+# comes from references. A parent is a participant or another entity.

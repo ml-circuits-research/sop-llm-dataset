@@ -1,0 +1,54 @@
+{
+  "tool": {
+    "purpose": "Executable calls with typed inputs, ordered parameters and declared results.",
+    "alternatives": "Reuses the existing WireVM call protocol.",
+    "owners": [
+      "vm",
+      "host",
+      "dialogue",
+      "drawing"
+    ]
+  },
+  "syntax": {
+    "purpose": "Verbatim current reader circuit.",
+    "alternatives": "Use the sole reader schema in soplang-nlu.",
+    "owners": [
+      "syntax"
+    ]
+  },
+  "vm": {
+    "purpose": "Current literals and evidence, public constants and non-visual operation receipts.",
+    "alternatives": "No drawing revision is meaningful for a dialogue reply.",
+    "owners": [
+      "vm"
+    ]
+  },
+  "dialog": {
+    "purpose": "Entity graph, claim journal, temporary handles and findings.",
+    "alternatives": "w.person and w.dialogue do not record claim sources, denials and corrections.",
+    "owners": [
+      "dialogue"
+    ]
+  },
+  "draw": {
+    "purpose": "Versioned editable geometry, object references and render verification.",
+    "alternatives": "w.diagram has different size and geometry semantics and no revision protocol.",
+    "owners": [
+      "drawing"
+    ]
+  },
+  "channel": {
+    "purpose": "Turn author, listener and membership of reader wires.",
+    "alternatives": "w.dialogue has no typed reference to live syntax.",
+    "owners": [
+      "channel"
+    ]
+  },
+  "host": {
+    "purpose": "Session clock and private undo frames.",
+    "alternatives": "Storage metadata shared only by the application host.",
+    "owners": [
+      "host"
+    ]
+  }
+}

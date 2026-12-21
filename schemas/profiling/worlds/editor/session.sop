@@ -1,0 +1,28 @@
+@dialog.entity core.type of=dialog.entity closed=true
+@dialog.entity.key core.slot of=dialog.entity key=key kind=string required=true
+@dialog.entity.parent core.slot of=dialog.entity key=parent kind=ref to=dialog.entity
+@dialog.entity.role core.slot of=dialog.entity key=role kind=string
+@dialog.claim core.type of=dialog.claim closed=true
+@dialog.claim.subject core.slot of=dialog.claim key=subject kind=ref to=dialog.entity required=true present=true
+@dialog.claim.speaker core.slot of=dialog.claim key=speaker kind=ref to=dialog.entity required=true present=true
+@dialog.claim.category core.slot of=dialog.claim key=category kind=string required=true
+@dialog.claim.field core.slot of=dialog.claim key=field kind=string required=true
+@dialog.claim.value core.slot of=dialog.claim key=value kind=string required=true
+@dialog.claim.turn core.slot of=dialog.claim key=turn kind=integer min=0 required=true
+@dialog.claim.polarity core.slot of=dialog.claim key=polarity enum=positive enum=negative required=true
+# One most recent successful reference per entity, including reads.
+@dialog.mention core.type of=dialog.mention closed=true
+@dialog.mention.subject core.slot of=dialog.mention key=subject kind=ref to=dialog.entity required=true present=true
+@dialog.mention.field core.slot of=dialog.mention key=field kind=string required=true
+@dialog.mention.turn core.slot of=dialog.mention key=turn kind=integer min=0 required=true
+@dialog.topic core.type of=dialog.topic closed=true
+@dialog.topic.subject core.slot of=dialog.topic key=subject kind=ref to=dialog.entity required=true present=true
+@dialog.question core.type of=dialog.question closed=true
+@dialog.question.subject core.slot of=dialog.question key=subject kind=ref to=dialog.entity required=true present=true
+@dialog.question.category core.slot of=dialog.question key=category kind=string required=true
+@dialog.question.field core.slot of=dialog.question key=field kind=string required=true
+@dialog.clarify core.type of=dialog.clarify closed=true
+@dialog.clarify.field core.slot of=dialog.clarify key=field kind=string required=true
+@dialog.clarify.candidate core.slot of=dialog.clarify key=candidate kind=ref to=dialog.entity many=true present=true required=true
+
+# Private checkpoints are only present on disk. Their objects have separate IDs.

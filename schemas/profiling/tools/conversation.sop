@@ -1,0 +1,64 @@
+# Call signatures. World declarations live in schemas/worlds/editor/.
+
+@tool.dialog-relate core.type of=tool.dialog-relate extends=tool.call closed=true
+@tool.dialog-relate.parent core.slot of=tool.dialog-relate key=parent kind=ref to=dialog.subject required=true present=true
+@tool.dialog-relate.parent.param tool.param twire="tool.dialog-relate" key="parent" position=1 accepts=wire
+@tool.dialog-relate.role core.slot of=tool.dialog-relate key=role kind=ref to=vm.value required=true present=true
+@tool.dialog-relate.role.param tool.param twire="tool.dialog-relate" key="role" position=2 accepts=wire
+@tool.dialog-relate.kind core.slot of=tool.dialog-relate key=kind kind=ref to=dialog.category required=true present=true
+@tool.dialog-relate.kind.param tool.param twire="tool.dialog-relate" key="kind" position=3 accepts=wire
+
+@tool.dialog-find core.type of=tool.dialog-find extends=tool.call closed=true
+@tool.dialog-find.mention core.slot of=tool.dialog-find key=mention kind=ref to=vm.value required=true present=true
+@tool.dialog-find.mention.param tool.param twire="tool.dialog-find" key="mention" position=1 accepts=wire
+
+
+@tool.dialog-field core.type of=tool.dialog-field extends=tool.call closed=true
+@tool.dialog-field.subject core.slot of=tool.dialog-field key=subject kind=ref to=dialog.subject required=true present=true
+@tool.dialog-field.subject.param tool.param twire="tool.dialog-field" key="subject" position=1 accepts=wire
+@tool.dialog-field.field core.slot of=tool.dialog-field key=field kind=ref to=dialog.predicate required=true present=true
+@tool.dialog-field.field.param tool.param twire="tool.dialog-field" key="field" position=2 accepts=wire
+
+@tool.dialog-owner core.type of=tool.dialog-owner extends=tool.call closed=true
+@tool.dialog-owner.subject core.slot of=tool.dialog-owner key=subject kind=ref to=dialog.subject required=true present=true
+@tool.dialog-owner.subject.param tool.param twire="tool.dialog-owner" key="subject" position=1 accepts=wire
+
+@tool.dialog-write core.type of=tool.dialog-write extends=tool.call closed=true
+@tool.dialog-write.address core.slot of=tool.dialog-write key=address kind=ref to=dialog.address required=true present=true
+@tool.dialog-write.address.param tool.param twire="tool.dialog-write" key="address" position=1 accepts=wire
+@tool.dialog-write.value core.slot of=tool.dialog-write key=value kind=ref to=vm.value required=true present=true
+@tool.dialog-write.value.param tool.param twire="tool.dialog-write" key="value" position=2 accepts=wire
+
+@tool.dialog-correct core.type of=tool.dialog-correct extends=tool.call closed=true
+@tool.dialog-correct.address core.slot of=tool.dialog-correct key=address kind=ref to=dialog.address required=true present=true
+@tool.dialog-correct.address.param tool.param twire="tool.dialog-correct" key="address" position=1 accepts=wire
+@tool.dialog-correct.value core.slot of=tool.dialog-correct key=value kind=ref to=vm.value required=true present=true
+@tool.dialog-correct.value.param tool.param twire="tool.dialog-correct" key="value" position=2 accepts=wire
+
+@tool.dialog-deny core.type of=tool.dialog-deny extends=tool.call closed=true
+@tool.dialog-deny.address core.slot of=tool.dialog-deny key=address kind=ref to=dialog.address required=true present=true
+@tool.dialog-deny.address.param tool.param twire="tool.dialog-deny" key="address" position=1 accepts=wire
+@tool.dialog-deny.value core.slot of=tool.dialog-deny key=value kind=ref to=vm.value required=true present=true
+@tool.dialog-deny.value.param tool.param twire="tool.dialog-deny" key="value" position=2 accepts=wire
+
+@tool.dialog-read core.type of=tool.dialog-read extends=tool.call closed=true
+@tool.dialog-read.address core.slot of=tool.dialog-read key=address kind=ref to=dialog.address required=true present=true
+@tool.dialog-read.address.param tool.param twire="tool.dialog-read" key="address" position=1 accepts=wire
+
+@tool.dialog-test core.type of=tool.dialog-test extends=tool.call closed=true
+@tool.dialog-test.address core.slot of=tool.dialog-test key=address kind=ref to=dialog.address required=true present=true
+@tool.dialog-test.address.param tool.param twire="tool.dialog-test" key="address" position=1 accepts=wire
+@tool.dialog-test.value core.slot of=tool.dialog-test key=value kind=ref to=vm.value required=true present=true
+@tool.dialog-test.value.param tool.param twire="tool.dialog-test" key="value" position=2 accepts=wire
+
+@tool.dialog-report core.type of=tool.dialog-report extends=tool.call closed=true
+@tool.dialog-report.finding core.slot of=tool.dialog-report key=finding kind=ref to=dialog.finding required=true present=true
+@tool.dialog-report.finding.param tool.param twire="tool.dialog-report" key="finding" position=1 accepts=wire
+
+@tool.dialog-ask core.type of=tool.dialog-ask extends=tool.call closed=true
+@tool.dialog-ask.address core.slot of=tool.dialog-ask key=address kind=ref to=dialog.address required=true present=true
+@tool.dialog-ask.address.param tool.param twire="tool.dialog-ask" key="address" position=1 accepts=wire
+
+@tool.dialog-pending core.type of=tool.dialog-pending extends=tool.call closed=true
+@tool.dialog-pending.source core.slot of=tool.dialog-pending key=source kind=ref to=channel.turn required=true present=true
+@tool.dialog-pending.source.param tool.param twire="tool.dialog-pending" key="source" position=1 accepts=wire

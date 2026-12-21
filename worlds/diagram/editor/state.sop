@@ -1,0 +1,1 @@
+@scope.document state.scope module=drawing name="document" type="draw.canvas" type="draw.layout" type="draw.revision" type="draw.node" type="draw.edge" type="draw.group" type="draw.view" type="draw.focus" type="draw.pending" type="draw.bar"
