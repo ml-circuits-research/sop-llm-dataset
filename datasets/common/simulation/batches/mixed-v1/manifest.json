@@ -1,0 +1,78 @@
+{
+  "kind": "mixed",
+  "version": 1,
+  "split": "train",
+  "source": "verified-author-labels",
+  "policyDecisions": false,
+  "digest": "958d8d80f31e572e72d3ec24b91f08b0e02077e1cf8ddb15fe30f2c27c318b97",
+  "sessions": 6,
+  "accepted": 0,
+  "reports": [
+    {
+      "id": "pilot-a-001",
+      "visitor": "adaptive-data-005",
+      "accepted": false,
+      "turns": 1,
+      "rejection": {
+        "index": 1,
+        "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bars: [],\n    layout: {\n      axis: 'row',\n      manual: false,\n+     order: [\n+       'obj1'\n+     ]\n-     order: []\n    },\n    objects: [\n      {\n        background: '',\n        colour: 'grey',\n"
+      },
+      "hash": "c8d4f89fa3659696a76d523d9793d406160a4230c4322bee5d13b7e70718c5d7"
+    },
+    {
+      "id": "pilot-a-002",
+      "visitor": "adaptive-data-014",
+      "accepted": false,
+      "turns": 1,
+      "rejection": {
+        "index": 1,
+        "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bars: [],\n    layout: {\n      axis: 'row',\n      manual: false,\n+     order: [\n+       'obj1',\n+       'obj2'\n+     ]\n-     order: []\n    },\n    objects: [\n      {\n        background: '',\n        colour: 'grey',\n"
+      },
+      "hash": "74943368ca6bf7e9ac0969dbed5112d1f4f597acec99bd98394905f6a4014339"
+    },
+    {
+      "id": "pilot-a-003",
+      "visitor": "adaptive-data-040",
+      "accepted": false,
+      "turns": 1,
+      "rejection": {
+        "index": 1,
+        "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bars: [],\n    layout: {\n      axis: 'row',\n      manual: false,\n+     order: [\n+       'obj1',\n+       'obj2'\n+     ]\n-     order: []\n    },\n    objects: [\n      {\n        background: '',\n        colour: 'grey',\n"
+      },
+      "hash": "a2b7f83d7239ca78014daa853884071af509cb5a1d5bebc764642a6a1ed7b8a7"
+    },
+    {
+      "id": "pilot-a-004",
+      "visitor": "adaptive-data-059",
+      "accepted": false,
+      "turns": 1,
+      "rejection": {
+        "index": 1,
+        "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bars: [],\n    layout: {\n      axis: 'row',\n      manual: false,\n+     order: [\n+       'obj1'\n+     ]\n-     order: []\n    },\n    objects: [\n      {\n        background: '',\n        colour: 'red',\n"
+      },
+      "hash": "c395f3e106976329a0219eca7c0c07dcf0cd861825ea4f263d831f2304916c1c"
+    },
+    {
+      "id": "pilot-a-005",
+      "visitor": "adaptive-data-093",
+      "accepted": false,
+      "turns": 1,
+      "rejection": {
+        "index": 1,
+        "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bars: [],\n    layout: {\n      axis: 'row',\n      manual: false,\n+     order: [\n+       'obj1',\n+       'obj2'\n+     ]\n-     order: []\n    },\n    objects: [\n      {\n        background: '',\n        colour: 'grey',\n"
+      },
+      "hash": "eec0b48ad5de6a00be289c02d8d2e39a80cd0bd589ed570b005c7cac7cb53b11"
+    },
+    {
+      "id": "pilot-a-006",
+      "visitor": "adaptive-data-215",
+      "accepted": false,
+      "turns": 1,
+      "rejection": {
+        "index": 1,
+        "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    bars: [],\n    layout: {\n      axis: 'row',\n      manual: false,\n+     order: [\n+       'obj1',\n+       'obj2'\n+     ]\n-     order: []\n    },\n    objects: [\n      {\n        background: '',\n        colour: 'grey',\n"
+      },
+      "hash": "fc6446c0731979e661074cfd95c84746d860322592b21bedbbcb8c99d83d34c7"
+    }
+  ]
+}

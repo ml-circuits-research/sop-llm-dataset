@@ -1,1 +1,1 @@
-@module.interview-context core.module name=interview-context imports=interview imports=vm exports=profile.live-source exports=profile.open-reading
+@module.interview-context core.module name=interview-context imports=interview imports=vm exports=profile.live-source exports=profile.open-reading exports=profile.exchange

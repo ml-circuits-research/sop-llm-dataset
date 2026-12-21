@@ -1,0 +1,726 @@
+{
+  "kind": "profile",
+  "version": 1,
+  "split": "train",
+  "source": "verified-author-labels",
+  "policyDecisions": false,
+  "digest": "61e98dbe4ff18ca2400c452ddf5e142793173cacae3c4f7927491e538510a78b",
+  "sessions": 102,
+  "accepted": 102,
+  "reports": [
+    {
+      "id": "adaptive-data-005",
+      "visitor": "adaptive-data-005",
+      "accepted": true,
+      "turns": 5,
+      "hash": "a704b36ef25c658cb084fcec58e60cfaa6267a327dc4f71102cefc73ca0ab08c"
+    },
+    {
+      "id": "adaptive-transfer-184",
+      "visitor": "adaptive-transfer-184",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c73c7b09cff7d34cbb80d914ab58a3f75e7b5fb80e2c3e712fcf84adf0d54c97"
+    },
+    {
+      "id": "adaptive-data-009",
+      "visitor": "adaptive-data-009",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c222999ffab00afdab24722b1dbd64afb373b9dd319fd19756d845340226075b"
+    },
+    {
+      "id": "adaptive-data-129",
+      "visitor": "adaptive-data-129",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c110d19bf8348e0138a9aff326fb6a32412a9b8cb255cf7baf4dcd48b08fd4d8"
+    },
+    {
+      "id": "adaptive-transfer-216",
+      "visitor": "adaptive-transfer-216",
+      "accepted": true,
+      "turns": 5,
+      "hash": "984710323048379464e32d84f0d7e7a6e5ec350e1d8aa337d747aa98c39eea0a"
+    },
+    {
+      "id": "adaptive-transfer-023",
+      "visitor": "adaptive-transfer-023",
+      "accepted": true,
+      "turns": 5,
+      "hash": "5c4b43506302e046c6f590833727d8a89efbe51b28dad8e6f1381cbfc89d1667"
+    },
+    {
+      "id": "adaptive-transfer-181",
+      "visitor": "adaptive-transfer-181",
+      "accepted": true,
+      "turns": 5,
+      "hash": "d1ac69f4fab619a0c0861a7abc36cec1701809750d08d79f063062e36c172639"
+    },
+    {
+      "id": "adaptive-transfer-132",
+      "visitor": "adaptive-transfer-132",
+      "accepted": true,
+      "turns": 5,
+      "hash": "f5ab941580ee709ac3beed7c0d51516706676e75ba1cae126bc94b7252bcf5db"
+    },
+    {
+      "id": "adaptive-transfer-178",
+      "visitor": "adaptive-transfer-178",
+      "accepted": true,
+      "turns": 5,
+      "hash": "fd6f62b5b02c8221f73c554b1178cccd3d1bc0158cf200e256e4898820f3656f"
+    },
+    {
+      "id": "adaptive-transfer-067",
+      "visitor": "adaptive-transfer-067",
+      "accepted": true,
+      "turns": 5,
+      "hash": "d6110fc7126d426fe2b55cd5a09c201cc644f50cab1b31243ee7b124d05890f5"
+    },
+    {
+      "id": "adaptive-data-020",
+      "visitor": "adaptive-data-020",
+      "accepted": true,
+      "turns": 5,
+      "hash": "001ed309b2ebdcaf948647ed82f22598241e914161c019dbe1028414b3edceb8"
+    },
+    {
+      "id": "adaptive-data-206",
+      "visitor": "adaptive-data-206",
+      "accepted": true,
+      "turns": 5,
+      "hash": "9b75ffecf32446c2fbaf13571814c030f483b8aff0d9e335f44b5f218ab65e5b"
+    },
+    {
+      "id": "adaptive-data-078",
+      "visitor": "adaptive-data-078",
+      "accepted": true,
+      "turns": 5,
+      "hash": "a188fbadf1415cc44c75e38743c76efdda6e3ff4f40c99b845cc2d8937ccbb19"
+    },
+    {
+      "id": "adaptive-data-056",
+      "visitor": "adaptive-data-056",
+      "accepted": true,
+      "turns": 5,
+      "hash": "84892f900afafc6e129eb9e31443715877ecaac3e4bfa53964ac1b111cc24ba5"
+    },
+    {
+      "id": "adaptive-data-046",
+      "visitor": "adaptive-data-046",
+      "accepted": true,
+      "turns": 5,
+      "hash": "fb1b81b5cc8c1ec4714b375fc5b719d1f82c14ab96e82f0753a09c649fc20ff9"
+    },
+    {
+      "id": "adaptive-data-040",
+      "visitor": "adaptive-data-040",
+      "accepted": true,
+      "turns": 5,
+      "hash": "ef1e1cbe909cfee4b0d16536c90f6358396198c01d45e6c274745cb22daa5525"
+    },
+    {
+      "id": "adaptive-data-049",
+      "visitor": "adaptive-data-049",
+      "accepted": true,
+      "turns": 5,
+      "hash": "1cb19990fbac26cdf2d045b04d40c70f7bfaeb7015bfe4fa37e6a905a02889e6"
+    },
+    {
+      "id": "adaptive-data-038",
+      "visitor": "adaptive-data-038",
+      "accepted": true,
+      "turns": 5,
+      "hash": "e5cfc8ea58b428459ddd6663fbb5983ef32ed18877475c91f9db12d1ffc013e2"
+    },
+    {
+      "id": "adaptive-transfer-156",
+      "visitor": "adaptive-transfer-156",
+      "accepted": true,
+      "turns": 5,
+      "hash": "84211539e2c1d87fda93c1d6774c10140caea4956a481f784cc54160a7d76d4d"
+    },
+    {
+      "id": "adaptive-data-014",
+      "visitor": "adaptive-data-014",
+      "accepted": true,
+      "turns": 5,
+      "hash": "de007641c6d65aa35ea433a48d97eb3841b424de292d8db50e67e24d233a77dc"
+    },
+    {
+      "id": "adaptive-transfer-111",
+      "visitor": "adaptive-transfer-111",
+      "accepted": true,
+      "turns": 5,
+      "hash": "5f63ba1d631428d53330f69f17b48c71b8b2d223d50e35bda6815f1acf41f76b"
+    },
+    {
+      "id": "adaptive-transfer-158",
+      "visitor": "adaptive-transfer-158",
+      "accepted": true,
+      "turns": 5,
+      "hash": "554f2c6bf614a9151888971905c17f2ed9f0642f0f6a8195fbdca6887a36ca6d"
+    },
+    {
+      "id": "adaptive-data-160",
+      "visitor": "adaptive-data-160",
+      "accepted": true,
+      "turns": 5,
+      "hash": "dd23b76e2c8a62db071442e26dacafbb7544c8a6ba49a419b3c23fbfe4e78c58"
+    },
+    {
+      "id": "adaptive-transfer-179",
+      "visitor": "adaptive-transfer-179",
+      "accepted": true,
+      "turns": 5,
+      "hash": "6aa85f165831d1ca87b003bafe1f3f7432f87d4c4a4281989d7e080e3baaa4c2"
+    },
+    {
+      "id": "adaptive-data-093",
+      "visitor": "adaptive-data-093",
+      "accepted": true,
+      "turns": 5,
+      "hash": "7e188e42ff4ccb4e1c03db7b4f782d4ff821caa19e17e68d7bae4ddec9a9c0f5"
+    },
+    {
+      "id": "adaptive-data-066",
+      "visitor": "adaptive-data-066",
+      "accepted": true,
+      "turns": 5,
+      "hash": "4720302e381d1f086fab0c96341bf4cf8603ff8c7ba47634354425e5f260c4fa"
+    },
+    {
+      "id": "adaptive-data-053",
+      "visitor": "adaptive-data-053",
+      "accepted": true,
+      "turns": 5,
+      "hash": "19c43a1f58277472386eb90f7822f1092e876d7144081ffee3cbeee6abbfc55d"
+    },
+    {
+      "id": "adaptive-data-137",
+      "visitor": "adaptive-data-137",
+      "accepted": true,
+      "turns": 5,
+      "hash": "93927ccd328cd77ddf554c2c6f43088430b5328da97dab559340102dc51f05f7"
+    },
+    {
+      "id": "adaptive-transfer-032",
+      "visitor": "adaptive-transfer-032",
+      "accepted": true,
+      "turns": 5,
+      "hash": "f02e4cd08e5391fcf38b5cecdadbdf7ade127aa190dd0fee0c39f239c11d45bd"
+    },
+    {
+      "id": "adaptive-transfer-196",
+      "visitor": "adaptive-transfer-196",
+      "accepted": true,
+      "turns": 5,
+      "hash": "5a2821123f3c0f32a4b01e28f9a8e9bfd00d38f572876a19c6ef92d35d8732fe"
+    },
+    {
+      "id": "adaptive-transfer-123",
+      "visitor": "adaptive-transfer-123",
+      "accepted": true,
+      "turns": 5,
+      "hash": "2af433960f386c9f7760895149c46454e487e23aa1f32db549e31afd2746a1e0"
+    },
+    {
+      "id": "adaptive-data-081",
+      "visitor": "adaptive-data-081",
+      "accepted": true,
+      "turns": 5,
+      "hash": "759c5828656c1ed001da8fb7be0fd87c1b859a63284586d72adffda5ed27e7c9"
+    },
+    {
+      "id": "adaptive-data-117",
+      "visitor": "adaptive-data-117",
+      "accepted": true,
+      "turns": 5,
+      "hash": "b74a9274baeab1ae44c7ec1430b5cb997399dc0f87f86e50b2f62887536089a2"
+    },
+    {
+      "id": "adaptive-data-151",
+      "visitor": "adaptive-data-151",
+      "accepted": true,
+      "turns": 5,
+      "hash": "4ceda690c7d68f3e84d669ed89a5d2058dd103fa8347c2539ebcc433f33d466f"
+    },
+    {
+      "id": "adaptive-data-109",
+      "visitor": "adaptive-data-109",
+      "accepted": true,
+      "turns": 5,
+      "hash": "f62d5a7e3996b33c362d3f00a58cddc3877abec7318dd387f0a13bdccfabc66d"
+    },
+    {
+      "id": "adaptive-transfer-114",
+      "visitor": "adaptive-transfer-114",
+      "accepted": true,
+      "turns": 5,
+      "hash": "68fc3dcd40ce13751883cd4d331cc50927c95a1f81477881615f8d411ac11639"
+    },
+    {
+      "id": "adaptive-transfer-105",
+      "visitor": "adaptive-transfer-105",
+      "accepted": true,
+      "turns": 5,
+      "hash": "20aaa992a534e484335756fa2c77c78bf0e5470b2ae4b7e6cf47a427dee1cd36"
+    },
+    {
+      "id": "adaptive-data-002",
+      "visitor": "adaptive-data-002",
+      "accepted": true,
+      "turns": 5,
+      "hash": "61a71af77127f558735ee306243b299c4cc3d25f5eaacb4b10cc0ae180b712b1"
+    },
+    {
+      "id": "adaptive-data-152",
+      "visitor": "adaptive-data-152",
+      "accepted": true,
+      "turns": 5,
+      "hash": "2ad80878b3213376efb3bf107eb2f36ef31382abe70cc804394c06b4e625b982"
+    },
+    {
+      "id": "adaptive-data-018",
+      "visitor": "adaptive-data-018",
+      "accepted": true,
+      "turns": 5,
+      "hash": "783ce885ac93fb1b2166fa105bde40a1bc67cd95adceafbedd00f61775d93d82"
+    },
+    {
+      "id": "adaptive-transfer-133",
+      "visitor": "adaptive-transfer-133",
+      "accepted": true,
+      "turns": 5,
+      "hash": "9ccd327227deb7798bf621ee6fc7116a8f56f0b8d32f05439ce5ab27045fc7fc"
+    },
+    {
+      "id": "adaptive-transfer-095",
+      "visitor": "adaptive-transfer-095",
+      "accepted": true,
+      "turns": 5,
+      "hash": "58a8a3460894ada06125e6f29d2787d0d706adcafdfccbf22d6185a882aaa134"
+    },
+    {
+      "id": "adaptive-data-008",
+      "visitor": "adaptive-data-008",
+      "accepted": true,
+      "turns": 5,
+      "hash": "1c484070a24d6ac038ba84cc301ae02ab14fd2638985b9977492c54d9711a4cd"
+    },
+    {
+      "id": "adaptive-data-084",
+      "visitor": "adaptive-data-084",
+      "accepted": true,
+      "turns": 5,
+      "hash": "3cc546b25b13ec37f8671a7279102a27ca7344a72d39e0df07554d49a3ac718c"
+    },
+    {
+      "id": "adaptive-data-017",
+      "visitor": "adaptive-data-017",
+      "accepted": true,
+      "turns": 5,
+      "hash": "11880b227877c78189ad07056a1cd27e6231296c1757d9077346e69e9eb8e697"
+    },
+    {
+      "id": "adaptive-data-215",
+      "visitor": "adaptive-data-215",
+      "accepted": true,
+      "turns": 5,
+      "hash": "a8ce15f4a3d53c4520e469d0bb0c5904e2cff44a978bbf5bd81501d247d3259e"
+    },
+    {
+      "id": "adaptive-transfer-153",
+      "visitor": "adaptive-transfer-153",
+      "accepted": true,
+      "turns": 5,
+      "hash": "944b815a0a1c8e2aea8b1be5e343c834b594355ab6adfc6eac632a7daa527841"
+    },
+    {
+      "id": "adaptive-transfer-101",
+      "visitor": "adaptive-transfer-101",
+      "accepted": true,
+      "turns": 5,
+      "hash": "412297e2e84527b5daa14783c506c31e8d18e3b297ce0ee18837efd0dcab6fa3"
+    },
+    {
+      "id": "adaptive-data-155",
+      "visitor": "adaptive-data-155",
+      "accepted": true,
+      "turns": 5,
+      "hash": "bfa2c12b92f10e8f106c27936c2d4c2b3cfdf29f00f37a6ad29ae7476b3dfb4c"
+    },
+    {
+      "id": "adaptive-data-190",
+      "visitor": "adaptive-data-190",
+      "accepted": true,
+      "turns": 5,
+      "hash": "fb42264a3a261a3565e97ed4145a774f73865e0443855ddfb8514ede36abe637"
+    },
+    {
+      "id": "adaptive-transfer-006",
+      "visitor": "adaptive-transfer-006",
+      "accepted": true,
+      "turns": 5,
+      "hash": "6a2572e899ac2fd7e4877287089dff27139e8d1a6d203dd69c616263ed514a13"
+    },
+    {
+      "id": "adaptive-data-144",
+      "visitor": "adaptive-data-144",
+      "accepted": true,
+      "turns": 5,
+      "hash": "2ec0146cae0d9da32623647f2b94cf1eb14f113681ef7e9de851a4e90b130e0e"
+    },
+    {
+      "id": "adaptive-transfer-197",
+      "visitor": "adaptive-transfer-197",
+      "accepted": true,
+      "turns": 5,
+      "hash": "31aa95319044b7ea338c80b85412241a59334d1f995704c33bf61991a523021d"
+    },
+    {
+      "id": "adaptive-data-101",
+      "visitor": "adaptive-data-101",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c55cb34155197d8de241cfcfbe02af4ef973f0d5a3dad17ece154f836998a835"
+    },
+    {
+      "id": "adaptive-transfer-142",
+      "visitor": "adaptive-transfer-142",
+      "accepted": true,
+      "turns": 5,
+      "hash": "74dde9693aba06c814a6f5b645558c3f604b4cf5a29c0a52002c107c0ced42aa"
+    },
+    {
+      "id": "adaptive-data-188",
+      "visitor": "adaptive-data-188",
+      "accepted": true,
+      "turns": 5,
+      "hash": "2e93f96c179698cbd0815554f99876bcb58d29975411cdbe82edbc7c1bc34cd9"
+    },
+    {
+      "id": "adaptive-transfer-005",
+      "visitor": "adaptive-transfer-005",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c60cbf4124ce8780fb9c9a494f5fa25c2e34966e35285585db9367e0aea64b23"
+    },
+    {
+      "id": "adaptive-transfer-075",
+      "visitor": "adaptive-transfer-075",
+      "accepted": true,
+      "turns": 5,
+      "hash": "06613ec42d5692a45df84a0eff4cc211e2d0d025cd40c3726e9aad18743e969e"
+    },
+    {
+      "id": "adaptive-data-128",
+      "visitor": "adaptive-data-128",
+      "accepted": true,
+      "turns": 5,
+      "hash": "30bb0e8a30ea5b9d75c0cec6525a1ddcbf4371f232a91ffe88926da81c7b3b4f"
+    },
+    {
+      "id": "adaptive-transfer-176",
+      "visitor": "adaptive-transfer-176",
+      "accepted": true,
+      "turns": 5,
+      "hash": "f5861062b9b5e3db122752bd22ad53a493942c3748e10583f606a798f1d0b25a"
+    },
+    {
+      "id": "adaptive-data-123",
+      "visitor": "adaptive-data-123",
+      "accepted": true,
+      "turns": 5,
+      "hash": "fbe8ed1c86f4e80e3e6d8309d7ac6cebc7dd89ab35bb37ec55eb66a637085b2a"
+    },
+    {
+      "id": "adaptive-transfer-125",
+      "visitor": "adaptive-transfer-125",
+      "accepted": true,
+      "turns": 5,
+      "hash": "f088ceb790329793618563895fbd7c2959092d5e1ea8e9466784f5e7e5010954"
+    },
+    {
+      "id": "adaptive-transfer-168",
+      "visitor": "adaptive-transfer-168",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c54fa2b5abc4ec9254bf430e0fbb2a423be4679fe34b2585ebdc11e7fd9fed48"
+    },
+    {
+      "id": "adaptive-transfer-186",
+      "visitor": "adaptive-transfer-186",
+      "accepted": true,
+      "turns": 5,
+      "hash": "9090ffb2484d164dbed49a4ef9c3200c8196d74414edd73a3b893ea7af754721"
+    },
+    {
+      "id": "adaptive-data-059",
+      "visitor": "adaptive-data-059",
+      "accepted": true,
+      "turns": 5,
+      "hash": "20f8c98d3de37c829025f1620a12f997204e5caee7dca737d84bbecc76df7c19"
+    },
+    {
+      "id": "adaptive-transfer-103",
+      "visitor": "adaptive-transfer-103",
+      "accepted": true,
+      "turns": 5,
+      "hash": "d6f7bf7e2046d2c697dfa748a3ca7a486f332ad370cd32125203729c9e53a295"
+    },
+    {
+      "id": "adaptive-data-183",
+      "visitor": "adaptive-data-183",
+      "accepted": true,
+      "turns": 5,
+      "hash": "5fdebd2e45be6f9b4a069cda8231b4145e11ac014d5e6c1bb47ed0edde7df8a8"
+    },
+    {
+      "id": "adaptive-data-079",
+      "visitor": "adaptive-data-079",
+      "accepted": true,
+      "turns": 5,
+      "hash": "b4420546f87d3a67d6e5f03319b3ba63e2dff7dc61ec3cda7358563f74993aa5"
+    },
+    {
+      "id": "adaptive-data-065",
+      "visitor": "adaptive-data-065",
+      "accepted": true,
+      "turns": 5,
+      "hash": "0fc7b23a4720fa8573b45a2cf60ca220269c5fa6c4f19bfa4f66a166379b51d8"
+    },
+    {
+      "id": "adaptive-transfer-057",
+      "visitor": "adaptive-transfer-057",
+      "accepted": true,
+      "turns": 5,
+      "hash": "6b82e7b17285e2b08a6ac0c360bc9aed90f85d49dfa638031005639d55b26b75"
+    },
+    {
+      "id": "adaptive-transfer-150",
+      "visitor": "adaptive-transfer-150",
+      "accepted": true,
+      "turns": 5,
+      "hash": "dea5b0add245445d5c7e5d9576d05e4c60ba1f2c5e4b8a9583faf9b9ea68d992"
+    },
+    {
+      "id": "adaptive-data-052",
+      "visitor": "adaptive-data-052",
+      "accepted": true,
+      "turns": 5,
+      "hash": "6459bd47c19346853dc572228f1e568272b49bc26e3b033a8da71a94015fd8d9"
+    },
+    {
+      "id": "adaptive-data-011",
+      "visitor": "adaptive-data-011",
+      "accepted": true,
+      "turns": 5,
+      "hash": "88739262f890391b38aa0603fa4ece0ec5792fa6fbb020a228f9d7e3ab9b6aa1"
+    },
+    {
+      "id": "adaptive-transfer-065",
+      "visitor": "adaptive-transfer-065",
+      "accepted": true,
+      "turns": 5,
+      "hash": "54b90a49a220047967a102125c59bba579813272fa76a44559ea195aa1952200"
+    },
+    {
+      "id": "adaptive-transfer-152",
+      "visitor": "adaptive-transfer-152",
+      "accepted": true,
+      "turns": 5,
+      "hash": "adae0c7f51668b10029008bbf7b5d350755ebd260ade40505130cd11e7e46a25"
+    },
+    {
+      "id": "adaptive-transfer-085",
+      "visitor": "adaptive-transfer-085",
+      "accepted": true,
+      "turns": 5,
+      "hash": "5d578492ea49c5cd88ce7d79f27dc646884c4017004906294b3c4367d7469d23"
+    },
+    {
+      "id": "adaptive-transfer-117",
+      "visitor": "adaptive-transfer-117",
+      "accepted": true,
+      "turns": 5,
+      "hash": "53bf4c4b24ba649bec40d090cd5c729a862534be3c998336f58dc4701b86e23c"
+    },
+    {
+      "id": "adaptive-data-140",
+      "visitor": "adaptive-data-140",
+      "accepted": true,
+      "turns": 5,
+      "hash": "6ce21bc6efa01848cbc176cce64849882f18b2955aa0f3333d2fa24803c2f282"
+    },
+    {
+      "id": "adaptive-data-069",
+      "visitor": "adaptive-data-069",
+      "accepted": true,
+      "turns": 5,
+      "hash": "89ff176f10a2c7ac8cbb3dca47ca91fd4cf5b3304e9c3b1d59342f6fab554843"
+    },
+    {
+      "id": "adaptive-transfer-210",
+      "visitor": "adaptive-transfer-210",
+      "accepted": true,
+      "turns": 5,
+      "hash": "8ab573f073793015fad9212f3de5d04787f5d8792775cb215047e64fe9134e7f"
+    },
+    {
+      "id": "adaptive-transfer-082",
+      "visitor": "adaptive-transfer-082",
+      "accepted": true,
+      "turns": 5,
+      "hash": "08ece4df4a082542ca5cd78bdda02d6985b22a6cd182be0657543280b8068fb0"
+    },
+    {
+      "id": "adaptive-data-118",
+      "visitor": "adaptive-data-118",
+      "accepted": true,
+      "turns": 5,
+      "hash": "e382862baf12c640d6adebbbba623f185b08033ceab8a4cb65158d60500ce73e"
+    },
+    {
+      "id": "adaptive-data-179",
+      "visitor": "adaptive-data-179",
+      "accepted": true,
+      "turns": 5,
+      "hash": "cd55ffe963be1a56361513a2c31b10eb0cd624b148e23a26ddd56da8c7d643d9"
+    },
+    {
+      "id": "adaptive-transfer-139",
+      "visitor": "adaptive-transfer-139",
+      "accepted": true,
+      "turns": 5,
+      "hash": "dbe689b8de71c0076d68bff2f2de1b043c62976614b9a075c9a753ba9def86cc"
+    },
+    {
+      "id": "adaptive-transfer-008",
+      "visitor": "adaptive-transfer-008",
+      "accepted": true,
+      "turns": 5,
+      "hash": "4e4c0a36750690465148b5041a9e350b6216742e2ce09afd47805e3987a0547a"
+    },
+    {
+      "id": "adaptive-data-080",
+      "visitor": "adaptive-data-080",
+      "accepted": true,
+      "turns": 5,
+      "hash": "fa0e154477602657038fc0a7e70e382f06d45a5dde2e929272c24a7a690e5cdd"
+    },
+    {
+      "id": "adaptive-data-182",
+      "visitor": "adaptive-data-182",
+      "accepted": true,
+      "turns": 5,
+      "hash": "5b34b1e3fc978579101a3161ee93428ce4f191cdf116935006bd79d2d3606584"
+    },
+    {
+      "id": "adaptive-data-003",
+      "visitor": "adaptive-data-003",
+      "accepted": true,
+      "turns": 5,
+      "hash": "6146363306cb1d91e2b1abee18c535b161a02c89d8468b8e9793a9eac15ed58c"
+    },
+    {
+      "id": "adaptive-data-132",
+      "visitor": "adaptive-data-132",
+      "accepted": true,
+      "turns": 5,
+      "hash": "9e0ba3451a81c3748f60b5806b999228608e73bc0fce3391fc071587098de98c"
+    },
+    {
+      "id": "adaptive-transfer-122",
+      "visitor": "adaptive-transfer-122",
+      "accepted": true,
+      "turns": 5,
+      "hash": "de0e09a78c4b007077a89dd7ecdd2ff50a131f374fa5862623ee0fab609e3a6e"
+    },
+    {
+      "id": "adaptive-data-110",
+      "visitor": "adaptive-data-110",
+      "accepted": true,
+      "turns": 5,
+      "hash": "01fe52c48054478fdec4ce1ce39d7e4e40cce89306f5a3db96fe9452d0cac0f5"
+    },
+    {
+      "id": "adaptive-transfer-127",
+      "visitor": "adaptive-transfer-127",
+      "accepted": true,
+      "turns": 5,
+      "hash": "700ec47f63130d6dbbc85aeefc49042abd74eb29ea0a131640cbde2a4aaa4c55"
+    },
+    {
+      "id": "adaptive-transfer-015",
+      "visitor": "adaptive-transfer-015",
+      "accepted": true,
+      "turns": 5,
+      "hash": "db06299d6931473171bff343f13c6de656ec93615e9e594ac3c33151e75e7031"
+    },
+    {
+      "id": "adaptive-transfer-163",
+      "visitor": "adaptive-transfer-163",
+      "accepted": true,
+      "turns": 5,
+      "hash": "ca9adbaf75bc63e211034cae932bc603d3c7ffe63a0b86cf0bdb1b56679b85f5"
+    },
+    {
+      "id": "adaptive-transfer-190",
+      "visitor": "adaptive-transfer-190",
+      "accepted": true,
+      "turns": 5,
+      "hash": "e164147a2d39e679acd893ec7c2f0b8d8c32c5cab8570cbf7f6ff4db250d740b"
+    },
+    {
+      "id": "adaptive-transfer-070",
+      "visitor": "adaptive-transfer-070",
+      "accepted": true,
+      "turns": 5,
+      "hash": "6b97409c9157381da4a4358807bec7c78683ff501c9c4fac736a35a5c676f084"
+    },
+    {
+      "id": "adaptive-data-163",
+      "visitor": "adaptive-data-163",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c10cfe8dc45417eda4d6917283ff67f29d16af6a09746a10ab496fb653cf2a9e"
+    },
+    {
+      "id": "adaptive-transfer-059",
+      "visitor": "adaptive-transfer-059",
+      "accepted": true,
+      "turns": 5,
+      "hash": "029323d5048b8c6af1659de99e0dbf3ee41b6b92fda72c4a45c6bd8e9b4b10f4"
+    },
+    {
+      "id": "adaptive-transfer-118",
+      "visitor": "adaptive-transfer-118",
+      "accepted": true,
+      "turns": 5,
+      "hash": "f67665552856d466931237195ad3d9b4f8f948636f0743f8e3a681059dc2c983"
+    },
+    {
+      "id": "adaptive-transfer-064",
+      "visitor": "adaptive-transfer-064",
+      "accepted": true,
+      "turns": 5,
+      "hash": "2008c74aefbbc573f3d9f9d6b63fc35117306b407ba1b07df31aef6023d95009"
+    },
+    {
+      "id": "adaptive-transfer-094",
+      "visitor": "adaptive-transfer-094",
+      "accepted": true,
+      "turns": 5,
+      "hash": "aba1303c1605910cc27152df08ae49343e0f7166cb57308534368bdb75aa5bfd"
+    },
+    {
+      "id": "adaptive-transfer-090",
+      "visitor": "adaptive-transfer-090",
+      "accepted": true,
+      "turns": 5,
+      "hash": "c4b0f390fa8afc8726aef9c813ce369797c3863f57f587b25fc569e2122420fc"
+    }
+  ]
+}

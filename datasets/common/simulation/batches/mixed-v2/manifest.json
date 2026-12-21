@@ -1,0 +1,54 @@
+{
+  "kind": "mixed",
+  "version": 1,
+  "split": "train",
+  "source": "verified-author-labels",
+  "policyDecisions": false,
+  "digest": "1d12e9ad5aa06108efdf111ebd043cc85cc61bf6b70e47a99ef5f4db74be62b3",
+  "sessions": 6,
+  "accepted": 6,
+  "reports": [
+    {
+      "id": "pilot-a-001",
+      "visitor": "adaptive-data-005",
+      "accepted": true,
+      "turns": 6,
+      "hash": "742dae3596c07849b8877d18b2c4875b255dbce42cf1bc75eb2ccefe74009bc1"
+    },
+    {
+      "id": "pilot-a-002",
+      "visitor": "adaptive-data-014",
+      "accepted": true,
+      "turns": 6,
+      "hash": "21d92261b7dd60e9353edfd9d64ea3283bfa8a7909c7481f8b714d4a9f051ad7"
+    },
+    {
+      "id": "pilot-a-003",
+      "visitor": "adaptive-data-040",
+      "accepted": true,
+      "turns": 6,
+      "hash": "220739491fb56143605ce13a486559941330abd0e8d54253784a5718451b9cd4"
+    },
+    {
+      "id": "pilot-a-004",
+      "visitor": "adaptive-data-059",
+      "accepted": true,
+      "turns": 6,
+      "hash": "0c45f4fa92c59bbed14c3220312dbd820a553f5189745f987710531231b76ea3"
+    },
+    {
+      "id": "pilot-a-005",
+      "visitor": "adaptive-data-093",
+      "accepted": true,
+      "turns": 6,
+      "hash": "fe17384429026058fef85c046d1a069ff14b1df31b902c31d0ee37bfc615639c"
+    },
+    {
+      "id": "pilot-a-006",
+      "visitor": "adaptive-data-215",
+      "accepted": true,
+      "turns": 6,
+      "hash": "c419061dd3c299dd71d3deefcb7fa1a92d590e4ba4664d81b71dec84b856e792"
+    }
+  ]
+}

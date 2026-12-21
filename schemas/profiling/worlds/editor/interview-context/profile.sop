@@ -4,3 +4,8 @@
 @profile.open-reading core.type of=profile.open-reading closed=true
 @profile.open-reading.question core.slot of=profile.open-reading key=question kind=ref to=profile.question required=true
 @profile.open-reading.utterance core.slot of=profile.open-reading key=utterance kind=ref to=channel.turn required=true
+
+# A preceding reply can be consulted together with the question it actually closed.
+@profile.exchange core.type of=profile.exchange closed=true
+@profile.exchange.answer core.slot of=profile.exchange key=answer kind=ref to=profile.answer required=true
+@profile.exchange.reply core.slot of=profile.exchange key=reply kind=ref to=channel.turn required=true
