@@ -52,6 +52,9 @@
 @draw.view.font core.slot of=draw.view key=font kind=number
 @draw.view.tail core.slot of=draw.view key=tail kind=number
 @draw.view.tip core.slot of=draw.view key=tip kind=number
+@draw.view.startcap core.slot of=draw.view key=startcap kind=string
+@draw.view.endcap core.slot of=draw.view key=endcap kind=string
+@draw.view.routing core.slot of=draw.view key=routing kind=string
 @draw.view.route core.slot of=draw.view key=route kind=string
 @draw.view.from core.slot of=draw.view key=from kind=ref to=draw.node
 @draw.view.to core.slot of=draw.view key=to kind=ref to=draw.node

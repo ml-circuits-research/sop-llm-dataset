@@ -1,0 +1,300 @@
+{"text":"Please call me Cole.","actions":[["tool.frame-name","Cole"]]}
+{"text":"It's Taylor here.","actions":[["tool.frame-name","Taylor"]]}
+{"text":"You can just call me Ravi.","actions":[["tool.frame-name","Ravi"]]}
+{"text":"My friends call me Kira.","actions":[["tool.frame-name","Kira"]]}
+{"text":"Hello, my name is Pablo.","actions":[["tool.frame-name","Pablo"]]}
+{"text":"Please tell me my name.","actions":[["tool.frame-recall"]]}
+{"text":"Tell me what I asked you to call me.","actions":[["tool.frame-recall"]]}
+{"text":"Everyone calls me Austin.","actions":[["tool.frame-name","Austin"]]}
+{"text":"I am Isabel Dubois.","actions":[["tool.frame-name","Isabel Dubois"]]}
+{"text":"Now, what's my name?","actions":[["tool.frame-recall"]]}
+{"text":"What do you call me?","actions":[["tool.frame-recall"]]}
+{"text":"Will you remember that my name is Devin?","actions":[["tool.frame-name","Devin"]]}
+{"text":"Say the name I told you earlier.","actions":[["tool.frame-recall"]]}
+{"text":"Before we start, what name did I introduce myself with?","actions":[["tool.frame-recall"]]}
+{"text":"Will you remember that my name is Ibrahim?","actions":[["tool.frame-name","Ibrahim"]]}
+{"text":"Please repeat the name I gave you.","actions":[["tool.frame-recall"]]}
+{"text":"Could you remember that my name is Kai?","actions":[["tool.frame-name","Kai"]]}
+{"text":"From now on, call me Anna.","actions":[["tool.frame-name","Anna"]]}
+{"text":"Just checking, can you remember what I told you to call me?","actions":[["tool.frame-recall"]]}
+{"text":"What name are you using for me?","actions":[["tool.frame-recall"]]}
+{"text":"Tell me, what did I ask you to call me?","actions":[["tool.frame-recall"]]}
+{"text":"My friends call me Ivan.","actions":[["tool.frame-name","Ivan"]]}
+{"text":"The name I use is Victor.","actions":[["tool.frame-name","Victor"]]}
+{"text":"Please remember me as Quinn.","actions":[["tool.frame-name","Quinn"]]}
+{"text":"I am Adam.","actions":[["tool.frame-name","Adam"]]}
+{"text":"Could you tell me what my name is?","actions":[["tool.frame-recall"]]}
+{"text":"I go by Min Diaz.","actions":[["tool.frame-name","Min Diaz"]]}
+{"text":"Remember my name is Omar Patel.","actions":[["tool.frame-name","Omar Patel"]]}
+{"text":"Tell me what you call me.","actions":[["tool.frame-recall"]]}
+{"text":"Could you remind me of my name?","actions":[["tool.frame-recall"]]}
+{"text":"Do you remember what I'm called?","actions":[["tool.frame-recall"]]}
+{"text":"Now, do you still know who I am?","actions":[["tool.frame-recall"]]}
+{"text":"My name is Rafael.","actions":[["tool.frame-name","Rafael"]]}
+{"text":"I'd like you to know my name is Dylan.","actions":[["tool.frame-name","Dylan"]]}
+{"text":"What did I ask you to call me?","actions":[["tool.frame-recall"]]}
+{"text":"Nice to meet you, my name is Olivia.","actions":[["tool.frame-name","Olivia"]]}
+{"text":"Could you remember that my name is Lily?","actions":[["tool.frame-name","Lily"]]}
+{"text":"Please tell me what name I go by.","actions":[["tool.frame-recall"]]}
+{"text":"I'm Arthur Morgan.","actions":[["tool.frame-name","Arthur Morgan"]]}
+{"text":"Hi there, you can call me Alice.","actions":[["tool.frame-name","Alice"]]}
+{"text":"One more thing, who did I say I was?","actions":[["tool.frame-recall"]]}
+{"text":"I'd like to introduce myself as Maya.","actions":[["tool.frame-name","Maya"]]}
+{"text":"Before we start, what did I say my name was?","actions":[["tool.frame-recall"]]}
+{"text":"Hi, I'm Jade.","actions":[["tool.frame-name","Jade"]]}
+{"text":"Just to check, who am I?","actions":[["tool.frame-recall"]]}
+{"text":"What did I tell you my name was?","actions":[["tool.frame-recall"]]}
+{"text":"Could you remember that my name is Peter?","actions":[["tool.frame-name","Peter"]]}
+{"text":"The name I use is Aria.","actions":[["tool.frame-name","Aria"]]}
+{"text":"I'd like you to call me Jay.","actions":[["tool.frame-name","Jay"]]}
+{"text":"I'd like you to call me Camila.","actions":[["tool.frame-name","Camila"]]}
+{"text":"My name is Min.","actions":[["tool.frame-name","Min"]]}
+{"text":"Remember my name is Ben.","actions":[["tool.frame-name","Ben"]]}
+{"text":"Who did I say I was?","actions":[["tool.frame-recall"]]}
+{"text":"Please tell me what you call me.","actions":[["tool.frame-recall"]]}
+{"text":"I go by Ana.","actions":[["tool.frame-name","Ana"]]}
+{"text":"Just checking, can you say my name?","actions":[["tool.frame-recall"]]}
+{"text":"While we're chatting, what name are you using for me?","actions":[["tool.frame-recall"]]}
+{"text":"I'd like you to know my name is Malik.","actions":[["tool.frame-name","Malik"]]}
+{"text":"I want you to remember that I'm Mia.","actions":[["tool.frame-name","Mia"]]}
+{"text":"I prefer to go by Bianca.","actions":[["tool.frame-name","Bianca"]]}
+{"text":"From now on, call me Theo.","actions":[["tool.frame-name","Theo"]]}
+{"text":"Could you use the name Alex for me?","actions":[["tool.frame-name","Alex"]]}
+{"text":"The name I use is Fatima.","actions":[["tool.frame-name","Fatima"]]}
+{"text":"When we chat, call me Mila Green.","actions":[["tool.frame-name","Mila Green"]]}
+{"text":"What's my name?","actions":[["tool.frame-recall"]]}
+{"text":"My name is Emily.","actions":[["tool.frame-name","Emily"]]}
+{"text":"Will you remember that my name is John?","actions":[["tool.frame-name","John"]]}
+{"text":"When we chat, call me Mei Smith.","actions":[["tool.frame-name","Mei Smith"]]}
+{"text":"Everyone calls me Mai.","actions":[["tool.frame-name","Mai"]]}
+{"text":"It's Joseph here.","actions":[["tool.frame-name","Joseph"]]}
+{"text":"It's Jean here.","actions":[["tool.frame-name","Jean"]]}
+{"text":"Hi, who did I say I was?","actions":[["tool.frame-recall"]]}
+{"text":"Hi there, you can call me Jesse.","actions":[["tool.frame-name","Jesse"]]}
+{"text":"I am Will.","actions":[["tool.frame-name","Will"]]}
+{"text":"One last thing, what is my name?","actions":[["tool.frame-recall"]]}
+{"text":"My name is Leo.","actions":[["tool.frame-name","Leo"]]}
+{"text":"Hey there, I'm Thomas.","actions":[["tool.frame-name","Thomas"]]}
+{"text":"Just to check, can you tell me my name?","actions":[["tool.frame-recall"]]}
+{"text":"Hi there, you can call me Liam.","actions":[["tool.frame-name","Liam"]]}
+{"text":"I prefer to go by Idris.","actions":[["tool.frame-name","Idris"]]}
+{"text":"Nice to meet you, my name is Aaron.","actions":[["tool.frame-name","Aaron"]]}
+{"text":"Could you remember that my name is Luis?","actions":[["tool.frame-name","Luis"]]}
+{"text":"Will you remember that my name is Yara?","actions":[["tool.frame-name","Yara"]]}
+{"text":"Nice to meet you, my name is Kayla.","actions":[["tool.frame-name","Kayla"]]}
+{"text":"What name did I introduce myself with?","actions":[["tool.frame-recall"]]}
+{"text":"I'm called Tariq.","actions":[["tool.frame-name","Tariq"]]}
+{"text":"What is my name?","actions":[["tool.frame-recall"]]}
+{"text":"I want you to remember that I'm Casey.","actions":[["tool.frame-name","Casey"]]}
+{"text":"Out of curiosity, do you know my name?","actions":[["tool.frame-recall"]]}
+{"text":"Hello, what name do you know me by?","actions":[["tool.frame-recall"]]}
+{"text":"I want you to remember that I'm Hannah.","actions":[["tool.frame-name","Hannah"]]}
+{"text":"What name do you remember me by?","actions":[["tool.frame-recall"]]}
+{"text":"Could you use the name Carmen for me?","actions":[["tool.frame-name","Carmen"]]}
+{"text":"One more thing, did you remember what to call me?","actions":[["tool.frame-recall"]]}
+{"text":"I want you to remember that I'm Charlie.","actions":[["tool.frame-name","Charlie"]]}
+{"text":"Remind me who I am.","actions":[["tool.frame-recall"]]}
+{"text":"Who am I?","actions":[["tool.frame-recall"]]}
+{"text":"I'd like you to call me Ash.","actions":[["tool.frame-name","Ash"]]}
+{"text":"Can you call me James Silva?","actions":[["tool.frame-name","James Silva"]]}
+{"text":"What's my name again?","actions":[["tool.frame-recall"]]}
+{"text":"Please remember me as Eli.","actions":[["tool.frame-name","Eli"]]}
+{"text":"How should you address me?","actions":[["tool.frame-recall"]]}
+{"text":"Can you repeat my name?","actions":[["tool.frame-recall"]]}
+{"text":"I'd like to introduce myself as Omar.","actions":[["tool.frame-name","Omar"]]}
+{"text":"Hello, my name is Lina.","actions":[["tool.frame-name","Lina"]]}
+{"text":"By any chance, do you know what to call me?","actions":[["tool.frame-recall"]]}
+{"text":"You can call me Deepa.","actions":[["tool.frame-name","Deepa"]]}
+{"text":"Please call me Isabel.","actions":[["tool.frame-name","Isabel"]]}
+{"text":"My friends call me Antonio.","actions":[["tool.frame-name","Antonio"]]}
+{"text":"Please call me Arthur.","actions":[["tool.frame-name","Arthur"]]}
+{"text":"Can you recall my name?","actions":[["tool.frame-recall"]]}
+{"text":"Repeat the name I gave you.","actions":[["tool.frame-recall"]]}
+{"text":"Repeat my name back to me.","actions":[["tool.frame-recall"]]}
+{"text":"My name's Sam.","actions":[["tool.frame-name","Sam"]]}
+{"text":"I am Luna.","actions":[["tool.frame-name","Luna"]]}
+{"text":"Please say the name I told you earlier.","actions":[["tool.frame-recall"]]}
+{"text":"Let's see, what name did I introduce myself with?","actions":[["tool.frame-recall"]]}
+{"text":"I go by Mohamed.","actions":[["tool.frame-name","Mohamed"]]}
+{"text":"From now on, call me Pat.","actions":[["tool.frame-name","Pat"]]}
+{"text":"By the way, who am I?","actions":[["tool.frame-recall"]]}
+{"text":"When we chat, call me Carlo.","actions":[["tool.frame-name","Carlo"]]}
+{"text":"Before we start, what's the name I gave you earlier?","actions":[["tool.frame-recall"]]}
+{"text":"Did you get my name?","actions":[["tool.frame-recall"]]}
+{"text":"I'd like you to know my name is Emma.","actions":[["tool.frame-name","Emma"]]}
+{"text":"You can just call me Ray.","actions":[["tool.frame-name","Ray"]]}
+{"text":"You can just call me Igor.","actions":[["tool.frame-name","Igor"]]}
+{"text":"I go by Nia.","actions":[["tool.frame-name","Nia"]]}
+{"text":"Before we continue, what name do you remember me by?","actions":[["tool.frame-recall"]]}
+{"text":"You can just call me Chloe.","actions":[["tool.frame-name","Chloe"]]}
+{"text":"Please repeat my name back to me.","actions":[["tool.frame-recall"]]}
+{"text":"My friends call me Leo Khan.","actions":[["tool.frame-name","Leo Khan"]]}
+{"text":"By any chance, what do you call me?","actions":[["tool.frame-recall"]]}
+{"text":"What did I say my name was?","actions":[["tool.frame-recall"]]}
+{"text":"My friends call me Robin.","actions":[["tool.frame-name","Robin"]]}
+{"text":"Can you remember what I told you to call me?","actions":[["tool.frame-recall"]]}
+{"text":"Let's see, what's my name again?","actions":[["tool.frame-recall"]]}
+{"text":"Just call me Jade Chen.","actions":[["tool.frame-name","Jade Chen"]]}
+{"text":"I'd like you to know my name is Ezra.","actions":[["tool.frame-name","Ezra"]]}
+{"text":"By the way, what am I called?","actions":[["tool.frame-recall"]]}
+{"text":"Please use Noah when you talk to me.","actions":[["tool.frame-name","Noah"]]}
+{"text":"I'm called Wei.","actions":[["tool.frame-name","Wei"]]}
+{"text":"Please use Zuri when you talk to me.","actions":[["tool.frame-name","Zuri"]]}
+{"text":"Call me Diego.","actions":[["tool.frame-name","Diego"]]}
+{"text":"I'd like you to know my name is Priya.","actions":[["tool.frame-name","Priya"]]}
+{"text":"You can refer to me as Rose.","actions":[["tool.frame-name","Rose"]]}
+{"text":"The name I use is Naomi Rao.","actions":[["tool.frame-name","Naomi Rao"]]}
+{"text":"My name's Aya.","actions":[["tool.frame-name","Aya"]]}
+{"text":"Hello, my name is Emily Shah.","actions":[["tool.frame-name","Emily Shah"]]}
+{"text":"By the way, do you recall who I am?","actions":[["tool.frame-recall"]]}
+{"text":"I prefer to go by Kai Lee.","actions":[["tool.frame-name","Kai Lee"]]}
+{"text":"One last thing, what is the name you have for me?","actions":[["tool.frame-recall"]]}
+{"text":"Hey there, I'm Ali.","actions":[["tool.frame-name","Ali"]]}
+{"text":"I prefer to go by Fiona.","actions":[["tool.frame-name","Fiona"]]}
+{"text":"I'd like to introduce myself as Ryan.","actions":[["tool.frame-name","Ryan"]]}
+{"text":"Nice to meet you, my name is Isaac.","actions":[["tool.frame-name","Isaac"]]}
+{"text":"Will you remember that my name is Ella?","actions":[["tool.frame-name","Ella"]]}
+{"text":"It's Gabriel here.","actions":[["tool.frame-name","Gabriel"]]}
+{"text":"What's the name I gave you earlier?","actions":[["tool.frame-recall"]]}
+{"text":"Call me Sean.","actions":[["tool.frame-name","Sean"]]}
+{"text":"My name is Joseph Nguyen.","actions":[["tool.frame-name","Joseph Nguyen"]]}
+{"text":"Hey there, I'm Morgan.","actions":[["tool.frame-name","Morgan"]]}
+{"text":"Hi, I'm Eva.","actions":[["tool.frame-name","Eva"]]}
+{"text":"Just call me Kayla Ali.","actions":[["tool.frame-name","Kayla Ali"]]}
+{"text":"What name should you use for me?","actions":[["tool.frame-recall"]]}
+{"text":"You can just call me Paul.","actions":[["tool.frame-name","Paul"]]}
+{"text":"I'd like you to call me James.","actions":[["tool.frame-name","James"]]}
+{"text":"Please tell me what I asked you to call me.","actions":[["tool.frame-recall"]]}
+{"text":"When we chat, call me Naomi.","actions":[["tool.frame-name","Naomi"]]}
+{"text":"I prefer to go by Oliver.","actions":[["tool.frame-name","Oliver"]]}
+{"text":"One more thing, have you remembered my name?","actions":[["tool.frame-recall"]]}
+{"text":"Did you remember what to call me?","actions":[["tool.frame-recall"]]}
+{"text":"Could you use the name Evelyn for me?","actions":[["tool.frame-name","Evelyn"]]}
+{"text":"I'm called Chris.","actions":[["tool.frame-name","Chris"]]}
+{"text":"Do you recall who I am?","actions":[["tool.frame-recall"]]}
+{"text":"Hi, what name do I go by?","actions":[["tool.frame-recall"]]}
+{"text":"My name's Iris.","actions":[["tool.frame-name","Iris"]]}
+{"text":"Hello, my name is Yasmin.","actions":[["tool.frame-name","Yasmin"]]}
+{"text":"Out of curiosity, have you remembered my name?","actions":[["tool.frame-recall"]]}
+{"text":"From now on, call me Andre.","actions":[["tool.frame-name","Andre"]]}
+{"text":"Can you call me Jane?","actions":[["tool.frame-name","Jane"]]}
+{"text":"I'd like to introduce myself as Amara.","actions":[["tool.frame-name","Amara"]]}
+{"text":"While we're chatting, what name did I give you?","actions":[["tool.frame-recall"]]}
+{"text":"The name I use is Kim.","actions":[["tool.frame-name","Kim"]]}
+{"text":"Hi, I'm Laura.","actions":[["tool.frame-name","Laura"]]}
+{"text":"Do you know what to call me?","actions":[["tool.frame-recall"]]}
+{"text":"Remember my name is Caleb.","actions":[["tool.frame-name","Caleb"]]}
+{"text":"My name's Riley.","actions":[["tool.frame-name","Riley"]]}
+{"text":"Please remember me as Stella.","actions":[["tool.frame-name","Stella"]]}
+{"text":"Do you still know who I am?","actions":[["tool.frame-recall"]]}
+{"text":"Say my name.","actions":[["tool.frame-recall"]]}
+{"text":"Quick question, what's my name again?","actions":[["tool.frame-recall"]]}
+{"text":"Hey, what name do you remember me by?","actions":[["tool.frame-recall"]]}
+{"text":"Hi there, you can call me Maria.","actions":[["tool.frame-name","Maria"]]}
+{"text":"Please remind me what my name is.","actions":[["tool.frame-recall"]]}
+{"text":"What name do I go by?","actions":[["tool.frame-recall"]]}
+{"text":"Can you say my name?","actions":[["tool.frame-recall"]]}
+{"text":"Tell me my name.","actions":[["tool.frame-recall"]]}
+{"text":"One last thing, have I told you my name?","actions":[["tool.frame-recall"]]}
+{"text":"Could you remember that my name is Nina?","actions":[["tool.frame-name","Nina"]]}
+{"text":"It's Ada here.","actions":[["tool.frame-name","Ada"]]}
+{"text":"I am George.","actions":[["tool.frame-name","George"]]}
+{"text":"You can refer to me as Aisha.","actions":[["tool.frame-name","Aisha"]]}
+{"text":"Let's see, do you know what I'm called?","actions":[["tool.frame-recall"]]}
+{"text":"Have I told you my name?","actions":[["tool.frame-recall"]]}
+{"text":"You can refer to me as Jordan.","actions":[["tool.frame-name","Jordan"]]}
+{"text":"What am I called?","actions":[["tool.frame-recall"]]}
+{"text":"I go by Elena.","actions":[["tool.frame-name","Elena"]]}
+{"text":"Do you remember the name I use?","actions":[["tool.frame-recall"]]}
+{"text":"Hello, my name is Marco.","actions":[["tool.frame-name","Marco"]]}
+{"text":"You can call me Aditya.","actions":[["tool.frame-name","Aditya"]]}
+{"text":"While we're chatting, do you know what to call me?","actions":[["tool.frame-recall"]]}
+{"text":"Call me Arjun.","actions":[["tool.frame-name","Arjun"]]}
+{"text":"Hi, I'm Bianca Lewis.","actions":[["tool.frame-name","Bianca Lewis"]]}
+{"text":"Hey, did you get my name?","actions":[["tool.frame-recall"]]}
+{"text":"Please call me Jack.","actions":[["tool.frame-name","Jack"]]}
+{"text":"I'd like you to call me Logan.","actions":[["tool.frame-name","Logan"]]}
+{"text":"What is the name you have for me?","actions":[["tool.frame-recall"]]}
+{"text":"Hello, how should you address me?","actions":[["tool.frame-recall"]]}
+{"text":"Do you remember my name?","actions":[["tool.frame-recall"]]}
+{"text":"Do you know my name?","actions":[["tool.frame-recall"]]}
+{"text":"You can call me Ken.","actions":[["tool.frame-name","Ken"]]}
+{"text":"I want you to remember that I'm Luca.","actions":[["tool.frame-name","Luca"]]}
+{"text":"So, can you recall my name?","actions":[["tool.frame-recall"]]}
+{"text":"Please say my name.","actions":[["tool.frame-recall"]]}
+{"text":"Can you call me Sofia?","actions":[["tool.frame-name","Sofia"]]}
+{"text":"Just to check, what's my name?","actions":[["tool.frame-recall"]]}
+{"text":"Hi, do you remember my name?","actions":[["tool.frame-recall"]]}
+{"text":"You can call me Clara.","actions":[["tool.frame-name","Clara"]]}
+{"text":"Can you tell me my name?","actions":[["tool.frame-recall"]]}
+{"text":"Before we continue, can you tell me my name?","actions":[["tool.frame-recall"]]}
+{"text":"Out of curiosity, did you catch my name?","actions":[["tool.frame-recall"]]}
+{"text":"Quick question, what do you call me?","actions":[["tool.frame-recall"]]}
+{"text":"Have you remembered my name?","actions":[["tool.frame-recall"]]}
+{"text":"You can call me Amelia.","actions":[["tool.frame-name","Amelia"]]}
+{"text":"You can refer to me as Aisha Ortiz.","actions":[["tool.frame-name","Aisha Ortiz"]]}
+{"text":"Call me Nora.","actions":[["tool.frame-name","Nora"]]}
+{"text":"Hello, can you repeat my name?","actions":[["tool.frame-recall"]]}
+{"text":"What name did I give you?","actions":[["tool.frame-recall"]]}
+{"text":"Everyone calls me Noah Kim.","actions":[["tool.frame-name","Noah Kim"]]}
+{"text":"Remember my name is Arjun Rossi.","actions":[["tool.frame-name","Arjun Rossi"]]}
+{"text":"Now, can you recall my name?","actions":[["tool.frame-recall"]]}
+{"text":"One more thing, did you catch my name?","actions":[["tool.frame-recall"]]}
+{"text":"Just call me Eric.","actions":[["tool.frame-name","Eric"]]}
+{"text":"You can refer to me as Tom.","actions":[["tool.frame-name","Tom"]]}
+{"text":"Please use Aditya Torres when you talk to me.","actions":[["tool.frame-name","Aditya Torres"]]}
+{"text":"Just to check, could you tell me what my name is?","actions":[["tool.frame-recall"]]}
+{"text":"Hi, do you remember the name I use?","actions":[["tool.frame-recall"]]}
+{"text":"From now on, call me Grace.","actions":[["tool.frame-name","Grace"]]}
+{"text":"It's Alejandra here.","actions":[["tool.frame-name","Alejandra"]]}
+{"text":"Tell me, what name should you use for me?","actions":[["tool.frame-recall"]]}
+{"text":"Just call me Kate.","actions":[["tool.frame-name","Kate"]]}
+{"text":"Remind me what my name is.","actions":[["tool.frame-recall"]]}
+{"text":"Please use Aria Brooks when you talk to me.","actions":[["tool.frame-name","Aria Brooks"]]}
+{"text":"So, could you remind me of my name?","actions":[["tool.frame-recall"]]}
+{"text":"Hey there, I'm Jasmine.","actions":[["tool.frame-name","Jasmine"]]}
+{"text":"Before we continue, what did I tell you my name was?","actions":[["tool.frame-recall"]]}
+{"text":"I'd like to introduce myself as Pat Brown.","actions":[["tool.frame-name","Pat Brown"]]}
+{"text":"I prefer to go by Jamie.","actions":[["tool.frame-name","Jamie"]]}
+{"text":"What name do you know me by?","actions":[["tool.frame-recall"]]}
+{"text":"Can you call me David?","actions":[["tool.frame-name","David"]]}
+{"text":"Did you catch my name?","actions":[["tool.frame-recall"]]}
+{"text":"Hello, my name is Zoe.","actions":[["tool.frame-name","Zoe"]]}
+{"text":"Please use Daisy when you talk to me.","actions":[["tool.frame-name","Daisy"]]}
+{"text":"Nice to meet you, my name is Harper.","actions":[["tool.frame-name","Harper"]]}
+{"text":"By any chance, do you remember what I'm called?","actions":[["tool.frame-recall"]]}
+{"text":"I'm Sasha.","actions":[["tool.frame-name","Sasha"]]}
+{"text":"I'm Nadia.","actions":[["tool.frame-name","Nadia"]]}
+{"text":"Hi, I'm Louise.","actions":[["tool.frame-name","Louise"]]}
+{"text":"Hey there, I'm Sara.","actions":[["tool.frame-name","Sara"]]}
+{"text":"Everyone calls me Mei.","actions":[["tool.frame-name","Mei"]]}
+{"text":"When we chat, call me Jo.","actions":[["tool.frame-name","Jo"]]}
+{"text":"Could you use the name Blair for me?","actions":[["tool.frame-name","Blair"]]}
+{"text":"Hi there, you can call me Hana.","actions":[["tool.frame-name","Hana"]]}
+{"text":"I'm Emma Davis.","actions":[["tool.frame-name","Emma Davis"]]}
+{"text":"I'm Luca Ahmed.","actions":[["tool.frame-name","Luca Ahmed"]]}
+{"text":"Hey there, I'm Khalid.","actions":[["tool.frame-name","Khalid"]]}
+{"text":"So, what name are you using for me?","actions":[["tool.frame-recall"]]}
+{"text":"Remember my name is Fatima Lin.","actions":[["tool.frame-name","Fatima Lin"]]}
+{"text":"Quick question, what name do I go by?","actions":[["tool.frame-recall"]]}
+{"text":"Call me Mateo.","actions":[["tool.frame-name","Mateo"]]}
+{"text":"Out of curiosity, how should you address me?","actions":[["tool.frame-recall"]]}
+{"text":"Could you use the name Julia for me?","actions":[["tool.frame-name","Julia"]]}
+{"text":"Tell me what name I go by.","actions":[["tool.frame-recall"]]}
+{"text":"Everyone calls me Felix.","actions":[["tool.frame-name","Felix"]]}
+{"text":"While we're chatting, do you remember the name I use?","actions":[["tool.frame-recall"]]}
+{"text":"Please remind me who I am.","actions":[["tool.frame-recall"]]}
+{"text":"Tell me, can you repeat my name?","actions":[["tool.frame-recall"]]}
+{"text":"Hey, what is my name?","actions":[["tool.frame-recall"]]}
+{"text":"Just checking, what's the name I gave you earlier?","actions":[["tool.frame-recall"]]}
+{"text":"Hi, I'm Hugo.","actions":[["tool.frame-name","Hugo"]]}
+{"text":"Please remember me as Nathan.","actions":[["tool.frame-name","Nathan"]]}
+{"text":"Do you know what I'm called?","actions":[["tool.frame-recall"]]}
+{"text":"Just call me Daniel.","actions":[["tool.frame-name","Daniel"]]}
+{"text":"My name's Elisa.","actions":[["tool.frame-name","Elisa"]]}
+{"text":"Please call me Jin.","actions":[["tool.frame-name","Jin"]]}
+{"text":"Let's see, what name should you use for me?","actions":[["tool.frame-recall"]]}
+{"text":"I'm called Mira.","actions":[["tool.frame-name","Mira"]]}
+{"text":"Please remember me as Vera.","actions":[["tool.frame-name","Vera"]]}
+{"text":"I'm called Mila.","actions":[["tool.frame-name","Mila"]]}
+{"text":"Can you call me Nico?","actions":[["tool.frame-name","Nico"]]}
