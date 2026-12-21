@@ -1,0 +1,43 @@
+{
+  "hash": "69deea812b04f2e1a122b8a0ba384e2380fadf2dda59387819e9128ca70efcf6",
+  "id": "job-e129904318ff",
+  "missing": 0,
+  "replyOnly": {
+    "replies": 510,
+    "absentReplies": 43,
+    "onAbsent": 20,
+    "proposals": 991,
+    "outside": 577,
+    "all": {
+      "intended": 803,
+      "correct": 375,
+      "opposite": 39,
+      "unscored": 389
+    },
+    "asked": {
+      "intended": 467,
+      "correct": 338,
+      "opposite": 36,
+      "unscored": 93
+    }
+  },
+  "withQuestion": {
+    "replies": 510,
+    "absentReplies": 43,
+    "onAbsent": 16,
+    "proposals": 969,
+    "outside": 498,
+    "all": {
+      "intended": 803,
+      "correct": 424,
+      "opposite": 47,
+      "unscored": 332
+    },
+    "asked": {
+      "intended": 467,
+      "correct": 386,
+      "opposite": 43,
+      "unscored": 38
+    }
+  }
+}
