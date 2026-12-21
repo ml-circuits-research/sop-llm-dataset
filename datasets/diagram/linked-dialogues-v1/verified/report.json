@@ -1,0 +1,20 @@
+{
+  "sources": {
+    "agent-data.jsonl": "99a5fc7f2e0b818868671049aa06c81e73213133eca2c50cef5bbbc602a0a01b",
+    "agent-transfer.jsonl": "ab748f4d33caf4ac89ef36abd7ce5fdac33d3fbd6db802dfb80bcc05229c1c81"
+  },
+  "accepted": 49,
+  "rejected": 11,
+  "trainingTurns": 147,
+  "operations": {
+    "1": 6,
+    "2": 45,
+    "3": 39,
+    "4": 30,
+    "5": 16,
+    "6": 6,
+    "7": 2,
+    "9": 3
+  },
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c"
+}
