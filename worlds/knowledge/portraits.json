@@ -1,0 +1,1518 @@
+{
+  "version": 1,
+  "sources": {
+    "mercury": {
+      "title": "NASA Science · Mercury facts",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    "venus": {
+      "title": "NASA Science · Venus facts",
+      "url": "https://science.nasa.gov/venus/facts/"
+    },
+    "earth": {
+      "title": "NASA Science · Earth facts",
+      "url": "https://science.nasa.gov/earth/facts/"
+    },
+    "mars": {
+      "title": "NASA Science · Mars facts",
+      "url": "https://science.nasa.gov/mars/facts/"
+    },
+    "jupiter": {
+      "title": "NASA Science · Jupiter facts",
+      "url": "https://science.nasa.gov/jupiter/facts/"
+    },
+    "saturn": {
+      "title": "NASA Science · Saturn facts",
+      "url": "https://science.nasa.gov/saturn/facts/"
+    },
+    "uranus": {
+      "title": "NASA Science · Uranus facts",
+      "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    "neptune": {
+      "title": "NASA Science · Neptune facts",
+      "url": "https://science.nasa.gov/neptune/facts/"
+    },
+    "pluto": {
+      "title": "NASA Science · Pluto facts",
+      "url": "https://science.nasa.gov/dwarf-planets/pluto/facts/"
+    },
+    "tides": {
+      "title": "NOAA National Ocean Service · Tides",
+      "url": "https://oceanservice.noaa.gov/facts/tides.html"
+    },
+    "waves": {
+      "title": "NOAA National Ocean Service · Ocean waves",
+      "url": "https://oceanservice.noaa.gov/facts/wavesinocean.html"
+    },
+    "tsunami": {
+      "title": "NOAA National Ocean Service · Tsunamis",
+      "url": "https://oceanservice.noaa.gov/facts/tsunami.html"
+    },
+    "salt": {
+      "title": "NOAA National Ocean Service · Ocean salinity",
+      "url": "https://oceanservice.noaa.gov/facts/whysalty.html"
+    },
+    "blue": {
+      "title": "NOAA National Ocean Service · Ocean color",
+      "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+    },
+    "coral": {
+      "title": "NOAA National Ocean Service · Coral biology",
+      "url": "https://oceanservice.noaa.gov/facts/coral.html"
+    },
+    "bleaching": {
+      "title": "NOAA National Ocean Service · Coral bleaching",
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+    },
+    "sealevel": {
+      "title": "NOAA National Ocean Service · Sea level change",
+      "url": "https://oceanservice.noaa.gov/facts/sealevel.html"
+    },
+    "currents": {
+      "title": "NOAA National Ocean Service · Ocean currents",
+      "url": "https://oceanservice.noaa.gov/facts/current.html"
+    },
+    "iceberg": {
+      "title": "NOAA National Ocean Service · Icebergs",
+      "url": "https://oceanservice.noaa.gov/facts/iceberg.html"
+    },
+    "estuary": {
+      "title": "NOAA National Ocean Service · Estuaries",
+      "url": "https://oceanservice.noaa.gov/facts/estuary.html"
+    },
+    "mangroves": {
+      "title": "NOAA National Ocean Service · Mangrove forests",
+      "url": "https://oceanservice.noaa.gov/facts/mangroves.html"
+    },
+    "kelp": {
+      "title": "NOAA National Ocean Service · Kelp forests",
+      "url": "https://oceanservice.noaa.gov/facts/kelp.html"
+    },
+    "paris": {
+      "title": "UNESCO World Heritage Centre · Paris, Banks of the Seine",
+      "url": "https://whc.unesco.org/en/list/600"
+    },
+    "rome": {
+      "title": "UNESCO World Heritage Centre · Historic Centre of Rome",
+      "url": "https://whc.unesco.org/en/list/91"
+    },
+    "venice": {
+      "title": "UNESCO World Heritage Centre · Venice and its Lagoon",
+      "url": "https://whc.unesco.org/en/list/394"
+    },
+    "acropolis": {
+      "title": "UNESCO World Heritage Centre · Acropolis of Athens",
+      "url": "https://whc.unesco.org/en/list/404"
+    },
+    "istanbul": {
+      "title": "UNESCO World Heritage Centre · Historic Areas of Istanbul",
+      "url": "https://whc.unesco.org/en/list/356"
+    },
+    "cairo": {
+      "title": "UNESCO World Heritage Centre · Historic Cairo",
+      "url": "https://whc.unesco.org/en/list/89"
+    },
+    "petra": {
+      "title": "UNESCO World Heritage Centre · Petra",
+      "url": "https://whc.unesco.org/en/list/326"
+    },
+    "tajmahal": {
+      "title": "UNESCO World Heritage Centre · Taj Mahal",
+      "url": "https://whc.unesco.org/en/list/252"
+    },
+    "agra": {
+      "title": "UNESCO World Heritage Centre · Agra Fort",
+      "url": "https://whc.unesco.org/en/list/251"
+    },
+    "angkor": {
+      "title": "UNESCO World Heritage Centre · Angkor",
+      "url": "https://whc.unesco.org/en/list/668"
+    },
+    "china": {
+      "title": "UNESCO World Heritage Centre · Great Wall of China",
+      "url": "https://whc.unesco.org/en/list/438"
+    },
+    "machu": {
+      "title": "UNESCO World Heritage Centre · Machu Picchu",
+      "url": "https://whc.unesco.org/en/list/274"
+    },
+    "chichen": {
+      "title": "UNESCO World Heritage Centre · Chichen Itza",
+      "url": "https://whc.unesco.org/en/list/483"
+    },
+    "galapagos": {
+      "title": "UNESCO World Heritage Centre · Galápagos Islands",
+      "url": "https://whc.unesco.org/en/list/1"
+    },
+    "reef": {
+      "title": "UNESCO World Heritage Centre · Great Barrier Reef",
+      "url": "https://whc.unesco.org/en/list/154"
+    },
+    "yellowstone": {
+      "title": "UNESCO World Heritage Centre · Yellowstone National Park",
+      "url": "https://whc.unesco.org/en/list/28"
+    },
+    "gorge": {
+      "title": "UNESCO World Heritage Centre · Grand Canyon National Park",
+      "url": "https://whc.unesco.org/en/list/75"
+    },
+    "sydney": {
+      "title": "UNESCO World Heritage Centre · Sydney Opera House",
+      "url": "https://whc.unesco.org/en/list/166"
+    },
+    "kyoto": {
+      "title": "UNESCO World Heritage Centre · Historic Monuments of Ancient Kyoto",
+      "url": "https://whc.unesco.org/en/list/688"
+    },
+    "prague": {
+      "title": "UNESCO World Heritage Centre · Historic Centre of Prague",
+      "url": "https://whc.unesco.org/en/list/616"
+    },
+    "vienna": {
+      "title": "UNESCO World Heritage Centre · Historic Centre of Vienna",
+      "url": "https://whc.unesco.org/en/list/1033"
+    },
+    "edinburgh": {
+      "title": "UNESCO World Heritage Centre · Old and New Towns of Edinburgh",
+      "url": "https://whc.unesco.org/en/list/728"
+    },
+    "barcelona": {
+      "title": "UNESCO World Heritage Centre · Works of Antoni Gaudí",
+      "url": "https://whc.unesco.org/en/list/320"
+    },
+    "amsterdam": {
+      "title": "UNESCO World Heritage Centre · Amsterdam canal ring",
+      "url": "https://whc.unesco.org/en/list/1349"
+    },
+    "brasilia": {
+      "title": "UNESCO World Heritage Centre · Brasilia",
+      "url": "https://whc.unesco.org/en/list/445"
+    },
+    "stonehenge": {
+      "title": "UNESCO World Heritage Centre · Stonehenge and Avebury",
+      "url": "https://whc.unesco.org/en/list/373"
+    },
+    "cities": {
+      "title": "Natural Earth · Populated places and national capitals",
+      "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/"
+    },
+    "panda": {
+      "title": "Smithsonian’s National Zoo · Giant panda",
+      "url": "https://nationalzoo.si.edu/animals/giant-panda"
+    },
+    "redpanda": {
+      "title": "Smithsonian’s National Zoo · Red panda",
+      "url": "https://nationalzoo.si.edu/animals/red-panda"
+    },
+    "cheetah": {
+      "title": "Smithsonian’s National Zoo · Cheetah",
+      "url": "https://nationalzoo.si.edu/animals/cheetah"
+    },
+    "elephant": {
+      "title": "Smithsonian’s National Zoo · Asian elephant",
+      "url": "https://nationalzoo.si.edu/animals/asian-elephant"
+    },
+    "otter": {
+      "title": "Smithsonian’s National Zoo · Asian small-clawed otter",
+      "url": "https://nationalzoo.si.edu/animals/asian-small-clawed-otter"
+    },
+    "tiger": {
+      "title": "Smithsonian’s National Zoo · Tiger",
+      "url": "https://nationalzoo.si.edu/animals/tiger"
+    },
+    "gorilla": {
+      "title": "Smithsonian’s National Zoo · Western lowland gorilla",
+      "url": "https://nationalzoo.si.edu/animals/western-lowland-gorilla"
+    },
+    "sloth": {
+      "title": "Smithsonian’s National Zoo · Two-toed sloth",
+      "url": "https://nationalzoo.si.edu/animals/two-toed-sloth"
+    },
+    "flamingo": {
+      "title": "Smithsonian’s National Zoo · American flamingo",
+      "url": "https://nationalzoo.si.edu/animals/american-flamingo"
+    },
+    "beaver": {
+      "title": "Smithsonian’s National Zoo · American beaver",
+      "url": "https://nationalzoo.si.edu/animals/american-beaver"
+    },
+    "meerkat": {
+      "title": "Smithsonian’s National Zoo · Meerkat",
+      "url": "https://nationalzoo.si.edu/animals/meerkat"
+    },
+    "starry": {
+      "title": "Museum of Modern Art · The Starry Night",
+      "url": "https://www.moma.org/collection/works/79802"
+    },
+    "wave": {
+      "title": "Metropolitan Museum of Art · Under the Wave off Kanagawa",
+      "url": "https://www.metmuseum.org/art/collection/search/45434"
+    },
+    "lisa": {
+      "title": "Louvre · The Mona Lisa in the Salle des États",
+      "url": "https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana"
+    },
+    "girl": {
+      "title": "Mauritshuis · Girl with a Pearl Earring",
+      "url": "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring/"
+    },
+    "nightwatch": {
+      "title": "Rijksmuseum · The Night Watch",
+      "url": "https://www.rijksmuseum.nl/en/collection/SK-C-5"
+    },
+    "scream": {
+      "title": "National Museum of Norway · The Scream",
+      "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    },
+    "laser": {
+      "title": "NASA Space Place · Laser light",
+      "url": "https://spaceplace.nasa.gov/laser/en/"
+    },
+    "internet": {
+      "title": "Internet Society · How the Internet works",
+      "url": "https://www.internetsociety.org/internet/how-it-works/"
+    },
+    "particle": {
+      "title": "CERN · Large Hadron Collider",
+      "url": "https://home.cern/science/accelerators/large-hadron-collider"
+    },
+    "piano": {
+      "title": "Yamaha Musical Instrument Guide · piano",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism002.html"
+    },
+    "violin": {
+      "title": "Yamaha Musical Instrument Guide · violin",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/violin/mechanism/mechanism004.html"
+    },
+    "trumpet": {
+      "title": "Yamaha Musical Instrument Guide · trumpet",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/trumpet/mechanism/mechanism002.html"
+    },
+    "flute": {
+      "title": "Yamaha Musical Instrument Guide · flute",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/flute/mechanism/mechanism002.html"
+    },
+    "saxophone": {
+      "title": "Yamaha Musical Instrument Guide · saxophone",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/saxophone/mechanism/mechanism002.html"
+    },
+    "guitar": {
+      "title": "Yamaha Musical Instrument Guide · guitar",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/acoustic_guitar/mechanism/"
+    },
+    "organ": {
+      "title": "Yamaha Musical Instrument Guide · organ",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/pipeorgan/mechanism/"
+    },
+    "gps": {
+      "title": "NASA Space Place · How GPS works",
+      "url": "https://spaceplace.nasa.gov/gps/en/"
+    },
+    "blackhole": {
+      "title": "NASA Space Place · Black holes",
+      "url": "https://spaceplace.nasa.gov/black-holes/en/"
+    },
+    "exoplanet": {
+      "title": "NASA Space Place · Exoplanets",
+      "url": "https://spaceplace.nasa.gov/all-about-exoplanets/en/"
+    },
+    "sun": {
+      "title": "NASA Space Place · The Sun",
+      "url": "https://spaceplace.nasa.gov/all-about-the-sun/en/"
+    },
+    "moon": {
+      "title": "NASA Space Place · Moon phases",
+      "url": "https://spaceplace.nasa.gov/moon-phases/en/"
+    },
+    "eclipse": {
+      "title": "NASA Space Place · Lunar and solar eclipses",
+      "url": "https://spaceplace.nasa.gov/eclipses/en/"
+    },
+    "seasons": {
+      "title": "NASA Space Place · Seasons",
+      "url": "https://spaceplace.nasa.gov/seasons/en/"
+    },
+    "lightyear": {
+      "title": "NASA Space Place · Light-years",
+      "url": "https://spaceplace.nasa.gov/light-year/en/"
+    },
+    "sky": {
+      "title": "NASA Space Place · The blue sky",
+      "url": "https://spaceplace.nasa.gov/blue-sky/en/"
+    },
+    "scope": {
+      "title": "NASA Space Place · Telescopes",
+      "url": "https://spaceplace.nasa.gov/telescopes/en/"
+    },
+    "aurora": {
+      "title": "NASA Space Place · Auroras",
+      "url": "https://spaceplace.nasa.gov/aurora/en/"
+    },
+    "comet": {
+      "title": "NASA Space Place · Comets",
+      "url": "https://spaceplace.nasa.gov/comets/en/"
+    },
+    "quakes": {
+      "title": "NASA Space Place · Earthquakes",
+      "url": "https://spaceplace.nasa.gov/earthquakes/en/"
+    },
+    "galaxy": {
+      "title": "NASA Space Place · Galaxies",
+      "url": "https://spaceplace.nasa.gov/galaxy/en/"
+    },
+    "asteroid": {
+      "title": "NASA Space Place · Asteroids",
+      "url": "https://spaceplace.nasa.gov/asteroid/en/"
+    }
+  },
+  "topics": [
+    {
+      "id": "mercury",
+      "title": "Mercury",
+      "aliases": [
+        "mercury",
+        "planet mercury"
+      ],
+      "text": "Mercury, the planet closest to the Sun, takes just 88 Earth days to complete an orbit. Sunlit ground can reach 430°C. With almost no atmosphere to hold in the heat, the ground can cool to −180°C at night. Deep shadows in polar craters can even shelter ice.",
+      "sources": [
+        "mercury"
+      ]
+    },
+    {
+      "id": "venus",
+      "title": "Venus",
+      "aliases": [
+        "venus",
+        "planet venus"
+      ],
+      "text": "Venus is the hottest planet in our solar system, even though Mercury is closer to the Sun. Its thick atmosphere of mostly carbon dioxide traps heat in a runaway greenhouse effect. At about 467°C, the surface is hot enough to melt lead.",
+      "sources": [
+        "venus"
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "Earth",
+      "aliases": [
+        "earth",
+        "planet earth"
+      ],
+      "text": "Earth is a rocky planet with a liquid ocean covering about 71% of its surface. The ocean holds roughly 97% of Earth’s water. It also hides most of the planet’s volcanoes, so a map of dry land leaves out much of the world’s volcanic landscape.",
+      "sources": [
+        "earth"
+      ]
+    },
+    {
+      "id": "mars",
+      "title": "Mars",
+      "aliases": [
+        "mars",
+        "red planet"
+      ],
+      "text": "Mars gets its red color from rust. Iron minerals in surface dust have oxidized, tinting the ground. The planet also has seasons because its axis is tilted. A longer trip around the Sun stretches those seasons out compared with Earth’s.",
+      "sources": [
+        "mars"
+      ]
+    },
+    {
+      "id": "jupiter",
+      "title": "Jupiter",
+      "aliases": [
+        "jupiter",
+        "great red spot"
+      ],
+      "text": "Jupiter is a gas giant with a weather map you can see from space. Clouds sweep in opposite directions in neighboring bands, making the planet look striped. The Great Red Spot is a storm larger than Earth, and it has persisted for centuries.",
+      "sources": [
+        "jupiter"
+      ]
+    },
+    {
+      "id": "saturn",
+      "title": "Saturn",
+      "aliases": [
+        "saturn",
+        "rings of saturn"
+      ],
+      "text": "Saturn’s rings look like a flat disk from a distance. Up close there are billions of separate pieces of ice and rock, some coated with dust. The pieces orbit Saturn, and different rings travel at different speeds.",
+      "sources": [
+        "saturn"
+      ]
+    },
+    {
+      "id": "uranus",
+      "title": "Uranus",
+      "aliases": [
+        "uranus",
+        "planet uranus"
+      ],
+      "text": "Uranus is an ice giant that rolls around the Sun almost on its side. Its axis tilts about 98 degrees, so each pole spends years facing away from the Sun. A full orbit takes 84 Earth years, and a dark polar winter can last about 21 years.",
+      "sources": [
+        "uranus"
+      ]
+    },
+    {
+      "id": "neptune",
+      "title": "Neptune",
+      "aliases": [
+        "neptune",
+        "planet neptune"
+      ],
+      "text": "Neptune is an ice giant more than 30 times as far from the Sun as Earth. Despite the weak sunlight, it has the fastest winds in the solar system. Clouds of frozen methane can race along at over 2,000 kilometers per hour.",
+      "sources": [
+        "neptune"
+      ]
+    },
+    {
+      "id": "pluto",
+      "title": "Pluto",
+      "aliases": [
+        "pluto",
+        "dwarf planet pluto"
+      ],
+      "text": "Pluto is a dwarf planet in the Kuiper Belt, a distant region beyond Neptune. The discovery of other worlds like it prompted a rethink of what counts as a planet. In 2006 the International Astronomical Union changed its classification. Pluto still has mountains, glaciers and a thin atmosphere.",
+      "sources": [
+        "pluto"
+      ]
+    },
+    {
+      "id": "tides",
+      "title": "Tides",
+      "aliases": [
+        "tides",
+        "ocean tide",
+        "high tide",
+        "low tide"
+      ],
+      "text": "Tides are the slow rise and fall of the sea along a coast. The gravity of the Moon and the Sun drives these very long waves. At high tide, water covers a stretch of beach that low tide can leave bare.",
+      "sources": [
+        "tides"
+      ]
+    },
+    {
+      "id": "waves",
+      "title": "Ocean waves",
+      "aliases": [
+        "ocean waves",
+        "wind waves",
+        "sea waves",
+        "surface waves"
+      ],
+      "text": "Wind rubbing against the surface of the water creates most ocean waves. As a wave travels across deep water, a water particle moves in a roughly circular path. A floating cork bobs while the wave’s energy travels onward.",
+      "sources": [
+        "waves"
+      ]
+    },
+    {
+      "id": "tsunami",
+      "title": "Tsunamis",
+      "aliases": [
+        "tsunamis",
+        "tsunami"
+      ],
+      "text": "A tsunami is a series of waves that can start when an undersea earthquake or volcanic eruption displaces water. In the deep ocean, the waves can move as fast as a jet plane and still be low. As the water gets shallower near shore, the waves slow down and grow taller.",
+      "sources": [
+        "tsunami"
+      ]
+    },
+    {
+      "id": "salt",
+      "title": "Ocean salinity",
+      "aliases": [
+        "ocean salinity",
+        "salty ocean",
+        "salty sea",
+        "ocean salt",
+        "ocean salty",
+        "sea salty",
+        "seawater salty",
+        "salt in the ocean"
+      ],
+      "text": "Much of the salt in the ocean began in rocks on land. Slightly acidic rain releases dissolved ions that rivers carry to the sea. Some stay in the ocean and build up over time. Hot vents in the seafloor also supply dissolved material.",
+      "sources": [
+        "salt"
+      ]
+    },
+    {
+      "id": "blue",
+      "title": "Ocean color",
+      "aliases": [
+        "ocean color",
+        "ocean colour",
+        "ocean blue",
+        "sea blue",
+        "color of the ocean",
+        "colour of the sea"
+      ],
+      "text": "Water absorbs more of the red light in sunlight, leaving more blue light for us to see. That helps explain the blue of the open ocean. Suspended sediment and other particles can change the color, so a coastal bay can look green or brown.",
+      "sources": [
+        "blue"
+      ]
+    },
+    {
+      "id": "coral",
+      "title": "Coral",
+      "aliases": [
+        "coral",
+        "corals",
+        "coral reefs",
+        "coral bleaching"
+      ],
+      "text": "Corals are animals that live attached to a surface. Many host tiny algae that supply food and much of their color. Heat stress can make a coral expel the algae and turn white. A bleached coral is still alive at first and may recover if the stress eases.",
+      "sources": [
+        "coral",
+        "bleaching"
+      ]
+    },
+    {
+      "id": "sealevel",
+      "title": "Sea level rise",
+      "aliases": [
+        "sea level rise",
+        "rising seas",
+        "rising sea levels",
+        "sea level rising",
+        "sea levels rising"
+      ],
+      "text": "Sea level can rise even when no new water enters the ocean. As seawater warms, it expands and takes up more room. A second process adds water when glaciers and ice sheets on land melt and drain into the sea.",
+      "sources": [
+        "sealevel"
+      ]
+    },
+    {
+      "id": "currents",
+      "title": "Ocean currents",
+      "aliases": [
+        "ocean currents",
+        "ocean current",
+        "sea currents"
+      ],
+      "text": "An ocean current carries water from one place to another. Wind can push water along at the surface, while tides drive currents in and out of coastal passages. Differences in water density also move water at depth.",
+      "sources": [
+        "currents"
+      ]
+    },
+    {
+      "id": "iceberg",
+      "title": "Icebergs",
+      "aliases": [
+        "icebergs",
+        "iceberg"
+      ],
+      "text": "An iceberg starts as part of a glacier or an ice shelf. A chunk breaks away and floats into open water. Size matters for the name, since smaller floating pieces have their own terms, including growlers and bergy bits.",
+      "sources": [
+        "iceberg"
+      ]
+    },
+    {
+      "id": "estuary",
+      "title": "Estuaries",
+      "aliases": [
+        "estuaries",
+        "estuary",
+        "brackish water"
+      ],
+      "text": "A typical estuary forms where a river meets the sea. Its water is brackish, a mix of fresh river water and salty seawater. The Great Lakes also have freshwater estuaries, where rivers meet a large lake and the communities living there experience a similar transition.",
+      "sources": [
+        "estuary"
+      ]
+    },
+    {
+      "id": "mangroves",
+      "title": "Mangroves",
+      "aliases": [
+        "mangroves",
+        "mangrove forest",
+        "mangrove trees"
+      ],
+      "text": "Mangroves grow on tropical and subtropical coasts. Many look as if they stand on stilts, with a tangle of roots that helps them cope with changing tides. The roots slow passing water so sediment settles and builds up around the trees.",
+      "sources": [
+        "mangroves"
+      ]
+    },
+    {
+      "id": "kelp",
+      "title": "Kelp forests",
+      "aliases": [
+        "kelp forests",
+        "kelp forest",
+        "giant kelp"
+      ],
+      "text": "A kelp forest is made of large brown algae growing together in cool, shallow coastal water. In good conditions kelp can grow about 45 centimeters in a day. Its canopy gives other creatures both food and shelter.",
+      "sources": [
+        "kelp"
+      ]
+    },
+    {
+      "id": "paris",
+      "title": "Paris",
+      "aliases": [
+        "paris",
+        "city of paris"
+      ],
+      "text": "Paris is the capital of France. A walk along the Seine puts very different eras side by side, from medieval Notre-Dame to the Eiffel Tower. Beyond the riverbanks, the broad boulevards and squares laid out under Haussmann became a model for city planners abroad.",
+      "sources": [
+        "paris",
+        "cities"
+      ]
+    },
+    {
+      "id": "rome",
+      "title": "Rome",
+      "aliases": [
+        "rome",
+        "city of rome"
+      ],
+      "text": "Rome is the capital of Italy. It was the center of the Roman Republic and later the Roman Empire. In the historic center, the ancient Forums and the Pantheon share the streets with churches and public buildings from the centuries of papal rule.",
+      "sources": [
+        "rome",
+        "cities"
+      ]
+    },
+    {
+      "id": "venice",
+      "title": "Venice",
+      "aliases": [
+        "venice",
+        "venetian lagoon"
+      ],
+      "text": "Venice grew across 118 small islands in a lagoon in Italy. As the islands became one city, water channels between them became routes through town, including the Grand Canal. By the tenth century Venice had become a major power at sea.",
+      "sources": [
+        "venice"
+      ]
+    },
+    {
+      "id": "acropolis",
+      "title": "Athens",
+      "aliases": [
+        "athens",
+        "acropolis",
+        "parthenon"
+      ],
+      "text": "Athens is the capital of Greece. The Acropolis is the rocky hill above the city where a building program under Pericles transformed the skyline in the fifth century BCE. The Parthenon is one of several temples on that hill. The Propylaea formed the grand entrance.",
+      "sources": [
+        "acropolis",
+        "cities"
+      ]
+    },
+    {
+      "id": "istanbul",
+      "title": "Istanbul",
+      "aliases": [
+        "istanbul",
+        "historic istanbul"
+      ],
+      "text": "Istanbul sits on the Bosphorus, between the Balkans and Anatolia on the route linking the Black Sea to the Mediterranean. Two buildings give a sense of its long history. Hagia Sophia dates to the sixth century and the Süleymaniye Mosque to the sixteenth.",
+      "sources": [
+        "istanbul"
+      ]
+    },
+    {
+      "id": "cairo",
+      "title": "Cairo",
+      "aliases": [
+        "cairo",
+        "historic cairo"
+      ],
+      "text": "Cairo is the capital of Egypt. The historic city founded in the tenth century grew into a major center of the Islamic world. Its surviving mosques, schools, public baths and fountains show where people gathered, studied and found water.",
+      "sources": [
+        "cairo",
+        "cities"
+      ]
+    },
+    {
+      "id": "petra",
+      "title": "Petra",
+      "aliases": [
+        "petra",
+        "ancient petra"
+      ],
+      "text": "Petra was a Nabataean trading city in what is now Jordan, between the Red Sea and the Dead Sea. Caravans passed through on routes linking Arabia, Egypt and the lands to the north. The builders carved parts of the city directly into cliff faces and constructed other parts from separate stones.",
+      "sources": [
+        "petra"
+      ]
+    },
+    {
+      "id": "tajmahal",
+      "title": "Taj Mahal",
+      "aliases": [
+        "taj mahal",
+        "taj mahal mausoleum"
+      ],
+      "text": "The Taj Mahal is a white marble mausoleum in Agra, India, beside the Yamuna River. The Mughal emperor Shah Jahan commissioned it in memory of his wife Mumtaz Mahal. The garden and the river setting are part of the design, so the building makes sense beyond the familiar view of its dome.",
+      "sources": [
+        "tajmahal"
+      ]
+    },
+    {
+      "id": "agra",
+      "title": "Agra Fort",
+      "aliases": [
+        "agra fort",
+        "red fort of agra"
+      ],
+      "text": "Agra Fort in India enclosed a Mughal imperial city behind red sandstone walls. The sixteenth-century fortress contained palaces and other buildings where rulers lived and governed. The fortified perimeter stretches about 2.5 kilometers.",
+      "sources": [
+        "agra"
+      ]
+    },
+    {
+      "id": "angkor",
+      "title": "Angkor",
+      "aliases": [
+        "angkor",
+        "angkor wat",
+        "angkor thom",
+        "bayon temple"
+      ],
+      "text": "Angkor in Cambodia preserves several successive capitals of the Khmer Empire. The archaeological park covers about 400 square kilometers, including forest. Angkor Wat is one temple in this much larger landscape. Another, the Bayon at Angkor Thom, is covered in carvings.",
+      "sources": [
+        "angkor"
+      ]
+    },
+    {
+      "id": "china",
+      "title": "Great Wall of China",
+      "aliases": [
+        "great wall of china",
+        "great wall"
+      ],
+      "text": "The Great Wall of China took shape over many centuries. Around 220 BCE, Qin Shi Huang had earlier fortifications linked to defend against attacks from the north. Building continued into the Ming dynasty, so different sections belong to very different periods.",
+      "sources": [
+        "china"
+      ]
+    },
+    {
+      "id": "machu",
+      "title": "Machu Picchu",
+      "aliases": [
+        "machu picchu",
+        "inca sanctuary"
+      ],
+      "text": "Machu Picchu is an Inca site high in the Peruvian Andes, about 2,430 meters above sea level. The builders adapted walls, ramps and terraces to the steep slopes. The surrounding tropical mountain forest lies in the upper Amazon basin.",
+      "sources": [
+        "machu"
+      ]
+    },
+    {
+      "id": "chichen",
+      "title": "Chichen Itza",
+      "aliases": [
+        "chichen itza",
+        "chichén itzá",
+        "chichen-itza"
+      ],
+      "text": "Chichen Itza was a major Maya center on Mexico’s Yucatán Peninsula. Its builders combined local techniques with influences from central Mexico. Alongside the stepped pyramid of El Castillo stands a circular observatory known as El Caracol.",
+      "sources": [
+        "chichen"
+      ]
+    },
+    {
+      "id": "galapagos",
+      "title": "Galápagos Islands",
+      "aliases": [
+        "galápagos islands",
+        "galapagos islands",
+        "galapagos",
+        "galápagos"
+      ],
+      "text": "The Galápagos Islands lie in the Pacific, about 1,000 kilometers off South America. Isolation helped distinctive animals evolve there, including giant tortoises and several kinds of finches. Charles Darwin visited in 1835. What he saw helped shape his thinking about natural selection.",
+      "sources": [
+        "galapagos"
+      ]
+    },
+    {
+      "id": "reef",
+      "title": "Great Barrier Reef",
+      "aliases": [
+        "great barrier reef",
+        "australian barrier reef"
+      ],
+      "text": "The Great Barrier Reef stretches off northeastern Australia. It is a vast collection of coral reefs that supports about 1,500 species of fish. Green turtles and dugongs also live there, so much of the life that depends on the reef moves well beyond individual corals.",
+      "sources": [
+        "reef"
+      ]
+    },
+    {
+      "id": "yellowstone",
+      "title": "Yellowstone",
+      "aliases": [
+        "yellowstone",
+        "yellowstone national park"
+      ],
+      "text": "Yellowstone became a national park in 1872. Its landscape contains thousands of thermal features, including an exceptional concentration of geysers. The same protected area also shelters bison, wolves and grizzly bears.",
+      "sources": [
+        "yellowstone"
+      ]
+    },
+    {
+      "id": "gorge",
+      "title": "Grand Canyon",
+      "aliases": [
+        "grand canyon",
+        "grand canyon national park"
+      ],
+      "text": "The Colorado River cut the Grand Canyon into the rock of Arizona. The gorge reaches nearly 1,500 meters in depth and exposes layer after layer of rock. Those layers preserve a much longer history than the river’s work of cutting through them.",
+      "sources": [
+        "gorge"
+      ]
+    },
+    {
+      "id": "sydney",
+      "title": "Sydney Opera House",
+      "aliases": [
+        "sydney opera house",
+        "opera house in sydney"
+      ],
+      "text": "Danish architect Jørn Utzon won the competition to design the Sydney Opera House in 1957. The building opened in 1973 on a peninsula in Sydney Harbour. Its roof forms three groups of interlocking shells over two main performance halls and a restaurant.",
+      "sources": [
+        "sydney"
+      ]
+    },
+    {
+      "id": "kyoto",
+      "title": "Kyoto",
+      "aliases": [
+        "kyoto",
+        "historic kyoto"
+      ],
+      "text": "Kyoto became Japan’s imperial capital in 794 and kept that role for more than a thousand years. Its builders drew on the layout of ancient Chinese capitals. Surviving temples and gardens show how Japanese wooden architecture and landscape design developed together.",
+      "sources": [
+        "kyoto"
+      ]
+    },
+    {
+      "id": "prague",
+      "title": "Prague",
+      "aliases": [
+        "prague",
+        "praha"
+      ],
+      "text": "Prague is the capital of Czechia. The historic center spans both banks of the Vltava River. Charles Bridge and St Vitus Cathedral are among the landmarks associated with the fourteenth-century reign of Charles IV, when the city expanded to include the New Town.",
+      "sources": [
+        "prague",
+        "cities"
+      ]
+    },
+    {
+      "id": "vienna",
+      "title": "Vienna",
+      "aliases": [
+        "vienna",
+        "wien"
+      ],
+      "text": "Vienna is the capital of Austria and was once the capital of the Austro-Hungarian Empire. Its central streets bring Baroque palaces and gardens close to the nineteenth-century Ringstrasse. The city was also a leading center of European classical music.",
+      "sources": [
+        "vienna",
+        "cities"
+      ]
+    },
+    {
+      "id": "edinburgh",
+      "title": "Edinburgh",
+      "aliases": [
+        "edinburgh",
+        "edinburgh old town"
+      ],
+      "text": "Edinburgh has been Scotland’s capital since the fifteenth century. A medieval fortress overlooks the Old Town. The New Town, begun in the eighteenth century, used neoclassical design and influenced the way other European cities expanded.",
+      "sources": [
+        "edinburgh"
+      ]
+    },
+    {
+      "id": "barcelona",
+      "title": "Barcelona",
+      "aliases": [
+        "barcelona",
+        "antoni gaudí",
+        "antoni gaudi",
+        "park güell",
+        "sagrada familia"
+      ],
+      "text": "In Barcelona, architect Antoni Gaudí worked at scales ranging from decorative details to entire gardens. Park Güell shows his approach to outdoor space. At the Sagrada Família, the Nativity façade and crypt are among the works that bear his stamp.",
+      "sources": [
+        "barcelona"
+      ]
+    },
+    {
+      "id": "amsterdam",
+      "title": "Amsterdam",
+      "aliases": [
+        "amsterdam",
+        "amsterdam canal ring"
+      ],
+      "text": "Amsterdam is the capital of the Netherlands. As the port expanded, planners laid out arcs of canals around the old center to drain marshy land. Builders filled the spaces between the canals and used the new ground for streets and houses.",
+      "sources": [
+        "amsterdam",
+        "cities"
+      ]
+    },
+    {
+      "id": "brasilia",
+      "title": "Brasília",
+      "aliases": [
+        "brasília",
+        "brasilia"
+      ],
+      "text": "Brasília is the capital of Brazil. In the 1950s, planner Lúcio Costa and architect Oscar Niemeyer helped create a new city in the country’s interior. Its layout is often compared to a bird in flight, with residential and government areas fitted into a single plan.",
+      "sources": [
+        "brasilia",
+        "cities"
+      ]
+    },
+    {
+      "id": "stonehenge",
+      "title": "Stonehenge",
+      "aliases": [
+        "stonehenge",
+        "avebury"
+      ],
+      "text": "Stonehenge and nearby Avebury are prehistoric sites in Wiltshire, England. Both have circles of large standing stones. Their arrangement has led researchers to study links with the sky, though the full significance of these patterns is still open to debate.",
+      "sources": [
+        "stonehenge"
+      ]
+    },
+    {
+      "id": "panda",
+      "title": "Giant panda",
+      "aliases": [
+        "giant panda",
+        "giant pandas",
+        "panda bears"
+      ],
+      "text": "The giant panda is a bear adapted to life in cool bamboo forests. A thick coat keeps it warm, and powerful jaw muscles drive broad molars that crush tough bamboo. A meal that looks like a pile of sticks suits that equipment well.",
+      "sources": [
+        "panda"
+      ]
+    },
+    {
+      "id": "redpanda",
+      "title": "Red panda",
+      "aliases": [
+        "red panda",
+        "red pandas"
+      ],
+      "text": "Red pandas eat bamboo in the mountain forests of Asia. They belong to a different family from the giant panda and spend much of their time in trees. A long striped tail helps with balance and can wrap around the body for warmth.",
+      "sources": [
+        "redpanda"
+      ]
+    },
+    {
+      "id": "cheetah",
+      "title": "Cheetah",
+      "aliases": [
+        "cheetah",
+        "cheetahs"
+      ],
+      "text": "The cheetah is the fastest land mammal. Long legs and a light skeleton help it sprint, while claws that retract only partway give its feet traction. Large nostrils and lungs help supply air during the chase.",
+      "sources": [
+        "cheetah"
+      ]
+    },
+    {
+      "id": "elephant",
+      "title": "Asian elephant",
+      "aliases": [
+        "asian elephant",
+        "asian elephants",
+        "elephant trunk",
+        "elephant’s trunk",
+        "elephant's trunk"
+      ],
+      "text": "An Asian elephant’s trunk combines its nose and upper lip. It contains no bones. Thousands of small muscle units pull in different directions, letting the same trunk make delicate movements and lift heavy objects.",
+      "sources": [
+        "elephant"
+      ]
+    },
+    {
+      "id": "otter",
+      "title": "Asian small-clawed otter",
+      "aliases": [
+        "asian small-clawed otter",
+        "asian small-clawed otters",
+        "small-clawed otters"
+      ],
+      "text": "Asian small-clawed otters hunt by touch. They feel under rocks and through murky water with sensitive pads on their front paws. Partial webbing leaves their toes free to handle crabs and shellfish, and broad teeth help crack the shells.",
+      "sources": [
+        "otter"
+      ]
+    },
+    {
+      "id": "tiger",
+      "title": "Tiger",
+      "aliases": [
+        "tiger",
+        "tigers"
+      ],
+      "text": "Tigers are large cats native to Asia. Each tiger has a unique pattern of black stripes, so a researcher can compare photographs to tell whether the same individual has returned. White spots on the backs of the ears are another distinctive feature.",
+      "sources": [
+        "tiger"
+      ]
+    },
+    {
+      "id": "gorilla",
+      "title": "Western lowland gorilla",
+      "aliases": [
+        "western lowland gorilla",
+        "western lowland gorillas",
+        "lowland gorillas"
+      ],
+      "text": "Western lowland gorillas live in the Congo Basin and eat mostly plants. Leaves and stems are staples, and ripe fruit can draw a group farther afield. The name silverback refers to the pale hair across a mature male’s back.",
+      "sources": [
+        "gorilla"
+      ]
+    },
+    {
+      "id": "sloth",
+      "title": "Two-toed sloth",
+      "aliases": [
+        "two-toed sloth",
+        "two-toed sloths",
+        "sloth fur"
+      ],
+      "text": "A two-toed sloth spends much of its time in the tree canopy. Grooves along its hairs give algae a place to grow. Their green tint helps the sloth blend into the foliage, and the same coat can shelter tiny beetles and moths.",
+      "sources": [
+        "sloth"
+      ]
+    },
+    {
+      "id": "flamingo",
+      "title": "American flamingo",
+      "aliases": [
+        "american flamingo",
+        "american flamingos",
+        "flamingos"
+      ],
+      "text": "American flamingos get their pink color from pigments in their food. In the shallows they stir the mud with their feet, then sweep an upside-down bill through the water. Their tongue pumps the water past tiny plates that strain out food.",
+      "sources": [
+        "flamingo"
+      ]
+    },
+    {
+      "id": "beaver",
+      "title": "Beaver",
+      "aliases": [
+        "beaver",
+        "beavers"
+      ],
+      "text": "A beaver’s front teeth grow throughout its life. Gnawing wears them down and helps keep their cutting edges sharp. By building dams, beavers slow the flow of water and create ponds where other species can live.",
+      "sources": [
+        "beaver"
+      ]
+    },
+    {
+      "id": "meerkat",
+      "title": "Meerkat",
+      "aliases": [
+        "meerkat",
+        "meerkats"
+      ],
+      "text": "Meerkats take turns watching for predators. The lookout can stand on its hind legs with its tail for support or climb to a higher perch. An alarm bark is one of several calls these social animals use.",
+      "sources": [
+        "meerkat"
+      ]
+    },
+    {
+      "id": "starry",
+      "title": "The Starry Night",
+      "aliases": [
+        "the starry night",
+        "starry night"
+      ],
+      "text": "Vincent van Gogh painted The Starry Night in 1889 in southern France. The view from his window in Saint-Rémy inspired the sky, but he borrowed the village from other views. He worked on the nighttime scene in several daytime sessions.",
+      "sources": [
+        "starry"
+      ]
+    },
+    {
+      "id": "wave",
+      "title": "The Great Wave",
+      "aliases": [
+        "the great wave",
+        "great wave off kanagawa",
+        "under the wave off kanagawa",
+        "hokusai"
+      ],
+      "text": "Katsushika Hokusai made The Great Wave as a woodblock print in a series about Mount Fuji. The mountain can be easy to miss. Perspective reduces it to a little triangle framed by the towering curve of the water.",
+      "sources": [
+        "wave"
+      ]
+    },
+    {
+      "id": "lisa",
+      "title": "Mona Lisa",
+      "aliases": [
+        "mona lisa",
+        "la gioconda"
+      ],
+      "text": "Leonardo da Vinci painted the Mona Lisa on a panel of poplar wood. The panel has warped and cracked over time. At the Louvre in Paris, the glass case helps keep the temperature and humidity steady to protect the painting.",
+      "sources": [
+        "lisa"
+      ]
+    },
+    {
+      "id": "girl",
+      "title": "Girl with a Pearl Earring",
+      "aliases": [
+        "girl with a pearl earring",
+        "girl with the pearl earring"
+      ],
+      "text": "Johannes Vermeer painted Girl with a Pearl Earring as a tronie, a study of an imagined character. In the dark setting, small glints on the lips and on the pearl guide the eye. Those few highlights help give the girl a vivid presence.",
+      "sources": [
+        "girl"
+      ]
+    },
+    {
+      "id": "nightwatch",
+      "title": "The Night Watch",
+      "aliases": [
+        "the night watch",
+        "rembrandt’s night watch",
+        "night watch by rembrandt"
+      ],
+      "text": "Rembrandt’s The Night Watch shows members of Amsterdam’s civic guard. Their captain signals to his lieutenant as the guards form up to march. Light draws the eye to the captain’s hand and a girl in the background who served as the company mascot.",
+      "sources": [
+        "nightwatch"
+      ]
+    },
+    {
+      "id": "scream",
+      "title": "The Scream",
+      "aliases": [
+        "the scream",
+        "munch’s scream"
+      ],
+      "text": "Edvard Munch painted the Norwegian National Museum’s version of The Scream in 1893. An earlier work used a similar landscape with a man in a hat and coat. Replacing him with a figure whose face almost resembles a skull made the scene harder to pin to any one person.",
+      "sources": [
+        "scream"
+      ]
+    },
+    {
+      "id": "laser",
+      "title": "Lasers",
+      "aliases": [
+        "lasers",
+        "laser light",
+        "laser beam",
+        "a laser"
+      ],
+      "text": "A laser can send a narrow beam of light over a long distance with little spreading. In a typical laser, the light waves have very similar wavelengths and their peaks line up. That makes it possible to concentrate energy into a tiny spot.",
+      "sources": [
+        "laser"
+      ]
+    },
+    {
+      "id": "internet",
+      "title": "Internet",
+      "aliases": [
+        "internet",
+        "network of networks"
+      ],
+      "text": "The Internet connects many separately run networks. Universities, service providers, governments and companies can each operate a piece of it. Shared open standards let those pieces exchange information even when different organizations run the networks at either end.",
+      "sources": [
+        "internet"
+      ]
+    },
+    {
+      "id": "particle",
+      "title": "Large Hadron Collider",
+      "aliases": [
+        "large hadron collider",
+        "lhc",
+        "hadron collider"
+      ],
+      "text": "The Large Hadron Collider at CERN near Geneva sends two beams of particles in opposite directions through a 27-kilometer ring. Superconducting magnets bend the paths of the beams. The particles approach the speed of light before the beams meet and collisions occur.",
+      "sources": [
+        "particle"
+      ]
+    },
+    {
+      "id": "piano",
+      "title": "Piano",
+      "aliases": [
+        "piano",
+        "pianos",
+        "piano keys"
+      ],
+      "text": "Press a key on an acoustic piano and a small hammer strikes the strings. The strings alone would sound faint. Bridges carry the vibrations to a much larger wooden soundboard, which moves the air and fills the room with sound.",
+      "sources": [
+        "piano"
+      ]
+    },
+    {
+      "id": "violin",
+      "title": "Violin",
+      "aliases": [
+        "violin",
+        "violins",
+        "violin bow"
+      ],
+      "text": "Drawing a bow across a violin string makes it vibrate. The bridge transfers that motion to the top of the instrument. Inside the violin, a small wooden sound post carries vibrations from the top plate to the back and helps support the body.",
+      "sources": [
+        "violin"
+      ]
+    },
+    {
+      "id": "trumpet",
+      "title": "Trumpet",
+      "aliases": [
+        "trumpet",
+        "trumpets"
+      ],
+      "text": "A trumpet player buzzes their lips against the mouthpiece. Pressing the valves sends air through extra lengths of tubing. A longer path lowers the pitch, which is how the same compact instrument can play a range of notes.",
+      "sources": [
+        "trumpet"
+      ]
+    },
+    {
+      "id": "flute",
+      "title": "Flute",
+      "aliases": [
+        "flute",
+        "flutes"
+      ],
+      "text": "A player blows across the opening in a flute’s lip plate toward the far edge. This sets up sound waves in the air inside the tube. A recorder uses a similar idea, but a built-in passage directs the air where a flutist uses their lips.",
+      "sources": [
+        "flute"
+      ]
+    },
+    {
+      "id": "saxophone",
+      "title": "Saxophone",
+      "aliases": [
+        "saxophone",
+        "saxophones"
+      ],
+      "text": "A saxophone starts its sound with a vibrating reed on the mouthpiece. Traditional reeds are thin strips shaved from cane. Even two reeds cut to the same size can feel different because the plant material varies.",
+      "sources": [
+        "saxophone"
+      ]
+    },
+    {
+      "id": "guitar",
+      "title": "Acoustic guitar",
+      "aliases": [
+        "acoustic guitar",
+        "acoustic guitars"
+      ],
+      "text": "Pluck a string on an acoustic guitar and the bridge carries its vibrations into the wooden top, called the soundboard. The sides and back vibrate as well. Listening to the guitar means hearing the body respond to the string.",
+      "sources": [
+        "guitar"
+      ]
+    },
+    {
+      "id": "organ",
+      "title": "Pipe organ",
+      "aliases": [
+        "pipe organ",
+        "pipe organs"
+      ],
+      "text": "Each pipe in a pipe organ gives the player one pitch with a particular tone color. A flute-like sound across a whole keyboard therefore needs a set of pipes. Add several more tone colors and a concert organ can have thousands of pipes hidden behind the visible ones.",
+      "sources": [
+        "organ"
+      ]
+    },
+    {
+      "id": "gps",
+      "title": "GPS",
+      "aliases": [
+        "gps",
+        "global positioning system"
+      ],
+      "text": "GPS uses signals from navigation satellites orbiting Earth. A receiver in a phone estimates its distance from the satellites whose signals it picks up. Combining distances from at least four satellites lets it work out a position on the ground.",
+      "sources": [
+        "gps"
+      ]
+    },
+    {
+      "id": "blackhole",
+      "title": "Black holes",
+      "aliases": [
+        "black holes",
+        "a black hole",
+        "black hole"
+      ],
+      "text": "A black hole is a region where gravity is so intense that even light cannot escape from inside its boundary. One way to make a black hole is the collapse of a massive star at the end of its life. Black holes can hold many times the mass of the Sun.",
+      "sources": [
+        "blackhole"
+      ]
+    },
+    {
+      "id": "exoplanet",
+      "title": "Exoplanets",
+      "aliases": [
+        "exoplanets",
+        "exoplanet",
+        "transit method"
+      ],
+      "text": "An exoplanet is a planet beyond our solar system. When one passes in front of its star, it blocks a small fraction of the light. Astronomers call this a transit and use the dip in brightness to estimate the size of the planet relative to the star.",
+      "sources": [
+        "exoplanet"
+      ]
+    },
+    {
+      "id": "sun",
+      "title": "The Sun",
+      "aliases": [
+        "the sun",
+        "our sun",
+        "nearest star"
+      ],
+      "text": "The Sun is the nearest star to Earth, a glowing ball of gas about 93 million miles away. That is roughly 400 times the distance to the Moon. Astronomers classify the Sun as a yellow dwarf star, about halfway through its life.",
+      "sources": [
+        "sun"
+      ]
+    },
+    {
+      "id": "moon",
+      "title": "Moon phases",
+      "aliases": [
+        "moon phases",
+        "phases of the moon",
+        "moon’s phases",
+        "lunar phases"
+      ],
+      "text": "The Sun normally lights half of the Moon. As the Moon orbits Earth, our view of that lit half changes, producing phases from a slim crescent to a full disk. The cycle from one new moon to the next takes about 29.5 days.",
+      "sources": [
+        "moon"
+      ]
+    },
+    {
+      "id": "eclipse",
+      "title": "Eclipses",
+      "aliases": [
+        "eclipses",
+        "solar eclipse",
+        "lunar eclipse",
+        "an eclipse"
+      ],
+      "text": "During a solar eclipse, the Moon passes between Earth and the Sun and casts a shadow on Earth. Only places in the darkest part of that shadow see the Sun completely covered. During a lunar eclipse, Earth lies in the middle and its shadow falls on the Moon.",
+      "sources": [
+        "eclipse"
+      ]
+    },
+    {
+      "id": "seasons",
+      "title": "Seasons",
+      "aliases": [
+        "seasons",
+        "earth’s seasons",
+        "summer and winter"
+      ],
+      "text": "Earth’s axis is tilted. As the planet orbits the Sun, the Northern Hemisphere gets more direct sunlight around June, while the Southern Hemisphere gets more direct sunlight around December. That is why summer in one hemisphere coincides with winter in the other.",
+      "sources": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "lightyear",
+      "title": "Light-year",
+      "aliases": [
+        "light-year",
+        "light-years",
+        "light year",
+        "light years"
+      ],
+      "text": "A light-year measures distance. It is the distance light travels in one year, roughly 6 trillion miles. When a telescope picks up light from a star ten light-years away, we see the star as it was ten years ago.",
+      "sources": [
+        "lightyear"
+      ]
+    },
+    {
+      "id": "sky",
+      "title": "Blue sky",
+      "aliases": [
+        "blue sky",
+        "sky blue",
+        "blue skies",
+        "red sunset",
+        "sky red",
+        "sunsets"
+      ],
+      "text": "Air scatters the shorter blue wavelengths of sunlight more strongly than red ones. That scattered light reaches our eyes from across the sky, making it look blue. At sunset the light takes a longer route through the atmosphere, leaving more red and orange in the light coming directly from the Sun.",
+      "sources": [
+        "sky"
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Telescopes",
+      "aliases": [
+        "telescopes",
+        "telescope",
+        "reflecting telescope"
+      ],
+      "text": "A telescope gathers and focuses light from distant objects. A refracting telescope bends light through a lens. Large lenses are heavy and thick glass absorbs some light, so many modern telescopes use curved mirrors to reflect light into focus instead.",
+      "sources": [
+        "scope"
+      ]
+    },
+    {
+      "id": "aurora",
+      "title": "Auroras",
+      "aliases": [
+        "auroras",
+        "aurora borealis",
+        "an aurora",
+        "northern lights",
+        "southern lights"
+      ],
+      "text": "The northern and southern lights appear when energetic particles interact with gases high in the atmosphere. Earth’s magnetic field guides particles toward the polar regions. Oxygen can glow green or red, while nitrogen can give the sky blue and purple light.",
+      "sources": [
+        "aurora"
+      ]
+    },
+    {
+      "id": "comet",
+      "title": "Comets",
+      "aliases": [
+        "comets",
+        "a comet",
+        "comet tails"
+      ],
+      "text": "A comet is a small, icy body orbiting the Sun. As it warms, it releases dust and gas. Sunlight and particles from the Sun push this material outward, making a curved dust tail and a straighter tail of charged gas that points away from the Sun.",
+      "sources": [
+        "comet"
+      ]
+    },
+    {
+      "id": "quakes",
+      "title": "Earthquakes",
+      "aliases": [
+        "earthquakes",
+        "an earthquake",
+        "tectonic plates"
+      ],
+      "text": "Earth’s rigid outer layer is divided into moving tectonic plates. Stress builds up as the plates shift, and rock can suddenly slip along a fracture called a fault. That sudden movement produces the shaking we feel during an earthquake.",
+      "sources": [
+        "quakes"
+      ]
+    },
+    {
+      "id": "galaxy",
+      "title": "Galaxies",
+      "aliases": [
+        "galaxies",
+        "a galaxy",
+        "milky way"
+      ],
+      "text": "A galaxy is a collection of stars, gas and dust held together by gravity. Our solar system occupies a small part of the Milky Way. On a dark night we see a band of that galaxy stretching across the sky because we are looking at it from inside.",
+      "sources": [
+        "galaxy"
+      ]
+    },
+    {
+      "id": "asteroid",
+      "title": "Asteroids",
+      "aliases": [
+        "asteroids",
+        "an asteroid",
+        "asteroid belt"
+      ],
+      "text": "Asteroids are small rocky bodies that orbit the Sun. Many travel in a belt between Mars and Jupiter. The rocks are leftovers from the early solar system that never came together to form a planet.",
+      "sources": [
+        "asteroid"
+      ]
+    }
+  ]
+}
