@@ -1,0 +1,28 @@
+# Candidate operations for a separate training contract. No change to the 66-operation editor.
+@tool.profile-observe core.type of=tool.profile-observe extends=tool.call closed=true
+@tool.profile-observe.axis core.slot of=tool.profile-observe key=axis kind=ref to=profile.axis required=true present=true
+@tool.profile-observe.axis.param tool.param twire="tool.profile-observe" key="axis" position=1 accepts=wire
+@tool.profile-observe.score core.slot of=tool.profile-observe key=score kind=ref to=profile.score required=true present=true
+@tool.profile-observe.score.param tool.param twire="tool.profile-observe" key="score" position=2 accepts=wire
+@tool.profile-observe.source core.slot of=tool.profile-observe key=source kind=ref to=profile.source required=true present=true
+@tool.profile-observe.source.param tool.param twire="tool.profile-observe" key="source" position=3 accepts=wire
+
+@tool.profile-infer core.type of=tool.profile-infer extends=tool.call closed=true
+@tool.profile-infer.axis core.slot of=tool.profile-infer key=axis kind=ref to=profile.axis required=true present=true
+@tool.profile-infer.axis.param tool.param twire="tool.profile-infer" key="axis" position=1 accepts=wire
+@tool.profile-infer.score core.slot of=tool.profile-infer key=score kind=ref to=profile.score required=true present=true
+@tool.profile-infer.score.param tool.param twire="tool.profile-infer" key="score" position=2 accepts=wire
+
+@tool.profile-retract core.type of=tool.profile-retract extends=tool.call closed=true
+@tool.profile-retract.observation core.slot of=tool.profile-retract key=observation kind=ref to=profile.observation required=true present=true
+@tool.profile-retract.observation.param tool.param twire="tool.profile-retract" key="observation" position=1 accepts=wire
+
+@tool.profile-ask core.type of=tool.profile-ask extends=tool.call closed=true
+@tool.profile-ask.action core.slot of=tool.profile-ask key=action kind=ref to=profile.action required=true present=true
+@tool.profile-ask.action.param tool.param twire="tool.profile-ask" key="action" position=1 accepts=wire
+
+@tool.profile-close core.type of=tool.profile-close extends=tool.call closed=true
+@tool.profile-close.question core.slot of=tool.profile-close key=question kind=ref to=profile.question required=true present=true
+@tool.profile-close.question.param tool.param twire="tool.profile-close" key="question" position=1 accepts=wire
+@tool.profile-close.status core.slot of=tool.profile-close key=status kind=ref to=profile.status required=true present=true
+@tool.profile-close.status.param tool.param twire="tool.profile-close" key="status" position=2 accepts=wire

@@ -1,0 +1,12 @@
+{
+  "profile": {
+    "purpose": "Record scores selected by the policy, their origin, the actual questions asked and later corrections.",
+    "alternatives": "dialog.claim stores facts. It cannot distinguish an inferred score from a direct statement or identify the interview question.",
+    "owners": ["interview"]
+  },
+  "interview": {
+    "purpose": "Validate typed interview operations without reading the visitor's words.",
+    "alternatives": "The archived axis detector ranks dimensions but does not emit calls in the common editor menu.",
+    "owners": ["interview"]
+  }
+}

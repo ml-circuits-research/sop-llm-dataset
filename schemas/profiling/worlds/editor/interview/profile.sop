@@ -1,0 +1,39 @@
+# Interview state. Sources identify reader wires by turn and ID, without copying the message.
+@profile.axis core.type of=profile.axis closed=true
+@profile.axis.key core.slot of=profile.axis key=key kind=string required=true
+@profile.axis.group core.slot of=profile.axis key=group kind=string required=true
+
+@profile.score core.type of=profile.score closed=true
+@profile.score.value core.slot of=profile.score key=value kind=integer min=1 max=5 required=true
+
+@profile.action core.type of=profile.action closed=true
+@profile.action.kind core.slot of=profile.action key=kind enum=continue enum=switch enum=resume required=true
+
+@profile.status core.type of=profile.status closed=true
+@profile.status.kind core.slot of=profile.status key=kind enum=answered enum=declined required=true
+
+@profile.source core.type of=profile.source closed=true
+@profile.source.turn core.slot of=profile.source key=turn kind=integer min=1 required=true
+@profile.source.wire core.slot of=profile.source key=wire kind=string required=true
+
+@profile.question core.type of=profile.question closed=true
+@profile.question.turn core.slot of=profile.question key=turn kind=integer min=0 required=true
+@profile.question.prompt core.slot of=profile.question key=prompt kind=string required=true
+@profile.question.axis core.slot of=profile.question key=axis kind=ref to=profile.axis
+
+@profile.answer core.type of=profile.answer closed=true
+@profile.answer.turn core.slot of=profile.answer key=turn kind=integer min=1 required=true
+@profile.answer.question core.slot of=profile.answer key=question kind=ref to=profile.question required=true
+@profile.answer.status core.slot of=profile.answer key=status kind=ref to=profile.status required=true
+
+@profile.observation core.type of=profile.observation closed=true
+@profile.observation.turn core.slot of=profile.observation key=turn kind=integer min=1 required=true
+@profile.observation.axis core.slot of=profile.observation key=axis kind=ref to=profile.axis required=true
+@profile.observation.score core.slot of=profile.observation key=score kind=ref to=profile.score required=true
+@profile.observation.basis core.slot of=profile.observation key=basis enum=stated enum=inferred required=true
+@profile.observation.source core.slot of=profile.observation key=source kind=ref to=profile.source
+@profile.observation.answer core.slot of=profile.observation key=answer kind=ref to=profile.answer
+
+@profile.retraction core.type of=profile.retraction closed=true
+@profile.retraction.turn core.slot of=profile.retraction key=turn kind=integer min=1 required=true
+@profile.retraction.observation core.slot of=profile.retraction key=observation kind=ref to=profile.observation required=true

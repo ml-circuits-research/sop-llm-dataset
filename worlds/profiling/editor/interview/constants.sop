@@ -1,0 +1,10 @@
+@score.1 profile.score value=1
+@score.2 profile.score value=2
+@score.3 profile.score value=3
+@score.4 profile.score value=4
+@score.5 profile.score value=5
+@action.continue profile.action kind=continue
+@action.switch profile.action kind=switch
+@action.resume profile.action kind=resume
+@status.answered profile.status kind=answered
+@status.declined profile.status kind=declined
