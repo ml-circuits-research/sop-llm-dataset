@@ -1,6 +1,6 @@
 # Signed profile observations · v3
 
-[Evaluation inputs and reproduction](https://github.com/ml-circuits-research/nlu-demo/tree/main/benchmarks/webmeet/credibility) · [Training code](https://github.com/ml-circuits-research/wireVM-webmeet/tree/main/models/profiling/training)
+[Evaluation inputs and reproduction](https://github.com/ml-circuits-research/nlu-demo/tree/main/benchmarks/webmeet/protocols/credibility) · [Training code](https://github.com/ml-circuits-research/wireVM-webmeet/tree/main/models/profiling/training)
 
 The 2,802 distinct v2 messages are retained. Two new sources supply 3,342 additional English messages. These are fictional people and intended directions, with no clinical or psychometric validation. The message can express more than one trait or none.
 
