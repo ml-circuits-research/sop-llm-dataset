@@ -1,0 +1,4234 @@
+{
+  "cohort": "live-v1",
+  "collector": "gpu-08d6609695c1",
+  "writer": "claude-opus-5-5",
+  "writerJob": "job-2aed7ca035e0",
+  "labeler": "gpt-6.2-sol",
+  "labelerJob": "job-a1cfb51bdbbb",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "split": "train",
+  "collection": {
+    "planned": 98,
+    "attempts": 98,
+    "unattempted": 0,
+    "writerStops": {
+      "end_turn": 98
+    },
+    "readerErrors": {},
+    "ratings": 69,
+    "committed": 98,
+    "archivedForCompleteHistories": 98,
+    "discardedPrefixTurns": 0,
+    "completedSessions": 6,
+    "sessionLengths": {
+      "8": 1,
+      "10": 1,
+      "14": 1,
+      "16": 1,
+      "20": 1,
+      "30": 1
+    },
+    "failures": []
+  },
+  "sessions": [
+    {
+      "id": "live-001",
+      "visitor": "adaptive-data-005",
+      "completed": true,
+      "planned": 10,
+      "committed": 10,
+      "stops": [
+        198,
+        213,
+        240,
+        343,
+        350,
+        417,
+        486,
+        478,
+        539,
+        602
+      ],
+      "detours": [
+        {
+          "index": 3,
+          "kind": "draw",
+          "question": "profile.question.2.1",
+          "closedAt": 4
+        },
+        {
+          "index": 5,
+          "kind": "knowledge",
+          "question": "profile.question.4.1",
+          "closedAt": 6
+        },
+        {
+          "index": 8,
+          "kind": "draw",
+          "question": "profile.question.7.3",
+          "closedAt": 9
+        }
+      ],
+      "lastPending": "profile.question.10.3",
+      "sourceReferenceCount": 8,
+      "statistics": {
+        "replies": 10,
+        "kinds": {
+          "answer": 3,
+          "both": 4,
+          "draw": 2,
+          "knowledge": 1
+        },
+        "calls": 26,
+        "decisionsIncludingStop": 36,
+        "startPositions": {
+          "min": 177,
+          "median": 336,
+          "p95": 574,
+          "max": 574,
+          "mean": 366.8
+        },
+        "stopPositions": {
+          "min": 198,
+          "median": 350,
+          "p95": 602,
+          "max": 602,
+          "mean": 386.6
+        },
+        "stopExceeds": {
+          "256": 7,
+          "512": 2,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "drawingEdits": {
+          "colour": 3,
+          "connect": 2,
+          "node": 3
+        },
+        "answered": 7,
+        "intendedAxes": 10,
+        "optionalAxes": 3,
+        "noObservation": 5,
+        "observationsPerAnswer": {
+          "0": 5,
+          "1": 2
+        },
+        "meanObservations": 0.28571,
+        "stated": 2,
+        "inferred": 0,
+        "retained": 2,
+        "proposals": 16,
+        "loggedRejections": {
+          "disagree": 5,
+          "noReference": 9
+        },
+        "auditedRejections": {
+          "disagree": 1,
+          "missingAssignedReference": 4,
+          "noReference": 9
+        },
+        "missingPrimary": 4,
+        "missingSecondary": 2,
+        "deferred": 3,
+        "answeredAfterDetour": 3
+      }
+    },
+    {
+      "id": "live-002",
+      "visitor": "adaptive-data-014",
+      "completed": true,
+      "planned": 16,
+      "committed": 16,
+      "stops": [
+        168,
+        214,
+        312,
+        303,
+        377,
+        405,
+        473,
+        506,
+        510,
+        577,
+        651,
+        681,
+        749,
+        775,
+        806,
+        899
+      ],
+      "detours": [
+        {
+          "index": 4,
+          "kind": "draw",
+          "question": "profile.question.3.1",
+          "closedAt": 5
+        },
+        {
+          "index": 6,
+          "kind": "knowledge",
+          "question": "profile.question.5.1",
+          "closedAt": 7
+        },
+        {
+          "index": 9,
+          "kind": "draw",
+          "question": "profile.question.8.1",
+          "closedAt": 10
+        },
+        {
+          "index": 14,
+          "kind": "draw",
+          "question": "profile.question.13.1",
+          "closedAt": 15
+        }
+      ],
+      "lastPending": "profile.question.16.1",
+      "sourceReferenceCount": 8,
+      "statistics": {
+        "replies": 16,
+        "kinds": {
+          "answer": 6,
+          "both": 6,
+          "draw": 3,
+          "knowledge": 1
+        },
+        "calls": 42,
+        "decisionsIncludingStop": 58,
+        "startPositions": {
+          "min": 150,
+          "median": 487,
+          "p95": 871,
+          "max": 871,
+          "mean": 504.3125
+        },
+        "stopPositions": {
+          "min": 168,
+          "median": 506,
+          "p95": 899,
+          "max": 899,
+          "mean": 525.375
+        },
+        "stopExceeds": {
+          "256": 14,
+          "512": 7,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "drawingEdits": {
+          "colour": 1,
+          "connect": 7,
+          "node": 8
+        },
+        "answered": 12,
+        "intendedAxes": 19,
+        "optionalAxes": 7,
+        "noObservation": 12,
+        "observationsPerAnswer": {
+          "0": 12
+        },
+        "meanObservations": 0.0,
+        "stated": 0,
+        "inferred": 0,
+        "retained": 0,
+        "proposals": 18,
+        "loggedRejections": {
+          "disagree": 8,
+          "noReference": 10
+        },
+        "auditedRejections": {
+          "missingAssignedReference": 8,
+          "noReference": 10
+        },
+        "missingPrimary": 10,
+        "missingSecondary": 6,
+        "deferred": 4,
+        "answeredAfterDetour": 4
+      }
+    },
+    {
+      "id": "live-003",
+      "visitor": "adaptive-data-040",
+      "completed": true,
+      "planned": 8,
+      "committed": 8,
+      "stops": [
+        165,
+        183,
+        239,
+        263,
+        373,
+        347,
+        407,
+        483
+      ],
+      "detours": [
+        {
+          "index": 2,
+          "kind": "knowledge",
+          "question": "profile.question.1.3",
+          "closedAt": 3
+        },
+        {
+          "index": 4,
+          "kind": "draw",
+          "question": "profile.question.3.1",
+          "closedAt": 5
+        },
+        {
+          "index": 6,
+          "kind": "draw",
+          "question": "profile.question.5.1",
+          "closedAt": 7
+        }
+      ],
+      "lastPending": "profile.question.8.1",
+      "sourceReferenceCount": 7,
+      "statistics": {
+        "replies": 8,
+        "kinds": {
+          "answer": 2,
+          "both": 3,
+          "draw": 2,
+          "knowledge": 1
+        },
+        "calls": 22,
+        "decisionsIncludingStop": 30,
+        "startPositions": {
+          "min": 140,
+          "median": 249,
+          "p95": 455,
+          "max": 455,
+          "mean": 287.25
+        },
+        "stopPositions": {
+          "min": 165,
+          "median": 263,
+          "p95": 483,
+          "max": 483,
+          "mean": 307.5
+        },
+        "stopExceeds": {
+          "256": 5,
+          "512": 0,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "drawingEdits": {
+          "connect": 4,
+          "node": 5
+        },
+        "answered": 5,
+        "intendedAxes": 8,
+        "optionalAxes": 3,
+        "noObservation": 4,
+        "observationsPerAnswer": {
+          "0": 4,
+          "1": 1
+        },
+        "meanObservations": 0.2,
+        "stated": 1,
+        "inferred": 0,
+        "retained": 1,
+        "proposals": 13,
+        "loggedRejections": {
+          "disagree": 4,
+          "noReference": 8
+        },
+        "auditedRejections": {
+          "disagree": 2,
+          "missingAssignedReference": 2,
+          "noReference": 8
+        },
+        "missingPrimary": 1,
+        "missingSecondary": 3,
+        "deferred": 3,
+        "answeredAfterDetour": 3
+      }
+    },
+    {
+      "id": "live-004",
+      "visitor": "adaptive-data-059",
+      "completed": true,
+      "planned": 14,
+      "committed": 14,
+      "stops": [
+        168,
+        232,
+        235,
+        303,
+        383,
+        432,
+        505,
+        518,
+        559,
+        636,
+        664,
+        684,
+        745,
+        822
+      ],
+      "detours": [
+        {
+          "index": 3,
+          "kind": "draw",
+          "question": "profile.question.2.1",
+          "closedAt": 4
+        },
+        {
+          "index": 8,
+          "kind": "draw",
+          "question": "profile.question.7.1",
+          "closedAt": 10
+        },
+        {
+          "index": 9,
+          "kind": "knowledge",
+          "question": "profile.question.7.1",
+          "closedAt": 10
+        },
+        {
+          "index": 12,
+          "kind": "draw",
+          "question": "profile.question.11.1",
+          "closedAt": 13
+        }
+      ],
+      "lastPending": "profile.question.14.1",
+      "sourceReferenceCount": 10,
+      "statistics": {
+        "replies": 14,
+        "kinds": {
+          "answer": 5,
+          "both": 5,
+          "draw": 3,
+          "knowledge": 1
+        },
+        "calls": 36,
+        "decisionsIncludingStop": 50,
+        "startPositions": {
+          "min": 151,
+          "median": 473,
+          "p95": 788,
+          "max": 788,
+          "mean": 470.6429
+        },
+        "stopPositions": {
+          "min": 168,
+          "median": 505,
+          "p95": 822,
+          "max": 822,
+          "mean": 491.8571
+        },
+        "stopExceeds": {
+          "256": 11,
+          "512": 7,
+          "1024": 0,
+          "2048": 0,
+          "4096": 0
+        },
+        "drawingEdits": {
+          "connect": 7,
+          "node": 7
+        },
+        "answered": 10,
+        "intendedAxes": 14,
+        "optionalAxes": 4,
+        "noObservation": 10,
+        "observationsPerAnswer": {
+          "0": 10
+        },
+        "meanObservations": 0.0,
+        "stated": 0,
+        "inferred": 0,
+        "retained": 0,
+        "proposals": 31,
+        "loggedRejections": {
+          "disagree": 9,
+          "noReference": 22
+        },
+        "auditedRejections": {
+          "disagree": 2,
+          "missingAssignedReference": 7,
+          "noReference": 22
+        },
+        "missingPrimary": 7,
+        "missingSecondary": 2,
+        "deferred": 4,
+        "answeredAfterDetour": 3
+      }
+    },
+    {
+      "id": "live-005",
+      "visitor": "adaptive-data-093",
+      "completed": true,
+      "planned": 20,
+      "committed": 20,
+      "stops": [
+        202,
+        208,
+        244,
+        355,
+        367,
+        399,
+        458,
+        535,
+        527,
+        606,
+        668,
+        627,
+        723,
+        763,
+        797,
+        829,
+        917,
+        949,
+        958,
+        1050
+      ],
+      "detours": [
+        {
+          "index": 3,
+          "kind": "draw",
+          "question": "profile.question.2.1",
+          "closedAt": 4
+        },
+        {
+          "index": 6,
+          "kind": "draw",
+          "question": "profile.question.5.3",
+          "closedAt": 7
+        },
+        {
+          "index": 9,
+          "kind": "knowledge",
+          "question": "profile.question.8.1",
+          "closedAt": 10
+        },
+        {
+          "index": 12,
+          "kind": "draw",
+          "question": "profile.question.11.1",
+          "closedAt": 13
+        },
+        {
+          "index": 16,
+          "kind": "draw",
+          "question": "profile.question.15.1",
+          "closedAt": 17
+        },
+        {
+          "index": 19,
+          "kind": "draw",
+          "question": "profile.question.18.1",
+          "closedAt": 20
+        }
+      ],
+      "lastPending": "profile.question.20.1",
+      "sourceReferenceCount": 7,
+      "statistics": {
+        "replies": 20,
+        "kinds": {
+          "answer": 7,
+          "both": 7,
+          "draw": 5,
+          "knowledge": 1
+        },
+        "calls": 52,
+        "decisionsIncludingStop": 72,
+        "startPositions": {
+          "min": 177,
+          "median": 585,
+          "p95": 944,
+          "max": 1024,
+          "mean": 588.55
+        },
+        "stopPositions": {
+          "min": 202,
+          "median": 606,
+          "p95": 958,
+          "max": 1050,
+          "mean": 609.1
+        },
+        "stopExceeds": {
+          "256": 17,
+          "512": 13,
+          "1024": 1,
+          "2048": 0,
+          "4096": 0
+        },
+        "drawingEdits": {
+          "colour": 4,
+          "connect": 8,
+          "node": 9
+        },
+        "answered": 14,
+        "intendedAxes": 21,
+        "optionalAxes": 7,
+        "noObservation": 13,
+        "observationsPerAnswer": {
+          "0": 13,
+          "1": 1
+        },
+        "meanObservations": 0.07143,
+        "stated": 1,
+        "inferred": 0,
+        "retained": 1,
+        "proposals": 29,
+        "loggedRejections": {
+          "disagree": 9,
+          "noReference": 19
+        },
+        "auditedRejections": {
+          "disagree": 3,
+          "missingAssignedReference": 6,
+          "noReference": 19
+        },
+        "missingPrimary": 8,
+        "missingSecondary": 5,
+        "deferred": 6,
+        "answeredAfterDetour": 6
+      }
+    },
+    {
+      "id": "live-006",
+      "visitor": "adaptive-data-215",
+      "completed": true,
+      "planned": 30,
+      "committed": 30,
+      "stops": [
+        170,
+        236,
+        242,
+        308,
+        374,
+        364,
+        436,
+        499,
+        534,
+        535,
+        635,
+        686,
+        697,
+        756,
+        818,
+        821,
+        880,
+        932,
+        986,
+        994,
+        1074,
+        1101,
+        1122,
+        1194,
+        1223,
+        1203,
+        1298,
+        1345,
+        1370,
+        1434
+      ],
+      "detours": [
+        {
+          "index": 3,
+          "kind": "draw",
+          "question": "profile.question.2.2",
+          "closedAt": 4
+        },
+        {
+          "index": 6,
+          "kind": "draw",
+          "question": "profile.question.5.3",
+          "closedAt": 7
+        },
+        {
+          "index": 10,
+          "kind": "draw",
+          "question": "profile.question.9.1",
+          "closedAt": 11
+        },
+        {
+          "index": 13,
+          "kind": "knowledge",
+          "question": "profile.question.12.1",
+          "closedAt": 14
+        },
+        {
+          "index": 16,
+          "kind": "draw",
+          "question": "profile.question.15.1",
+          "closedAt": 17
+        },
+        {
+          "index": 20,
+          "kind": "draw",
+          "question": "profile.question.19.3",
+          "closedAt": 21
+        },
+        {
+          "index": 23,
+          "kind": "draw",
+          "question": "profile.question.22.3",
+          "closedAt": 24
+        },
+        {
+          "index": 26,
+          "kind": "draw",
+          "question": "profile.question.25.3",
+          "closedAt": 27
+        },
+        {
+          "index": 29,
+          "kind": "draw",
+          "question": "profile.question.28.1",
+          "closedAt": 30
+        }
+      ],
+      "lastPending": "profile.question.30.1",
+      "sourceReferenceCount": 8,
+      "statistics": {
+        "replies": 30,
+        "kinds": {
+          "answer": 12,
+          "both": 9,
+          "draw": 8,
+          "knowledge": 1
+        },
+        "calls": 73,
+        "decisionsIncludingStop": 103,
+        "startPositions": {
+          "min": 153,
+          "median": 791,
+          "p95": 1356,
+          "max": 1418,
+          "mean": 790.2
+        },
+        "stopPositions": {
+          "min": 170,
+          "median": 818,
+          "p95": 1370,
+          "max": 1434,
+          "mean": 808.9
+        },
+        "stopExceeds": {
+          "256": 27,
+          "512": 22,
+          "1024": 10,
+          "2048": 0,
+          "4096": 0
+        },
+        "drawingEdits": {
+          "colour": 7,
+          "connect": 9,
+          "node": 7,
+          "rename": 1
+        },
+        "answered": 21,
+        "intendedAxes": 31,
+        "optionalAxes": 10,
+        "noObservation": 16,
+        "observationsPerAnswer": {
+          "0": 16,
+          "1": 5
+        },
+        "meanObservations": 0.2381,
+        "stated": 4,
+        "inferred": 1,
+        "retained": 5,
+        "proposals": 51,
+        "loggedRejections": {
+          "disagree": 13,
+          "noReference": 33
+        },
+        "auditedRejections": {
+          "missingAssignedReference": 13,
+          "noReference": 33
+        },
+        "missingPrimary": 14,
+        "missingSecondary": 7,
+        "deferred": 9,
+        "answeredAfterDetour": 9
+      }
+    }
+  ],
+  "completeSessions": {
+    "replies": 98,
+    "kinds": {
+      "answer": 35,
+      "both": 34,
+      "draw": 23,
+      "knowledge": 6
+    },
+    "calls": 251,
+    "decisionsIncludingStop": 349,
+    "startPositions": {
+      "min": 140,
+      "median": 504,
+      "p95": 1197,
+      "max": 1418,
+      "mean": 572.4592
+    },
+    "stopPositions": {
+      "min": 165,
+      "median": 527,
+      "p95": 1223,
+      "max": 1434,
+      "mean": 592.5204
+    },
+    "stopExceeds": {
+      "256": 81,
+      "512": 51,
+      "1024": 11,
+      "2048": 0,
+      "4096": 0
+    },
+    "drawingEdits": {
+      "colour": 15,
+      "connect": 37,
+      "node": 39,
+      "rename": 1
+    },
+    "answered": 69,
+    "intendedAxes": 103,
+    "optionalAxes": 34,
+    "noObservation": 60,
+    "observationsPerAnswer": {
+      "0": 60,
+      "1": 9
+    },
+    "meanObservations": 0.13043,
+    "stated": 8,
+    "inferred": 1,
+    "retained": 9,
+    "proposals": 158,
+    "loggedRejections": {
+      "disagree": 48,
+      "noReference": 101
+    },
+    "auditedRejections": {
+      "disagree": 8,
+      "missingAssignedReference": 40,
+      "noReference": 101
+    },
+    "missingPrimary": 44,
+    "missingSecondary": 25,
+    "deferred": 29,
+    "answeredAfterDetour": 28
+  },
+  "perKind": {
+    "answer": {
+      "replies": 35,
+      "kinds": {
+        "answer": 35
+      },
+      "calls": 73,
+      "decisionsIncludingStop": 108,
+      "startPositions": {
+        "min": 150,
+        "median": 521,
+        "p95": 1278,
+        "max": 1418,
+        "mean": 585.0286
+      },
+      "stopPositions": {
+        "min": 168,
+        "median": 539,
+        "p95": 1298,
+        "max": 1434,
+        "mean": 603.8
+      },
+      "stopExceeds": {
+        "256": 29,
+        "512": 19,
+        "1024": 4,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {},
+      "answered": 35,
+      "intendedAxes": 51,
+      "optionalAxes": 16,
+      "noObservation": 32,
+      "observationsPerAnswer": {
+        "0": 32,
+        "1": 3
+      },
+      "meanObservations": 0.08571,
+      "stated": 3,
+      "inferred": 0,
+      "retained": 3,
+      "proposals": 79,
+      "loggedRejections": {
+        "disagree": 27,
+        "noReference": 49
+      },
+      "auditedRejections": {
+        "disagree": 5,
+        "missingAssignedReference": 22,
+        "noReference": 49
+      },
+      "missingPrimary": 23,
+      "missingSecondary": 11,
+      "deferred": 0,
+      "answeredAfterDetour": 19
+    },
+    "both": {
+      "replies": 34,
+      "kinds": {
+        "both": 34
+      },
+      "calls": 126,
+      "decisionsIncludingStop": 160,
+      "startPositions": {
+        "min": 140,
+        "median": 473,
+        "p95": 1197,
+        "max": 1323,
+        "mean": 564.2941
+      },
+      "stopPositions": {
+        "min": 165,
+        "median": 505,
+        "p95": 1223,
+        "max": 1345,
+        "mean": 592.7059
+      },
+      "stopExceeds": {
+        "256": 28,
+        "512": 17,
+        "1024": 4,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 9,
+        "connect": 19,
+        "node": 23,
+        "rename": 1
+      },
+      "answered": 34,
+      "intendedAxes": 52,
+      "optionalAxes": 18,
+      "noObservation": 28,
+      "observationsPerAnswer": {
+        "0": 28,
+        "1": 6
+      },
+      "meanObservations": 0.17647,
+      "stated": 5,
+      "inferred": 1,
+      "retained": 6,
+      "proposals": 79,
+      "loggedRejections": {
+        "disagree": 21,
+        "noReference": 52
+      },
+      "auditedRejections": {
+        "disagree": 3,
+        "missingAssignedReference": 18,
+        "noReference": 52
+      },
+      "missingPrimary": 21,
+      "missingSecondary": 14,
+      "deferred": 0,
+      "answeredAfterDetour": 9
+    },
+    "draw": {
+      "replies": 23,
+      "kinds": {
+        "draw": 23
+      },
+      "calls": 40,
+      "decisionsIncludingStop": 63,
+      "startPositions": {
+        "min": 221,
+        "median": 504,
+        "p95": 1197,
+        "max": 1356,
+        "mean": 599.4348
+      },
+      "stopPositions": {
+        "min": 235,
+        "median": 518,
+        "p95": 1203,
+        "max": 1370,
+        "mean": 611.3478
+      },
+      "stopExceeds": {
+        "256": 19,
+        "512": 12,
+        "1024": 3,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 6,
+        "connect": 18,
+        "node": 16
+      },
+      "answered": 0,
+      "intendedAxes": 0,
+      "optionalAxes": 0,
+      "noObservation": 0,
+      "observationsPerAnswer": {},
+      "meanObservations": null,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 0,
+      "loggedRejections": {},
+      "auditedRejections": {},
+      "missingPrimary": 0,
+      "missingSecondary": 0,
+      "deferred": 23,
+      "answeredAfterDetour": 0
+    },
+    "knowledge": {
+      "replies": 6,
+      "kinds": {
+        "knowledge": 6
+      },
+      "calls": 12,
+      "decisionsIncludingStop": 18,
+      "startPositions": {
+        "min": 173,
+        "median": 395,
+        "p95": 689,
+        "max": 689,
+        "mean": 442.0
+      },
+      "stopPositions": {
+        "min": 183,
+        "median": 405,
+        "p95": 697,
+        "max": 697,
+        "mean": 453.5
+      },
+      "stopExceeds": {
+        "256": 5,
+        "512": 3,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {},
+      "answered": 0,
+      "intendedAxes": 0,
+      "optionalAxes": 0,
+      "noObservation": 0,
+      "observationsPerAnswer": {},
+      "meanObservations": null,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 0,
+      "loggedRejections": {},
+      "auditedRejections": {},
+      "missingPrimary": 0,
+      "missingSecondary": 0,
+      "deferred": 6,
+      "answeredAfterDetour": 0
+    }
+  },
+  "perPositionBucket": {
+    "1-256": {
+      "replies": 17,
+      "kinds": {
+        "answer": 6,
+        "both": 6,
+        "draw": 4,
+        "knowledge": 1
+      },
+      "calls": 42,
+      "decisionsIncludingStop": 59,
+      "startPositions": {
+        "min": 140,
+        "median": 191,
+        "p95": 230,
+        "max": 230,
+        "mean": 190.5882
+      },
+      "stopPositions": {
+        "min": 165,
+        "median": 213,
+        "p95": 244,
+        "max": 244,
+        "mean": 209.2353
+      },
+      "stopExceeds": {
+        "256": 0,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 4,
+        "node": 10
+      },
+      "answered": 12,
+      "intendedAxes": 19,
+      "optionalAxes": 7,
+      "noObservation": 10,
+      "observationsPerAnswer": {
+        "0": 10,
+        "1": 2
+      },
+      "meanObservations": 0.16667,
+      "stated": 1,
+      "inferred": 1,
+      "retained": 2,
+      "proposals": 22,
+      "loggedRejections": {
+        "disagree": 4,
+        "noReference": 16
+      },
+      "auditedRejections": {
+        "disagree": 3,
+        "missingAssignedReference": 1,
+        "noReference": 16
+      },
+      "missingPrimary": 3,
+      "missingSecondary": 5,
+      "deferred": 5,
+      "answeredAfterDetour": 1
+    },
+    "257-512": {
+      "replies": 30,
+      "kinds": {
+        "answer": 10,
+        "both": 11,
+        "draw": 7,
+        "knowledge": 2
+      },
+      "calls": 83,
+      "decisionsIncludingStop": 113,
+      "startPositions": {
+        "min": 249,
+        "median": 352,
+        "p95": 487,
+        "max": 496,
+        "mean": 378.4667
+      },
+      "stopPositions": {
+        "min": 263,
+        "median": 383,
+        "p95": 506,
+        "max": 510,
+        "mean": 400.5333
+      },
+      "stopExceeds": {
+        "256": 30,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 4,
+        "connect": 15,
+        "node": 15
+      },
+      "answered": 21,
+      "intendedAxes": 31,
+      "optionalAxes": 10,
+      "noObservation": 18,
+      "observationsPerAnswer": {
+        "0": 18,
+        "1": 3
+      },
+      "meanObservations": 0.14286,
+      "stated": 3,
+      "inferred": 0,
+      "retained": 3,
+      "proposals": 55,
+      "loggedRejections": {
+        "disagree": 19,
+        "noReference": 33
+      },
+      "auditedRejections": {
+        "disagree": 3,
+        "missingAssignedReference": 16,
+        "noReference": 33
+      },
+      "missingPrimary": 15,
+      "missingSecondary": 5,
+      "deferred": 9,
+      "answeredAfterDetour": 11
+    },
+    "513-1024": {
+      "replies": 40,
+      "kinds": {
+        "answer": 15,
+        "both": 13,
+        "draw": 9,
+        "knowledge": 3
+      },
+      "calls": 100,
+      "decisionsIncludingStop": 140,
+      "startPositions": {
+        "min": 500,
+        "median": 689,
+        "p95": 944,
+        "max": 988,
+        "mean": 707.3
+      },
+      "stopPositions": {
+        "min": 518,
+        "median": 697,
+        "p95": 958,
+        "max": 994,
+        "mean": 727.0
+      },
+      "stopExceeds": {
+        "256": 40,
+        "512": 40,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 6,
+        "connect": 16,
+        "node": 13,
+        "rename": 1
+      },
+      "answered": 28,
+      "intendedAxes": 42,
+      "optionalAxes": 14,
+      "noObservation": 26,
+      "observationsPerAnswer": {
+        "0": 26,
+        "1": 2
+      },
+      "meanObservations": 0.07143,
+      "stated": 2,
+      "inferred": 0,
+      "retained": 2,
+      "proposals": 58,
+      "loggedRejections": {
+        "disagree": 20,
+        "noReference": 36
+      },
+      "auditedRejections": {
+        "disagree": 2,
+        "missingAssignedReference": 18,
+        "noReference": 36
+      },
+      "missingPrimary": 21,
+      "missingSecondary": 12,
+      "deferred": 12,
+      "answeredAfterDetour": 11
+    },
+    "1025-2048": {
+      "replies": 11,
+      "kinds": {
+        "answer": 4,
+        "both": 4,
+        "draw": 3
+      },
+      "calls": 26,
+      "decisionsIncludingStop": 37,
+      "startPositions": {
+        "min": 1024,
+        "median": 1197,
+        "p95": 1418,
+        "max": 1418,
+        "mean": 1201.3636
+      },
+      "stopPositions": {
+        "min": 1050,
+        "median": 1203,
+        "p95": 1434,
+        "max": 1434,
+        "mean": 1219.4545
+      },
+      "stopExceeds": {
+        "256": 11,
+        "512": 11,
+        "1024": 11,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 5,
+        "connect": 2,
+        "node": 1
+      },
+      "answered": 8,
+      "intendedAxes": 11,
+      "optionalAxes": 3,
+      "noObservation": 6,
+      "observationsPerAnswer": {
+        "0": 6,
+        "1": 2
+      },
+      "meanObservations": 0.25,
+      "stated": 2,
+      "inferred": 0,
+      "retained": 2,
+      "proposals": 23,
+      "loggedRejections": {
+        "disagree": 5,
+        "noReference": 16
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 5,
+        "noReference": 16
+      },
+      "missingPrimary": 5,
+      "missingSecondary": 3,
+      "deferred": 3,
+      "answeredAfterDetour": 5
+    },
+    "2049-4096": {
+      "replies": 0
+    }
+  },
+  "byTurn": {
+    "1": {
+      "replies": 6,
+      "kinds": {
+        "answer": 3,
+        "both": 3
+      },
+      "calls": 16,
+      "decisionsIncludingStop": 22,
+      "startPositions": {
+        "min": 140,
+        "median": 151,
+        "p95": 177,
+        "max": 177,
+        "mean": 158.0
+      },
+      "stopPositions": {
+        "min": 165,
+        "median": 168,
+        "p95": 202,
+        "max": 202,
+        "mean": 178.5
+      },
+      "stopExceeds": {
+        "256": 0,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "node": 3
+      },
+      "answered": 6,
+      "intendedAxes": 12,
+      "optionalAxes": 6,
+      "noObservation": 5,
+      "observationsPerAnswer": {
+        "0": 5,
+        "1": 1
+      },
+      "meanObservations": 0.16667,
+      "stated": 1,
+      "inferred": 0,
+      "retained": 1,
+      "proposals": 10,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 7
+      },
+      "auditedRejections": {
+        "disagree": 2,
+        "noReference": 7
+      },
+      "missingPrimary": 0,
+      "missingSecondary": 4,
+      "deferred": 0,
+      "answeredAfterDetour": 0
+    },
+    "2": {
+      "replies": 6,
+      "kinds": {
+        "answer": 2,
+        "both": 3,
+        "knowledge": 1
+      },
+      "calls": 16,
+      "decisionsIncludingStop": 22,
+      "startPositions": {
+        "min": 173,
+        "median": 191,
+        "p95": 214,
+        "max": 214,
+        "mean": 194.3333
+      },
+      "stopPositions": {
+        "min": 183,
+        "median": 213,
+        "p95": 236,
+        "max": 236,
+        "mean": 214.3333
+      },
+      "stopExceeds": {
+        "256": 0,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "node": 3
+      },
+      "answered": 5,
+      "intendedAxes": 5,
+      "optionalAxes": 0,
+      "noObservation": 4,
+      "observationsPerAnswer": {
+        "0": 4,
+        "1": 1
+      },
+      "meanObservations": 0.2,
+      "stated": 0,
+      "inferred": 1,
+      "retained": 1,
+      "proposals": 8,
+      "loggedRejections": {
+        "disagree": 1,
+        "noReference": 6
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 1,
+        "noReference": 6
+      },
+      "missingPrimary": 3,
+      "missingSecondary": 0,
+      "deferred": 1,
+      "answeredAfterDetour": 0
+    },
+    "3": {
+      "replies": 6,
+      "kinds": {
+        "answer": 1,
+        "both": 1,
+        "draw": 4
+      },
+      "calls": 14,
+      "decisionsIncludingStop": 20,
+      "startPositions": {
+        "min": 221,
+        "median": 226,
+        "p95": 279,
+        "max": 279,
+        "mean": 234.1667
+      },
+      "stopPositions": {
+        "min": 235,
+        "median": 240,
+        "p95": 312,
+        "max": 312,
+        "mean": 252.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 5,
+        "node": 5
+      },
+      "answered": 2,
+      "intendedAxes": 4,
+      "optionalAxes": 2,
+      "noObservation": 2,
+      "observationsPerAnswer": {
+        "0": 2
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 5,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 3
+      },
+      "auditedRejections": {
+        "disagree": 1,
+        "missingAssignedReference": 1,
+        "noReference": 3
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 2,
+      "deferred": 4,
+      "answeredAfterDetour": 1
+    },
+    "4": {
+      "replies": 6,
+      "kinds": {
+        "answer": 2,
+        "both": 2,
+        "draw": 2
+      },
+      "calls": 16,
+      "decisionsIncludingStop": 22,
+      "startPositions": {
+        "min": 249,
+        "median": 289,
+        "p95": 325,
+        "max": 325,
+        "mean": 293.0
+      },
+      "stopPositions": {
+        "min": 263,
+        "median": 303,
+        "p95": 355,
+        "max": 355,
+        "mean": 312.5
+      },
+      "stopExceeds": {
+        "256": 6,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 4,
+        "node": 4
+      },
+      "answered": 4,
+      "intendedAxes": 4,
+      "optionalAxes": 0,
+      "noObservation": 4,
+      "observationsPerAnswer": {
+        "0": 4
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 12,
+      "loggedRejections": {
+        "disagree": 4,
+        "noReference": 8
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 4,
+        "noReference": 8
+      },
+      "missingPrimary": 4,
+      "missingSecondary": 0,
+      "deferred": 2,
+      "answeredAfterDetour": 4
+    },
+    "5": {
+      "replies": 6,
+      "kinds": {
+        "answer": 2,
+        "both": 3,
+        "knowledge": 1
+      },
+      "calls": 20,
+      "decisionsIncludingStop": 26,
+      "startPositions": {
+        "min": 336,
+        "median": 338,
+        "p95": 352,
+        "max": 352,
+        "mean": 341.5
+      },
+      "stopPositions": {
+        "min": 350,
+        "median": 373,
+        "p95": 383,
+        "max": 383,
+        "mean": 370.6667
+      },
+      "stopExceeds": {
+        "256": 6,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 3,
+        "node": 3
+      },
+      "answered": 5,
+      "intendedAxes": 10,
+      "optionalAxes": 5,
+      "noObservation": 3,
+      "observationsPerAnswer": {
+        "0": 3,
+        "1": 2
+      },
+      "meanObservations": 0.4,
+      "stated": 2,
+      "inferred": 0,
+      "retained": 2,
+      "proposals": 17,
+      "loggedRejections": {
+        "disagree": 5,
+        "noReference": 10
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 5,
+        "noReference": 10
+      },
+      "missingPrimary": 3,
+      "missingSecondary": 3,
+      "deferred": 1,
+      "answeredAfterDetour": 2
+    },
+    "6": {
+      "replies": 6,
+      "kinds": {
+        "answer": 2,
+        "draw": 3,
+        "knowledge": 1
+      },
+      "calls": 13,
+      "decisionsIncludingStop": 19,
+      "startPositions": {
+        "min": 333,
+        "median": 379,
+        "p95": 415,
+        "max": 415,
+        "mean": 377.6667
+      },
+      "stopPositions": {
+        "min": 347,
+        "median": 399,
+        "p95": 432,
+        "max": 432,
+        "mean": 394.0
+      },
+      "stopExceeds": {
+        "256": 6,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1,
+        "connect": 3,
+        "node": 3
+      },
+      "answered": 2,
+      "intendedAxes": 2,
+      "optionalAxes": 0,
+      "noObservation": 2,
+      "observationsPerAnswer": {
+        "0": 2
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 6,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 4
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 2,
+        "noReference": 4
+      },
+      "missingPrimary": 2,
+      "missingSecondary": 0,
+      "deferred": 4,
+      "answeredAfterDetour": 1
+    },
+    "7": {
+      "replies": 6,
+      "kinds": {
+        "answer": 3,
+        "both": 3
+      },
+      "calls": 17,
+      "decisionsIncludingStop": 23,
+      "startPositions": {
+        "min": 389,
+        "median": 441,
+        "p95": 473,
+        "max": 473,
+        "mean": 437.8333
+      },
+      "stopPositions": {
+        "min": 407,
+        "median": 458,
+        "p95": 505,
+        "max": 505,
+        "mean": 460.8333
+      },
+      "stopExceeds": {
+        "256": 6,
+        "512": 0,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 2,
+        "connect": 1,
+        "node": 1
+      },
+      "answered": 6,
+      "intendedAxes": 10,
+      "optionalAxes": 4,
+      "noObservation": 5,
+      "observationsPerAnswer": {
+        "0": 5,
+        "1": 1
+      },
+      "meanObservations": 0.16667,
+      "stated": 1,
+      "inferred": 0,
+      "retained": 1,
+      "proposals": 13,
+      "loggedRejections": {
+        "disagree": 5,
+        "noReference": 7
+      },
+      "auditedRejections": {
+        "disagree": 3,
+        "missingAssignedReference": 2,
+        "noReference": 7
+      },
+      "missingPrimary": 3,
+      "missingSecondary": 1,
+      "deferred": 0,
+      "answeredAfterDetour": 4
+    },
+    "8": {
+      "replies": 6,
+      "kinds": {
+        "answer": 1,
+        "both": 3,
+        "draw": 2
+      },
+      "calls": 17,
+      "decisionsIncludingStop": 23,
+      "startPositions": {
+        "min": 455,
+        "median": 472,
+        "p95": 504,
+        "max": 504,
+        "mean": 480.5
+      },
+      "stopPositions": {
+        "min": 478,
+        "median": 499,
+        "p95": 535,
+        "max": 535,
+        "mean": 503.1667
+      },
+      "stopExceeds": {
+        "256": 6,
+        "512": 2,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1,
+        "connect": 4,
+        "node": 4
+      },
+      "answered": 4,
+      "intendedAxes": 4,
+      "optionalAxes": 0,
+      "noObservation": 4,
+      "observationsPerAnswer": {
+        "0": 4
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 6,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 4
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 2,
+        "noReference": 4
+      },
+      "missingPrimary": 2,
+      "missingSecondary": 0,
+      "deferred": 2,
+      "answeredAfterDetour": 0
+    },
+    "9": {
+      "replies": 5,
+      "kinds": {
+        "answer": 2,
+        "draw": 1,
+        "knowledge": 2
+      },
+      "calls": 10,
+      "decisionsIncludingStop": 15,
+      "startPositions": {
+        "min": 496,
+        "median": 516,
+        "p95": 543,
+        "max": 543,
+        "mean": 518.2
+      },
+      "stopPositions": {
+        "min": 510,
+        "median": 534,
+        "p95": 559,
+        "max": 559,
+        "mean": 533.8
+      },
+      "stopExceeds": {
+        "256": 5,
+        "512": 4,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 1,
+        "node": 1
+      },
+      "answered": 2,
+      "intendedAxes": 4,
+      "optionalAxes": 2,
+      "noObservation": 2,
+      "observationsPerAnswer": {
+        "0": 2
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 5,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 3
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 2,
+        "noReference": 3
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 1,
+      "deferred": 3,
+      "answeredAfterDetour": 1
+    },
+    "10": {
+      "replies": 5,
+      "kinds": {
+        "answer": 2,
+        "both": 2,
+        "draw": 1
+      },
+      "calls": 14,
+      "decisionsIncludingStop": 19,
+      "startPositions": {
+        "min": 521,
+        "median": 574,
+        "p95": 602,
+        "max": 602,
+        "mean": 569.0
+      },
+      "stopPositions": {
+        "min": 535,
+        "median": 602,
+        "p95": 636,
+        "max": 636,
+        "mean": 591.2
+      },
+      "stopExceeds": {
+        "256": 5,
+        "512": 5,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1,
+        "connect": 2,
+        "node": 2
+      },
+      "answered": 4,
+      "intendedAxes": 4,
+      "optionalAxes": 0,
+      "noObservation": 3,
+      "observationsPerAnswer": {
+        "0": 3,
+        "1": 1
+      },
+      "meanObservations": 0.25,
+      "stated": 1,
+      "inferred": 0,
+      "retained": 1,
+      "proposals": 8,
+      "loggedRejections": {
+        "disagree": 3,
+        "noReference": 4
+      },
+      "auditedRejections": {
+        "disagree": 1,
+        "missingAssignedReference": 2,
+        "noReference": 4
+      },
+      "missingPrimary": 2,
+      "missingSecondary": 0,
+      "deferred": 1,
+      "answeredAfterDetour": 3
+    },
+    "11": {
+      "replies": 4,
+      "kinds": {
+        "answer": 1,
+        "both": 3
+      },
+      "calls": 13,
+      "decisionsIncludingStop": 17,
+      "startPositions": {
+        "min": 611,
+        "median": 618,
+        "p95": 648,
+        "max": 648,
+        "mean": 628.75
+      },
+      "stopPositions": {
+        "min": 635,
+        "median": 651,
+        "p95": 668,
+        "max": 668,
+        "mean": 654.5
+      },
+      "stopExceeds": {
+        "256": 4,
+        "512": 4,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 3,
+        "node": 2
+      },
+      "answered": 4,
+      "intendedAxes": 7,
+      "optionalAxes": 3,
+      "noObservation": 4,
+      "observationsPerAnswer": {
+        "0": 4
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 8,
+      "loggedRejections": {
+        "disagree": 3,
+        "noReference": 5
+      },
+      "auditedRejections": {
+        "disagree": 1,
+        "missingAssignedReference": 2,
+        "noReference": 5
+      },
+      "missingPrimary": 3,
+      "missingSecondary": 3,
+      "deferred": 0,
+      "answeredAfterDetour": 1
+    },
+    "12": {
+      "replies": 4,
+      "kinds": {
+        "answer": 2,
+        "draw": 2
+      },
+      "calls": 6,
+      "decisionsIncludingStop": 10,
+      "startPositions": {
+        "min": 621,
+        "median": 663,
+        "p95": 677,
+        "max": 677,
+        "mean": 657.75
+      },
+      "stopPositions": {
+        "min": 627,
+        "median": 681,
+        "p95": 686,
+        "max": 686,
+        "mean": 669.5
+      },
+      "stopExceeds": {
+        "256": 4,
+        "512": 4,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1,
+        "connect": 1
+      },
+      "answered": 2,
+      "intendedAxes": 2,
+      "optionalAxes": 0,
+      "noObservation": 2,
+      "observationsPerAnswer": {
+        "0": 2
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 2,
+      "loggedRejections": {
+        "disagree": 1,
+        "noReference": 1
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 1,
+        "noReference": 1
+      },
+      "missingPrimary": 2,
+      "missingSecondary": 0,
+      "deferred": 2,
+      "answeredAfterDetour": 0
+    },
+    "13": {
+      "replies": 4,
+      "kinds": {
+        "answer": 2,
+        "both": 1,
+        "knowledge": 1
+      },
+      "calls": 10,
+      "decisionsIncludingStop": 14,
+      "startPositions": {
+        "min": 689,
+        "median": 706,
+        "p95": 727,
+        "max": 727,
+        "mean": 710.25
+      },
+      "stopPositions": {
+        "min": 697,
+        "median": 723,
+        "p95": 749,
+        "max": 749,
+        "mean": 728.5
+      },
+      "stopExceeds": {
+        "256": 4,
+        "512": 4,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 1,
+        "node": 1
+      },
+      "answered": 3,
+      "intendedAxes": 6,
+      "optionalAxes": 3,
+      "noObservation": 3,
+      "observationsPerAnswer": {
+        "0": 3
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 8,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 6
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 2,
+        "noReference": 6
+      },
+      "missingPrimary": 3,
+      "missingSecondary": 3,
+      "deferred": 1,
+      "answeredAfterDetour": 2
+    },
+    "14": {
+      "replies": 4,
+      "kinds": {
+        "answer": 1,
+        "both": 2,
+        "draw": 1
+      },
+      "calls": 11,
+      "decisionsIncludingStop": 15,
+      "startPositions": {
+        "min": 733,
+        "median": 740,
+        "p95": 788,
+        "max": 788,
+        "mean": 755.5
+      },
+      "stopPositions": {
+        "min": 756,
+        "median": 763,
+        "p95": 822,
+        "max": 822,
+        "mean": 779.0
+      },
+      "stopExceeds": {
+        "256": 4,
+        "512": 4,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1,
+        "connect": 2,
+        "node": 2
+      },
+      "answered": 3,
+      "intendedAxes": 3,
+      "optionalAxes": 0,
+      "noObservation": 3,
+      "observationsPerAnswer": {
+        "0": 3
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 5,
+      "loggedRejections": {
+        "disagree": 3,
+        "noReference": 2
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 3,
+        "noReference": 2
+      },
+      "missingPrimary": 3,
+      "missingSecondary": 0,
+      "deferred": 1,
+      "answeredAfterDetour": 1
+    },
+    "15": {
+      "replies": 3,
+      "kinds": {
+        "answer": 2,
+        "both": 1
+      },
+      "calls": 8,
+      "decisionsIncludingStop": 11,
+      "startPositions": {
+        "min": 780,
+        "median": 790,
+        "p95": 791,
+        "max": 791,
+        "mean": 787.0
+      },
+      "stopPositions": {
+        "min": 797,
+        "median": 806,
+        "p95": 818,
+        "max": 818,
+        "mean": 807.0
+      },
+      "stopExceeds": {
+        "256": 3,
+        "512": 3,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1,
+        "rename": 1
+      },
+      "answered": 3,
+      "intendedAxes": 6,
+      "optionalAxes": 3,
+      "noObservation": 3,
+      "observationsPerAnswer": {
+        "0": 3
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 8,
+      "loggedRejections": {
+        "disagree": 1,
+        "noReference": 7
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 1,
+        "noReference": 7
+      },
+      "missingPrimary": 2,
+      "missingSecondary": 2,
+      "deferred": 0,
+      "answeredAfterDetour": 1
+    },
+    "16": {
+      "replies": 3,
+      "kinds": {
+        "both": 1,
+        "draw": 2
+      },
+      "calls": 7,
+      "decisionsIncludingStop": 10,
+      "startPositions": {
+        "min": 815,
+        "median": 815,
+        "p95": 871,
+        "max": 871,
+        "mean": 833.6667
+      },
+      "stopPositions": {
+        "min": 821,
+        "median": 829,
+        "p95": 899,
+        "max": 899,
+        "mean": 849.6667
+      },
+      "stopExceeds": {
+        "256": 3,
+        "512": 3,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1,
+        "connect": 2,
+        "node": 2
+      },
+      "answered": 1,
+      "intendedAxes": 1,
+      "optionalAxes": 0,
+      "noObservation": 1,
+      "observationsPerAnswer": {
+        "0": 1
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 3,
+      "loggedRejections": {
+        "disagree": 1,
+        "noReference": 2
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 1,
+        "noReference": 2
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 0,
+      "deferred": 2,
+      "answeredAfterDetour": 0
+    },
+    "17": {
+      "replies": 2,
+      "kinds": {
+        "answer": 1,
+        "both": 1
+      },
+      "calls": 6,
+      "decisionsIncludingStop": 8,
+      "startPositions": {
+        "min": 863,
+        "median": 863,
+        "p95": 886,
+        "max": 886,
+        "mean": 874.5
+      },
+      "stopPositions": {
+        "min": 880,
+        "median": 880,
+        "p95": 917,
+        "max": 917,
+        "mean": 898.5
+      },
+      "stopExceeds": {
+        "256": 2,
+        "512": 2,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 1,
+        "node": 1
+      },
+      "answered": 2,
+      "intendedAxes": 4,
+      "optionalAxes": 2,
+      "noObservation": 2,
+      "observationsPerAnswer": {
+        "0": 2
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 5,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 3
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 2,
+        "noReference": 3
+      },
+      "missingPrimary": 2,
+      "missingSecondary": 2,
+      "deferred": 0,
+      "answeredAfterDetour": 2
+    },
+    "18": {
+      "replies": 2,
+      "kinds": {
+        "answer": 1,
+        "both": 1
+      },
+      "calls": 5,
+      "decisionsIncludingStop": 7,
+      "startPositions": {
+        "min": 904,
+        "median": 904,
+        "p95": 934,
+        "max": 934,
+        "mean": 919.0
+      },
+      "stopPositions": {
+        "min": 932,
+        "median": 932,
+        "p95": 949,
+        "max": 949,
+        "mean": 940.5
+      },
+      "stopExceeds": {
+        "256": 2,
+        "512": 2,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 1
+      },
+      "answered": 2,
+      "intendedAxes": 2,
+      "optionalAxes": 0,
+      "noObservation": 2,
+      "observationsPerAnswer": {
+        "0": 2
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 3,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 1
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 2,
+        "noReference": 1
+      },
+      "missingPrimary": 2,
+      "missingSecondary": 0,
+      "deferred": 0,
+      "answeredAfterDetour": 0
+    },
+    "19": {
+      "replies": 2,
+      "kinds": {
+        "answer": 1,
+        "draw": 1
+      },
+      "calls": 5,
+      "decisionsIncludingStop": 7,
+      "startPositions": {
+        "min": 944,
+        "median": 944,
+        "p95": 958,
+        "max": 958,
+        "mean": 951.0
+      },
+      "stopPositions": {
+        "min": 958,
+        "median": 958,
+        "p95": 986,
+        "max": 986,
+        "mean": 972.0
+      },
+      "stopExceeds": {
+        "256": 2,
+        "512": 2,
+        "1024": 0,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 1,
+        "node": 1
+      },
+      "answered": 1,
+      "intendedAxes": 2,
+      "optionalAxes": 1,
+      "noObservation": 0,
+      "observationsPerAnswer": {
+        "1": 1
+      },
+      "meanObservations": 1.0,
+      "stated": 1,
+      "inferred": 0,
+      "retained": 1,
+      "proposals": 3,
+      "loggedRejections": {
+        "noReference": 2
+      },
+      "auditedRejections": {
+        "noReference": 2
+      },
+      "missingPrimary": 0,
+      "missingSecondary": 1,
+      "deferred": 1,
+      "answeredAfterDetour": 0
+    },
+    "20": {
+      "replies": 2,
+      "kinds": {
+        "both": 1,
+        "draw": 1
+      },
+      "calls": 4,
+      "decisionsIncludingStop": 6,
+      "startPositions": {
+        "min": 988,
+        "median": 988,
+        "p95": 1024,
+        "max": 1024,
+        "mean": 1006.0
+      },
+      "stopPositions": {
+        "min": 994,
+        "median": 994,
+        "p95": 1050,
+        "max": 1050,
+        "mean": 1022.0
+      },
+      "stopExceeds": {
+        "256": 2,
+        "512": 2,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 2
+      },
+      "answered": 1,
+      "intendedAxes": 1,
+      "optionalAxes": 0,
+      "noObservation": 1,
+      "observationsPerAnswer": {
+        "0": 1
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 3,
+      "loggedRejections": {
+        "disagree": 1,
+        "noReference": 2
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 1,
+        "noReference": 2
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 0,
+      "deferred": 1,
+      "answeredAfterDetour": 1
+    },
+    "21": {
+      "replies": 1,
+      "kinds": {
+        "both": 1
+      },
+      "calls": 3,
+      "decisionsIncludingStop": 4,
+      "startPositions": {
+        "min": 1052,
+        "median": 1052,
+        "p95": 1052,
+        "max": 1052,
+        "mean": 1052.0
+      },
+      "stopPositions": {
+        "min": 1074,
+        "median": 1074,
+        "p95": 1074,
+        "max": 1074,
+        "mean": 1074.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1
+      },
+      "answered": 1,
+      "intendedAxes": 2,
+      "optionalAxes": 1,
+      "noObservation": 1,
+      "observationsPerAnswer": {
+        "0": 1
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 4,
+      "loggedRejections": {
+        "noReference": 4
+      },
+      "auditedRejections": {
+        "noReference": 4
+      },
+      "missingPrimary": 0,
+      "missingSecondary": 1,
+      "deferred": 0,
+      "answeredAfterDetour": 1
+    },
+    "22": {
+      "replies": 1,
+      "kinds": {
+        "answer": 1
+      },
+      "calls": 3,
+      "decisionsIncludingStop": 4,
+      "startPositions": {
+        "min": 1082,
+        "median": 1082,
+        "p95": 1082,
+        "max": 1082,
+        "mean": 1082.0
+      },
+      "stopPositions": {
+        "min": 1101,
+        "median": 1101,
+        "p95": 1101,
+        "max": 1101,
+        "mean": 1101.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {},
+      "answered": 1,
+      "intendedAxes": 1,
+      "optionalAxes": 0,
+      "noObservation": 0,
+      "observationsPerAnswer": {
+        "1": 1
+      },
+      "meanObservations": 1.0,
+      "stated": 1,
+      "inferred": 0,
+      "retained": 1,
+      "proposals": 3,
+      "loggedRejections": {
+        "noReference": 2
+      },
+      "auditedRejections": {
+        "noReference": 2
+      },
+      "missingPrimary": 0,
+      "missingSecondary": 0,
+      "deferred": 0,
+      "answeredAfterDetour": 0
+    },
+    "23": {
+      "replies": 1,
+      "kinds": {
+        "draw": 1
+      },
+      "calls": 1,
+      "decisionsIncludingStop": 2,
+      "startPositions": {
+        "min": 1115,
+        "median": 1115,
+        "p95": 1115,
+        "max": 1115,
+        "mean": 1115.0
+      },
+      "stopPositions": {
+        "min": 1122,
+        "median": 1122,
+        "p95": 1122,
+        "max": 1122,
+        "mean": 1122.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 1
+      },
+      "answered": 0,
+      "intendedAxes": 0,
+      "optionalAxes": 0,
+      "noObservation": 0,
+      "observationsPerAnswer": {},
+      "meanObservations": null,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 0,
+      "loggedRejections": {},
+      "auditedRejections": {},
+      "missingPrimary": 0,
+      "missingSecondary": 0,
+      "deferred": 1,
+      "answeredAfterDetour": 0
+    },
+    "24": {
+      "replies": 1,
+      "kinds": {
+        "answer": 1
+      },
+      "calls": 2,
+      "decisionsIncludingStop": 3,
+      "startPositions": {
+        "min": 1173,
+        "median": 1173,
+        "p95": 1173,
+        "max": 1173,
+        "mean": 1173.0
+      },
+      "stopPositions": {
+        "min": 1194,
+        "median": 1194,
+        "p95": 1194,
+        "max": 1194,
+        "mean": 1194.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {},
+      "answered": 1,
+      "intendedAxes": 1,
+      "optionalAxes": 0,
+      "noObservation": 1,
+      "observationsPerAnswer": {
+        "0": 1
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 2,
+      "loggedRejections": {
+        "disagree": 1,
+        "noReference": 1
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 1,
+        "noReference": 1
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 0,
+      "deferred": 0,
+      "answeredAfterDetour": 1
+    },
+    "25": {
+      "replies": 1,
+      "kinds": {
+        "both": 1
+      },
+      "calls": 4,
+      "decisionsIncludingStop": 5,
+      "startPositions": {
+        "min": 1197,
+        "median": 1197,
+        "p95": 1197,
+        "max": 1197,
+        "mean": 1197.0
+      },
+      "stopPositions": {
+        "min": 1223,
+        "median": 1223,
+        "p95": 1223,
+        "max": 1223,
+        "mean": 1223.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1
+      },
+      "answered": 1,
+      "intendedAxes": 2,
+      "optionalAxes": 1,
+      "noObservation": 0,
+      "observationsPerAnswer": {
+        "1": 1
+      },
+      "meanObservations": 1.0,
+      "stated": 1,
+      "inferred": 0,
+      "retained": 1,
+      "proposals": 4,
+      "loggedRejections": {
+        "noReference": 3
+      },
+      "auditedRejections": {
+        "noReference": 3
+      },
+      "missingPrimary": 0,
+      "missingSecondary": 1,
+      "deferred": 0,
+      "answeredAfterDetour": 0
+    },
+    "26": {
+      "replies": 1,
+      "kinds": {
+        "draw": 1
+      },
+      "calls": 1,
+      "decisionsIncludingStop": 2,
+      "startPositions": {
+        "min": 1197,
+        "median": 1197,
+        "p95": 1197,
+        "max": 1197,
+        "mean": 1197.0
+      },
+      "stopPositions": {
+        "min": 1203,
+        "median": 1203,
+        "p95": 1203,
+        "max": 1203,
+        "mean": 1203.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1
+      },
+      "answered": 0,
+      "intendedAxes": 0,
+      "optionalAxes": 0,
+      "noObservation": 0,
+      "observationsPerAnswer": {},
+      "meanObservations": null,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 0,
+      "loggedRejections": {},
+      "auditedRejections": {},
+      "missingPrimary": 0,
+      "missingSecondary": 0,
+      "deferred": 1,
+      "answeredAfterDetour": 0
+    },
+    "27": {
+      "replies": 1,
+      "kinds": {
+        "answer": 1
+      },
+      "calls": 2,
+      "decisionsIncludingStop": 3,
+      "startPositions": {
+        "min": 1278,
+        "median": 1278,
+        "p95": 1278,
+        "max": 1278,
+        "mean": 1278.0
+      },
+      "stopPositions": {
+        "min": 1298,
+        "median": 1298,
+        "p95": 1298,
+        "max": 1298,
+        "mean": 1298.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {},
+      "answered": 1,
+      "intendedAxes": 2,
+      "optionalAxes": 1,
+      "noObservation": 1,
+      "observationsPerAnswer": {
+        "0": 1
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 4,
+      "loggedRejections": {
+        "disagree": 2,
+        "noReference": 2
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 2,
+        "noReference": 2
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 1,
+      "deferred": 0,
+      "answeredAfterDetour": 1
+    },
+    "28": {
+      "replies": 1,
+      "kinds": {
+        "both": 1
+      },
+      "calls": 3,
+      "decisionsIncludingStop": 4,
+      "startPositions": {
+        "min": 1323,
+        "median": 1323,
+        "p95": 1323,
+        "max": 1323,
+        "mean": 1323.0
+      },
+      "stopPositions": {
+        "min": 1345,
+        "median": 1345,
+        "p95": 1345,
+        "max": 1345,
+        "mean": 1345.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "colour": 1
+      },
+      "answered": 1,
+      "intendedAxes": 1,
+      "optionalAxes": 0,
+      "noObservation": 1,
+      "observationsPerAnswer": {
+        "0": 1
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 2,
+      "loggedRejections": {
+        "disagree": 1,
+        "noReference": 1
+      },
+      "auditedRejections": {
+        "missingAssignedReference": 1,
+        "noReference": 1
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 0,
+      "deferred": 0,
+      "answeredAfterDetour": 0
+    },
+    "29": {
+      "replies": 1,
+      "kinds": {
+        "draw": 1
+      },
+      "calls": 2,
+      "decisionsIncludingStop": 3,
+      "startPositions": {
+        "min": 1356,
+        "median": 1356,
+        "p95": 1356,
+        "max": 1356,
+        "mean": 1356.0
+      },
+      "stopPositions": {
+        "min": 1370,
+        "median": 1370,
+        "p95": 1370,
+        "max": 1370,
+        "mean": 1370.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {
+        "connect": 1,
+        "node": 1
+      },
+      "answered": 0,
+      "intendedAxes": 0,
+      "optionalAxes": 0,
+      "noObservation": 0,
+      "observationsPerAnswer": {},
+      "meanObservations": null,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 0,
+      "loggedRejections": {},
+      "auditedRejections": {},
+      "missingPrimary": 0,
+      "missingSecondary": 0,
+      "deferred": 1,
+      "answeredAfterDetour": 0
+    },
+    "30": {
+      "replies": 1,
+      "kinds": {
+        "answer": 1
+      },
+      "calls": 2,
+      "decisionsIncludingStop": 3,
+      "startPositions": {
+        "min": 1418,
+        "median": 1418,
+        "p95": 1418,
+        "max": 1418,
+        "mean": 1418.0
+      },
+      "stopPositions": {
+        "min": 1434,
+        "median": 1434,
+        "p95": 1434,
+        "max": 1434,
+        "mean": 1434.0
+      },
+      "stopExceeds": {
+        "256": 1,
+        "512": 1,
+        "1024": 1,
+        "2048": 0,
+        "4096": 0
+      },
+      "drawingEdits": {},
+      "answered": 1,
+      "intendedAxes": 1,
+      "optionalAxes": 0,
+      "noObservation": 1,
+      "observationsPerAnswer": {
+        "0": 1
+      },
+      "meanObservations": 0.0,
+      "stated": 0,
+      "inferred": 0,
+      "retained": 0,
+      "proposals": 1,
+      "loggedRejections": {
+        "noReference": 1
+      },
+      "auditedRejections": {
+        "noReference": 1
+      },
+      "missingPrimary": 1,
+      "missingSecondary": 0,
+      "deferred": 0,
+      "answeredAfterDetour": 1
+    }
+  },
+  "afterFirst": {
+    "replies": {
+      "count": 92,
+      "total": 98
+    },
+    "calls": {
+      "count": 235,
+      "total": 251
+    },
+    "decisionsIncludingStop": {
+      "count": 327,
+      "total": 349
+    },
+    "retained": {
+      "count": 8,
+      "total": 9
+    }
+  },
+  "bySituation": {
+    "Arts, performance and media": {
+      "visitors": 1,
+      "share": 0.16667
+    },
+    "Employment and working hours": {
+      "visitors": 2,
+      "share": 0.33333
+    },
+    "Family, care and memories": {
+      "visitors": 1,
+      "share": 0.16667
+    },
+    "Household and housing": {
+      "visitors": 2,
+      "share": 0.33333
+    }
+  },
+  "profileDirections": {
+    "lead": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "team": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "craft": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "execute": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "mentor": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "adaptive": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "mediate": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "social": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "warmth": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "order": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "steady": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "open": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "practical": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "inquiry": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "creative": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "helping": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "enterprise": {
+      "low": 1,
+      "neutral": 0,
+      "high": 0
+    },
+    "systems": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "movement": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "nature": {
+      "low": 0,
+      "neutral": 0,
+      "high": 1
+    },
+    "travel": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "initiative": {
+      "low": 0,
+      "neutral": 0,
+      "high": 2
+    },
+    "risk": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "experiment": {
+      "low": 0,
+      "neutral": 0,
+      "high": 1
+    },
+    "opportunity": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "persist": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "resource": {
+      "low": 0,
+      "neutral": 0,
+      "high": 1
+    },
+    "sales": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "money": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "people": {
+      "low": 1,
+      "neutral": 0,
+      "high": 0
+    },
+    "product": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "operations": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "marketing": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "retention": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "autonomy": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "care": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "fairness": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "security": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "achievement": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "purpose": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "agency": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "trust": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "optimism": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "perspective": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "community": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "horizon": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "reading": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "arts": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "science": {
+      "low": 0,
+      "neutral": 0,
+      "high": 1
+    },
+    "humanities": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "learning": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "languages": {
+      "low": 0,
+      "neutral": 0,
+      "high": 1
+    },
+    "media": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    },
+    "reasoning": {
+      "low": 0,
+      "neutral": 0,
+      "high": 0
+    }
+  },
+  "axesWithoutScores": [
+    "lead",
+    "team",
+    "craft",
+    "execute",
+    "mentor",
+    "adaptive",
+    "mediate",
+    "social",
+    "warmth",
+    "order",
+    "steady",
+    "open",
+    "practical",
+    "inquiry",
+    "creative",
+    "helping",
+    "systems",
+    "movement",
+    "travel",
+    "risk",
+    "opportunity",
+    "persist",
+    "sales",
+    "money",
+    "product",
+    "operations",
+    "marketing",
+    "retention",
+    "autonomy",
+    "care",
+    "fairness",
+    "security",
+    "achievement",
+    "purpose",
+    "agency",
+    "trust",
+    "optimism",
+    "perspective",
+    "community",
+    "horizon",
+    "reading",
+    "arts",
+    "humanities",
+    "learning",
+    "media",
+    "reasoning"
+  ],
+  "noObservation": [
+    {
+      "id": "live-001",
+      "turn": 1
+    },
+    {
+      "id": "live-001",
+      "turn": 2
+    },
+    {
+      "id": "live-001",
+      "turn": 4
+    },
+    {
+      "id": "live-001",
+      "turn": 6
+    },
+    {
+      "id": "live-001",
+      "turn": 9
+    },
+    {
+      "id": "live-002",
+      "turn": 1
+    },
+    {
+      "id": "live-002",
+      "turn": 2
+    },
+    {
+      "id": "live-002",
+      "turn": 3
+    },
+    {
+      "id": "live-002",
+      "turn": 5
+    },
+    {
+      "id": "live-002",
+      "turn": 7
+    },
+    {
+      "id": "live-002",
+      "turn": 8
+    },
+    {
+      "id": "live-002",
+      "turn": 10
+    },
+    {
+      "id": "live-002",
+      "turn": 11
+    },
+    {
+      "id": "live-002",
+      "turn": 12
+    },
+    {
+      "id": "live-002",
+      "turn": 13
+    },
+    {
+      "id": "live-002",
+      "turn": 15
+    },
+    {
+      "id": "live-002",
+      "turn": 16
+    },
+    {
+      "id": "live-003",
+      "turn": 3
+    },
+    {
+      "id": "live-003",
+      "turn": 5
+    },
+    {
+      "id": "live-003",
+      "turn": 7
+    },
+    {
+      "id": "live-003",
+      "turn": 8
+    },
+    {
+      "id": "live-004",
+      "turn": 1
+    },
+    {
+      "id": "live-004",
+      "turn": 2
+    },
+    {
+      "id": "live-004",
+      "turn": 4
+    },
+    {
+      "id": "live-004",
+      "turn": 5
+    },
+    {
+      "id": "live-004",
+      "turn": 6
+    },
+    {
+      "id": "live-004",
+      "turn": 7
+    },
+    {
+      "id": "live-004",
+      "turn": 10
+    },
+    {
+      "id": "live-004",
+      "turn": 11
+    },
+    {
+      "id": "live-004",
+      "turn": 13
+    },
+    {
+      "id": "live-004",
+      "turn": 14
+    },
+    {
+      "id": "live-005",
+      "turn": 1
+    },
+    {
+      "id": "live-005",
+      "turn": 2
+    },
+    {
+      "id": "live-005",
+      "turn": 4
+    },
+    {
+      "id": "live-005",
+      "turn": 7
+    },
+    {
+      "id": "live-005",
+      "turn": 8
+    },
+    {
+      "id": "live-005",
+      "turn": 10
+    },
+    {
+      "id": "live-005",
+      "turn": 11
+    },
+    {
+      "id": "live-005",
+      "turn": 13
+    },
+    {
+      "id": "live-005",
+      "turn": 14
+    },
+    {
+      "id": "live-005",
+      "turn": 15
+    },
+    {
+      "id": "live-005",
+      "turn": 17
+    },
+    {
+      "id": "live-005",
+      "turn": 18
+    },
+    {
+      "id": "live-005",
+      "turn": 20
+    },
+    {
+      "id": "live-006",
+      "turn": 1
+    },
+    {
+      "id": "live-006",
+      "turn": 4
+    },
+    {
+      "id": "live-006",
+      "turn": 7
+    },
+    {
+      "id": "live-006",
+      "turn": 8
+    },
+    {
+      "id": "live-006",
+      "turn": 9
+    },
+    {
+      "id": "live-006",
+      "turn": 11
+    },
+    {
+      "id": "live-006",
+      "turn": 12
+    },
+    {
+      "id": "live-006",
+      "turn": 14
+    },
+    {
+      "id": "live-006",
+      "turn": 15
+    },
+    {
+      "id": "live-006",
+      "turn": 17
+    },
+    {
+      "id": "live-006",
+      "turn": 18
+    },
+    {
+      "id": "live-006",
+      "turn": 21
+    },
+    {
+      "id": "live-006",
+      "turn": 24
+    },
+    {
+      "id": "live-006",
+      "turn": 27
+    },
+    {
+      "id": "live-006",
+      "turn": 28
+    },
+    {
+      "id": "live-006",
+      "turn": 30
+    }
+  ],
+  "attemptedMissingReferences": [
+    {
+      "id": "live-001",
+      "index": 1,
+      "role": "secondary",
+      "axis": "experiment",
+      "archivedReason": []
+    },
+    {
+      "id": "live-001",
+      "index": 2,
+      "role": "primary",
+      "axis": "horizon",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-001",
+      "index": 4,
+      "role": "primary",
+      "axis": "sales",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-001",
+      "index": 6,
+      "role": "primary",
+      "axis": "inquiry",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-001",
+      "index": 7,
+      "role": "primary",
+      "axis": "warmth",
+      "archivedReason": []
+    },
+    {
+      "id": "live-001",
+      "index": 9,
+      "role": "secondary",
+      "axis": "practical",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 1,
+      "role": "secondary",
+      "axis": "persist",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 2,
+      "role": "primary",
+      "axis": "product",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 3,
+      "role": "primary",
+      "axis": "languages",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 3,
+      "role": "secondary",
+      "axis": "team",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 5,
+      "role": "primary",
+      "axis": "movement",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 5,
+      "role": "secondary",
+      "axis": "adaptive",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 7,
+      "role": "primary",
+      "axis": "persist",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 8,
+      "role": "primary",
+      "axis": "order",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 10,
+      "role": "primary",
+      "axis": "team",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 11,
+      "role": "primary",
+      "axis": "community",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 11,
+      "role": "secondary",
+      "axis": "humanities",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 12,
+      "role": "primary",
+      "axis": "operations",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 13,
+      "role": "primary",
+      "axis": "learning",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-002",
+      "index": 13,
+      "role": "secondary",
+      "axis": "nature",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 15,
+      "role": "secondary",
+      "axis": "science",
+      "archivedReason": []
+    },
+    {
+      "id": "live-002",
+      "index": 16,
+      "role": "primary",
+      "axis": "systems",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-003",
+      "index": 1,
+      "role": "secondary",
+      "axis": "reasoning",
+      "archivedReason": []
+    },
+    {
+      "id": "live-003",
+      "index": 3,
+      "role": "secondary",
+      "axis": "learning",
+      "archivedReason": []
+    },
+    {
+      "id": "live-003",
+      "index": 5,
+      "role": "primary",
+      "axis": "retention",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-003",
+      "index": 5,
+      "role": "secondary",
+      "axis": "initiative",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-004",
+      "index": 4,
+      "role": "primary",
+      "axis": "initiative",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-004",
+      "index": 5,
+      "role": "primary",
+      "axis": "science",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-004",
+      "index": 6,
+      "role": "primary",
+      "axis": "warmth",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-004",
+      "index": 7,
+      "role": "secondary",
+      "axis": "product",
+      "archivedReason": []
+    },
+    {
+      "id": "live-004",
+      "index": 10,
+      "role": "primary",
+      "axis": "product",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-004",
+      "index": 11,
+      "role": "primary",
+      "axis": "practical",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-004",
+      "index": 13,
+      "role": "primary",
+      "axis": "agency",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-004",
+      "index": 13,
+      "role": "secondary",
+      "axis": "order",
+      "archivedReason": []
+    },
+    {
+      "id": "live-004",
+      "index": 14,
+      "role": "primary",
+      "axis": "learning",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-005",
+      "index": 1,
+      "role": "secondary",
+      "axis": "trust",
+      "archivedReason": []
+    },
+    {
+      "id": "live-005",
+      "index": 2,
+      "role": "primary",
+      "axis": "product",
+      "archivedReason": []
+    },
+    {
+      "id": "live-005",
+      "index": 4,
+      "role": "primary",
+      "axis": "fairness",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-005",
+      "index": 11,
+      "role": "secondary",
+      "axis": "people",
+      "archivedReason": []
+    },
+    {
+      "id": "live-005",
+      "index": 13,
+      "role": "primary",
+      "axis": "risk",
+      "archivedReason": []
+    },
+    {
+      "id": "live-005",
+      "index": 13,
+      "role": "secondary",
+      "axis": "systems",
+      "archivedReason": []
+    },
+    {
+      "id": "live-005",
+      "index": 14,
+      "role": "primary",
+      "axis": "trust",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-005",
+      "index": 15,
+      "role": "primary",
+      "axis": "craft",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-005",
+      "index": 15,
+      "role": "secondary",
+      "axis": "community",
+      "archivedReason": []
+    },
+    {
+      "id": "live-005",
+      "index": 17,
+      "role": "primary",
+      "axis": "arts",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-005",
+      "index": 17,
+      "role": "secondary",
+      "axis": "open",
+      "archivedReason": []
+    },
+    {
+      "id": "live-005",
+      "index": 18,
+      "role": "primary",
+      "axis": "enterprise",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-005",
+      "index": 20,
+      "role": "primary",
+      "axis": "steady",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 4,
+      "role": "primary",
+      "axis": "inquiry",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 5,
+      "role": "secondary",
+      "axis": "open",
+      "archivedReason": []
+    },
+    {
+      "id": "live-006",
+      "index": 7,
+      "role": "primary",
+      "axis": "travel",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 8,
+      "role": "primary",
+      "axis": "practical",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 9,
+      "role": "primary",
+      "axis": "creative",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 11,
+      "role": "primary",
+      "axis": "movement",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 11,
+      "role": "secondary",
+      "axis": "practical",
+      "archivedReason": []
+    },
+    {
+      "id": "live-006",
+      "index": 12,
+      "role": "primary",
+      "axis": "helping",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 14,
+      "role": "primary",
+      "axis": "systems",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 15,
+      "role": "primary",
+      "axis": "warmth",
+      "archivedReason": []
+    },
+    {
+      "id": "live-006",
+      "index": 17,
+      "role": "primary",
+      "axis": "money",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 17,
+      "role": "secondary",
+      "axis": "steady",
+      "archivedReason": []
+    },
+    {
+      "id": "live-006",
+      "index": 18,
+      "role": "primary",
+      "axis": "fairness",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 19,
+      "role": "secondary",
+      "axis": "risk",
+      "archivedReason": []
+    },
+    {
+      "id": "live-006",
+      "index": 21,
+      "role": "secondary",
+      "axis": "horizon",
+      "archivedReason": []
+    },
+    {
+      "id": "live-006",
+      "index": 24,
+      "role": "primary",
+      "axis": "risk",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 25,
+      "role": "secondary",
+      "axis": "opportunity",
+      "archivedReason": []
+    },
+    {
+      "id": "live-006",
+      "index": 27,
+      "role": "primary",
+      "axis": "opportunity",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 27,
+      "role": "secondary",
+      "axis": "mentor",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 28,
+      "role": "primary",
+      "axis": "execute",
+      "archivedReason": [
+        "disagree"
+      ]
+    },
+    {
+      "id": "live-006",
+      "index": 30,
+      "role": "primary",
+      "axis": "humanities",
+      "archivedReason": []
+    }
+  ],
+  "continuity": {
+    "committedWriterRequestsMatched": 98,
+    "verifiedCurrentQuestions": 98,
+    "checkedCurrentProofs": 8,
+    "inferredWithoutSource": 1,
+    "deferred": 29,
+    "closedAfterDetour": 29
+  },
+  "overlap": {
+    "trainReplies": 98,
+    "trainDistinct": 98,
+    "trainDistinctPatterns": 98,
+    "trainShort": 0,
+    "development": {
+      "replies": 540,
+      "distinct": 540,
+      "distinctPatterns": 540,
+      "exactMatches": 0,
+      "samePattern": 0
+    },
+    "developmentShort": {
+      "replies": 0,
+      "distinct": 0,
+      "distinctPatterns": 0,
+      "exactMatches": 0,
+      "samePattern": 0
+    }
+  },
+  "sharedVisitorIDs": 0,
+  "developmentReaders": {
+    "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c": 540
+  },
+  "developmentFailures": [
+    {
+      "id": "dev-023",
+      "turn": 3,
+      "input": "26ede4fdd586b084ae26d9310fe7bdf3cf7802cdc4f3f0ee8600ef318ec9587b",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "syntax": null,
+      "error": "The circuit failed the syntax check."
+    },
+    {
+      "id": "dev-047",
+      "turn": 1,
+      "input": "9a402a33d1fe8966e7fa3f383d6c0b07efea4152f93412e209a5006980ee111a",
+      "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "syntax": null,
+      "error": "The circuit failed the syntax check."
+    }
+  ],
+  "sourceHashes": {
+    "sop-llm-dataset/datasets/common/simulation/audits/profile-v1/situations.jsonl": "5913d8ee4b7dd2216c2376093f5bc0cf67fcf79990a4faa73e0bd9ebe0057206",
+    "sop-llm-dataset/datasets/common/simulation/authors/knowledge-pilot.jsonl": "869e1193b7f0762390dd1dc019fc4efd300ea9990c1ddadabb396847ca0b2cc2",
+    "sop-llm-dataset/datasets/common/simulation/authors/live-pilot.jsonl": "edef4bc400b7fe740fe8e451ee7d9e63d21ec8e7d572fcfc8539ba10afd56baa",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/attempts.jsonl": "b0829db94373609cc476f1022125d7ce3b2ee8d971e54f4e360a874c30ba33ef",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/job-2aed7ca035e0.author.jsonl": "e1929713c5bf93936b30ba245ca587bcb72d78a0db7efb4e539fd3f4a44ec364",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/job-a1cfb51bdbbb.json": "917f1f228dfa2dd4c7117e69d2ba6b8f14b9583694eaf15ff14458ff3dd177d7",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/job-a1cfb51bdbbb.jsonl": "105af49dcf9ee932b0c2032bd6ef5fc4eb0e3ccb4941d71b09da2516fd9812aa",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/jobs.json": "937cdc95dd85bd20dc65217959663027850154a42db43d99bbfd9a39c55451ba",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/live-001.json.gz": "ca55bb36c09cd3c13c0ce56ec7c6737cab692808d780f074984196f9318646f5",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/live-002.json.gz": "7fcdf37bbfd2f9c10ce9cc5c7b5ed8fed35e3da6ea78679ba91cb49d0cdcd56b",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/live-003.json.gz": "60067a87a45665d2bdd068b8eb1f060b6c9929cf05f880dfa9246268f1b70a9d",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/live-004.json.gz": "8509a5bd94367741f021342d68e48a7e0b13a8110406f65ee9bcab6c40781cb4",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/live-005.json.gz": "b7eb1d71c94a8efa79b80484caf5b7b643a1833ce4db4b39ab3e90aa1b251f18",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/live-006.json.gz": "8507a870e9e276903de73e2dea4c80d0da4908f19bf245b91d7ab41495d54b64",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/manifest.json": "27d3869e3f71676f64d727915e17f0eb2bd9d851f6760ab0f227b1df30d20c9d",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/records.jsonl.gz": "1888eb9abeee16e26bd2c8b492c54910581c5f57c0022b99d69c792d2394ea8c",
+    "sop-llm-dataset/datasets/common/simulation/batches/live-v1/requests.jsonl": "d40aec32d4e0410b83932739588b285f1b26c7c287ad23abd4e2c4337f46f86b",
+    "sop-llm-dataset/datasets/profiling/interview-v6/adaptive/job-136da51bf6c5.sessions.jsonl": "f6f0ccb7366bb7050d1ed2c632b3c667a344cf067aa64f732518300262937be2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/balanced.jsonl": "0bcce6eedd0b2c9804588daf4067870c4d0429fc52ee657b8102051ce3a38fe2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-a.jsonl": "f3067b4718aaf94453074ea13748c1e2a1e6656be5216eed19ec9e2754b64ca2",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-b.jsonl": "3ee5cc2f55e76ece56aecdac944e354cd1dc8f89674b4cd045b2d2e6b86419b5",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/dev-c.jsonl": "fe28dca273d1eba1629f2725c45d1811cae40fdac6ec75fb5ef66533edeb9dfb",
+    "sop-llm-dataset/datasets/profiling/interview-v6/development/readings/rvss.jsonl": "9e9d92e06b51ad492a6b672c9c6a271df92a6fb043853c5e923cb53fcabab90b",
+    "sop-llm-dataset/worlds/profiling/editor/interview/questions-rvss.json": "ba1c2d515aff6281b58326960591cf5e4c3e94d467008c79bafd8b22d49dbee3",
+    "wireVM-webmeet/tools/pattern-overlap.py": "36983803a511b28edfcca157a9202ef15f71ad205cf7fd17d66bfdcce2640d86"
+  }
+}

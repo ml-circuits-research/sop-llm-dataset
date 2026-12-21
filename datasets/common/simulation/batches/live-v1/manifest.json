@@ -1,0 +1,57 @@
+{
+  "version": 2,
+  "source": "live",
+  "split": "train",
+  "policyDecisions": false,
+  "sha256": "4b27dbb233a7c0f4aa1c3f025315f067488603beef5441b192a233daa71b21a9",
+  "reports": [
+    {
+      "id": "live-001",
+      "visitor": "adaptive-data-005",
+      "completed": true,
+      "planned": 10,
+      "acceptedTurns": 10,
+      "hash": "6111f7ce95b0745805ade85248981011efe868a22c2ec4d9263890f0cefacd76"
+    },
+    {
+      "id": "live-002",
+      "visitor": "adaptive-data-014",
+      "completed": true,
+      "planned": 16,
+      "acceptedTurns": 16,
+      "hash": "9c7e8e1b8a4e17ca6a70f434df9c6017bc539c4fc57327b6f5be51939326611c"
+    },
+    {
+      "id": "live-003",
+      "visitor": "adaptive-data-040",
+      "completed": true,
+      "planned": 8,
+      "acceptedTurns": 8,
+      "hash": "ec35c61bc159db143d58942d231d134490c592938cb77ad7f7b1dd2d27823ed7"
+    },
+    {
+      "id": "live-004",
+      "visitor": "adaptive-data-059",
+      "completed": true,
+      "planned": 14,
+      "acceptedTurns": 14,
+      "hash": "15208b5638eb829744581b3bfbbc9df60cbe56bf03ac1e9c05f969f89d6870c1"
+    },
+    {
+      "id": "live-005",
+      "visitor": "adaptive-data-093",
+      "completed": true,
+      "planned": 20,
+      "acceptedTurns": 20,
+      "hash": "fa5869887f845f37301cf8fe499f45af6d9a846506afb481147edb1b8dbe5f07"
+    },
+    {
+      "id": "live-006",
+      "visitor": "adaptive-data-215",
+      "completed": true,
+      "planned": 30,
+      "acceptedTurns": 30,
+      "hash": "f671057251fa6f1f2878d5576aa08cdc8745740a368db214e3cab2575c9712dc"
+    }
+  ]
+}
