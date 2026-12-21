@@ -1,0 +1,7 @@
+{
+  "profile": {
+    "purpose": "Connect a current syntax wire to its durable evidence ID, and the assistant's actual question to its reading while open.",
+    "alternatives": "A stored source outlives the current reading. It cannot be used as fresh evidence or carry a live pointer across turns.",
+    "owners": ["interview-context"]
+  }
+}

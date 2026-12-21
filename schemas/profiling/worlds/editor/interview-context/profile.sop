@@ -1,0 +1,6 @@
+# Request-local observations. A source stays linked to its syntax while the reading is live.
+@profile.live-source core.type of=profile.live-source extends=profile.source closed=true
+@profile.live-source.syntax core.slot of=profile.live-source key=syntax kind=ref to=syntax.clause to=syntax.nominal to=syntax.relation to=syntax.coordination required=true
+@profile.open-reading core.type of=profile.open-reading closed=true
+@profile.open-reading.question core.slot of=profile.open-reading key=question kind=ref to=profile.question required=true
+@profile.open-reading.utterance core.slot of=profile.open-reading key=utterance kind=ref to=channel.turn required=true
