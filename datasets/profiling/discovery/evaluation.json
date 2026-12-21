@@ -44,16 +44,29 @@
   },
   "scope": "Ratings RMSE uses a 0–100 scale on masked inventory answers. The sentence probe uses the original trait score scale. Neither experiment measures the accuracy of a conversation.",
   "semanticTraining": {
-    "acts": 749,
-    "contrasts": 2944
+    "acts": 813,
+    "contrasts": 3456
   },
   "authoredExamples": {
     "file": "examples.test.json",
-    "targetAndSign": 20,
     "labelled": 26,
     "noScore": 6,
     "controls": 6,
-    "additionalUnlabelled": 7,
-    "scope": "Each input in a fresh game. Only one target per positive or negative example is labelled. Additional outputs have not been judged."
+    "scope": "Each input in a fresh game. Only one target per positive or negative example is labelled. Additional outputs have not been judged.",
+    "toolVSS": {
+      "targetAndSign": 19,
+      "additionalUnlabelled": 8
+    },
+    "wireVSS": {
+      "targetAndSign": 20,
+      "additionalUnlabelled": 9
+    }
+  },
+  "policyTraining": {
+    "rows": 2316,
+    "decisions": 1152,
+    "messages": 1164,
+    "epochs": 14,
+    "seed": 3487
   }
 }

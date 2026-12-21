@@ -1,0 +1,110 @@
+{
+  "seed": 3487,
+  "messageLabels": {
+    "story": "tool.profile-assess",
+    "task": "tool.profile-defer",
+    "skip": "tool.profile-skip",
+    "pause": "tool.profile-pause",
+    "other": "tool.profile-redirect"
+  },
+  "observations": [
+    {
+      "observed": 0,
+      "decision": "tool.profile-bridge"
+    },
+    {
+      "observed": 1,
+      "review": 1,
+      "decision": "tool.profile-review"
+    },
+    {
+      "observed": 1,
+      "mixed": 1,
+      "decision": "tool.profile-clarify"
+    },
+    {
+      "observed": 1,
+      "different": 1,
+      "decision": "tool.profile-connect"
+    },
+    {
+      "observed": 1,
+      "related": 1,
+      "followed": 0,
+      "decision": "tool.profile-connect"
+    },
+    {
+      "observed": 1,
+      "covered": 0,
+      "followed": 0,
+      "decision": "tool.profile-follow"
+    },
+    {
+      "observed": 1,
+      "decision": "tool.profile-explore"
+    }
+  ],
+  "extra": {
+    "story": [
+      "I didn't like the job, so I ended up leaving after a few months.",
+      "I haven't enjoyed a novel in years.",
+      "I have no interest in managing a team.",
+      "I have never worked on a sales team.",
+      "No, I actually love organizing things.",
+      "I much prefer my own company.",
+      "Just the chance to make a real difference.",
+      "It was my sister's idea. We worked on it through the night.",
+      "I’m not a fan of talking to strangers.",
+      "I don't enjoy reading at all.",
+      "It was a tough decision but I would do it again.",
+      "I don't like to be the center of attention.",
+      "I've always been drawn to older movies.",
+      "I am usually the one taking care of everyone.",
+      "I thought of a different solution and made a model of it.",
+      "I do research on neural networks in a university lab.",
+      "I spend a lot of time working with others at a startup.",
+      "I love what I do even when things don't go my way.",
+      "That was mainly because I enjoy the freedom to make choices.",
+      "I like studying the details in a problem on my own.",
+      "I organized the international event last winter.",
+      "I have been doing research in computer vision.",
+      "I lead a few people who make video games.",
+      "We considered the options, then I wrote the initial code.",
+      "I would like to start a new company with them one day."
+    ],
+    "task": [
+      "Create a circle and name it Office.",
+      "Where was Marie Curie born?",
+      "Please draw an arrow between the two boxes.",
+      "What is my job?",
+      "I live in Madrid.",
+      "How many people live in Australia?",
+      "Turn the first node green.",
+      "What is the capital city of Peru?",
+      "I am called Nora.",
+      "How tall is Mount Everest?"
+    ],
+    "other": [
+      "Can you give me an answer instead?",
+      "Please do a calculation for me.",
+      "That sounds about right.",
+      "That's not quite right."
+    ],
+    "pause": [
+      "Please end these questions.",
+      "I want to stop now.",
+      "Stop the interview for now."
+    ],
+    "skip": [
+      "That's a bit too personal for me.",
+      "I prefer to skip this.",
+      "Could we talk about another topic?",
+      "Could you move on to something else now?",
+      "Let’s change topics.",
+      "How about a different question instead?",
+      "Can we leave this topic aside?",
+      "Next subject.",
+      "Talk about something new."
+    ]
+  }
+}
