@@ -1,5 +1,5 @@
 {
-  "focus": ["that one", "this one", "the same one", "that node", "this node", "the same node", "the current one"],
+  "focus": ["that one", "this one", "the same one", "same one", "that node", "this node", "the same node", "same node", "the current one"],
   "reverse": {
     "from the end": "reverse", "from last": "reverse", "from the last": "reverse",
     "to last": "reverse", "to the last": "reverse"

@@ -17,3 +17,9 @@ These are training tasks only. The [construction](https://github.com/ml-circuits
 | J | 800 | Missing node or edit to the existing similar name |
 
 Group A reuses the separately archived free replies in [mixed72](../mixed72). These assignment counts precede reading and training. They do not count successful policy predictions.
+
+## Revision 77
+
+The first 109 batches were already assigned to Opus when the size instructions and the intervening turns were reviewed. All 10,900 receipts' entries keep their authors. The original unrequested entries in the first assignment file are historical. Only the [current register](revision77/assignments.jsonl) and [packet order](revision77/order.jsonl) are active for the combined fit. They map all the IDs to the original receipts and three disjoint Claude Code subscription batches. No trial crosses into development.
+
+The [revision ledger](revision77/revisions.jsonl) lists each changed situation, including corrections of relative size changes in the earlier packets. A named size uses draw-set. A step up or down uses draw-scale. Some middle turns now contain an aside or an inspection of a different node. H also contrasts node colour with background. All modified plans were executed before any additional writer was called. The [allocation](revision77/allocation.json) pins those plans and the existing receipts. Writer success alone gives no credit to a policy. Admission requires another replay from the actual text, full input context and exact planned result.
