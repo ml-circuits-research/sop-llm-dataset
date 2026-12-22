@@ -128,7 +128,7 @@
     "to the right of": "right", "on the right of": "right", "right of": "right",
     "above": "top", "over": "top", "below": "bottom", "under": "bottom"
   },
-  "focus": ["it", "that", "this", "the selection", "the selected node"],
+  "focus": ["it", "that", "this", "the selection", "the selected node", "selected", "selection", "its"],
   "ordinal": {
     "1st": 1,
     "2nd": 2,
