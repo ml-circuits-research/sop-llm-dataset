@@ -3,6 +3,7 @@
 A visitor and the worlds they change form one training unit. All material here is fictional. Keep one split for a visitor, including every retry and derivative. Never use the public demo cases or the reviewer's private evaluation data as training prompts.
 
 ## Start with a trace
+* [Matched inputs](batches/exchanges-v1/) records the English reply and its syntax for the five-input training experiment. Earlier batches store tool outputs and response text. Their saved history markers include profile questions but omit ordinary assistant readings.
 
 - [A complete interview](batches/profile-v1/example.json) shows the actual question, rVSS inputs, active world, previous exchanges, calls, results and next question. The source of these 102 complete histories is the [adaptive cohort](../../profiling/interview-v6/adaptive/). Six failed histories and an earlier interrupted author attempt remain at the source. Neither the visitor's private reference nor any future response belongs in a model input.
 - [A mixed replay](batches/mixed-v2/example.json) demonstrates the same wire contract across diagram edits, profile answers and a knowledge interruption. These six sketches were assembled after the interview. They are **executor checks only**, excluded from fitting. The initial [failed check](batches/mixed-v1/manifest.json) omitted the new node from the expected layout order. The second run accounts for it and retains full graph equality.
