@@ -1,0 +1,207 @@
+{
+  "campaign": "factsPlans38",
+  "modelPredictions": 0,
+  "splitBy": "whole conversation plan family",
+  "validation": "SOP reading, typed pointer reachability, executor, committed reply and state only",
+  "semanticValidation": "No second reader or independent intent adjudication",
+  "developmentPlan": "nested",
+  "menu": "dcf9aa0f163d46946437f9138a52f52a9597503284c7c88c41b9e48401b79ec6",
+  "typedProof": "1d2a644b7fa4f63d56953c5dc970710f1efa59c80752a8bb08d2e25a3a8839de",
+  "jobs": "c56beae4cf92a87f3ceaad0dfc4b1cdd01245030813e5c4ba9d27e7d4a1537fe",
+  "rounds": [
+    {
+      "round": "a",
+      "campaign": "factsa38",
+      "packets": 26,
+      "attempts": "c1579b4f23d42d6ab57ea6abc9a1cf4e36402175cd2d320162059c02dc5be961",
+      "tried": 72,
+      "successful": 62,
+      "failed": 10,
+      "messages": 368
+    },
+    {
+      "round": "b",
+      "campaign": "factsb38",
+      "packets": 4,
+      "attempts": "e898f20a70145b19db0b931ea650b654fe3646f5ff702db62403d6622cfe3f36",
+      "tried": 10,
+      "successful": 9,
+      "failed": 1,
+      "messages": 50
+    },
+    {
+      "round": "c",
+      "campaign": "factsc38",
+      "packets": 1,
+      "attempts": "d4c106a3557632b1511a27447fc0891d9c963648a53616d124b30abfae7292f2",
+      "tried": 2,
+      "successful": 2,
+      "failed": 0,
+      "messages": 10
+    }
+  ],
+  "operations": [
+    {
+      "op": "tool.dialog-ask",
+      "enabled": true,
+      "train": 8,
+      "development": 8
+    },
+    {
+      "op": "tool.dialog-owner",
+      "enabled": true,
+      "train": 8,
+      "development": 8
+    },
+    {
+      "op": "tool.dialog-pending",
+      "enabled": true,
+      "train": 8,
+      "development": 8
+    },
+    {
+      "op": "tool.dialog-pick",
+      "enabled": true,
+      "train": 8,
+      "development": 0
+    },
+    {
+      "op": "tool.dialog-reply",
+      "enabled": false,
+      "train": 0,
+      "development": 0
+    },
+    {
+      "op": "tool.dialog-report",
+      "enabled": true,
+      "train": 136,
+      "development": 8
+    },
+    {
+      "op": "tool.dialog-resolve",
+      "enabled": true,
+      "train": 24,
+      "development": 0
+    },
+    {
+      "op": "tool.frame-link",
+      "enabled": true,
+      "train": 64,
+      "development": 16
+    },
+    {
+      "op": "tool.frame-find",
+      "enabled": true,
+      "train": 64,
+      "development": 24
+    },
+    {
+      "op": "tool.frame-set",
+      "enabled": true,
+      "train": 208,
+      "development": 24
+    },
+    {
+      "op": "tool.frame-lookup",
+      "enabled": true,
+      "train": 96,
+      "development": 0
+    },
+    {
+      "op": "tool.frame-confirm",
+      "enabled": true,
+      "train": 16,
+      "development": 0
+    },
+    {
+      "op": "tool.frame-address",
+      "enabled": true,
+      "train": 24,
+      "development": 8
+    },
+    {
+      "op": "tool.frame-update",
+      "enabled": true,
+      "train": 16,
+      "development": 8
+    },
+    {
+      "op": "tool.frame-get",
+      "enabled": true,
+      "train": 16,
+      "development": 0
+    },
+    {
+      "op": "tool.frame-inverse",
+      "enabled": true,
+      "train": 0,
+      "development": 0
+    },
+    {
+      "op": "tool.frame-related",
+      "enabled": true,
+      "train": 0,
+      "development": 0
+    },
+    {
+      "op": "tool.identity-also",
+      "enabled": true,
+      "train": 8,
+      "development": 0
+    },
+    {
+      "op": "tool.identity-except",
+      "enabled": true,
+      "train": 8,
+      "development": 0
+    }
+  ],
+  "exactMessageOverlap": [],
+  "trajectoryOverlap": [],
+  "splits": {
+    "train": {
+      "conversations": 64,
+      "turns": 328,
+      "planFamilies": 8,
+      "uniqueTrajectorySignatures": 10,
+      "individualTurnProgramSignatures": 43,
+      "sharedTurnPrograms": 2,
+      "uniqueNormalizedMessages": 319,
+      "withEarlierReply": 264,
+      "maxHistory": 5,
+      "maxCalls": 3,
+      "maxPositions": 129,
+      "syntaxShapeHistogram": {
+        "4": 5,
+        "6": 4,
+        "7": 9,
+        "8": 23
+      }
+    },
+    "development": {
+      "conversations": 8,
+      "turns": 40,
+      "planFamilies": 1,
+      "uniqueTrajectorySignatures": 1,
+      "individualTurnProgramSignatures": 5,
+      "sharedTurnPrograms": 2,
+      "uniqueNormalizedMessages": 39,
+      "withEarlierReply": 32,
+      "maxHistory": 4,
+      "maxCalls": 4,
+      "maxPositions": 125,
+      "syntaxShapeHistogram": {
+        "3": 1,
+        "7": 1,
+        "8": 3
+      }
+    }
+  },
+  "files": {
+    "plans.jsonl": "ed8f5d0fc6e25c03445bbaff364c2fc39d5d4f073ad0372177126573bc098062",
+    "probes.jsonl": "e283ac3dc835c133df3b0f076c0601af254c756fd2e4b100913a48a3d1ce0c3e",
+    "selection.jsonl": "9735a25bc839308814e8ac2bb7286c0e3ba572366ed3de2176a2be3669c52333",
+    "accepted.jsonl.gz": "069c2856641ab3d84876852793cdb0e07e352ef3d6d99b8afcaa46e09b03332c",
+    "development.jsonl.gz": "c88b036fcaadbfce41e9968da3b78b3481360d5bd0f017946ed433f7c4ac69bc"
+  }
+}

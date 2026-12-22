@@ -1,0 +1,84 @@
+{"round":"a","id":"introduction-0","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"introduction-1","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"introduction-2","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"introduction-3","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"introduction-4","complete":false,"selected":false,"split":"train","turnsReplayed":1,"error":"Unexpected non-whitespace character after JSON at position 381 (line 3 column 1)"}
+{"round":"a","id":"introduction-5","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"introduction-6","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"introduction-7","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"correction-0","complete":false,"selected":false,"split":"train","turnsReplayed":4,"error":"Unreachable pointer tool.frame-set.value"}
+{"round":"a","id":"correction-1","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"correction-2","complete":false,"selected":false,"split":"train","turnsReplayed":4,"error":"Unreachable pointer tool.frame-set.value"}
+{"round":"a","id":"correction-3","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"correction-4","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"correction-5","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"correction-6","complete":false,"selected":false,"split":"train","turnsReplayed":3,"error":"Unreachable pointer tool.frame-set.value"}
+{"round":"a","id":"correction-7","complete":false,"selected":false,"split":"train","turnsReplayed":2,"error":"Unreachable pointer tool.frame-set.value"}
+{"round":"a","id":"question-0","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"question-1","complete":false,"selected":false,"split":"train","turnsReplayed":2,"error":"Unreachable pointer tool.frame-update.value"}
+{"round":"a","id":"question-2","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"question-3","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"question-4","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"question-5","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"question-6","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"question-7","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"relation-0","complete":false,"selected":false,"split":"train","turnsReplayed":1,"error":"Cannot read committed reply \"So my colleague Aaron, he's a mechanic. Good guy.\" The circuit failed the syntax check."}
+{"round":"a","id":"relation-1","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"relation-2","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"relation-3","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"relation-4","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"relation-5","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"relation-6","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"relation-7","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"choice-0","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"choice-1","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"choice-2","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"choice-3","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"choice-4","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"choice-5","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"choice-6","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"choice-7","complete":true,"selected":true,"split":"train","turnsReplayed":6}
+{"round":"a","id":"animal-0","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"animal-1","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"animal-2","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"animal-3","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"animal-4","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"animal-5","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"animal-6","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"animal-7","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"calendar-0","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"calendar-1","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"calendar-2","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"calendar-3","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"calendar-4","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"calendar-5","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"calendar-6","complete":false,"selected":false,"split":"train","turnsReplayed":1,"error":"Unexpected non-whitespace character after JSON at position 381 (line 3 column 1)"}
+{"round":"a","id":"calendar-7","complete":false,"selected":false,"split":"train","turnsReplayed":3,"error":"Unreachable pointer tool.frame-set.value"}
+{"round":"a","id":"everyday-0","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"everyday-1","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"everyday-2","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"everyday-3","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"everyday-4","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"everyday-5","complete":false,"selected":false,"split":"train","turnsReplayed":1,"error":"Unexpected non-whitespace character after JSON at position 381 (line 3 column 1)"}
+{"round":"a","id":"everyday-6","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"everyday-7","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"a","id":"nested-0","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"a","id":"nested-1","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"a","id":"nested-2","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"a","id":"nested-3","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"a","id":"nested-4","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"a","id":"nested-5","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"a","id":"nested-6","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"a","id":"nested-7","complete":true,"selected":true,"split":"development","turnsReplayed":5}
+{"round":"b","id":"introduction-4","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"correction-0","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"correction-2","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"correction-6","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"correction-7","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"question-1","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"relation-0","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"calendar-6","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"b","id":"calendar-7","complete":false,"selected":false,"split":"train","turnsReplayed":3,"error":"Unreachable pointer tool.frame-set.value"}
+{"round":"b","id":"everyday-5","complete":true,"selected":true,"split":"train","turnsReplayed":5}
+{"round":"c","id":"introduction-0","complete":true,"selected":false,"split":"train","turnsReplayed":5}
+{"round":"c","id":"calendar-7","complete":true,"selected":true,"split":"train","turnsReplayed":5}

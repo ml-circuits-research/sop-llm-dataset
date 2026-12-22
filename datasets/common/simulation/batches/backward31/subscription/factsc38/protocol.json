@@ -1,0 +1,13 @@
+{
+  "campaign": "factsc38",
+  "jobCount": 1,
+  "turns": 10,
+  "runner": "wireVM-webmeet/tools/simulation/backward31/claude.mjs",
+  "inputs": "7e66949433f0c099d2ab98e60686b643d274aa855cef62ba3fc0f851ffcbf255",
+  "proof": "1d2a644b7fa4f63d56953c5dc970710f1efa59c80752a8bb08d2e25a3a8839de",
+  "provider": "subscription-only Claude Code, Opus",
+  "splitAt": "whole conversation plan",
+  "reader": "none",
+  "writerView": "purpose, mandatory values and committed replies only",
+  "modelPredictions": 0
+}
