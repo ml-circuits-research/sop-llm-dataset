@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-70",
+  "plans": "a8ccd6db81bb1fce7bd77eee42c97e81848d4aeeece88c8122a398fbfbeccf29",
+  "sourceHash": "fc05ddab17d421283732b5e773604a30a2a47b279a23e03eae1dcadbe136991f",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "38aa01253e019a7cd5640024bbd3b1f25c2df1ea371dafaf7e262f3b373bf2ee",
+  "counts": {
+    "K": {
+      "n": 100,
+      "accepted": 0
+    }
+  },
+  "errors": {
+    "Missing author wording": 100
+  }
+}

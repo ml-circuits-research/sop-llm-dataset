@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-76",
+  "plans": "a8ccd6db81bb1fce7bd77eee42c97e81848d4aeeece88c8122a398fbfbeccf29",
+  "sourceHash": "79761044366c3bb7fbb9f6601c6917bca79e9d7e7f0f19cad972b65afc35fd9e",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "088e89093330cc9f0a5b6b3f2dbafc17a5f83bd3147cbaddebbb2a5354e0fe21",
+  "counts": {
+    "K": {
+      "n": 100,
+      "accepted": 0
+    }
+  },
+  "errors": {
+    "Missing author wording": 100
+  }
+}
