@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-17",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "e96edd310c5a25b30749ad4218178b2e60d56768cc5b08292ce08e5964484529",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "2bc405397ce797795f635d9b9e8de6cbdb716c9fb27ae3eda49bb728bf2f49ae",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 99
+    }
+  },
+  "errors": {
+    "No offered query": 1
+  }
+}

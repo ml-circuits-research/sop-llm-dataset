@@ -1,0 +1,20 @@
+{
+  "slug": "contrast-2",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "630fcf19331c1a1793c2f11877ddd5ab7c19dacf931e5890aa67f282d2d123e1",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "228df3e08d17edf99e11ec02a349cdc57a5f58c3532680d9b831e98609f66e8d",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 98
+    }
+  },
+  "errors": {
+    "No offered query": 1,
+    "Unreachable pointer tool.draw-rename.name": 1
+  }
+}

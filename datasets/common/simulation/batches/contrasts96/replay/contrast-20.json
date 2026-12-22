@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-20",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "614d3eb509a2fe042294b6eabb8bf85d8c47ebed5f05841265bc1410a2efe803",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "1998c8cce587e7ba7312e555c921ddd086a2f49191cef6f89e233aa5263ec655",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 99
+    }
+  },
+  "errors": {
+    "Missing assigned span": 1
+  }
+}

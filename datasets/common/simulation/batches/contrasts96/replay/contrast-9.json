@@ -1,0 +1,17 @@
+{
+  "slug": "contrast-9",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "6fe34492f620afeda2d80ae8ed66f892180c3e6df1f989aba27e19842b1c694f",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "dfa6e88092240192e910795de547d5615154a3df27d7ecbc390f6f1fc6838b0a",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 100
+    }
+  },
+  "errors": {}
+}

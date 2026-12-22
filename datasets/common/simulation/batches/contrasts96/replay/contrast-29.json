@@ -1,0 +1,17 @@
+{
+  "slug": "contrast-29",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "dce089f3c889691b9030dc9386ec56af9e2edd622ad309c305fccdebce9b013e",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "6efbebe8eeadc7057513a4fd64d348f6518c1ba7c5f4d9852528f0aecc5eda33",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 100
+    }
+  },
+  "errors": {}
+}

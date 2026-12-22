@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-48",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "a87116f25db4afa15e12c0bad06fe312f1d4fc273491979ba689595d8cfb6a35",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "2b7c84bbfb95980c1694946e68ebe83d60171a6721d3290b607a357df7f2fbde",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 99
+    }
+  },
+  "errors": {
+    "Rejected reading": 1
+  }
+}

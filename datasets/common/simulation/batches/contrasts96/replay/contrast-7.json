@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-7",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "fd2998320dcbb92fa0e419322dc8e177846b3f64e1bc4956bea4a3bdfd54676d",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "e5af458b1b64a1906357152bbf0382f7fa95ce988a14f0da04d74ff42c968387",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 99
+    }
+  },
+  "errors": {
+    "Expected values to be strictly equal": 1
+  }
+}

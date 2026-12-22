@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-24",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "cfbbfd0c9c093826a5198142cffed52e34583d61a62bf2a6eb2ef878d78b92e2",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "414391a1dd863f7c0edc9330de88f6b1000ab308428944214f3fab32bdcc34e8",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 99
+    }
+  },
+  "errors": {
+    "Expected values to be strictly equal": 1
+  }
+}

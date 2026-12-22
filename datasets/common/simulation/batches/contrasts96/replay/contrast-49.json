@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-49",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "8e9126f96c168e9ba7db62f226c5c8c92aa737b1e21cf0aa1b2fa3fa94f04bcc",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "3fd02ec2a9817dbe31dc9a4400cb0c275fc025d54b9096de62191ae3ba9c6efd",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 99
+    }
+  },
+  "errors": {
+    "No offered query": 1
+  }
+}

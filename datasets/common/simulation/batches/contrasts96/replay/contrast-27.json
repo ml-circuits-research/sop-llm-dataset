@@ -1,0 +1,17 @@
+{
+  "slug": "contrast-27",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "ab976f8cc1242c801046a7711c8c48b86979136eaab871d8fe43b2b7603f6e3e",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "8653f63f4f4cf5b566bfa7f0374ba1abc19357c1dc00116407ec1e66414a2c95",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 100
+    }
+  },
+  "errors": {}
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-50",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "29e1b4341781e1f99354a9f0a3fd47fd1307b192b10b93f9b89fce6fa881e733",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "7f91373c743e9314a8aa6c7efd7ce4a26fd33017146187970b1566ca75717152",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 98
+    }
+  },
+  "errors": {
+    "No offered query": 2
+  }
+}

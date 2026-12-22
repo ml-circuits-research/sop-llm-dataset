@@ -1,0 +1,22 @@
+{
+  "slug": "contrast-22",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "4cb8dc006c54f2cb644a957eb44691af46ed7d23dd52fc0b836b30df6973699a",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "b73b94b18be9397f8d15e15b2a2d490d601ef573893f3f94b811f88dade30e63",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 96
+    }
+  },
+  "errors": {
+    "Expected values to be strictly equal": 1,
+    "No offered query": 1,
+    "Missing assigned span": 1,
+    "Rejected reading": 1
+  }
+}

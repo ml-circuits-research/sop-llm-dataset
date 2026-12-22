@@ -1,0 +1,19 @@
+{
+  "slug": "contrast-42",
+  "plans": "9c657338fbcfd5b2156d1183d2357c3568c4809100fc52d05fba6c41a60a612e",
+  "sourceHash": "8c786391e3bd937cb9d9d2ec2d1d125b544ca1e176dead6c7e5652ba9902d0db",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "c3cfd5d97a3bf05b3e09c417726cc2861ab2eaedad27820f729a946d526d1200",
+  "counts": {
+    "P": {
+      "n": 100,
+      "accepted": 99
+    }
+  },
+  "errors": {
+    "Expected values to be strictly equal": 1
+  }
+}
