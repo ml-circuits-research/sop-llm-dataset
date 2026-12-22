@@ -1,0 +1,1152 @@
+{
+  "lane": "contrast",
+  "source": "twins88",
+  "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+  "reader": {
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e",
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c"
+  },
+  "attempts": 3000,
+  "verified": 2997,
+  "errors": {
+    "Rejected reading": 2,
+    "Missing knowledge subject": 1
+  },
+  "packets": [
+    {
+      "slug": "twins-0",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "2db199919b3e99e6e384aedb29abe1317994b8c27d57c7c3ac8d53b541915d4a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "019361f3efc69688e7eab4eb90b2893b5e08fd76b2b00cf1312a9d14a7d33fa7",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 0
+    },
+    {
+      "slug": "twins-1",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "95019b431b56b0f874cef684c96dd67bf005c5ff061ea96315478d5da266619c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "42a35d01bcddcff5cf099003a0c490a84137298c639b5dda2cf645138b927983",
+      "counts": {
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 0
+    },
+    {
+      "slug": "twins-2",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "f9084cab100c719787c186e80a5f095bc8e70b3d80fd65a5ef462fe5e0d58f2a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9e0dbf3c1a2031e9cda0215d8b1662163afc3fc798839986370764474070dd62",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 0
+    },
+    {
+      "slug": "twins-3",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "3f47206782cd1132cc04149d3f7ad11e343dab14729ca394e9885a0e5bd072bf",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "bca99d1074778f782d490d231b29c0b7778af2d93c4b09ba7428ea511d4db042",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 1
+    },
+    {
+      "slug": "twins-4",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "89ff264c511060213007f9de3e57806ed03e5940115250a726f2d7295f925528",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a3219788ef6ae5a43cfb3336dd2410c7299bafd7a3c67e5697a89f386d61dcf7",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 33
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 1
+    },
+    {
+      "slug": "twins-5",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "f71a5648e947f509f36c848ab596ab5b13fab043651027b243e3475dc1868f47",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "11006a3d5990536c84a7b458f806e6694a1815001f496f693b12e4658007020e",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 1,
+      "receiptCorrections": [
+        {
+          "offset": 8266,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "twins-6",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "2480ebcd2d50ca26ce52e08d53157a2810b3240d0e6cf71fd132971ca712791c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "0faa696b954967f925cba6e524ec25ee72de2ec768c4c1e837a12c0ed3a1249f",
+      "counts": {
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 2
+    },
+    {
+      "slug": "twins-7",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "5523c0f08427fcd5eeb3c7733e091fed52352f3a26858ff9956a1c5a1e818454",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "476d5438f1e136db7dc1074b9190be7c7829d1719e0c4fa5305e13f54ad0813e",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 2
+    },
+    {
+      "slug": "twins-8",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "8f5117f208e7684c6ef4f94a7fca6227fea1c0726b18974f231d26020ac71fab",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "528272b39073e0687a7f3884443648fd58781a23e6bd9b695a275bb0b3d243e4",
+      "counts": {
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 2
+    },
+    {
+      "slug": "twins-9",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "f902f3206708a8b8466e5fab26ffb192a841ecf139c9f340c881376db72e3ff5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "6199667aed4cebd45b8f01b26a0855b1a4b1906ad4b5948ade39cfa7a9638a7c",
+      "counts": {
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 3
+    },
+    {
+      "slug": "twins-10",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "f5780b1f3349cca9a215032e047ce83c33c1ee5063d527f56364437bda369d6b",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "1c510edaaf8341cf94e0315ee5968118d96a03979e6765e04dca920e060c66d9",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 3
+    },
+    {
+      "slug": "twins-11",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "e6ab4454cc3f621a9e1b4cc9b6ff7e89cf91a197b42f946a8c3c548d5d2aabe1",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c6a46b40e1870ce422a132a88c00534d5c15488952abc9dd0b6f75b1f46caf40",
+      "counts": {
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 3
+    },
+    {
+      "slug": "twins-12",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "ef181dffd6b88634173107b6e4255089f49b3e7c27d0ba958cf15952df61465c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "06899169988812eb4ce162dcd53a394f2759438913d859c5d52189814817652a",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 4
+    },
+    {
+      "slug": "twins-13",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "1bdcef2d4e1b3a249f5734ffb495ea86cbb22caee3e2121c1914001d00983f69",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "09616f5afe8ad93737913e29fd85f81baaf893d4f46ad562ce616430a90147b9",
+      "counts": {
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 4
+    },
+    {
+      "slug": "twins-14",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "0b42309b0530512ddfe6619e93566e02745d99881671652f852c5067bb71a250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "52792b34d243fdf33e8946c7e84842afa40a7e869ef55044e1af1dc939ddbca4",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 4
+    },
+    {
+      "slug": "twins-15",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "74944b2e12ecbf033cdeb019df1ca82f80296ea63e92143a766e8daa78961a04",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c4f6ee9d6520e473ecd39a882f6d30fcf16f2c12f452db4bbfe3eab78d9b8e5d",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 5
+    },
+    {
+      "slug": "twins-16",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "eb7cedf7007b7a5f6c8249a2dab5c7a8b7214743a027d462b5bb2cd44e612422",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "09213bfed2b6d5fbcb2ad30d73e41a4647624e6a4c3075755a8e7387c1917a2e",
+      "counts": {
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 5
+    },
+    {
+      "slug": "twins-17",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "cccc4166b9a4b08c2f160db4e11d77d53d7c3245fe4f57757a0a5adbc44d6fbd",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2743c5bccc506fd9c608653b5a9481fa1eb4bd6e75f0efba384a6d416be7b22d",
+      "counts": {
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 5
+    },
+    {
+      "slug": "twins-18",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "f21b582ed3bcfac68786cd2c6f1297612896313fdfeb4b7acd99d0bffb5dd1e0",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a42ce59757748fd63dc5db0cf0079ca781b6c0dbebc591fdb722a576070e16cc",
+      "counts": {
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 6
+    },
+    {
+      "slug": "twins-19",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "968170e4426d464c00d33f44ffeb27c937519b14794b20a3f7fd89cb09e6cb7e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a0d42aa8262841e46183ffb63f51adaecc43fedeaf7febd65eb2e422287395c2",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 6
+    },
+    {
+      "slug": "twins-20",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "c376255f8709f4e59702f537d596f8c9724e92f077a8969eaa79a3a4655ab716",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3dfc9f9cb1fe4611e00a0fa4ddf4c1ba097d85faa0163ce9dfa7b4fbfe94467a",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 6
+    },
+    {
+      "slug": "twins-21",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "4795232a257bca8b5ab56fdcfbdc02b3f06f682baaaa48c8f1fa16cd9684a8fa",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "fa1036c8600be6bab45e499dff0af2225466def9f7b045de262ba3854fa8e516",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 31
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 7
+    },
+    {
+      "slug": "twins-22",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "129e0def633556b253cf3a46159392e07e88b1fc76e556e59c61aabaeb016a91",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b01de171ece4454178de0d6f365a5fe716767e1ffd3df0a2bdb251260f1544ef",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 7
+    },
+    {
+      "slug": "twins-23",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "b070236e1021f2ce737d0259fc9be84f048cd23c20c584154b12809f75faa837",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9f40994764d43727538dffd064d6e5f0e6cac03d0e40bd459e510bb7312d6080",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 7
+    },
+    {
+      "slug": "twins-24",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "dbc4292d7a3462a15807d2054d350ab4da1c5b7083f84c9e458ef9142fce8860",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "041a72965f919bcc655c06024524014f4a3519922bc3bd63fb95b9838fd01ec7",
+      "counts": {
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 8
+    },
+    {
+      "slug": "twins-25",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "6acec58cad7f53b032d50c51d1fe8e2bbaccbffa05dbf2adb5e1a81bb4dce43d",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "454563f6bf1a6abbab3774c82319820d74e26029e0a723693331b5155f0c2f5a",
+      "counts": {
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 8
+    },
+    {
+      "slug": "twins-26",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "3b712f788316134dcc6fe0085ab7c9e1326756522026251c378444dc44fd1eb8",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "d3451d3f9954f2c79e92872a687220ff88dd7e7364b14906161efa23c1f57cf6",
+      "counts": {
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 8,
+      "receiptCorrections": [
+        {
+          "offset": 8470,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "twins-27",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "4ff03460c2a1ad9cbb8516ff87206c79a111b0557ce829c4e08f6fbbb866fa5e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a414de78d57bf1aae6bbc7e6c8e7b326077bdff462e2413c1388c381d46fd9d2",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 34
+        },
+        "greet": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {},
+      "campaign": "opustwins88",
+      "writer": "claude-opus-5-5",
+      "part": 9
+    },
+    {
+      "slug": "twins-28",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "ad0fe9f384e30e8deb06f8a408299aa7a2fe5a53d47bcd71b1ec6ae85ae9070b",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a27694e276886e4434fd821b127c3f721ec09e9a8983dcdc18c78895a6c7ae7e",
+      "counts": {
+        "interview": {
+          "n": 32,
+          "accepted": 32
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 34,
+          "accepted": 33
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1
+      },
+      "campaign": "sonnettwins88",
+      "writer": "claude-sonnet-5-5",
+      "part": 9
+    },
+    {
+      "slug": "twins-29",
+      "plans": "40270caf6bad1f9334091cd3f229755f0149dd4e5ba895e80fef028dcda7a8a5",
+      "sourceHash": "fd95c190aa4c8d9f548a6476609ecea493e84375314a8b135497ac71589a8aab",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "84236aaa3ac73afba1eda767935930d50934adce6acd2e2d26a1e32b3e6753e9",
+      "counts": {
+        "interview": {
+          "n": 34,
+          "accepted": 34
+        },
+        "knowledge": {
+          "n": 32,
+          "accepted": 32
+        },
+        "greet": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {},
+      "campaign": "haikutwins88",
+      "writer": "claude-haiku-5-5",
+      "part": 9
+    }
+  ],
+  "raw": "659be1fdf5aca0e58546d5acb57a54148134d24836fd9e8407f4492099b26bb3",
+  "turns": {
+    "twins88-0": 996,
+    "twins88-2": 1005,
+    "twins88-1": 996
+  },
+  "families": 1800,
+  "partition": "sha256(UTF-8 family) modulo 3",
+  "openings": {
+    "board": 2997
+  },
+  "authorLedgers": {
+    "haikutwins88": {
+      "models": {
+        "claude-haiku-5-5": 1000
+      },
+      "assignments": 1000,
+      "authored": 1000,
+      "distinctMessages": 997,
+      "verified": 1000,
+      "rejected": 0,
+      "lengths": {
+        "counts": {
+          "1": 3,
+          "2": 3,
+          "3": 13,
+          "4": 19,
+          "5": 38,
+          "6": 34,
+          "7": 67,
+          "8": 62,
+          "9": 63,
+          "10": 63,
+          "11": 75,
+          "12": 75,
+          "13": 66,
+          "14": 58,
+          "15": 66,
+          "16": 59,
+          "17": 43,
+          "18": 40,
+          "19": 41,
+          "20": 24,
+          "21": 16,
+          "22": 19,
+          "23": 21,
+          "24": 8,
+          "25": 8,
+          "26": 7,
+          "27": 2,
+          "29": 3,
+          "31": 3,
+          "33": 1
+        },
+        "total": 12797,
+        "min": 1,
+        "median": 12.0,
+        "max": 33
+      },
+      "openings": {
+        "n": 1000,
+        "distinct": 521,
+        "mostCommon": "ask me",
+        "count": 27
+      },
+      "byCategory": {
+        "greet": {
+          "n": 334,
+          "distinct": 204,
+          "mostCommon": "hi i'm",
+          "count": 15
+        },
+        "interview": {
+          "n": 334,
+          "distinct": 204,
+          "mostCommon": "ask me",
+          "count": 27
+        },
+        "knowledge": {
+          "n": 332,
+          "distinct": 207,
+          "mostCommon": "my friend",
+          "count": 17
+        }
+      },
+      "calls": 1332,
+      "distinctForms": 3,
+      "typedForms": {
+        "tool.knowledge-find(query,source)": 332,
+        "tool.knowledge-get(batch,direction,field)": 332,
+        "tool.profile-ask(action)": 668
+      },
+      "distinctTypedSequences": 2
+    },
+    "opustwins88": {
+      "models": {
+        "claude-opus-5-5": 1000
+      },
+      "assignments": 1000,
+      "authored": 1000,
+      "distinctMessages": 995,
+      "verified": 999,
+      "rejected": 1,
+      "lengths": {
+        "counts": {
+          "1": 9,
+          "2": 24,
+          "3": 40,
+          "4": 51,
+          "5": 54,
+          "6": 46,
+          "7": 50,
+          "8": 44,
+          "9": 36,
+          "10": 42,
+          "11": 44,
+          "12": 51,
+          "13": 44,
+          "14": 50,
+          "15": 39,
+          "16": 43,
+          "17": 45,
+          "18": 35,
+          "19": 36,
+          "20": 41,
+          "21": 28,
+          "22": 28,
+          "23": 26,
+          "24": 16,
+          "25": 13,
+          "26": 12,
+          "27": 15,
+          "28": 7,
+          "29": 6,
+          "30": 8,
+          "31": 3,
+          "32": 3,
+          "33": 1,
+          "34": 3,
+          "35": 4,
+          "37": 2,
+          "47": 1
+        },
+        "total": 13336,
+        "min": 1,
+        "median": 13.0,
+        "max": 47
+      },
+      "openings": {
+        "n": 1000,
+        "distinct": 563,
+        "mostCommon": "ask me",
+        "count": 33
+      },
+      "byCategory": {
+        "greet": {
+          "n": 332,
+          "distinct": 199,
+          "mostCommon": "hi there",
+          "count": 16
+        },
+        "interview": {
+          "n": 334,
+          "distinct": 188,
+          "mostCommon": "ask me",
+          "count": 33
+        },
+        "knowledge": {
+          "n": 334,
+          "distinct": 250,
+          "mostCommon": "my friend",
+          "count": 8
+        }
+      },
+      "calls": 1333,
+      "distinctForms": 3,
+      "typedForms": {
+        "tool.knowledge-find(query,source)": 334,
+        "tool.knowledge-get(batch,direction,field)": 334,
+        "tool.profile-ask(action)": 665
+      },
+      "distinctTypedSequences": 2
+    },
+    "sonnettwins88": {
+      "models": {
+        "claude-sonnet-5-5": 1000
+      },
+      "assignments": 1000,
+      "authored": 1000,
+      "distinctMessages": 994,
+      "verified": 998,
+      "rejected": 2,
+      "lengths": {
+        "counts": {
+          "1": 1,
+          "2": 9,
+          "3": 23,
+          "4": 30,
+          "5": 53,
+          "6": 40,
+          "7": 65,
+          "8": 54,
+          "9": 54,
+          "10": 49,
+          "11": 53,
+          "12": 57,
+          "13": 61,
+          "14": 50,
+          "15": 58,
+          "16": 37,
+          "17": 47,
+          "18": 41,
+          "19": 43,
+          "20": 40,
+          "21": 31,
+          "22": 28,
+          "23": 17,
+          "24": 7,
+          "25": 12,
+          "26": 13,
+          "27": 6,
+          "28": 4,
+          "29": 4,
+          "30": 4,
+          "31": 6,
+          "32": 1,
+          "33": 1,
+          "34": 1
+        },
+        "total": 13211,
+        "min": 1,
+        "median": 13.0,
+        "max": 34
+      },
+      "openings": {
+        "n": 1000,
+        "distinct": 437,
+        "mostCommon": "ask me",
+        "count": 51
+      },
+      "byCategory": {
+        "greet": {
+          "n": 334,
+          "distinct": 138,
+          "mostCommon": "hello i'm",
+          "count": 28
+        },
+        "interview": {
+          "n": 332,
+          "distinct": 154,
+          "mostCommon": "ask me",
+          "count": 51
+        },
+        "knowledge": {
+          "n": 334,
+          "distinct": 211,
+          "mostCommon": "excuse me",
+          "count": 10
+        }
+      },
+      "calls": 1331,
+      "distinctForms": 3,
+      "typedForms": {
+        "tool.knowledge-find(query,source)": 333,
+        "tool.knowledge-get(batch,direction,field)": 333,
+        "tool.profile-ask(action)": 665
+      },
+      "distinctTypedSequences": 2
+    }
+  },
+  "scenes": {
+    "twins88-0": "82a8702fc76b0ac5bb401305b0faaa957ee9692d0344dde176aad3654997f112",
+    "twins88-1": "f4447f22342d374b35eb5589f16aa474f58dfc61c0f5cb44f582ec566e6f8ab7",
+    "twins88-2": "21be595b7b6962ee9f9d8860b3840e2ee41138728b4187e385daf9de04ead04f"
+  }
+}
