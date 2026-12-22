@@ -11,7 +11,7 @@
   "authoring": "Opus and Qwen are the recorded interview authors. Codex wrote the offline sketch checks, scenarios and training fact selections. Opus writes each fresh live message and specifies its intended drawing effects.",
   "labels": "SOL sees the current reply without the private brief. The question calibration adds the actual preceding prompt. Retain agreement on an intended direction. Direct labels require a matching source wire. Knowledge effects use the pinned training program. Every retained trajectory executes in the VM.",
   "costNote": "USD is the pworker meter. A zero for Opus does not establish that the provider charged nothing. Not a billing statement.",
-  "meterUSD": 8.840424,
+  "meterUSD": 9.246268,
   "jobs": {
     "job-136da51bf6c5": {
       "model": "claude-opus-5-5",
@@ -221,6 +221,39 @@
       "inTokens": 1573341,
       "outTokens": 34366,
       "usd": 3.490342
+    },
+    "job-62fd790bda13": {
+      "model": "claude-opus-5-5",
+      "role": "independent anonymous training annotation",
+      "state": "completed",
+      "requests": 510,
+      "ok": 510,
+      "errors": 0,
+      "inTokens": 2264607,
+      "outTokens": 204096,
+      "usd": 0
+    },
+    "job-e7b950a7adf0": {
+      "model": "gpt-6.2-sol",
+      "role": "forced choice training annotation",
+      "state": "completed",
+      "requests": 333,
+      "ok": 333,
+      "errors": 0,
+      "inTokens": 129962,
+      "outTokens": 14592,
+      "usd": 0.405844
+    },
+    "job-2fd06ee084fc": {
+      "model": "claude-opus-5-5",
+      "role": "reciprocal forced choice training annotation",
+      "state": "failed",
+      "requests": 117,
+      "ok": 117,
+      "errors": 0,
+      "inTokens": 63136,
+      "outTokens": 27626,
+      "usd": 0
     }
   },
   "authors": {
@@ -233,6 +266,17 @@
     "tables-v1/roster.jsonl": "46d56076307dee36feb6984dd84e0dc43ba8e9da25e3ecb4daaad657c5de5e6d"
   },
   "batches": {
+    "consensus-v1": {
+      "purpose": "profile training",
+      "split": "train",
+      "modelDecisions": false,
+      "sessions": 102,
+      "accepted": 102,
+      "files": {
+        "manifest.json": "7632bc15161c14053edb742fa6aebb47199cb9667c7cd950258217f0ac9baa59",
+        "records.jsonl.gz": "06ef273a8358e399c22de058d1f95c5d7b02920155be69971bb9bda2d97cbfa4"
+      }
+    },
     "live-v1": {
       "purpose": "joint visitor pilot",
       "split": "train",
@@ -415,5 +459,29 @@
         "protocol.json": "08c4754b67450c7c46d2115b0246a97c7175c3927a04b566b28014041cf53af8"
       }
     }
-  }
+  },
+  "annotations": {
+    "profile-v1": {
+      "blind": "job-62fd790bda13",
+      "forced": "job-e7b950a7adf0",
+      "reciprocal": "job-2fd06ee084fc",
+      "files": {
+        "anonymous.jsonl": "3db46252e22621e3fa2483b4a389dd1f2e7694cf1470b2574c697929633f2421",
+        "blind.job.json": "7200d6c9ed09ef306fd99e35e237f55d96765199368fe6fcbd5b7e91534e21be",
+        "blind.json": "11628e5c0280175756fc2a8dbd11fe8d9a1e091857745ed9b45a7e8985a01c14",
+        "candidates.jsonl": "489b03aa25d9fcb9224f0f74bf2723451e9f9b8eb0e0b2232667d2931ae80891",
+        "choices.job.json": "0fce6e238f68786918536124990e66d281e8254af15236d6b074ca289f297468",
+        "choices.json": "efbc0f93aa5e7420a4fa4497b6a475c44e3633456e0365cc56e79ae8e0b95376",
+        "consensus.jsonl": "9d48bc54761203eac6a55cc2372215d38f67c1414ec671921b83b8865ce98228",
+        "job-2fd06ee084fc.jsonl": "7dc2bbc8639a63abd196f75d93c56645de3ddbf3ffe2d78a5ef7a6b9411a5928",
+        "job-62fd790bda13.jsonl": "4ea6c95a5c0428ffd697bf4666a6abbf5495e2840f0c073c9cc99c76c5cccdf1",
+        "job-e7b950a7adf0.jsonl": "98cd4f7f14b93b9ad2f7f4ab66e617d541e16330b7edd87a2fe42e8d829a6fad",
+        "reciprocal-input.jsonl": "67ab57924a0500b488e84aa7571482bae7e4fcc36e7ca8450ab99f84634537d4",
+        "reciprocal.job.json": "ad9ddeb5721b7d3d4a4b2987d421a56be269f71d7671221cce8379f9e59edb65",
+        "reciprocal.json": "25484b996201e2de92e87e8df3a0f9c0e8c332cf3aeda3fe85822a4815554269",
+        "summary.json": "613201d8918fd194f30598f12d91d7954b719b2b8caa99dc4f37c0feddb09ad1"
+      }
+    }
+  },
+  "consensus": "Independent direction agreement, with disagreement and missing claims logged. A reference contradiction vetoes the label. Rebuild all worlds with the original question schedule."
 }

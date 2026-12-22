@@ -1,0 +1,826 @@
+{
+  "source": "consensus",
+  "split": "train",
+  "policyDecisions": false,
+  "parent": "61e98dbe4ff18ca2400c452ddf5e142793173cacae3c4f7927491e538510a78b",
+  "labels": "9d48bc54761203eac6a55cc2372215d38f67c1414ec671921b83b8865ce98228",
+  "sha256": "32b11c60ec80efeb5cacdecbdc9034b7d0671883167b94cac1a0a44bf657fbfd",
+  "reports": [
+    {
+      "visitor": "adaptive-data-005",
+      "accepted": true,
+      "hash": "3f3d29fee7fb93b7ba8e339cdfd195e77f19e976da713de32ed26f7d8f45bf16",
+      "turns": 5,
+      "complete": 5,
+      "observations": 12
+    },
+    {
+      "visitor": "adaptive-transfer-184",
+      "accepted": true,
+      "hash": "4a56f6d1535c9b70673a7f6a36fbea4195177715a4abd04926e3e2ee55252362",
+      "turns": 5,
+      "complete": 3,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-data-009",
+      "accepted": true,
+      "hash": "dfd9b4269a5577e47e00278c3f521da9847bd535cd8894290ea2d62ce1fd0ef8",
+      "turns": 5,
+      "complete": 5,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-data-129",
+      "accepted": true,
+      "hash": "e5470bd01ddd6dfcaa95fc3a92cfddd7d12d9ab8788b7ecb06ccad19660ee45a",
+      "turns": 5,
+      "complete": 4,
+      "observations": 15
+    },
+    {
+      "visitor": "adaptive-transfer-216",
+      "accepted": true,
+      "hash": "a4dde209bb1044459e745c32993442297ead7b3332273b91a327019ddc4ada22",
+      "turns": 5,
+      "complete": 5,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-transfer-023",
+      "accepted": true,
+      "hash": "70937267387a800fcad1eb05f1405c067138ea408ba0830d770eb6ef45da7a56",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-transfer-181",
+      "accepted": true,
+      "hash": "bbc48981cc1b1618056db7e6f4608219cc049921340eb731d03a5529c55431a8",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-transfer-132",
+      "accepted": true,
+      "hash": "4e28e60ba85cf607255445f94226f83d2f6161139db47e94630b52d22c2a2931",
+      "turns": 5,
+      "complete": 5,
+      "observations": 21
+    },
+    {
+      "visitor": "adaptive-transfer-178",
+      "accepted": true,
+      "hash": "8aef1840667c9533f2fa41b72208efeb97bc15cad754eb513f8b59bd2a5f6d16",
+      "turns": 5,
+      "complete": 5,
+      "observations": 16
+    },
+    {
+      "visitor": "adaptive-transfer-067",
+      "accepted": true,
+      "hash": "27edbdc4d9c275241a94aaca01caada3ba22ecf6737c626a27c11ba154856039",
+      "turns": 5,
+      "complete": 5,
+      "observations": 16
+    },
+    {
+      "visitor": "adaptive-data-020",
+      "accepted": true,
+      "hash": "998df162eade6cb856c738ca90da2a3edfd12cabce095a4b5cd9da111deb6291",
+      "turns": 5,
+      "complete": 4,
+      "observations": 15
+    },
+    {
+      "visitor": "adaptive-data-206",
+      "accepted": true,
+      "hash": "3b9c8e49bb3d08e9dba37663486d524bfdf8a1beea33dc778a96bd8502b56a99",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-data-078",
+      "accepted": true,
+      "hash": "e95471b637b361da29c5498898f092ad47583ca59602346e8881a115c3c5abb6",
+      "turns": 5,
+      "complete": 5,
+      "observations": 12
+    },
+    {
+      "visitor": "adaptive-data-056",
+      "accepted": true,
+      "hash": "1b09d0c1abc1599db5eb9b5637565618b59bf6492bede2d30724ad11b84af7cf",
+      "turns": 5,
+      "complete": 5,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-data-046",
+      "accepted": true,
+      "hash": "8883ede0064b6fc6d8e29553d7e90b2f37acb6ead8bcdbfb638e8ae7bb0be612",
+      "turns": 5,
+      "complete": 5,
+      "observations": 7
+    },
+    {
+      "visitor": "adaptive-data-040",
+      "accepted": true,
+      "hash": "b0a29a51e341765ae92a7b6b46f0948db39640bb2248188e93fc141b16b06332",
+      "turns": 5,
+      "complete": 4,
+      "observations": 5
+    },
+    {
+      "visitor": "adaptive-data-049",
+      "accepted": true,
+      "hash": "5a06f47d2d5798e843cce8e87fd15e34429db1ab78e5f41c785e79807ac239dd",
+      "turns": 5,
+      "complete": 4,
+      "observations": 7
+    },
+    {
+      "visitor": "adaptive-data-038",
+      "accepted": true,
+      "hash": "c63a04d5c98d38a8d53a5b5b59a3d920d1101f8308fa42379621cf43d5b26d64",
+      "turns": 5,
+      "complete": 5,
+      "observations": 17
+    },
+    {
+      "visitor": "adaptive-transfer-156",
+      "accepted": true,
+      "hash": "2b76bc4854fdb50619822a3f8601dc0851ba39f94c4b1e6b677dedda4a6d16e1",
+      "turns": 5,
+      "complete": 5,
+      "observations": 12
+    },
+    {
+      "visitor": "adaptive-data-014",
+      "accepted": true,
+      "hash": "bde5035f2d05bab758bf8d1af2474262a1c7fb62a8cfea23c038365afb178d13",
+      "turns": 5,
+      "complete": 5,
+      "observations": 12
+    },
+    {
+      "visitor": "adaptive-transfer-111",
+      "accepted": true,
+      "hash": "c8657763a8a7ad3a9e79fe87d785c6bdc283fa26aecf5c5360a180a9b4fab368",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-transfer-158",
+      "accepted": true,
+      "hash": "8ae79ea52f552b3e42207f0cca9fc291097d59df2649291f1fdc0da2607faf7a",
+      "turns": 5,
+      "complete": 5,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-data-160",
+      "accepted": true,
+      "hash": "c6f5426dc4244392eeb4996e8934af2eaeb254702cc4847140d54620eaf15be2",
+      "turns": 5,
+      "complete": 5,
+      "observations": 17
+    },
+    {
+      "visitor": "adaptive-transfer-179",
+      "accepted": true,
+      "hash": "76101f4e3c0e8975ee7aae58770eb9cc2625e1a5d49a9d3a618ceeb59989b144",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-data-093",
+      "accepted": true,
+      "hash": "4a529648079d5f5601e7273a535a750981913d45305de5e09df7121e5cf5c5da",
+      "turns": 5,
+      "complete": 3,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-data-066",
+      "accepted": true,
+      "hash": "ccd7ca0733ae9a152c580a7b7da1769c86fbd79505b4a3aaa3889f9d6d84515b",
+      "turns": 5,
+      "complete": 5,
+      "observations": 15
+    },
+    {
+      "visitor": "adaptive-data-053",
+      "accepted": true,
+      "hash": "acc9d84e4ab67c477f2909b36934472a82f976bd33c3c14aae58ced9b3dac588",
+      "turns": 5,
+      "complete": 4,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-data-137",
+      "accepted": true,
+      "hash": "74e417f8cfdf67f16b11dc6afea786ef2a298ebbc41d204236d58e278db8a05e",
+      "turns": 5,
+      "complete": 5,
+      "observations": 8
+    },
+    {
+      "visitor": "adaptive-transfer-032",
+      "accepted": true,
+      "hash": "78a9fa79df3862cfc634c4781bcc5bd2a0385453e46da9812ef1f569bfd63380",
+      "turns": 5,
+      "complete": 5,
+      "observations": 20
+    },
+    {
+      "visitor": "adaptive-transfer-196",
+      "accepted": true,
+      "hash": "89b08b8e5c62ad5b39799cdf08953946f9c13af1678a40a177980f12773e8b39",
+      "turns": 5,
+      "complete": 5,
+      "observations": 15
+    },
+    {
+      "visitor": "adaptive-transfer-123",
+      "accepted": true,
+      "hash": "fba252d88360b117509d7d33765b80b3d65ff0f9db28afe40d6f64ce6cae53a9",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-data-081",
+      "accepted": true,
+      "hash": "602775c934996e7caeb36e91691162cc437a376946d59f653b4d7ccd03bb9a77",
+      "turns": 5,
+      "complete": 5,
+      "observations": 19
+    },
+    {
+      "visitor": "adaptive-data-117",
+      "accepted": true,
+      "hash": "c3bf65d1d4df62051445bf67fe4143fec71cfcf35ab679ef0b89eb1b18fde993",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-data-151",
+      "accepted": true,
+      "hash": "df7afe95a42d9f0baeb144d639b2d10c0078b8e3daade6999be31dd7511ebac2",
+      "turns": 5,
+      "complete": 4,
+      "observations": 18
+    },
+    {
+      "visitor": "adaptive-data-109",
+      "accepted": true,
+      "hash": "1d684725ecfea2f050fcf01f17f838c2c7fdfdde96cc261c41fa6cedbcbd8f3e",
+      "turns": 5,
+      "complete": 4,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-transfer-114",
+      "accepted": true,
+      "hash": "f2f4fab832162e02fe6bfdac708ffc7b4bd02df68c55b3269c1dcc38ba3ce303",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-transfer-105",
+      "accepted": true,
+      "hash": "a5db8fa2d00c454065dec402e11ba967df31e97bd92e3fa786e6c217a8fdd0e5",
+      "turns": 5,
+      "complete": 4,
+      "observations": 21
+    },
+    {
+      "visitor": "adaptive-data-002",
+      "accepted": true,
+      "hash": "528dfbff4580c3c84a7108cf82a5cf4a24a8c008820439afab0c7b000e8feb2b",
+      "turns": 5,
+      "complete": 4,
+      "observations": 15
+    },
+    {
+      "visitor": "adaptive-data-152",
+      "accepted": true,
+      "hash": "0c554c5ac6e3850ef6f0061dab2e96534b53fe86f735072b2e240b162556b9ed",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-data-018",
+      "accepted": true,
+      "hash": "48a0536b76516a8c1698b8651023a18a906f8e4eae418cfff3a1b75663b40722",
+      "turns": 5,
+      "complete": 4,
+      "observations": 21
+    },
+    {
+      "visitor": "adaptive-transfer-133",
+      "accepted": true,
+      "hash": "ab9f97a18979d3b5183fb9df97413759c16e2439599c57c39a1466f84efdcff7",
+      "turns": 5,
+      "complete": 5,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-transfer-095",
+      "accepted": true,
+      "hash": "665ae8961115b344ef07ed27fa6a684a482abe3a50c27db88dd8a48ce7686704",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-data-008",
+      "accepted": true,
+      "hash": "bece092a45bee59fda15e6edff7e59c67783381bfab40e9eaa36f65826e7cc88",
+      "turns": 5,
+      "complete": 5,
+      "observations": 16
+    },
+    {
+      "visitor": "adaptive-data-084",
+      "accepted": true,
+      "hash": "3b7079b3a9cdec4b34cbfbcfe483fc00d3fc71c399e735ffbe71141aa22bd7e0",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-data-017",
+      "accepted": true,
+      "hash": "1b1e9efc57fd1f6e9561bba50310e887fe4c9396ff08da9ea839ea29170f978c",
+      "turns": 5,
+      "complete": 5,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-data-215",
+      "accepted": true,
+      "hash": "0edc483b35c117bb703ac7f3a28644709fb57b3caf75ea48d9efd494dcacea52",
+      "turns": 5,
+      "complete": 5,
+      "observations": 21
+    },
+    {
+      "visitor": "adaptive-transfer-153",
+      "accepted": true,
+      "hash": "4563d897fb374c72f101dd12b20ae318298e9c9f4bbdc19e62797d821525a68b",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-transfer-101",
+      "accepted": true,
+      "hash": "543b16c29b7f131eeec42ac222e9c4be75c36679740e2ccf79fd7d8053c20a92",
+      "turns": 5,
+      "complete": 5,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-data-155",
+      "accepted": true,
+      "hash": "f7b2cc373c92b8841f2fd09dbae9324fc2114cf710cbe4bdb3ba986e6fba4940",
+      "turns": 5,
+      "complete": 4,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-data-190",
+      "accepted": true,
+      "hash": "336d7ef48acf5f5c45ab94b96a5851f8000196108f958b09b3a6ae890af41a89",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-transfer-006",
+      "accepted": true,
+      "hash": "42de4c79dc0c2143060194707ecc7a709c22bda4469094ce16e2523cf38db319",
+      "turns": 5,
+      "complete": 5,
+      "observations": 17
+    },
+    {
+      "visitor": "adaptive-data-144",
+      "accepted": true,
+      "hash": "c8cbbc3515863e9d05695f52a222465496e7791e7640ba8574a34d0a713a1bd1",
+      "turns": 5,
+      "complete": 5,
+      "observations": 7
+    },
+    {
+      "visitor": "adaptive-transfer-197",
+      "accepted": true,
+      "hash": "29009e455d6cab9fa6981b56bc77efdb4cd5f0117dc5cebf8326286d21951284",
+      "turns": 5,
+      "complete": 5,
+      "observations": 8
+    },
+    {
+      "visitor": "adaptive-data-101",
+      "accepted": true,
+      "hash": "0be0bdbd7cdf1108005b84d708e9d4b74cb17121041d69af338c1770d1ebc7a4",
+      "turns": 5,
+      "complete": 5,
+      "observations": 8
+    },
+    {
+      "visitor": "adaptive-transfer-142",
+      "accepted": true,
+      "hash": "7442e6e3f4aab584f25b99552fc203da025160c23c4542f63c6b1ef5e763781c",
+      "turns": 5,
+      "complete": 4,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-data-188",
+      "accepted": true,
+      "hash": "cce727cad8b2dd0a5ac285781f920b73dc7d893b065b05f895088654f5b368e0",
+      "turns": 5,
+      "complete": 4,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-transfer-005",
+      "accepted": true,
+      "hash": "21d9731388365ed0002611ac53980401f3d5339ea3b33e6b521e492bb89234aa",
+      "turns": 5,
+      "complete": 5,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-transfer-075",
+      "accepted": true,
+      "hash": "09e791dc9e1c80f15ec2ea7ab93ba6e7afb55cd64f7c79a6460ce743add69b36",
+      "turns": 5,
+      "complete": 5,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-data-128",
+      "accepted": true,
+      "hash": "f2573bc2df409345ad4337e3059e7c1d81ffc55cb84085292d138ca0c6c6beae",
+      "turns": 5,
+      "complete": 5,
+      "observations": 12
+    },
+    {
+      "visitor": "adaptive-transfer-176",
+      "accepted": true,
+      "hash": "3b4cce563f00622c5f189ee9c63a8182fa339bd04e7b572253485b7845ee3d9f",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-data-123",
+      "accepted": true,
+      "hash": "06986667aee2abf85678d83f1e3fe4b4c5967d4ee692568765997bbbeb03c98c",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-transfer-125",
+      "accepted": true,
+      "hash": "d2e25efb478ea940dc9f483fb8175c2658624bb395103ed6c02a41dccccd2ccc",
+      "turns": 5,
+      "complete": 5,
+      "observations": 18
+    },
+    {
+      "visitor": "adaptive-transfer-168",
+      "accepted": true,
+      "hash": "480e1b5a214aac01f2cb044d67dd9f016fa4a0bb2b707313184eb268b53e57d7",
+      "turns": 5,
+      "complete": 4,
+      "observations": 12
+    },
+    {
+      "visitor": "adaptive-transfer-186",
+      "accepted": true,
+      "hash": "372c52a1a43aac5b15b6c1c0e3f69c0a2cea1c6bde8c04cac4d972fdf15a7197",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-data-059",
+      "accepted": true,
+      "hash": "4753db9db261a242ebfea981e07109ab7ccaae60b300e33167faf97c52e0b084",
+      "turns": 5,
+      "complete": 4,
+      "observations": 21
+    },
+    {
+      "visitor": "adaptive-transfer-103",
+      "accepted": true,
+      "hash": "ad1a2c9f00975a95071b3b2f06691608c203f92785a8df5bb7d143625622552c",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-data-183",
+      "accepted": true,
+      "hash": "71e2d946b4dfc597c55c2c976b07aaa77935700bf29546d740dc6af4593562fb",
+      "turns": 5,
+      "complete": 5,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-data-079",
+      "accepted": true,
+      "hash": "7a69154740343882c9d9b2b1bc6dacb77f8e7893ccc091639835545a7615094a",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-data-065",
+      "accepted": true,
+      "hash": "3a436edcc8e437ed8f367ef1ab5c6abe2dcae16d40ab21b64d3e6483f01da180",
+      "turns": 5,
+      "complete": 5,
+      "observations": 12
+    },
+    {
+      "visitor": "adaptive-transfer-057",
+      "accepted": true,
+      "hash": "1cddf29f2de56df0a179c4ac576da3f91035374bf18b3f02d1dc8940e8ec38d2",
+      "turns": 5,
+      "complete": 4,
+      "observations": 19
+    },
+    {
+      "visitor": "adaptive-transfer-150",
+      "accepted": true,
+      "hash": "b9fef1787901df441ef406182decfa06337a07859c244eacabd7711c31ded8e5",
+      "turns": 5,
+      "complete": 5,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-data-052",
+      "accepted": true,
+      "hash": "34299cf1d2a3e71a8834689536f7f06bcba3134f4840644f853197af51f39465",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-data-011",
+      "accepted": true,
+      "hash": "d30152a50c3c37331f6032c4ae04ac1aa7ba86ced8758187a67770a882830da4",
+      "turns": 5,
+      "complete": 5,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-transfer-065",
+      "accepted": true,
+      "hash": "e29f5040fa18a44ddff8b38f518bd40b68734542ea1ce901139ccdf756884e8c",
+      "turns": 5,
+      "complete": 5,
+      "observations": 17
+    },
+    {
+      "visitor": "adaptive-transfer-152",
+      "accepted": true,
+      "hash": "9f5d88284ab7435dffb8af56574eeec803170ec3680ae2715b4b8ec833cfde25",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-transfer-085",
+      "accepted": true,
+      "hash": "e1bac3977ba4e8cd75f21f8e190848afba8a4e2f2e9851ed4f07c03477886783",
+      "turns": 5,
+      "complete": 4,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-transfer-117",
+      "accepted": true,
+      "hash": "d5903c1475693d82a2aafca029ec70a07fbab01eff052810fcbf78937eacbf2d",
+      "turns": 5,
+      "complete": 4,
+      "observations": 19
+    },
+    {
+      "visitor": "adaptive-data-140",
+      "accepted": true,
+      "hash": "04ae251ebe6e47804137d5d9bef3ccee0a04cca91945c3b2ef85af0313b968bc",
+      "turns": 5,
+      "complete": 5,
+      "observations": 7
+    },
+    {
+      "visitor": "adaptive-data-069",
+      "accepted": true,
+      "hash": "9b40a54c0a68ef5cbc53e06603bdd89542e07445e1c2bbb9d705f841a954428b",
+      "turns": 5,
+      "complete": 5,
+      "observations": 7
+    },
+    {
+      "visitor": "adaptive-transfer-210",
+      "accepted": true,
+      "hash": "12ae8135a2c68d55bc04ad2c67c52c2fe7561301f05df1076a74ccc6df7b6a8c",
+      "turns": 5,
+      "complete": 5,
+      "observations": 6
+    },
+    {
+      "visitor": "adaptive-transfer-082",
+      "accepted": true,
+      "hash": "8e6bcfa88c8708d3b633d8d2dc52825a01234c2769e5540ae0e3ae301ebff9f7",
+      "turns": 5,
+      "complete": 5,
+      "observations": 15
+    },
+    {
+      "visitor": "adaptive-data-118",
+      "accepted": true,
+      "hash": "89bdbaed751b86cd2cb38cfb62a6b57bcf6c2ac7a288454ea4a82f303b54852d",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-data-179",
+      "accepted": true,
+      "hash": "89978c3dd259d68dbef9192f4aa8289b661b6cfea988e94eb9c67a505a1d835b",
+      "turns": 5,
+      "complete": 4,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-transfer-139",
+      "accepted": true,
+      "hash": "e6d3ec91b4f0d9874820b76a0c4985b283ccde5dd72e26e24053afbd4e5b1f2c",
+      "turns": 5,
+      "complete": 4,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-transfer-008",
+      "accepted": true,
+      "hash": "dc07596c33666579080d893f999c4cd207f1bbeed25757304d5330c88c98a040",
+      "turns": 5,
+      "complete": 3,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-data-080",
+      "accepted": true,
+      "hash": "88cc9913f49bf4aa28f9e4a2f96a789407a46706d0f6740255c461bdb0e5ba58",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-data-182",
+      "accepted": true,
+      "hash": "31e078b1a1199a6de94d943f755a161dd38339ea8fb0a88eba98db0b28ba5a59",
+      "turns": 5,
+      "complete": 5,
+      "observations": 8
+    },
+    {
+      "visitor": "adaptive-data-003",
+      "accepted": true,
+      "hash": "0542874f8012d2cdaf7f599aedf5eaa7552e2c84f8bbe21d7ced9e7f3d0296f1",
+      "turns": 5,
+      "complete": 5,
+      "observations": 15
+    },
+    {
+      "visitor": "adaptive-data-132",
+      "accepted": true,
+      "hash": "082314b3f14d64c97f6c8a87238f25ee7e12fbe50235b7307b9be7ca08a17b55",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-transfer-122",
+      "accepted": true,
+      "hash": "710aea25b86b2a7d195f1a723a3a7eaca9cfb0b30ab13504d55d78c24d9e95af",
+      "turns": 5,
+      "complete": 5,
+      "observations": 17
+    },
+    {
+      "visitor": "adaptive-data-110",
+      "accepted": true,
+      "hash": "4720e7b57969862a1d27c6629c8ed92cb9fbd21802192215153fab655afa41ee",
+      "turns": 5,
+      "complete": 5,
+      "observations": 17
+    },
+    {
+      "visitor": "adaptive-transfer-127",
+      "accepted": true,
+      "hash": "a3b9e3968fb10e4a4481646c29ce37a324f0a39a9c993fbc62f2d3619029cbdc",
+      "turns": 5,
+      "complete": 5,
+      "observations": 14
+    },
+    {
+      "visitor": "adaptive-transfer-015",
+      "accepted": true,
+      "hash": "4d466fb892110435df7b97333d93abc1ec9bccb9fb00e77abe766d5590ccca2f",
+      "turns": 5,
+      "complete": 5,
+      "observations": 16
+    },
+    {
+      "visitor": "adaptive-transfer-163",
+      "accepted": true,
+      "hash": "e8d1bdfdc830049a8fc56720ee84f779226fa64f2efb7134d8237a98f7c86e61",
+      "turns": 5,
+      "complete": 5,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-transfer-190",
+      "accepted": true,
+      "hash": "64295e9ec8651c371bfc123b4da4caf0ebf482100c20c7251cc1d1f6ab9dc738",
+      "turns": 5,
+      "complete": 5,
+      "observations": 9
+    },
+    {
+      "visitor": "adaptive-transfer-070",
+      "accepted": true,
+      "hash": "c0469f8831d2af671f82ea5139eab5086a4c0686e5ee661f59eb7786604925df",
+      "turns": 5,
+      "complete": 5,
+      "observations": 10
+    },
+    {
+      "visitor": "adaptive-data-163",
+      "accepted": true,
+      "hash": "9fccf6583047b28e3e6dfd1cde3eb3acd760ca726d6456b77180181bc043e7e4",
+      "turns": 5,
+      "complete": 4,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-transfer-059",
+      "accepted": true,
+      "hash": "b0276cb5392933fa467c87d8370ddcc3cdebcdb32203b8428c30c504c12d69ca",
+      "turns": 5,
+      "complete": 5,
+      "observations": 11
+    },
+    {
+      "visitor": "adaptive-transfer-118",
+      "accepted": true,
+      "hash": "182d5fc93d12b8cf283edc4860380ab302138a05a97e2e43d565d22396955b77",
+      "turns": 5,
+      "complete": 4,
+      "observations": 13
+    },
+    {
+      "visitor": "adaptive-transfer-064",
+      "accepted": true,
+      "hash": "edbc47f417aef92c2c4723c904b70d38ccbf448466375f317159af2b0dd76d82",
+      "turns": 5,
+      "complete": 2,
+      "observations": 21
+    },
+    {
+      "visitor": "adaptive-transfer-094",
+      "accepted": true,
+      "hash": "da1ef8d71f687e33b7a71692fccff3f261cadf2aaf22a43b3c5e6d74f93db687",
+      "turns": 5,
+      "complete": 5,
+      "observations": 18
+    },
+    {
+      "visitor": "adaptive-transfer-090",
+      "accepted": true,
+      "hash": "5bc099853ca3788a6bce797861e2d515d53a04dfccf3e7ba97f02878708db4c2",
+      "turns": 5,
+      "complete": 5,
+      "observations": 21
+    }
+  ]
+}
