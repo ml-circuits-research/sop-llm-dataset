@@ -1,0 +1,922 @@
+{
+  "contract": "5de9ad497c3b0f66a062a6cc4cfd36338cb276d2618b89fd36dfa3cc2be4a4f4",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "menu": "3d28ebd6e653fa402a98ebd0df70f3391049d240884c293cdcb724beb066e043",
+  "briefs": "3de357f90e4f0fed8ad695fc6138de1992ce5406685fb9228137f9688ed7ff8b",
+  "drafts": "f25892409b09ca0c7ffe9dc5418890486f534360f854aa8751fc3edb67f94a5d",
+  "semantics": "Unjudged author labels. Verified pointer reachability, scene, focus, pending question and exact reply.",
+  "worlds": 2600,
+  "plans": 325,
+  "totals": {
+    "compositions": 144,
+    "accepted": 2066,
+    "procedural": 151,
+    "failed": 239
+  },
+  "operations": {
+    "tool.draw-all": {
+      "attempted": 8,
+      "compositions": 8
+    },
+    "tool.draw-arrow": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-ask": {
+      "attempted": 48,
+      "procedural": 48
+    },
+    "tool.draw-ask-link": {
+      "attempted": 48,
+      "procedural": 48
+    },
+    "tool.draw-at": {
+      "attempted": 16,
+      "accepted": 14,
+      "failed": 2
+    },
+    "tool.draw-bar": {
+      "attempted": 16,
+      "accepted": 16
+    },
+    "tool.draw-bend": {
+      "attempted": 48,
+      "accepted": 37,
+      "failed": 11
+    },
+    "tool.draw-cancel": {
+      "attempted": 8,
+      "procedural": 8
+    },
+    "tool.draw-clear": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-clear-chart": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-complete-link": {
+      "attempted": 16,
+      "procedural": 16
+    },
+    "tool.draw-copy": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-count": {
+      "attempted": 40,
+      "accepted": 40
+    },
+    "tool.draw-delete": {
+      "attempted": 40,
+      "accepted": 40
+    },
+    "tool.draw-dimensions": {
+      "attempted": 16,
+      "accepted": 16
+    },
+    "tool.draw-examples": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-explain": {
+      "attempted": 8,
+      "procedural": 8
+    },
+    "tool.draw-export": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-find": {
+      "attempted": 32,
+      "accepted": 30,
+      "failed": 2
+    },
+    "tool.draw-group": {
+      "attempted": 8,
+      "compositions": 8
+    },
+    "tool.draw-help": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-include": {
+      "attempted": 8,
+      "compositions": 8
+    },
+    "tool.draw-inspect": {
+      "attempted": 24,
+      "accepted": 23,
+      "failed": 1
+    },
+    "tool.draw-inventory": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-layout": {
+      "attempted": 112,
+      "compositions": 112
+    },
+    "tool.draw-move": {
+      "attempted": 80,
+      "accepted": 79,
+      "failed": 1
+    },
+    "tool.draw-node": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-pair": {
+      "attempted": 8,
+      "compositions": 8
+    },
+    "tool.draw-place": {
+      "attempted": 64,
+      "accepted": 64
+    },
+    "tool.draw-reconnect": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-redirect": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-redo": {
+      "attempted": 8,
+      "procedural": 8
+    },
+    "tool.draw-remove": {
+      "attempted": 24,
+      "accepted": 21,
+      "failed": 3
+    },
+    "tool.draw-rename": {
+      "attempted": 24,
+      "accepted": 23,
+      "failed": 1
+    },
+    "tool.draw-reset": {
+      "attempted": 8,
+      "procedural": 8
+    },
+    "tool.draw-reverse": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-scale": {
+      "attempted": 16,
+      "accepted": 16
+    },
+    "tool.draw-select": {
+      "attempted": 24,
+      "accepted": 24
+    },
+    "tool.draw-set": {
+      "attempted": 1360,
+      "accepted": 1181,
+      "failed": 179
+    },
+    "tool.draw-shape": {
+      "attempted": 224,
+      "accepted": 219,
+      "failed": 5
+    },
+    "tool.draw-shift": {
+      "attempted": 48,
+      "accepted": 39,
+      "failed": 9
+    },
+    "tool.draw-stretch": {
+      "attempted": 96,
+      "accepted": 72,
+      "failed": 24
+    },
+    "tool.draw-swap": {
+      "attempted": 8,
+      "accepted": 8
+    },
+    "tool.draw-undo": {
+      "attempted": 8,
+      "procedural": 7,
+      "failed": 1
+    },
+    "tool.draw-ungroup": {
+      "attempted": 8,
+      "accepted": 8
+    }
+  },
+  "byReference": {
+    "name": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 263,
+      "procedural": 19,
+      "failed": 25
+    },
+    "colour": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 257,
+      "procedural": 19,
+      "failed": 31
+    },
+    "position": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 256,
+      "procedural": 19,
+      "failed": 32
+    },
+    "inspected": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 260,
+      "procedural": 19,
+      "failed": 28
+    },
+    "selected": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 247,
+      "procedural": 19,
+      "failed": 41
+    },
+    "colour-label": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 261,
+      "procedural": 19,
+      "failed": 27
+    },
+    "shape-label": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 260,
+      "procedural": 19,
+      "failed": 28
+    },
+    "free": {
+      "attempted": 325,
+      "compositions": 18,
+      "accepted": 262,
+      "procedural": 18,
+      "failed": 27
+    }
+  },
+  "byWidth": {
+    "10": {
+      "attempted": 10,
+      "accepted": 9,
+      "procedural": 1
+    },
+    "15": {
+      "attempted": 1290,
+      "compositions": 83,
+      "accepted": 1030,
+      "procedural": 85,
+      "failed": 92
+    },
+    "100": {
+      "attempted": 1300,
+      "compositions": 61,
+      "accepted": 1027,
+      "procedural": 65,
+      "failed": 147
+    }
+  },
+  "errors": {
+    "draft": 26,
+    "Unreachable pointer tool.draw-at.x": 1,
+    "Unreachable pointer tool.draw-bend.distance": 8,
+    "reading": 6,
+    "Unreachable pointer tool.draw-find.query": 1,
+    "Unreachable pointer tool.draw-set.value": 27,
+    "Unreachable pointer tool.draw-set.property": 128,
+    "operation": 5,
+    "Unreachable pointer tool.draw-shape.shape": 5,
+    "Unreachable pointer tool.draw-shift.distance": 9,
+    "Unreachable pointer tool.draw-stretch.distance": 23
+  },
+  "admittedWithinPlan": {
+    "0": 17,
+    "1": 1,
+    "3": 1,
+    "4": 1,
+    "5": 3,
+    "6": 10,
+    "7": 57,
+    "8": 198
+  },
+  "shapesWithinPlan": {
+    "0": 17,
+    "1": 1,
+    "3": 1,
+    "4": 1,
+    "5": 4,
+    "6": 26,
+    "7": 72,
+    "8": 166
+  },
+  "admittedShapes": 1519,
+  "exposure": {
+    "tool.draw-arrow": {
+      "texts": 8,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 16,
+      "mostFrequent": [
+        [
+          "OldHouse",
+          1
+        ],
+        [
+          "MoonEdge",
+          1
+        ],
+        [
+          "SpringStore",
+          1
+        ],
+        [
+          "MoonRain",
+          1
+        ],
+        [
+          "CliffSignal",
+          1
+        ]
+      ]
+    },
+    "tool.draw-at": {
+      "texts": 14,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 14,
+      "mostFrequent": [
+        [
+          "EmeraldSwan",
+          1
+        ],
+        [
+          "EagleBook",
+          1
+        ],
+        [
+          "FogLight",
+          1
+        ],
+        [
+          "SpringLeaf",
+          1
+        ],
+        [
+          "pink",
+          1
+        ]
+      ]
+    },
+    "tool.draw-bend": {
+      "texts": 37,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 37,
+      "mostFrequent": [
+        [
+          "LoneHouse",
+          1
+        ],
+        [
+          "EagleBay",
+          1
+        ],
+        [
+          "CopperVale",
+          1
+        ],
+        [
+          "CloudCell",
+          1
+        ],
+        [
+          "FernCone",
+          1
+        ]
+      ]
+    },
+    "tool.draw-copy": {
+      "texts": 8,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 8,
+      "mostFrequent": [
+        [
+          "FieldBird",
+          1
+        ],
+        [
+          "ArcticBrook",
+          1
+        ],
+        [
+          "HighSide",
+          1
+        ],
+        [
+          "ClearCourt",
+          1
+        ],
+        [
+          "ThornPine",
+          1
+        ]
+      ]
+    },
+    "tool.draw-delete": {
+      "texts": 40,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 40,
+      "mostFrequent": [
+        [
+          "SunLine",
+          1
+        ],
+        [
+          "HighBrook",
+          1
+        ],
+        [
+          "CoralLoop",
+          1
+        ],
+        [
+          "DuneBay",
+          1
+        ],
+        [
+          "IvyCone",
+          1
+        ]
+      ]
+    },
+    "tool.draw-dimensions": {
+      "texts": 16,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 16,
+      "mostFrequent": [
+        [
+          "IceLand",
+          1
+        ],
+        [
+          "AzureCreek",
+          1
+        ],
+        [
+          "NorthFleet",
+          1
+        ],
+        [
+          "CopperBrook",
+          1
+        ],
+        [
+          "SwiftCave",
+          1
+        ]
+      ]
+    },
+    "tool.draw-inspect": {
+      "texts": 23,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 23,
+      "mostFrequent": [
+        [
+          "GrandShop",
+          1
+        ],
+        [
+          "BrightWater",
+          1
+        ],
+        [
+          "TwinLine",
+          1
+        ],
+        [
+          "GreenStream",
+          1
+        ],
+        [
+          "FireRock",
+          1
+        ]
+      ]
+    },
+    "tool.draw-move": {
+      "texts": 79,
+      "anySeen": 3,
+      "allSeen": 3,
+      "distinct": 76,
+      "mostFrequent": [
+        [
+          "violet",
+          2
+        ],
+        [
+          "yellow",
+          2
+        ],
+        [
+          "cloud",
+          2
+        ],
+        [
+          "ArcticSide",
+          1
+        ],
+        [
+          "PearlCircle",
+          1
+        ]
+      ]
+    },
+    "tool.draw-place": {
+      "texts": 64,
+      "anySeen": 3,
+      "allSeen": 0,
+      "distinct": 125,
+      "mostFrequent": [
+        [
+          "teal",
+          2
+        ],
+        [
+          "terminator",
+          2
+        ],
+        [
+          "AlderPath",
+          2
+        ],
+        [
+          "MapleWay",
+          1
+        ],
+        [
+          "RoseLoop",
+          1
+        ]
+      ]
+    },
+    "tool.draw-reconnect": {
+      "texts": 8,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 16,
+      "mostFrequent": [
+        [
+          "SouthWood",
+          1
+        ],
+        [
+          "WindCoast",
+          1
+        ],
+        [
+          "OakRail",
+          1
+        ],
+        [
+          "ValleyBell",
+          1
+        ],
+        [
+          "RidgeSignal",
+          1
+        ]
+      ]
+    },
+    "tool.draw-redirect": {
+      "texts": 8,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 16,
+      "mostFrequent": [
+        [
+          "MoonPoint",
+          1
+        ],
+        [
+          "StoneWay",
+          1
+        ],
+        [
+          "SilverSquare",
+          1
+        ],
+        [
+          "TideShop",
+          1
+        ],
+        [
+          "BirchNest",
+          1
+        ]
+      ]
+    },
+    "tool.draw-remove": {
+      "texts": 21,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 21,
+      "mostFrequent": [
+        [
+          "IcePoint",
+          1
+        ],
+        [
+          "GrandField",
+          1
+        ],
+        [
+          "ArcticPath",
+          1
+        ],
+        [
+          "CedarPass",
+          1
+        ],
+        [
+          "RockBird",
+          1
+        ]
+      ]
+    },
+    "tool.draw-rename": {
+      "texts": 23,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 23,
+      "mostFrequent": [
+        [
+          "OrangeCape",
+          1
+        ],
+        [
+          "ClearHawk",
+          1
+        ],
+        [
+          "FieldLamp",
+          1
+        ],
+        [
+          "CherryCreek",
+          1
+        ],
+        [
+          "LoneTrail",
+          1
+        ]
+      ]
+    },
+    "tool.draw-reverse": {
+      "texts": 8,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 8,
+      "mostFrequent": [
+        [
+          "BrightCoast",
+          1
+        ],
+        [
+          "SpringCell",
+          1
+        ],
+        [
+          "StormLane",
+          1
+        ],
+        [
+          "FlintSail",
+          1
+        ],
+        [
+          "OceanRoot",
+          1
+        ]
+      ]
+    },
+    "tool.draw-scale": {
+      "texts": 16,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 16,
+      "mostFrequent": [
+        [
+          "HazelTurn",
+          1
+        ],
+        [
+          "LongRose",
+          1
+        ],
+        [
+          "RubyWall",
+          1
+        ],
+        [
+          "PineCell",
+          1
+        ],
+        [
+          "AlderCourt",
+          1
+        ]
+      ]
+    },
+    "tool.draw-select": {
+      "texts": 24,
+      "anySeen": 2,
+      "allSeen": 2,
+      "distinct": 22,
+      "mostFrequent": [
+        [
+          "red",
+          2
+        ],
+        [
+          "cloud",
+          2
+        ],
+        [
+          "StoneBook",
+          1
+        ],
+        [
+          "AlderTree",
+          1
+        ],
+        [
+          "OliveBook",
+          1
+        ]
+      ]
+    },
+    "tool.draw-set": {
+      "texts": 1181,
+      "anySeen": 284,
+      "allSeen": 284,
+      "distinct": 897,
+      "mostFrequent": [
+        [
+          "pink",
+          13
+        ],
+        [
+          "red",
+          12
+        ],
+        [
+          "orange",
+          12
+        ],
+        [
+          "shield",
+          11
+        ],
+        [
+          "purple",
+          11
+        ]
+      ]
+    },
+    "tool.draw-shift": {
+      "texts": 39,
+      "anySeen": 1,
+      "allSeen": 1,
+      "distinct": 38,
+      "mostFrequent": [
+        [
+          "blue",
+          2
+        ],
+        [
+          "MeadowShop",
+          1
+        ],
+        [
+          "CalmSong",
+          1
+        ],
+        [
+          "ValeCurve",
+          1
+        ],
+        [
+          "HighMint",
+          1
+        ]
+      ]
+    },
+    "tool.draw-stretch": {
+      "texts": 72,
+      "anySeen": 3,
+      "allSeen": 3,
+      "distinct": 69,
+      "mostFrequent": [
+        [
+          "parallelogram",
+          2
+        ],
+        [
+          "octagon",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "MeadowCity",
+          1
+        ],
+        [
+          "CopperVale",
+          1
+        ]
+      ]
+    },
+    "tool.draw-swap": {
+      "texts": 8,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 16,
+      "mostFrequent": [
+        [
+          "BrightSky",
+          1
+        ],
+        [
+          "RiverWall",
+          1
+        ],
+        [
+          "PearlKite",
+          1
+        ],
+        [
+          "OnyxCurve",
+          1
+        ],
+        [
+          "HighCreek",
+          1
+        ]
+      ]
+    },
+    "tool.draw-ungroup": {
+      "texts": 8,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 8,
+      "mostFrequent": [
+        [
+          "SageFord",
+          1
+        ],
+        [
+          "ValleyCreek",
+          1
+        ],
+        [
+          "IronKite",
+          1
+        ],
+        [
+          "CherryRock",
+          1
+        ],
+        [
+          "FogBook",
+          1
+        ]
+      ]
+    }
+  },
+  "hashes": {
+    "accepted.jsonl": "42a3cf8c6490bad5fe71c9f2f87c75b7bbd5c2b6b9dab8230c98d31a0f30dc5c",
+    "procedural.jsonl": "a90ce18d42a633c0e39fd8bf70accdfd1a1ad5f0e22343ad3e091376dba2b674",
+    "compositions.jsonl": "3cc0a80d352f86e8abe0693ac08d07924fb76894b78834b19bf17f4b17df4b6e",
+    "failed.jsonl": "5f4f7dc94d5a3bbfb7d6ff53c24252ce7ad3b78cb3c4435068ad470fd2aaf105",
+    "groups.jsonl": "496d31d2fff8fe76e7e53da24aead4bbe2e63c4415755be145053b9aed327aeb",
+    "replay.jsonl": "8cbfd120a93284972d67a0798cc043324101e92fefd4876c49a39b136d52380f",
+    "scene.jsonl": "f4a0cbd2d809ce36d583c1b21a84513627b246c4ff35b5c8a603eb484f7d39b9"
+  }
+}
