@@ -1,0 +1,5 @@
+# Experimental read-only observation for one end of a dimension.
+@profile.pole-reading core.type of=profile.pole-reading closed=true
+@profile.pole-reading.axis core.slot of=profile.pole-reading key=axis kind=ref to=profile.axis required=true
+@profile.pole-reading.score core.slot of=profile.pole-reading key=score kind=ref to=profile.score required=true
+@profile.pole-reading.example core.slot of=profile.pole-reading key=example kind=ref to=channel.turn required=true many=true

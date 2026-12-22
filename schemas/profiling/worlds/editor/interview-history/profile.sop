@@ -1,0 +1,4 @@
+# Alternative observation for syntax held in a closed exchange.
+@profile.past-reading core.type of=profile.past-reading closed=true
+@profile.past-reading.question core.slot of=profile.past-reading key=question kind=ref to=profile.question required=true
+@profile.past-reading.utterance core.slot of=profile.past-reading key=utterance kind=ref to=channel.turn required=true
