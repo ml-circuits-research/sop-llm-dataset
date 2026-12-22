@@ -1,0 +1,1694 @@
+{
+  "batch": "circuit91",
+  "split": "train",
+  "version": 1,
+  "provenance": {
+    "stage": "order74",
+    "schedule": "deb26762fbb8d66c347a1ee55dce38dfef3a7fc18e1e5579d3ced4a9cedba302",
+    "modelArchive": "8220e1b6ab3a43d53ee602a001b4609b36d30a99a1806f6cdaef1dc7b6671048",
+    "sourceReport": "12a8ce135e4f6d7e32bf29dc2e91e01309caa579203db59729ed64981bab56fb",
+    "assignments": "2b87f1bb60ae33d6d5300a196c3508b88ffa8c4ce22d93d9fdb2654bd2987964",
+    "projection": "ec6155cf801cf923dc20c3e8032320eed6c515e318d3283f01cf6c727f9f3700",
+    "reader": {
+      "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+      "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+    },
+    "replay": {
+      "verified": {
+        "revision": "b9c0622",
+        "replay": "187d7fd2df32f42a52c999d37c637d40e1fc2ff9b303aa937073e8c2f46f863b",
+        "rows": 42538,
+        "shards": [
+          {
+            "job": "gpu-b3e14daa6ebc",
+            "shard": 0,
+            "rows": 5318,
+            "labels": {
+              "keep": 766,
+              "split": 4552
+            },
+            "accepted": {
+              "keep": 98,
+              "split": 4202
+            },
+            "raw": "1ce6b558a7bdb9e1cfa48ae9b8ba371cc04864addd62fd3dac3657b09034b17b",
+            "gzip": "03cc9a911198ef520eb1be9c77c8cacbb14de4c88a6fabf98c2197121f627af4",
+            "header": "27b8aaccea63c33d49a7183b2ddcb53f69130ae169344ffbcc56c7aec79c872e"
+          },
+          {
+            "job": "gpu-a6f64f4d8686",
+            "shard": 1,
+            "rows": 5318,
+            "labels": {
+              "keep": 768,
+              "split": 4550
+            },
+            "accepted": {
+              "keep": 99,
+              "split": 4215
+            },
+            "raw": "079f0e0f3cfbde7eb0f8ef5049e92878b2495d979af4627378708fb2f0770faa",
+            "gzip": "7bfd0f279d9c48b4ccd638d303709f5526b0d2402a3be66d43b1552adc29ea6a",
+            "header": "634cea543a06fa72974641e16222845a8cb57df882bbdfa40586c7dc68ac9c13"
+          },
+          {
+            "job": "gpu-2d1c6e5c0799",
+            "shard": 2,
+            "rows": 5317,
+            "labels": {
+              "keep": 771,
+              "split": 4546
+            },
+            "accepted": {
+              "keep": 104,
+              "split": 4219
+            },
+            "raw": "5da19dacb711a9868a686d8a8f0b13de328d99b92749d09661cceb824e7092ae",
+            "gzip": "34c0e52f11ab3306cbd54dc4461cd22213f5e8aa5aa9ae38e468f4b50d331e31",
+            "header": "c5792feb11b22a29d0f89d2cf44d6c2cbf52c39a3e1928af4dd1717bf6fbc748"
+          },
+          {
+            "job": "gpu-a1d86b257bb8",
+            "shard": 3,
+            "rows": 5317,
+            "labels": {
+              "keep": 765,
+              "split": 4552
+            },
+            "accepted": {
+              "keep": 98,
+              "split": 4208
+            },
+            "raw": "5b1feba62832d567fddf0cd103bf8af2da064be14811cd616c1daab7bcf63a50",
+            "gzip": "c57b7ff00fbf684e7d01cd92ac2b615441520fa7d27585d785e5db0684b9ba6f",
+            "header": "ae350a4fded5e1f2fe76f5e27da4373397933bee18c1b926e753b6b5a169cb42"
+          },
+          {
+            "job": "gpu-92670e3d0d9b",
+            "shard": 4,
+            "rows": 5317,
+            "labels": {
+              "keep": 764,
+              "split": 4553
+            },
+            "accepted": {
+              "keep": 96,
+              "split": 4230
+            },
+            "raw": "06ca06ce5f5951934d028baa2ce89ea01a1eb13ff0856a4a92dfe37843b8c0e7",
+            "gzip": "c3be6836be347b41fb664df4fbea29afa7c9e95109d3e01ee32af67f5e8f8b14",
+            "header": "7d10174243140c039d18d56de0a19d5c5b7b2d54006e67a60a4e22d544a207e0"
+          },
+          {
+            "job": "gpu-b9c6bde3c845",
+            "shard": 5,
+            "rows": 5317,
+            "labels": {
+              "keep": 773,
+              "split": 4544
+            },
+            "accepted": {
+              "keep": 105,
+              "split": 4187
+            },
+            "raw": "c459394cdcba43700219a55b7255472415b1a7d3f9de52dc7abc397ec7c5446b",
+            "gzip": "dcc4da57b925300f4fc1fe595dff1082659ec55403e1c9f0f9d315fc143f0cfa",
+            "header": "c3460308c926016a7a31b89ea0a6cb2838281096716fa8dc47a11742c0123e6f"
+          },
+          {
+            "job": "gpu-1de7596873ae",
+            "shard": 6,
+            "rows": 5317,
+            "labels": {
+              "keep": 770,
+              "split": 4547
+            },
+            "accepted": {
+              "keep": 100,
+              "split": 4184
+            },
+            "raw": "dd890ebbaf6f6d664326d77a6fb84d9c85ce486105065829fe80c38dbc405010",
+            "gzip": "0e060824ffa46286057a00be04b069e13b3c212b016be5214510a1df8fd20a84",
+            "header": "eb6d114c3dd543f68eeb9baa37291347476eb4456a08d64bb2967b78864e1706"
+          },
+          {
+            "job": "gpu-0d5e8601d951",
+            "shard": 7,
+            "rows": 5317,
+            "labels": {
+              "keep": 762,
+              "split": 4555
+            },
+            "accepted": {
+              "keep": 91,
+              "split": 4215
+            },
+            "raw": "af99751348413a10b9e98af287dca54609076d6dbb675d6ca7143e3880435487",
+            "gzip": "de0f0a6b053f8fd04ecab549f343d9dd718462e975442b81d2dbaaa18fa4718e",
+            "header": "8b565658c5b5fc8fa0354410fedc6ec70021a94adeb68e4f65eb019de8f03bb8"
+          }
+        ]
+      },
+      "digest": {
+        "revision": "0432191",
+        "replay": "5d895d7728ae3f6be45d49fc98b8038815efdeab362855d093eab329fb6e7e31",
+        "rows": 6493,
+        "shards": [
+          {
+            "job": "gpu-ad1450e4434e",
+            "shard": 0,
+            "rows": 2165,
+            "labels": {
+              "keep": 1778,
+              "split": 387
+            },
+            "accepted": {
+              "keep": 1712,
+              "split": 331
+            },
+            "raw": "74e2ab7c173eb388f2de43f0595ca189e5f23e67f7ee51477128951d293f3dcd",
+            "gzip": "73c42db9a36270b351f55595fcb9ab563f1898ec686c1f55b25c246acfc50e71",
+            "header": "7a84fe093536ff7809713e4bd5779395cfeedf44aca7df62ce76fd4d1b8646fe"
+          },
+          {
+            "job": "gpu-e802cb0d659d",
+            "shard": 1,
+            "rows": 2164,
+            "labels": {
+              "keep": 1777,
+              "split": 387
+            },
+            "accepted": {
+              "keep": 1720,
+              "split": 331
+            },
+            "raw": "6168244d12c1ec1014289cad4747d140d5e480a16b29eb1eb7dff311129c6208",
+            "gzip": "a3778fac9534a0dd47af8f6fce79fe92c49a6733f85cb1c838e50117cebca558",
+            "header": "fdaefcb35a612286ba722d927e5c795237c849ecb43f7b5d8a98c6e9f82b22e3"
+          },
+          {
+            "job": "gpu-f1dfc80e7603",
+            "shard": 2,
+            "rows": 2164,
+            "labels": {
+              "keep": 1776,
+              "split": 388
+            },
+            "accepted": {
+              "keep": 1712,
+              "split": 329
+            },
+            "raw": "aad16b96b3f7dd31e45b4725c3c11a53feabe699ce0da54b0b11b381cfb33997",
+            "gzip": "2e0a8b14cc12ca8991bdac6aacc49bfab47edddac1aa674568862a648b78b9c4",
+            "header": "81689111979814b12968b8e33a4b3be835098e32589684b864c1d7918ce18771"
+          }
+        ]
+      }
+    },
+    "jobs": {
+      "wireVM-webmeet/tests/lineage/simulation/circuit91/replay-jobs.json": "5d05fc1d8cf9b1b388c798f0d8b1e92006a84b8f81e964f8faf92ae5094e1238",
+      "wireVM-webmeet/tests/lineage/simulation/circuit91/inventory-jobs.json": "22422c3a6a04b7374e8022a4895900d0c10477da69b944e7a3825e7abcf8a744"
+    },
+    "assembly": "151d51c73842147df69f7dd666426d0fb75c925ca4f8c6667779ae1c3fddec7d"
+  },
+  "labels": {
+    "keep": 6139,
+    "split": 36399
+  },
+  "counts": {
+    "acceptedKeep": 5935,
+    "selected": 42538,
+    "rejectedKeep": 204,
+    "rejectedPartialUnits": 1,
+    "acceptedSplit": 34651,
+    "units": 100624,
+    "withHistory": 65973,
+    "decisions": 310799,
+    "rejectedSplit": 1748
+  },
+  "writers": {
+    "claude-code-opus": 14672,
+    "codex-grammar": 16926,
+    "codex-agent": 41,
+    "claude-opus-5-5": 4778,
+    "gpt-6.2-sol": 930,
+    "claude-sonnet-5-5": 1773,
+    "claude-haiku-5-5": 2267,
+    "gpt-6.1-terra": 853,
+    "gpt-6-luna": 298
+  },
+  "families": 8278,
+  "familyCoverage": {
+    "multipleSources": 2299,
+    "bothAcceptedAndRejected": 479
+  },
+  "rejectedPhases": {
+    "intact": 1914,
+    "part": 38
+  },
+  "operations": {
+    "tool.draw-find": 109551,
+    "tool.draw-delete": 8196,
+    "STOP": 100624,
+    "tool.draw-set": 39355,
+    "tool.draw-scale": 19039,
+    "tool.draw-rename": 11787,
+    "tool.draw-copy": 7820,
+    "tool.draw-arrow": 11677,
+    "tool.draw-node": 2750
+  },
+  "overlap": {
+    "inputs": {
+      "wireVM-webmeet/tests/lineage/simulation/find39/split.json": "f85c1142116f31e1071b2c9a7ae5f540ebadae1fce9b22e444e4e6d9a5cc17ba",
+      "nlu-demo/benchmarks/webmeet/cases/context/invariance35/exclude.json": "a91eb484975987ef22d2e84010d7bad918787a4ccb2a08500fe6930ae82f7a8b",
+      "nlu-demo/benchmarks/webmeet/cases/context/stories35/exclude.json": "8225b2c4f5b2f59e460abe7f070fb83b3449392ba4f04ba5a00f3a7e07ecc19a",
+      "nlu-demo/benchmarks/webmeet/cases/context/references31/pairs.jsonl": "90b3a00e8a2609d65b99d43d9397167cef998d3365595cf28550f0a0fccb5b36",
+      "nlu-demo/benchmarks/webmeet/cases/context/clutter/requests.jsonl": "9ca48d7ce1d48db94ae1842e7f5c8cf251303af142f4ee91dd75ec79e8b4be40",
+      "nlu-demo/benchmarks/webmeet/cases/context/decomposition90/independent.jsonl": "90e51e95f730c98a01740dc5de6f724fc1e048c6fb05db4f436dac3b373eadf5",
+      "nlu-demo/benchmarks/webmeet/cases/context/decomposition90/dependent.jsonl": "9990d828ac1e85f98533756362053b0687292fdf582637b91cf805abd2105f5d",
+      "nlu-demo/benchmarks/webmeet/cases/context/decomposition90/controls.jsonl": "3714be080332a739b653b17823539f03568a69f93d1b9336278632a134531921"
+    },
+    "reservedFamilies": 25,
+    "messages": 929,
+    "matches": 0,
+    "method": "Complete visitor messages. Collapse whitespace, casefold, UTF-8, SHA-256."
+  },
+  "sources": {
+    "mass38/order74-refresh-lookup41-plans-0-1-opus-0": {
+      "counts": {
+        "acceptedKeep": 45,
+        "selected": 45
+      },
+      "families": 38,
+      "writers": {
+        "claude-code-opus": 45
+      },
+      "schedule": {
+        "rows": 4121,
+        "trace": "5b533e66871d57ea041c37eb2b6ca6d37999322891a11ddbeb42034a4b6972e0",
+        "weights": "13f0e7da09300f5d3231b204e791c4cfdfca6e8727adab89420f47a28786de47",
+        "original": "trunk59/repacked/lookup41-plans-0-1-opus-0",
+        "packed": "d4aeabf5954600ff78f513f2be481dbeb932d9b29209db0aaba7789c64ac4d39",
+        "weightFile": "lookup41/balanced45/lookup41-plans-0-1-opus-0.f32",
+        "accepted": "05e71f5264bf8d6fe440d2a73fd5d46fad105ba4014cc8800bd685bbaa2dd3ce"
+      },
+      "replay": "verified",
+      "overlap": "b86b2e94264e040793ea25e419d5cf80b028b2af0601aa1ae97031ade29f3ebd"
+    },
+    "mass38/order74-refresh-lookup41-plans-0-1-opus-1": {
+      "counts": {
+        "acceptedKeep": 64,
+        "selected": 65,
+        "rejectedKeep": 1,
+        "rejectedPartialUnits": 0
+      },
+      "families": 49,
+      "writers": {
+        "claude-code-opus": 65
+      },
+      "schedule": {
+        "rows": 4129,
+        "trace": "c70b68dfa07edbbda6107c78a551b06c3666cd7208e219c4b0d87565cde65796",
+        "weights": "701ba4b66605e8864d3e1462c1eabf743127ff95065b1eee01490ab7a68a9132",
+        "original": "trunk59/repacked/lookup41-plans-0-1-opus-1",
+        "packed": "6404bff6229c2ec0d05b14cdf23095f00019dd3fc077c6675a8cee8061d78c7f",
+        "weightFile": "lookup41/balanced45/lookup41-plans-0-1-opus-1.f32",
+        "accepted": "ac2881821ed56359738b0f1b984681a04f5b3e52bdc1b4e663e9c877607eff00"
+      },
+      "replay": "verified",
+      "overlap": "998cc2b64ea15b9e5d6e104d00939bef1fd86760a5372310212779330476f9e1"
+    },
+    "mass38/order74-refresh-lookup41-plans-0-1-opus-2": {
+      "counts": {
+        "acceptedKeep": 53,
+        "selected": 53
+      },
+      "families": 46,
+      "writers": {
+        "claude-code-opus": 53
+      },
+      "schedule": {
+        "rows": 4121,
+        "trace": "59ca102b0996d532e4e1cd96e2b9e22f8caaed768308e48be2c99056e724c12f",
+        "weights": "7da3fc744b8b4b7a9cdedefb692621118c371880c58616768beed4b4add7e65f",
+        "original": "trunk59/repacked/lookup41-plans-0-1-opus-2",
+        "packed": "38ba5994c2ee06f144ee2bf27f1265790597907539ea0a9310c82a1327f7e01b",
+        "weightFile": "lookup41/balanced45/lookup41-plans-0-1-opus-2.f32",
+        "accepted": "2c878a849bfc941967d864198d58e80e918a885b97db6ffa8fe8bf0dc7daad37"
+      },
+      "replay": "verified",
+      "overlap": "3ae770970cb2b7f243762c2cad3dbbe2c0cde8c4b059d2d158a49dcf65f46980"
+    },
+    "mass38/order74-refresh-lookup41-compound-0-1-opus-0": {
+      "counts": {
+        "acceptedSplit": 1802,
+        "selected": 1851,
+        "units": 5054,
+        "withHistory": 3252,
+        "decisions": 15707,
+        "rejectedSplit": 49,
+        "rejectedPartialUnits": 0
+      },
+      "families": 361,
+      "writers": {
+        "codex-grammar": 1316,
+        "claude-code-opus": 535
+      },
+      "schedule": {
+        "rows": 2009,
+        "trace": "1b7d0162051a8c09e5c8286cd3dfdbcf76bb3abb435fe60bdfd7ff2a9d6cbbbf",
+        "weights": "254a00ae7d1675d3063bee99f129263bb4654403a5442da6c1faa9ca7256afac",
+        "original": "trunk59/repacked/lookup41-compound-0-1-opus-0",
+        "packed": "7412532e1a93dfaa03f7a1df208880178ef57bc733c1639bfeb44c57dda75b66",
+        "weightFile": "lookup41/balanced45/lookup41-compound-0-1-opus-0.f32",
+        "accepted": "5036ca7e073787f61ebdcc61b9439a11d0874dc7d578263efb64c349ecaf878c"
+      },
+      "replay": "verified",
+      "overlap": "b2185db5da2566d7f9aacd59b34543d64dae1c39620cb11d5cc0de0bb7aaeab5",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-compound-0-1-opus-0/scene.jsonl",
+        "bytes": 33631980,
+        "sha256": "96f46bd12240808df2d4cfafedddd2afb28b0b685ffead2ca531ed7d28b6ca34"
+      }
+    },
+    "mass38/order74-refresh-lookup41-compound-0-1-opus-1": {
+      "counts": {
+        "acceptedSplit": 1782,
+        "selected": 1855,
+        "units": 4992,
+        "withHistory": 3210,
+        "decisions": 15408,
+        "rejectedSplit": 73,
+        "rejectedPartialUnits": 0
+      },
+      "families": 353,
+      "writers": {
+        "codex-grammar": 1305,
+        "claude-code-opus": 550
+      },
+      "schedule": {
+        "rows": 2008,
+        "trace": "1b6f2ad5e34e52a624e842ce8785a616fd0f1bb227e12541ac03257e96947b83",
+        "weights": "77b382f8ac3c302a1f6bef1e4083e34e79addb6ba5eaf685648cc47a6f9b3801",
+        "original": "trunk59/repacked/lookup41-compound-0-1-opus-1",
+        "packed": "4f8ec6618dfc661450031f1942da4eb1642299d814d11a00dd7a52c802d0d6e0",
+        "weightFile": "lookup41/balanced45/lookup41-compound-0-1-opus-1.f32",
+        "accepted": "0b77773916ce67848d80a8b71e23cdced69835472defaa4475d110c61aa05591"
+      },
+      "replay": "verified",
+      "overlap": "0362bbb599eca49f28ed99c0c9ad65ee6132c6d954038ca4aab5820c842b9ec3",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-compound-0-1-opus-1/scene.jsonl",
+        "bytes": 32633769,
+        "sha256": "7209afd50b6ba27196f909ea92b92ebdd88c4bbdd850fe17fd0e343f803d45dc"
+      }
+    },
+    "mass38/order74-refresh-lookup41-compound-0-1-opus-2": {
+      "counts": {
+        "acceptedSplit": 1817,
+        "selected": 1877,
+        "units": 5180,
+        "withHistory": 3363,
+        "decisions": 16018,
+        "rejectedSplit": 60,
+        "rejectedPartialUnits": 0
+      },
+      "families": 368,
+      "writers": {
+        "codex-grammar": 1334,
+        "claude-code-opus": 543
+      },
+      "schedule": {
+        "rows": 2009,
+        "trace": "c3d5479a9be6ae79faf16852751f5d096ac366c1cc1cb636601fb549e4fb12e6",
+        "weights": "a02e438784865d38f01302ad86b4aa49795c28caf6892f2c85499e55e02df026",
+        "original": "trunk59/repacked/lookup41-compound-0-1-opus-2",
+        "packed": "05a0e2e0e2606f4c88b99b6fc58ba7ecd3e88a9d52166ecf8b962312dd2d66ed",
+        "weightFile": "lookup41/balanced45/lookup41-compound-0-1-opus-2.f32",
+        "accepted": "4a0f276be54d413a8e723978552e85e8b85439b087c90d83cf3434fc26bd1e5d"
+      },
+      "replay": "verified",
+      "overlap": "d5d8941ed8bbc024703edef9292ed869fa613ea009cc4186c7d43eedf184ee2b",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-compound-0-1-opus-2/scene.jsonl",
+        "bytes": 34089969,
+        "sha256": "2ac18c92eb7256427aee0bedfef3f02163ec58811cbcd84aa7aa165b1be1de33"
+      }
+    },
+    "mass38/order74-refresh-lookup41-relative-0-1-opus-0": {
+      "counts": {
+        "acceptedSplit": 1653,
+        "selected": 1710,
+        "units": 4097,
+        "withHistory": 2444,
+        "decisions": 12720,
+        "rejectedSplit": 37,
+        "rejectedPartialUnits": 0,
+        "acceptedKeep": 20
+      },
+      "families": 145,
+      "writers": {
+        "codex-grammar": 1055,
+        "claude-code-opus": 655
+      },
+      "schedule": {
+        "rows": 3726,
+        "trace": "9d4b20d7c049190618bcfa8b5560c9eb18c10d247397f0830247e21f57b3bbf7",
+        "weights": "1b3a02402e73a75dc1949b17aa6dff8f13ab77f70a9983afdcb86c62c6f5bf00",
+        "original": "trunk59/repacked/lookup41-relative-0-1-opus-0",
+        "packed": "5bb25bceb3ede7097a1269a6b59364a0407111e690c9f2a6f7c722b2795e9f71",
+        "weightFile": "lookup41/balanced45/lookup41-relative-0-1-opus-0.f32",
+        "accepted": "5e1e079798482873d9f893831829b45bbaf5d5ee9a8bb771c3d726f5be38f704"
+      },
+      "replay": "verified",
+      "overlap": "95e54d6775cdadac77e0dcd0d042b7886c5b7e2806545f3e60642f7f4f7ddc17",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-relative-0-1-opus-0/scene.jsonl",
+        "bytes": 27171256,
+        "sha256": "df0d1480aafb0843ec7338fe33948501a5a11c336b3f01077734e2a0cf2b5826"
+      }
+    },
+    "mass38/order74-refresh-lookup41-relative-0-1-opus-1": {
+      "counts": {
+        "acceptedSplit": 1636,
+        "selected": 1721,
+        "units": 4073,
+        "withHistory": 2437,
+        "decisions": 12613,
+        "rejectedSplit": 66,
+        "rejectedPartialUnits": 0,
+        "acceptedKeep": 19
+      },
+      "families": 150,
+      "writers": {
+        "codex-grammar": 1043,
+        "claude-code-opus": 678
+      },
+      "schedule": {
+        "rows": 3725,
+        "trace": "d72ee4ad2e894db5726681a6e305fd4f4c98ef5f3f5953687ddd4bde1cbbf107",
+        "weights": "9126447ec166a634996d87af44876036212885c608d55c4abeff34cfa6cbb087",
+        "original": "trunk59/repacked/lookup41-relative-0-1-opus-1",
+        "packed": "6ebdc394fdcae67a6e006dc1d354bc2fdd098b6458256dff1b56bc03373592ae",
+        "weightFile": "lookup41/balanced45/lookup41-relative-0-1-opus-1.f32",
+        "accepted": "e34355476ceaa4e164b3be5e5e896cd4e60eb6acf0f66f18c8ed9773ffbe90e0"
+      },
+      "replay": "verified",
+      "overlap": "4ccc3b401c0a717e82ec105ddefbeb78769c7b6803ea2ef1948c618070faa846",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-relative-0-1-opus-1/scene.jsonl",
+        "bytes": 26956968,
+        "sha256": "a1445c648638b213497d43494a3800af3f319186eade17f8605d7c968dddfad4"
+      }
+    },
+    "mass38/order74-refresh-lookup41-relative-0-1-opus-2": {
+      "counts": {
+        "acceptedSplit": 1640,
+        "selected": 1738,
+        "units": 4087,
+        "withHistory": 2447,
+        "decisions": 12653,
+        "acceptedKeep": 30,
+        "rejectedSplit": 67,
+        "rejectedPartialUnits": 0,
+        "rejectedKeep": 1
+      },
+      "families": 138,
+      "writers": {
+        "codex-grammar": 1046,
+        "claude-code-opus": 692
+      },
+      "schedule": {
+        "rows": 3725,
+        "trace": "524d271c0361411c32584d908a2284788edbfa49e5053e3a0a7a65671a0784c0",
+        "weights": "063d79dd014e18e839cb73a58b7d6c69005122082afaf831adf49615fd1b61e9",
+        "original": "trunk59/repacked/lookup41-relative-0-1-opus-2",
+        "packed": "4b6498634354ff527883aa8455e602898eccbe51bda579aefb262d50cb051264",
+        "weightFile": "lookup41/balanced45/lookup41-relative-0-1-opus-2.f32",
+        "accepted": "4261da1b7943054ea305c1888c75d2a7933163939a5d4625ad788391f03c9e5a"
+      },
+      "replay": "verified",
+      "overlap": "25f62a807324795b8f6d534eae6720edeb1a400685a5011b9d56b662523f427a",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-relative-0-1-opus-2/scene.jsonl",
+        "bytes": 26973642,
+        "sha256": "f8b52fb1c41d5954ba4d7fd677a2e449150861c064dc5598f5f5fdc1794c7af2"
+      }
+    },
+    "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-0": {
+      "counts": {
+        "acceptedSplit": 3244,
+        "selected": 3325,
+        "units": 9350,
+        "withHistory": 6106,
+        "decisions": 29159,
+        "rejectedSplit": 81,
+        "rejectedPartialUnits": 0
+      },
+      "families": 282,
+      "writers": {
+        "codex-grammar": 3325
+      },
+      "schedule": {
+        "rows": 4209,
+        "trace": "99ccd3223283a2b1670b425df9828d9d5c3494de8720f627d1172ddfac2af960",
+        "weights": "a5b3fbeda877afe138cff39db7130d7e95dba5c35b662f2e45ae51457bedcddb",
+        "original": "trunk59/repacked/lookup41-neighbours-0-1-2-3-4-0",
+        "packed": "7c6f60ba79704157e64ba1c25378ffd9e8b6ea2610179c55aee558b5ee8a6974",
+        "weightFile": "lookup41/balanced45/lookup41-neighbours-0-1-2-3-4-0.f32",
+        "accepted": "7ea8c2e2b9240b428dd25cd915ae723c239e4dc194feb75d25f9e61bbf6ffca4"
+      },
+      "replay": "verified",
+      "overlap": "608802a1b5d93cbe1b19664cad86bd9253fdbc54a54a3973be8dca20b581e43a",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-0/scene.jsonl",
+        "bytes": 63544737,
+        "sha256": "8c81a2e8a5a915c02553258c72b02a1112c9bbb0ebfe008e74b279383ad202c8"
+      }
+    },
+    "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-1": {
+      "counts": {
+        "acceptedSplit": 3217,
+        "selected": 3292,
+        "units": 9184,
+        "withHistory": 5967,
+        "decisions": 28571,
+        "rejectedSplit": 75,
+        "rejectedPartialUnits": 0
+      },
+      "families": 285,
+      "writers": {
+        "codex-grammar": 3292
+      },
+      "schedule": {
+        "rows": 4209,
+        "trace": "809fc8fa8a496339fa21b38ba1b11ec50c31a80ebfdeacc371e612502bb79514",
+        "weights": "11afc35038949a7eca8cfa300aec81a9624da5b56893561c1251287f979aa9fa",
+        "original": "trunk59/repacked/lookup41-neighbours-0-1-2-3-4-1",
+        "packed": "541978543d7bf5c8d5020ca64d183e20e709f5629a4d72f8d4f3ed8569f260ac",
+        "weightFile": "lookup41/balanced45/lookup41-neighbours-0-1-2-3-4-1.f32",
+        "accepted": "300ee905bb8ea8f7c3570a097755e97d6c8b84e0cfc18b7239654c53c5a0b9c8"
+      },
+      "replay": "verified",
+      "overlap": "aed3ad16dae27e69b2b65e539745f571c9176bfd2a34206a5480c6569ba7ca9c",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-1/scene.jsonl",
+        "bytes": 62904187,
+        "sha256": "e08a302577d54d2d57d29c02a0450c307b69c818df76514bf4fc9ea51ded7ec1"
+      }
+    },
+    "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-2": {
+      "counts": {
+        "acceptedSplit": 3087,
+        "selected": 3210,
+        "units": 8834,
+        "withHistory": 5747,
+        "decisions": 27418,
+        "rejectedSplit": 123,
+        "rejectedPartialUnits": 0
+      },
+      "families": 272,
+      "writers": {
+        "codex-grammar": 3210
+      },
+      "schedule": {
+        "rows": 4208,
+        "trace": "66bfdbc4ab6cc4bf4b71b8b533de6c9ee32e69e5cd4eb3177bc201cd57653afd",
+        "weights": "2ae20080ac56363f842010c474344051bcfbc6aa85fa0faef698e3d03d52573b",
+        "original": "trunk59/repacked/lookup41-neighbours-0-1-2-3-4-2",
+        "packed": "ea9d82fcc56537b106b08b07093cd395fcac1e7bbca32ec212d68ae7b58f09f9",
+        "weightFile": "lookup41/balanced45/lookup41-neighbours-0-1-2-3-4-2.f32",
+        "accepted": "e36e5045321fbe49d558c4a3f48f280cd15aa8c993cfff7269e1d915bdd904a1"
+      },
+      "replay": "verified",
+      "overlap": "bf45050a71b7f7456ad2fc3c93ce380b736cd9a45f3511ebee917d542745cffa",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-2/scene.jsonl",
+        "bytes": 60462891,
+        "sha256": "97436fc80f0e28dd0972234f447dc427238c03164a12aa132c743ae3bbca55f7"
+      }
+    },
+    "mass38/order74-refresh-lookup41-plans45-opus-0": {
+      "counts": {
+        "acceptedKeep": 54,
+        "selected": 55,
+        "rejectedKeep": 1,
+        "rejectedPartialUnits": 0
+      },
+      "families": 49,
+      "writers": {
+        "claude-code-opus": 55
+      },
+      "schedule": {
+        "rows": 541,
+        "trace": "f8826f155695a40c8c003ba417c9314e4ba55527c089b9dec1327724b24ad91e",
+        "weights": "7021f8574299acf8e17accd8b3d7bb912f8477ee3c0cbe044d199452e5610afa",
+        "original": "trunk59/repacked/lookup41-plans45-opus-0",
+        "packed": "eca1521e8344f2d0fb3c4ae6b2b828013721e1493c5bba09547b5570086c0d84",
+        "weightFile": "lookup41/balanced45/lookup41-plans45-opus-0.f32",
+        "accepted": "f26d93cc7ae9b7f449be62e192db10c793d456d56d5e7fd199c3e6c622dce396"
+      },
+      "replay": "verified",
+      "overlap": "e79a19e928e4cbeadb3247304ee84fd425fd822f6f3e1efa053fcaa62dcff67c"
+    },
+    "mass38/order74-refresh-lookup41-plans45-opus-1": {
+      "counts": {
+        "acceptedKeep": 66,
+        "selected": 67,
+        "rejectedKeep": 1,
+        "rejectedPartialUnits": 0
+      },
+      "families": 59,
+      "writers": {
+        "claude-code-opus": 67
+      },
+      "schedule": {
+        "rows": 541,
+        "trace": "58824a0558bac3e21b1c245ba8387f40c05d5eb44565a73a1ea784a22521efe2",
+        "weights": "be0fd56e85e15428ab2f816bb6ce42797f9258d5da0e21890a99b13c6dbf3aee",
+        "original": "trunk59/repacked/lookup41-plans45-opus-1",
+        "packed": "2e7f477d096cf4bd6e6c5a869462d566bcbf997b7268bfb908bce364ab463c5f",
+        "weightFile": "lookup41/balanced45/lookup41-plans45-opus-1.f32",
+        "accepted": "ff8b030b2bb737967e9b056f5129832747fb6221a80c6f6b2ebb885c8f09025a"
+      },
+      "replay": "verified",
+      "overlap": "5eeddeb58314d0187022af6aa0c4ea6e38fefd31602490a43b60ad4f69ea3058"
+    },
+    "mass38/order74-refresh-lookup41-plans45-opus-2": {
+      "counts": {
+        "acceptedKeep": 61,
+        "selected": 63,
+        "rejectedKeep": 2,
+        "rejectedPartialUnits": 0
+      },
+      "families": 56,
+      "writers": {
+        "claude-code-opus": 63
+      },
+      "schedule": {
+        "rows": 542,
+        "trace": "3cd7279c1e520cad05e3a4f28bf54c6635898dcfe8b2af861497d103dfd624d3",
+        "weights": "039c33e49b812d848ed00cec0be0629f50fa5355ceff420a6dff5842163eb808",
+        "original": "trunk59/repacked/lookup41-plans45-opus-2",
+        "packed": "0e7f66195b695e352dd9331771775b1696d946e498acc7e74286b96b8d043855",
+        "weightFile": "lookup41/balanced45/lookup41-plans45-opus-2.f32",
+        "accepted": "49b541e659d23ade3f81f7173b006f5e9264ba7ebed2acc44bc6c1b4edc0b103"
+      },
+      "replay": "verified",
+      "overlap": "0b80fcd9256663cc2fe5609504149d25abf86f9d0b60b08542d586e5d0ae2968"
+    },
+    "mass38/order74-refresh-lookup41-compound45-opus-0": {
+      "counts": {
+        "acceptedSplit": 758,
+        "selected": 789,
+        "units": 2228,
+        "withHistory": 1470,
+        "decisions": 6887,
+        "rejectedSplit": 31,
+        "rejectedPartialUnits": 0
+      },
+      "families": 334,
+      "writers": {
+        "claude-code-opus": 789
+      },
+      "schedule": {
+        "rows": 1015,
+        "trace": "ca9fb20a39b8bce55e4f109dbf123ec9af41391986eed98ab75d7f45c4a1eb82",
+        "weights": "9a848d63c1daf0aa1d3bdc9e32f8d780bfe09d66a852f06f0d53a897e5bb4851",
+        "original": "trunk59/repacked/lookup41-compound45-opus-0",
+        "packed": "c5edc470f0b65716723056710301d6eacb5c61a40b5e9e6b8bcf86b01b66489f",
+        "weightFile": "lookup41/balanced45/lookup41-compound45-opus-0.f32",
+        "accepted": "f8979a8c95157476d947df0ea22b894e216965726b22778c1ba494afcf7c1dca"
+      },
+      "replay": "verified",
+      "overlap": "ac2e9dca9fe2005da799a95905d16349db07626c5d73c62775db7471fb2759ea",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-compound45-opus-0/scene.jsonl",
+        "bytes": 14628939,
+        "sha256": "fcf96052d1cb56e7ce221f42b1b4a5e97dde4e471b20716df5f429c488e30faa"
+      }
+    },
+    "mass38/order74-refresh-lookup41-compound45-opus-1": {
+      "counts": {
+        "acceptedSplit": 752,
+        "selected": 791,
+        "units": 2217,
+        "withHistory": 1465,
+        "decisions": 6857,
+        "rejectedSplit": 39,
+        "rejectedPartialUnits": 0
+      },
+      "families": 329,
+      "writers": {
+        "claude-code-opus": 791
+      },
+      "schedule": {
+        "rows": 1013,
+        "trace": "54a59a16a334d29f550c28bc01dba695c6a5374cee3748c2d4670d32e86d2710",
+        "weights": "b5b575abbca047d1b3477a96dbbc4073f46058842e117970a6d2c95ec13b77b7",
+        "original": "trunk59/repacked/lookup41-compound45-opus-1",
+        "packed": "5cd6c0767a02b7ad208d52690ec3b19d89e463cb461ea5251360f36567b284ed",
+        "weightFile": "lookup41/balanced45/lookup41-compound45-opus-1.f32",
+        "accepted": "88cd612874ca43008f53146c81577c2e8bb049f682848c5e6ae868e080e63523"
+      },
+      "replay": "verified",
+      "overlap": "4de5821a454fa960ac4793a6553920955f20d90ea74cc237c2fce9f8810d6768",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-compound45-opus-1/scene.jsonl",
+        "bytes": 14365371,
+        "sha256": "de9cc3605ede064ee022e7dd618944a4ca96643a121efca26b6787b1db89b764"
+      }
+    },
+    "mass38/order74-refresh-lookup41-compound45-opus-2": {
+      "counts": {
+        "acceptedSplit": 775,
+        "selected": 810,
+        "units": 2284,
+        "withHistory": 1509,
+        "decisions": 7092,
+        "rejectedSplit": 35,
+        "rejectedPartialUnits": 0
+      },
+      "families": 341,
+      "writers": {
+        "claude-code-opus": 810
+      },
+      "schedule": {
+        "rows": 1013,
+        "trace": "6b1a8364ab2b10afd265764680f26f4ff0a6c7ff5d9d827197dbc7886d89b36b",
+        "weights": "01ddc040a4cb93858669824032c18619515a4f1eaf21f83989a7f7b3233aa11a",
+        "original": "trunk59/repacked/lookup41-compound45-opus-2",
+        "packed": "a48b0e5116c38fa126fa8825ef910ceeb0e068b31b10c70580ad868764d664c9",
+        "weightFile": "lookup41/balanced45/lookup41-compound45-opus-2.f32",
+        "accepted": "00cf5ec74bb0de68f0e763473cd3a239f3bea7491632c5a81d1afda80c911819"
+      },
+      "replay": "verified",
+      "overlap": "d2f61b4c3b193750fd62e1e8a3b78a1d9c03d3dc00f02e456ac0715158579268",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-compound45-opus-2/scene.jsonl",
+        "bytes": 14869462,
+        "sha256": "f4062bf0edf221fa081adb0a7cf1b051798b3d365ee9d88c6b383d97012d9732"
+      }
+    },
+    "mass38/order74-refresh-lookup41-neighbours45-opus-0": {
+      "counts": {
+        "acceptedSplit": 2632,
+        "selected": 2908,
+        "units": 7582,
+        "withHistory": 4950,
+        "decisions": 23787,
+        "rejectedKeep": 6,
+        "rejectedPartialUnits": 0,
+        "acceptedKeep": 130,
+        "rejectedSplit": 140
+      },
+      "families": 303,
+      "writers": {
+        "claude-code-opus": 2908
+      },
+      "schedule": {
+        "rows": 4106,
+        "trace": "59a283d3c6b9bcbb0c7ea4e15b5cda6c2a4cbb7e9a288af82c21fd48eab27c35",
+        "weights": "709f666f639285d4d1e4409db4e3b94fcea246e71bcfd7fe5ab2e22141c14306",
+        "original": "trunk59/repacked/lookup41-neighbours45-opus-0",
+        "packed": "b27138d7ff393b4bcd465d5dd97b783f2e8f08936a3a0fedca9ec45391b37c46",
+        "weightFile": "lookup41/balanced45/lookup41-neighbours45-opus-0.f32",
+        "accepted": "cbabcdaf682aefca187bb4ff9681d88e868be45952cd69f3428bcfa8c4df8620"
+      },
+      "replay": "verified",
+      "overlap": "1ddcf614c868e183f58adb959efe589713f33bd645aa41f9c2f69c064e004950",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-neighbours45-opus-0/scene.jsonl",
+        "bytes": 49332507,
+        "sha256": "672fa367bddbfeef68d6cca5071ef1efb0989f7b071af52fd22066846bac01b2"
+      }
+    },
+    "mass38/order74-refresh-lookup41-neighbours45-opus-1": {
+      "counts": {
+        "acceptedSplit": 2535,
+        "selected": 2709,
+        "units": 7207,
+        "withHistory": 4672,
+        "decisions": 22185,
+        "rejectedSplit": 101,
+        "rejectedPartialUnits": 0,
+        "acceptedKeep": 73
+      },
+      "families": 287,
+      "writers": {
+        "claude-code-opus": 2709
+      },
+      "schedule": {
+        "rows": 4109,
+        "trace": "b74baa6600608af44c9f793543ff9ddb0fa0206c22b8f9c218d56868f0307258",
+        "weights": "5548fd01e1464d61fe7c4981bd3c508def7a0989a37e6f41682fd6f37bb1b3b3",
+        "original": "trunk59/repacked/lookup41-neighbours45-opus-1",
+        "packed": "f6a75196900f64ec270bd27dfde05fbb1334f05916fc865ffd1717650943595a",
+        "weightFile": "lookup41/balanced45/lookup41-neighbours45-opus-1.f32",
+        "accepted": "d1967c593010a527a27041e4bd62210e210230c789669f1a58abbd2450aa520d"
+      },
+      "replay": "verified",
+      "overlap": "b9375007e1344a697c69370fe5be981e1a45bdad1fee80b1a6219b48c22aadac",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-neighbours45-opus-1/scene.jsonl",
+        "bytes": 46324614,
+        "sha256": "24f9e71d0b6e3cab3124fcfd1a2cd30e64ccda97a2fe1a9ae72ac3054ba3fe43"
+      }
+    },
+    "mass38/order74-refresh-lookup41-neighbours45-opus-2": {
+      "counts": {
+        "acceptedKeep": 161,
+        "selected": 2664,
+        "rejectedKeep": 5,
+        "rejectedPartialUnits": 0,
+        "acceptedSplit": 2423,
+        "units": 6897,
+        "withHistory": 4474,
+        "decisions": 21437,
+        "rejectedSplit": 75
+      },
+      "families": 284,
+      "writers": {
+        "claude-code-opus": 2664
+      },
+      "schedule": {
+        "rows": 4104,
+        "trace": "23f326dfdcc02528438aaac521654a65578217ae15c6d98f3c39747cd1bf5b2c",
+        "weights": "627dbd298acf7762e98686f5d0c8f19b532e1a4025dca69145dea485a855021b",
+        "original": "trunk59/repacked/lookup41-neighbours45-opus-2",
+        "packed": "b65130443bef017c27760c04d1ba71b3913ceea0b07f1c6ce7c6c9fceabc9163",
+        "weightFile": "lookup41/balanced45/lookup41-neighbours45-opus-2.f32",
+        "accepted": "be578813713bfe91ff56df19d25f1abf7e7d0083d2d7691349bfcf6791c44b50"
+      },
+      "replay": "verified",
+      "overlap": "dc799d49c1dba8b899360ea9a681a564b2904de918621d29f620141187c5e623",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-neighbours45-opus-2/scene.jsonl",
+        "bytes": 44704322,
+        "sha256": "1043ada2dcba44858de9169a330b00f607888a88098f8c7d2efe71a97d11e8ab"
+      }
+    },
+    "mass38/order74-refresh-lookup41-neighbours45-agent45-0": {
+      "counts": {
+        "acceptedSplit": 35,
+        "selected": 41,
+        "units": 101,
+        "withHistory": 66,
+        "decisions": 313,
+        "acceptedKeep": 5,
+        "rejectedSplit": 1,
+        "rejectedPartialUnits": 0
+      },
+      "families": 38,
+      "writers": {
+        "codex-agent": 41
+      },
+      "schedule": {
+        "rows": 84,
+        "trace": "157265d2fa727399e865fb057493b66958a50d280f34a2631d4f532d522962b2",
+        "weights": "73faeaf6f32cc419241784bca33cd659f12901b75af52afd7cb83c12501eead4",
+        "original": "trunk59/repacked/lookup41-neighbours45-agent45-0",
+        "packed": "c0b7275098c8b5bb915952005a201278d4b26520e19d5743ffec49b966680f73",
+        "weightFile": "lookup41/balanced45/lookup41-neighbours45-agent45-0.f32",
+        "accepted": "88c64c6e417e945902930cdb289af93f53f2c32ffbc67101c95f23a9c6d6b78d"
+      },
+      "replay": "verified",
+      "overlap": "49f5417b4652ab1edd68e10977d821f96e3f273cc79b66a33d79a7058a962902",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-lookup41-neighbours45-agent45-0/scene.jsonl",
+        "bytes": 669469,
+        "sha256": "15307d34c8f122bca060dcfd8f05f411cd6d3c5d4036f63c4dccf4450f50a554"
+      }
+    },
+    "mass38/order74-refresh-composition60-opus": {
+      "counts": {
+        "acceptedSplit": 381,
+        "selected": 436,
+        "units": 1413,
+        "withHistory": 1032,
+        "decisions": 4212,
+        "rejectedSplit": 51,
+        "rejectedPartialUnits": 0,
+        "acceptedKeep": 4
+      },
+      "families": 436,
+      "writers": {
+        "claude-opus-5-5": 436
+      },
+      "schedule": {
+        "rows": 1461,
+        "trace": "e81f2b1086310292a8f53df0c9efb937a1dee72c4712213597ea54c9eab22687",
+        "packed": "288322e84365232364508f6ad469ff5c1b18926449c8fa8f2f7455aa60aae6df",
+        "accepted": "1dde05e16819c01c06fe961c2f6fa37e76d88118eac40399ac67c8201a828195",
+        "writer": "opus",
+        "weightFile": "compose71/composition60-opus.f32",
+        "weights": "22689aa145f7d3a95e2b1132e8a16de4aa81c530ef22a24dca2fcdbc91e40e0e",
+        "original": "mass38/composition60-opus"
+      },
+      "replay": "verified",
+      "overlap": "20537b719d9c9eba0d70015055f7e0aa0d00255cc7ef3a06ef44744428c33255",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-composition60-opus/scene.jsonl",
+        "bytes": 8894492,
+        "sha256": "53a2ce72b42c7b2307904906482032598f13abb554ab11f2317f03ab25680b63"
+      }
+    },
+    "mass38/order74-refresh-composition60-sol": {
+      "counts": {
+        "rejectedSplit": 152,
+        "selected": 930,
+        "rejectedPartialUnits": 0,
+        "acceptedSplit": 776,
+        "units": 2919,
+        "withHistory": 2143,
+        "decisions": 8779,
+        "acceptedKeep": 2
+      },
+      "families": 930,
+      "writers": {
+        "gpt-6.2-sol": 930
+      },
+      "schedule": {
+        "rows": 1504,
+        "trace": "77b3e98647464318afdcba17c1d9890c789b7ce4e14f45e01da25786d29cbcbb",
+        "packed": "e290ba28b342839b3133101c5763ad885f0f88ca4408efd1da7f66859087f0ca",
+        "accepted": "6f59ac27b63e2d2783d6969a44230fcb6ecab6bbc6731aac7057faf74cd84eb4",
+        "writer": "sol",
+        "weightFile": "compose71/composition60-sol.f32",
+        "weights": "f558d83b409d6d99adc568f3cd3b04d329eaafd9c0004de08a43145ad79e34bd",
+        "original": "mass38/composition60-sol"
+      },
+      "replay": "verified",
+      "overlap": "07c0a8ac934877b9cf3effb811ae9115a91cf9df94a936bb558f976cdd203037",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-composition60-sol/scene.jsonl",
+        "bytes": 20050582,
+        "sha256": "eabcf9ac023be384751d23ae5aee21b48c0022c9bbc1a645c3419c1e14cf18d3"
+      }
+    },
+    "mass38/order74-refresh-composition60-sonnet": {
+      "counts": {
+        "acceptedSplit": 590,
+        "selected": 680,
+        "units": 2214,
+        "withHistory": 1624,
+        "decisions": 6641,
+        "rejectedSplit": 86,
+        "rejectedPartialUnits": 0,
+        "acceptedKeep": 4
+      },
+      "families": 680,
+      "writers": {
+        "claude-sonnet-5-5": 680
+      },
+      "schedule": {
+        "rows": 1495,
+        "trace": "6e71de2408c16ac04415d13abb22fb025c3ab5317cf3705a629a5ee73824345d",
+        "packed": "274f911d5e18b389235f7fcb772d19cb6b3e73d5b4d7805d5d74826ff0d3cd8b",
+        "accepted": "3977069564281a20dd6e21c7a77f5f0ace27439aa6d9d90b41b7703e93258b0c",
+        "writer": "sonnet",
+        "weightFile": "compose71/composition60-sonnet.f32",
+        "weights": "da4c631b9681364611a693a9c51a01408e9c33925cc66a7e2ea04555780c7a0a",
+        "original": "mass38/composition60-sonnet"
+      },
+      "replay": "verified",
+      "overlap": "19f046441d005e976abce0d8aa2d28dde64c92ec3bc07a93ae57027048d62955",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-composition60-sonnet/scene.jsonl",
+        "bytes": 14070026,
+        "sha256": "910beee6ba34d9cd603c232a748a5dded89bd789162278e4113510333ba16617"
+      }
+    },
+    "mass38/order74-refresh-composition60-haiku": {
+      "counts": {
+        "acceptedSplit": 1083,
+        "selected": 1209,
+        "units": 4101,
+        "withHistory": 3018,
+        "decisions": 12436,
+        "rejectedSplit": 126,
+        "rejectedPartialUnits": 0
+      },
+      "families": 1209,
+      "writers": {
+        "claude-haiku-5-5": 1209
+      },
+      "schedule": {
+        "rows": 1522,
+        "trace": "a3c9dcf2e09f44f60ee91a4535a05b08d4b73e8f62aa2665935b0fdee2b71d3e",
+        "packed": "811c5605f46c17c6ac33791abc8d77a3f124259bf05b9efe312c01f7cb9ae4ba",
+        "accepted": "a08e5d37e2a6749d14e4d2e9e0fc91ff7a223f2067a65ecfc4f51a393742f5fa",
+        "writer": "haiku",
+        "weightFile": "compose71/composition60-haiku.f32",
+        "weights": "531e9b691a829b7fb373cf5b17b987e2f57ed4602a821e84f4270f20b31f9a16",
+        "original": "mass38/composition60-haiku"
+      },
+      "replay": "verified",
+      "overlap": "9891186108be72145e32b1e5ea0a0820a8d0f5a8f9d04172acba590973a1192b",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-composition60-haiku/scene.jsonl",
+        "bytes": 26772607,
+        "sha256": "7d5787bc223b0a3c547eaa8dc82c316e9faf375cd8053c665126c9c75ce8d788"
+      }
+    },
+    "mass38/order74-refresh-composition60-terra": {
+      "counts": {
+        "acceptedSplit": 775,
+        "selected": 853,
+        "units": 2896,
+        "withHistory": 2121,
+        "decisions": 8711,
+        "rejectedSplit": 78,
+        "rejectedPartialUnits": 0
+      },
+      "families": 853,
+      "writers": {
+        "gpt-6.1-terra": 853
+      },
+      "schedule": {
+        "rows": 1467,
+        "trace": "7b1dd0260a1c956e9b9121d96410e24d46a7106ecc5fd0e94ae4251c7bcbe686",
+        "packed": "d5535f45d2f9886fa58b6e3806928e129aa4a789f4b93cfd0de9beea6446bce0",
+        "accepted": "0ce322fbf59a159dba3695c6ee3b84326061a8e87fe25a4796968f338bcb070f",
+        "writer": "terra",
+        "weightFile": "compose71/composition60-terra.f32",
+        "weights": "16624a135ea50f4459ee9f7723a36a1d295327910adba7a143e265c41683a559",
+        "original": "mass38/composition60-terra"
+      },
+      "replay": "verified",
+      "overlap": "9ccd1bd441fa6e58dc6c6d9897b226f89f3275fd5475c54c6c61471cd5e13f04",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-composition60-terra/scene.jsonl",
+        "bytes": 18869641,
+        "sha256": "6ed4e90704492537b480559600604800bf6f34c91bd6953c3021456b4f0586ab"
+      }
+    },
+    "mass38/order74-refresh-composition60-luna": {
+      "counts": {
+        "acceptedSplit": 267,
+        "selected": 298,
+        "units": 964,
+        "withHistory": 697,
+        "decisions": 2913,
+        "rejectedSplit": 31,
+        "rejectedPartialUnits": 0
+      },
+      "families": 298,
+      "writers": {
+        "gpt-6-luna": 298
+      },
+      "schedule": {
+        "rows": 1359,
+        "trace": "ba9e6ef2ec9918e678f89c272c6720ad38e70bc2ec0395ffa648067a5ba68674",
+        "packed": "d399f9191e682db0ace3d38c230a8418fb93d6fdcb156a226a51ea704837003b",
+        "accepted": "6a7a97c56117eebc70424ac6ccc1eed20bf058acc58a55e8047efeecaa9b310f",
+        "writer": "luna",
+        "weightFile": "compose71/composition60-luna.f32",
+        "weights": "cb693af7620e3c6e3e855c8b3710d12da4fa1693a39ce38361072d6ea1ecb730",
+        "original": "mass38/composition60-luna"
+      },
+      "replay": "verified",
+      "overlap": "e56b09188ee41d71cb4bf4d39b622483b93b39d2616e75b4da119a40abbf78a6",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-refresh-composition60-luna/scene.jsonl",
+        "bytes": 6071917,
+        "sha256": "96533776dc44abbb7008cbcc63410962271e174486ebc5747f986716e45db956"
+      }
+    },
+    "mass38/order74-B-contrast-0": {
+      "counts": {
+        "acceptedKeep": 275,
+        "selected": 277,
+        "rejectedKeep": 2,
+        "rejectedPartialUnits": 0
+      },
+      "families": 181,
+      "writers": {
+        "claude-opus-5-5": 186,
+        "claude-sonnet-5-5": 54,
+        "claude-haiku-5-5": 37
+      },
+      "schedule": {
+        "rows": 2978,
+        "trace": "bb8921cd63397d5172242343a5b4178b3485e17b0247a594f190d1410d239e24",
+        "packed": "e480be637dee99a29bd4b86f8ed62752ecef9c324b872ebd94d0c50fd550d236",
+        "accepted": "775761be193ddca803554e63da11f8027e426d9f0308714b8ee9071290a30188",
+        "writer": "contrast",
+        "zone": "B",
+        "weightFile": "order74/order74-B-contrast-0.f32",
+        "weights": "47e9d3c2f488d8aca5bc0aca55ae79676084a98510849d9380e8ead02221a96c"
+      },
+      "replay": "digest",
+      "overlap": "f703b24105d29875aeb051cb11d182e5f93a7c24a52ab0d16f60a2d0b372db72"
+    },
+    "mass38/order74-B-contrast-1": {
+      "counts": {
+        "acceptedKeep": 278,
+        "selected": 281,
+        "rejectedKeep": 3,
+        "rejectedPartialUnits": 0
+      },
+      "families": 177,
+      "writers": {
+        "claude-opus-5-5": 203,
+        "claude-sonnet-5-5": 57,
+        "claude-haiku-5-5": 21
+      },
+      "schedule": {
+        "rows": 2960,
+        "trace": "ccb4a9b53f2f8a3cfc67960f2b3a4c4a4a591d0e59b7a57de7b39ffe84d821dd",
+        "packed": "fe4fbcd378ca470ed017396ac724b6d58a00074e7abbfe1af964d4b87a09b9a9",
+        "accepted": "80df6f0f068be507bffcf68b6be99f03441d55dd74181e5ddd3fd3141d789fae",
+        "writer": "contrast",
+        "zone": "B",
+        "weightFile": "order74/order74-B-contrast-1.f32",
+        "weights": "7bddef1230a93e2fadec86fe29971001540344bf4924453f610360867fa533fc"
+      },
+      "replay": "digest",
+      "overlap": "a8da3228a4864a1df24e64d4c709c412f9efc7659853c33acfaf830c11342b9f"
+    },
+    "mass38/order74-B-contrast-2": {
+      "counts": {
+        "acceptedKeep": 236,
+        "selected": 239,
+        "rejectedKeep": 3,
+        "rejectedPartialUnits": 0
+      },
+      "families": 159,
+      "writers": {
+        "claude-opus-5-5": 165,
+        "claude-sonnet-5-5": 51,
+        "claude-haiku-5-5": 23
+      },
+      "schedule": {
+        "rows": 2950,
+        "trace": "ed18de6cdb7da647d6a2e7f24297a91753cdbcfbb0d7e3fcb29969bb2b265d2b",
+        "packed": "e6e910d99b12cf8a697223f45533f0b0e57eddd98873ceb90bf0ca9bed356cb7",
+        "accepted": "23f51865272fb0fec6fb045516ce2c49a7ff7d9134625e08a4c45fd488a358a4",
+        "writer": "contrast",
+        "zone": "B",
+        "weightFile": "order74/order74-B-contrast-2.f32",
+        "weights": "f2e65334e25d3f02afc497dbb45de850c9a96c488e08b31074ec49c77230c5eb"
+      },
+      "replay": "digest",
+      "overlap": "206b8d3c4528bc9db7708757da9d6398833d2ffd33a9c84ac4c9548af838b691"
+    },
+    "mass38/order74-B-contrast-3": {
+      "counts": {
+        "acceptedKeep": 254,
+        "selected": 256,
+        "rejectedKeep": 2,
+        "rejectedPartialUnits": 0
+      },
+      "families": 162,
+      "writers": {
+        "claude-opus-5-5": 189,
+        "claude-haiku-5-5": 25,
+        "claude-sonnet-5-5": 42
+      },
+      "schedule": {
+        "rows": 2979,
+        "trace": "1d75662fa6c2b7107f94a021459d10bc93361b9a4bc7a118d4841a987c45a399",
+        "packed": "79475409a19c7b982a747e2cac8b348ff67022f8ef2f1b7cd0bb382aea3465a9",
+        "accepted": "7752c8adf12acb2f8c044399bd6258e1a8cf31d4263efec4cab7f7eaa1e5538d",
+        "writer": "contrast",
+        "zone": "B",
+        "weightFile": "order74/order74-B-contrast-3.f32",
+        "weights": "46fc4ed765fbc74a1321804522ceda2367b4d5eaf56ddc4a754163286520bdd4"
+      },
+      "replay": "digest",
+      "overlap": "506272e0112f1408a8fc543c779e263be694fc2d3dbb6b490c5360ab52691a06"
+    },
+    "mass38/order74-B-contrast-4": {
+      "counts": {
+        "acceptedKeep": 237,
+        "selected": 239,
+        "rejectedKeep": 2,
+        "rejectedPartialUnits": 0
+      },
+      "families": 157,
+      "writers": {
+        "claude-opus-5-5": 173,
+        "claude-sonnet-5-5": 40,
+        "claude-haiku-5-5": 26
+      },
+      "schedule": {
+        "rows": 2950,
+        "trace": "1c81b562451b524f04be059ea9266b9fc7ad7980a5439389ec0ca09884e5ae03",
+        "packed": "1952aaf0597132f1d280936c47c2b5a7149203ec6ff9be6efc3814becda6a9a4",
+        "accepted": "e5c6dc0c830150f817084cc8378b7ac9cbf9c949614c6fea087e6fe4da1fa60d",
+        "writer": "contrast",
+        "zone": "B",
+        "weightFile": "order74/order74-B-contrast-4.f32",
+        "weights": "d6cc96e50504e32b00886c9c5b8d01727bfbaf76ac949666478ab39d12bb3663"
+      },
+      "replay": "digest",
+      "overlap": "2da7c8816c0c6e2461e015dcb79ffe180419bb17581e2eff1d5509b1a797d24c"
+    },
+    "mass38/order74-B-contrast-5": {
+      "counts": {
+        "acceptedKeep": 265,
+        "selected": 270,
+        "rejectedKeep": 5,
+        "rejectedPartialUnits": 0
+      },
+      "families": 176,
+      "writers": {
+        "claude-opus-5-5": 184,
+        "claude-sonnet-5-5": 43,
+        "claude-haiku-5-5": 43
+      },
+      "schedule": {
+        "rows": 2969,
+        "trace": "f04bd2991f9aa8a5380e1530fe62ae5aef9a29adda754e0d6bea83d2eb450820",
+        "packed": "796fb70c8b7de4ce92ed776e085d71f8c9010364725651b60786a056db7e5ba2",
+        "accepted": "28d7f547421a8fa056255715f3fda192ac276cbde7127be896f22683d5818a4b",
+        "writer": "contrast",
+        "zone": "B",
+        "weightFile": "order74/order74-B-contrast-5.f32",
+        "weights": "ec43449eacd38f1054c0e62b792fdd73db8453124f2062b3071e3155bfef310b"
+      },
+      "replay": "digest",
+      "overlap": "9814587523ae976deb7687e77a3790c374af7b56b211dd5a215d63c3d6c248fe"
+    },
+    "mass38/order74-C-contrast": {
+      "counts": {
+        "acceptedKeep": 911,
+        "selected": 977,
+        "rejectedKeep": 66,
+        "rejectedPartialUnits": 0
+      },
+      "families": 950,
+      "writers": {
+        "claude-opus-5-5": 649,
+        "claude-sonnet-5-5": 154,
+        "claude-haiku-5-5": 174
+      },
+      "schedule": {
+        "rows": 2383,
+        "trace": "251d30c916d97a46c2ac647dd1177224a89fa51693bffddb458cb3511ab2fe8f",
+        "packed": "3a9133500a9b7df587e72f7220b7e98277371fe0b7f30aea6c652e51696ec1f8",
+        "accepted": "a0a1c8387e96c2074d604195d9a194515e9a344e113684bc57d07e1c1aeee7c4",
+        "writer": "contrast",
+        "zone": "C",
+        "weightFile": "order74/order74-C-contrast.f32",
+        "weights": "ae366e01d0cb6dbb0ececca4bc05d61b88f84c96e9660d7e57ff0989e2d85745"
+      },
+      "replay": "digest",
+      "overlap": "363a99a65dfe7fc96a40695b34bf1cc8e7daa5ee1a23b78449cf1d1dbd032548"
+    },
+    "mass38/order74-D-contrast": {
+      "counts": {
+        "acceptedSplit": 990,
+        "selected": 1160,
+        "units": 2748,
+        "withHistory": 1758,
+        "decisions": 8278,
+        "rejectedSplit": 170,
+        "rejectedPartialUnits": 0
+      },
+      "families": 698,
+      "writers": {
+        "claude-opus-5-5": 719,
+        "claude-sonnet-5-5": 216,
+        "claude-haiku-5-5": 225
+      },
+      "schedule": {
+        "rows": 2368,
+        "trace": "54bace52b0a9a21ee41cde8b097b806cf35cc8bc53b814689448880bb1324803",
+        "packed": "017c96600771182ecc5f7a84e682ebbdca856600a78c8594b923c3dcd876eac1",
+        "accepted": "69f47b225637e3180b23f1b827b9d1e58aa73d3758cb0a17a7bf3eb9e9f69985",
+        "writer": "contrast",
+        "zone": "D",
+        "weightFile": "order74/order74-D-contrast.f32",
+        "weights": "dcd0a4fc96e02e0d5238ffefabaf6b615d417bc193d7af2b29d7b2e3e43bdbd1"
+      },
+      "replay": "digest",
+      "overlap": "9de298e3bf223e866d848c853a4fb68aa144c3465c95efc90ec85bacd3de927a",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-D-contrast/scene.jsonl",
+        "bytes": 15777950,
+        "sha256": "41b2972a6e3fe9d78b629a71d31e3e87036790e60b9ff2cf62683f1acd31260e"
+      }
+    },
+    "mass38/order74-E-contrast": {
+      "counts": {
+        "acceptedKeep": 744,
+        "selected": 744
+      },
+      "families": 744,
+      "writers": {
+        "claude-opus-5-5": 492,
+        "claude-sonnet-5-5": 117,
+        "claude-haiku-5-5": 135
+      },
+      "schedule": {
+        "rows": 2959,
+        "trace": "86aa82f2e228db9105aaee925fdd900b7806769094e56210b24440012840b596",
+        "packed": "e4dd640e02f8c4641deb301f2de67ff61efd2555f94535d9371fcd816eab205b",
+        "accepted": "318de328696b483cc25c8cb3505e65dc55d578afa7d0efcc1525645d6d0f9d0d",
+        "writer": "contrast",
+        "zone": "E",
+        "weightFile": "order74/order74-E-contrast.f32",
+        "weights": "ba6496c372660d7d0aaaca4c34b9f53061f4572f3911e962252bcb35a872d86d"
+      },
+      "replay": "digest",
+      "overlap": "30dd948dededae0ac0d53fa96a295fc51e2095fbd5666f45a7cc6952c0d34800"
+    },
+    "mass38/order74-F-contrast": {
+      "counts": {
+        "acceptedKeep": 201,
+        "selected": 203,
+        "acceptedSplit": 1,
+        "units": 2,
+        "withHistory": 1,
+        "decisions": 4,
+        "rejectedSplit": 1,
+        "rejectedPartialUnits": 1
+      },
+      "families": 203,
+      "writers": {
+        "claude-opus-5-5": 131,
+        "claude-sonnet-5-5": 32,
+        "claude-haiku-5-5": 40
+      },
+      "schedule": {
+        "rows": 2439,
+        "trace": "6ec6227e9062ce4ec2ef692b4923d566da919073248b2b1ce88d5ded7a4e8a48",
+        "packed": "9fd34a585d2aac9336e8d35b9485af9feba27d078866181ffd45fe316769c10e",
+        "accepted": "31b1d03a32c749e65db9e23b6f1c4ea92b193eac0eb06debf658da32d002d75d",
+        "writer": "contrast",
+        "zone": "F",
+        "weightFile": "order74/order74-F-contrast.f32",
+        "weights": "6cfbe77f83852cbaa38af0e5787b825611418e1786e6ccc0e6c121a459e46a6d"
+      },
+      "replay": "digest",
+      "overlap": "b0fe577ef0a3f0168e4f468276ebc3ab72110d37ec755a3a2e5107c4feb339cc",
+      "scene": {
+        "path": "wireVM-webmeet/runs/circuit91-order74-F-contrast/scene.jsonl",
+        "bytes": 5756,
+        "sha256": "b7bbea3dece2e89b22a3a919715bcd045f6cffc36b55bdae85e2852100d6fa7a"
+      }
+    },
+    "mass38/order74-G-contrast": {
+      "counts": {
+        "acceptedKeep": 824,
+        "selected": 903,
+        "rejectedKeep": 79,
+        "rejectedPartialUnits": 0
+      },
+      "families": 587,
+      "writers": {
+        "claude-opus-5-5": 604,
+        "claude-sonnet-5-5": 144,
+        "claude-haiku-5-5": 155
+      },
+      "schedule": {
+        "rows": 2357,
+        "trace": "1267ea4cd65bc6ef43236e83390964b46644a03c1b2e1d863ce02812ad69c411",
+        "packed": "a1e2e334f882c63e170e5c4eec0a868a4e86b1dbb523e86e74cf15127924d766",
+        "accepted": "5ea0d9c6b11327cbbe0e91ae3cdeeeab192584d9a64ad8890607762f4a51b7ec",
+        "writer": "contrast",
+        "zone": "G",
+        "weightFile": "order74/order74-G-contrast.f32",
+        "weights": "070fb9c8cd92849a49d0cda61849fffc2cd82b221066ded2132fdb925f73cebc"
+      },
+      "replay": "digest",
+      "overlap": "a68e813aeb5518a5d57f9e4426b699ae761e597bcfa4f6f1b6581bd7ba7454b6"
+    },
+    "mass38/order74-H-contrast": {
+      "counts": {
+        "acceptedKeep": 222,
+        "selected": 228,
+        "rejectedKeep": 6,
+        "rejectedPartialUnits": 0
+      },
+      "families": 161,
+      "writers": {
+        "claude-opus-5-5": 153,
+        "claude-sonnet-5-5": 39,
+        "claude-haiku-5-5": 36
+      },
+      "schedule": {
+        "rows": 1191,
+        "trace": "6778397020f528a13076f57ca33c73b6f9cb82df70bcd7f492ccefef646f8591",
+        "packed": "cac5d713f3021762ebffd94d558fdab2fa1ec07ce1e834f252189ee58b61aebf",
+        "accepted": "713fa14ade98d1d6fe2584eefc1aaef757a0a140f4db61762a0ea1f93a7b1365",
+        "writer": "contrast",
+        "zone": "H",
+        "weightFile": "order74/order74-H-contrast.f32",
+        "weights": "4de5d00740235b3d24e36f7750e9a0de7aefef2b284c51ce10c742cfcb6ae7f0"
+      },
+      "replay": "digest",
+      "overlap": "4cd08cc23582bc0872cd9eb97a4f3f8f2a74f41968e73f8b3e106f7ac2c11d6a"
+    },
+    "mass38/order74-I-contrast": {
+      "counts": {
+        "acceptedKeep": 565,
+        "selected": 584,
+        "rejectedKeep": 19,
+        "rejectedPartialUnits": 0
+      },
+      "families": 584,
+      "writers": {
+        "claude-opus-5-5": 393,
+        "claude-haiku-5-5": 98,
+        "claude-sonnet-5-5": 93
+      },
+      "schedule": {
+        "rows": 1176,
+        "trace": "008df616dda53bd5d66883f7d28f6dae8bca2eef5c8ae05c365c69a0a80d571a",
+        "packed": "f9b4a5fff891dde5c79d1dc89720fa8726ec506c82dac631e337931c70e706f9",
+        "accepted": "0cd811fab8d26abe6aee15cd1ce4501c457cf06bb55f1d703fd61b8343ea827e",
+        "writer": "contrast",
+        "zone": "I",
+        "weightFile": "order74/order74-I-contrast.f32",
+        "weights": "b454b76804ff5e0f2ca7c1554ee3d247c447e4bd917a41df722e1b0c22856a6f"
+      },
+      "replay": "digest",
+      "overlap": "7723bf4183f7ad38226651a7d9350360b314c857076c3cc2c2ff582ea48a76dd"
+    },
+    "mass38/order74-J-contrast": {
+      "counts": {
+        "acceptedKeep": 132,
+        "selected": 132
+      },
+      "families": 130,
+      "writers": {
+        "claude-opus-5-5": 101,
+        "claude-sonnet-5-5": 11,
+        "claude-haiku-5-5": 20
+      },
+      "schedule": {
+        "rows": 796,
+        "trace": "c8d224f3bbd908ec9e4cef6638124f395036ef26ff39cf4811aa75f04781b344",
+        "packed": "fdb0e79e5a369567369f187f6ce8ea09de8957ff833146be148027550ee3a2aa",
+        "accepted": "bcb12c000f2b9bf14ae0660a37a0b5ec9d841ee0194c3e85d7187b942bd67f34",
+        "writer": "contrast",
+        "zone": "J",
+        "weightFile": "order74/order74-J-contrast.f32",
+        "weights": "dfb3dfcd036cfcf628b5b5ce091ba2a05d11f66c3e0a0a0c845e3b12f09ea045"
+      },
+      "replay": "digest",
+      "overlap": "5a2694f630359d3c257a3828546fa927c9fe86c8678bcc2c41f299ddb0fdb623"
+    }
+  },
+  "archives": {
+    "episodes/0.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/0.jsonl.gz",
+      "bytes": 5039932,
+      "sha256": "aeeaf00f27078e3695f84cbdb0567139aadd71ec9a14166b2efce7c94da5ca5b",
+      "rows": 2701,
+      "raw": "22ba8dddfbf082d1bfad6c8a92031a44c46ca3b986ddbf1c7b1e595d2fda0e31"
+    },
+    "episodes/1.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/1.jsonl.gz",
+      "bytes": 4868993,
+      "sha256": "8105b8046bba47c4dc7f6c42f056a1cf2b713e6110ec0a18c9800599772c6375",
+      "rows": 2668,
+      "raw": "0e94b9f192f3156122574c3af90870257d3e4a316e9345ad83f9414fd200e8cb"
+    },
+    "episodes/2.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/2.jsonl.gz",
+      "bytes": 4172552,
+      "sha256": "b5380f76b3f045a38cb3715ff1b9352af0e20b03db29b489a5cca452c35f0570",
+      "rows": 2309,
+      "raw": "acd66e30679945cc251be5699829872912eabe3f7fbe0a40260a76a9569f1444"
+    },
+    "episodes/3.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/3.jsonl.gz",
+      "bytes": 3865526,
+      "sha256": "fec3913b9dc69d8595896973a89c0fbaab5c194b946e61780e79be9f9c9902a9",
+      "rows": 2123,
+      "raw": "ea040ea4ced1c5190a383dee5ffd69f17a0f9669266afb28ef35b3c878f09843"
+    },
+    "episodes/4.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/4.jsonl.gz",
+      "bytes": 4182778,
+      "sha256": "1bec70c93d7a834072bfe50f42aebdece1f3db2dc543db9b896999085e6f9920",
+      "rows": 2325,
+      "raw": "4acda08bd49dd8c72c528cd3f195907a9bcfb101daab659da14e3ce820739055"
+    },
+    "episodes/5.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/5.jsonl.gz",
+      "bytes": 5255206,
+      "sha256": "34c69ac249f61e5105c5029f0e9b421c62c111ef98e533f7c926aadc78b30338",
+      "rows": 2895,
+      "raw": "f36631b834c393a9c4493470736fd682b74d3149b83fc05e3d23bea120754cdb"
+    },
+    "episodes/6.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/6.jsonl.gz",
+      "bytes": 3803727,
+      "sha256": "e55eac7b0a6a09f6fbfcd2cdd517a44885066f2d81984d8dbc8066d4bf8ab009",
+      "rows": 2113,
+      "raw": "3655b2d717e12232262fca572dfd6b82b33a8d149bd55c55b9412431481fcc8c"
+    },
+    "episodes/7.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/7.jsonl.gz",
+      "bytes": 4710857,
+      "sha256": "0b6318857a3067bdfa1a2dbe5862444356ebe52c3233fc5c206a4bdbe3863d92",
+      "rows": 2552,
+      "raw": "01d8ede078a4a97f46da4a7a2684b14a80f0b433134a45f545e677eb0490c65b"
+    },
+    "episodes/8.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/8.jsonl.gz",
+      "bytes": 5031245,
+      "sha256": "aee33d00eb5643845002d99768889179b7729d8df49ee83e7cf74ded7e7ae6cc",
+      "rows": 2780,
+      "raw": "52cada858c56276ed0cacb5704ef995d73667043091ddcd61a4a210423578324"
+    },
+    "episodes/9.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/9.jsonl.gz",
+      "bytes": 5371344,
+      "sha256": "d2e16879dcbdb7499e4480de50c0bdefdd1a1a9251090c730b0d71e738eaafb3",
+      "rows": 2922,
+      "raw": "c51a29842c766458ad2091943c54c78c569e7ef93bf5adb9d53133fbe3ee7ed5"
+    },
+    "episodes/a.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/a.jsonl.gz",
+      "bytes": 4469209,
+      "sha256": "534a874c2e407e495ab5f25bb37bbba596cd7957863a73ebcfd71cd414402046",
+      "rows": 2438,
+      "raw": "61158d480521290cf1fe8d5f4e9c7b949a3562d1c4157f04d2c6bb2ef6ab4414"
+    },
+    "episodes/b.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/b.jsonl.gz",
+      "bytes": 4223159,
+      "sha256": "4add95463ca4eab0deb9d4e47e1ac292042460e92294bd676d87c919ac06c1e2",
+      "rows": 2357,
+      "raw": "2988f05923da41a9a519be9304a36c1d5e0de1aa4428840ede8d00dd4e6ad479"
+    },
+    "episodes/c.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/c.jsonl.gz",
+      "bytes": 4507665,
+      "sha256": "06b5628eb58cc1eb518a3f92f852b8d5a599e7431c743ea50d5ea402bf75b2d8",
+      "rows": 2457,
+      "raw": "9a6d9eabfd9512a94388e1fb4bcc0b47fe22e8af421a1618059f6ccd6c17a197"
+    },
+    "episodes/d.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/d.jsonl.gz",
+      "bytes": 5419777,
+      "sha256": "17c69f59754a6ceefa5edf6e4c3e97f3ad4066d3f43919c2b3789ae2d44c95f2",
+      "rows": 2962,
+      "raw": "43d12e42163de3f04fbba6b42457d2f28ff0dbbbf3ec950b01d809903be8acb8"
+    },
+    "episodes/e.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/e.jsonl.gz",
+      "bytes": 5253682,
+      "sha256": "2425a3084048f63afaf5be2f2fe60add634690aedce833aa7454ba516a8c58ff",
+      "rows": 2800,
+      "raw": "329779050946bb815d31e90c045dc7a07e1e4c7ea9bcf65bdf369713ec1bb25c"
+    },
+    "episodes/f.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/episodes/f.jsonl.gz",
+      "bytes": 3851188,
+      "sha256": "df94286b4187b3bb863e3c520916edfa05498c244a694dc12c373d29eb1ba150",
+      "rows": 2184,
+      "raw": "04a59416c54fee44059115d950b0146c985a7cb18a0526cee46324ef4cdbedbe"
+    },
+    "rejected.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/rejected.jsonl.gz",
+      "bytes": 2329883,
+      "sha256": "6fcf3127705f22e8bfda52a7c82fa9d97f20ecd7e89f233b6cb2ff20910ce07d",
+      "rows": 1952,
+      "raw": "343ac3e8a1f602f984b580308c1eb5946244ee53ba748a36ddda60b0930f56d8"
+    },
+    "superseded.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/superseded.jsonl.gz",
+      "bytes": 374116,
+      "sha256": "ea4f86a29fc81283b204232a29fef2397f9749d978a7bda4c31efe458e9f1d90",
+      "rows": 6493,
+      "raw": "7623f26e2237863b45f726f2f39c53a3efa0860c36da6c98a7c02ae5d90e2180"
+    },
+    "families.jsonl.gz": {
+      "path": "sop-llm-dataset/datasets/common/simulation/batches/circuit91/families.jsonl.gz",
+      "bytes": 1730010,
+      "sha256": "48f0fcc23a4cc151d7d94dc15fcd8ff807646315c2534eb7f9f2d71720e26964",
+      "rows": 8278,
+      "raw": "c905b67662e537ad4b5b2fcbeed6d06f1e2edc10bffcc65b37bc3bfc09b1574e"
+    }
+  },
+  "scenes": {
+    "circuit91-order74-refresh-lookup41-compound-0-1-opus-0": "96f46bd12240808df2d4cfafedddd2afb28b0b685ffead2ca531ed7d28b6ca34",
+    "circuit91-order74-refresh-lookup41-compound-0-1-opus-1": "7209afd50b6ba27196f909ea92b92ebdd88c4bbdd850fe17fd0e343f803d45dc",
+    "circuit91-order74-refresh-lookup41-compound-0-1-opus-2": "2ac18c92eb7256427aee0bedfef3f02163ec58811cbcd84aa7aa165b1be1de33",
+    "circuit91-order74-refresh-lookup41-relative-0-1-opus-0": "df0d1480aafb0843ec7338fe33948501a5a11c336b3f01077734e2a0cf2b5826",
+    "circuit91-order74-refresh-lookup41-relative-0-1-opus-1": "a1445c648638b213497d43494a3800af3f319186eade17f8605d7c968dddfad4",
+    "circuit91-order74-refresh-lookup41-relative-0-1-opus-2": "f8b52fb1c41d5954ba4d7fd677a2e449150861c064dc5598f5f5fdc1794c7af2",
+    "circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-0": "8c81a2e8a5a915c02553258c72b02a1112c9bbb0ebfe008e74b279383ad202c8",
+    "circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-1": "e08a302577d54d2d57d29c02a0450c307b69c818df76514bf4fc9ea51ded7ec1",
+    "circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-2": "97436fc80f0e28dd0972234f447dc427238c03164a12aa132c743ae3bbca55f7",
+    "circuit91-order74-refresh-lookup41-compound45-opus-0": "fcf96052d1cb56e7ce221f42b1b4a5e97dde4e471b20716df5f429c488e30faa",
+    "circuit91-order74-refresh-lookup41-compound45-opus-1": "de9cc3605ede064ee022e7dd618944a4ca96643a121efca26b6787b1db89b764",
+    "circuit91-order74-refresh-lookup41-compound45-opus-2": "f4062bf0edf221fa081adb0a7cf1b051798b3d365ee9d88c6b383d97012d9732",
+    "circuit91-order74-refresh-lookup41-neighbours45-opus-0": "672fa367bddbfeef68d6cca5071ef1efb0989f7b071af52fd22066846bac01b2",
+    "circuit91-order74-refresh-lookup41-neighbours45-opus-1": "24f9e71d0b6e3cab3124fcfd1a2cd30e64ccda97a2fe1a9ae72ac3054ba3fe43",
+    "circuit91-order74-refresh-lookup41-neighbours45-opus-2": "1043ada2dcba44858de9169a330b00f607888a88098f8c7d2efe71a97d11e8ab",
+    "circuit91-order74-refresh-lookup41-neighbours45-agent45-0": "15307d34c8f122bca060dcfd8f05f411cd6d3c5d4036f63c4dccf4450f50a554",
+    "circuit91-order74-refresh-composition60-opus": "53a2ce72b42c7b2307904906482032598f13abb554ab11f2317f03ab25680b63",
+    "circuit91-order74-refresh-composition60-sol": "eabcf9ac023be384751d23ae5aee21b48c0022c9bbc1a645c3419c1e14cf18d3",
+    "circuit91-order74-refresh-composition60-sonnet": "910beee6ba34d9cd603c232a748a5dded89bd789162278e4113510333ba16617",
+    "circuit91-order74-refresh-composition60-haiku": "7d5787bc223b0a3c547eaa8dc82c316e9faf375cd8053c665126c9c75ce8d788",
+    "circuit91-order74-refresh-composition60-terra": "6ed4e90704492537b480559600604800bf6f34c91bd6953c3021456b4f0586ab",
+    "circuit91-order74-refresh-composition60-luna": "96533776dc44abbb7008cbcc63410962271e174486ebc5747f986716e45db956",
+    "circuit91-order74-D-contrast": "41b2972a6e3fe9d78b629a71d31e3e87036790e60b9ff2cf62683f1acd31260e",
+    "circuit91-order74-F-contrast": "b7bbea3dece2e89b22a3a919715bcd045f6cffc36b55bdae85e2852100d6fa7a"
+  },
+  "turns": {
+    "circuit91-order74-refresh-lookup41-compound-0-1-opus-0": 5054,
+    "circuit91-order74-refresh-lookup41-compound-0-1-opus-1": 4992,
+    "circuit91-order74-refresh-lookup41-compound-0-1-opus-2": 5180,
+    "circuit91-order74-refresh-lookup41-relative-0-1-opus-0": 4097,
+    "circuit91-order74-refresh-lookup41-relative-0-1-opus-1": 4073,
+    "circuit91-order74-refresh-lookup41-relative-0-1-opus-2": 4087,
+    "circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-0": 9350,
+    "circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-1": 9184,
+    "circuit91-order74-refresh-lookup41-neighbours-0-1-2-3-4-2": 8834,
+    "circuit91-order74-refresh-lookup41-compound45-opus-0": 2228,
+    "circuit91-order74-refresh-lookup41-compound45-opus-1": 2217,
+    "circuit91-order74-refresh-lookup41-compound45-opus-2": 2284,
+    "circuit91-order74-refresh-lookup41-neighbours45-opus-0": 7582,
+    "circuit91-order74-refresh-lookup41-neighbours45-opus-1": 7207,
+    "circuit91-order74-refresh-lookup41-neighbours45-opus-2": 6897,
+    "circuit91-order74-refresh-lookup41-neighbours45-agent45-0": 101,
+    "circuit91-order74-refresh-composition60-opus": 1413,
+    "circuit91-order74-refresh-composition60-sol": 2919,
+    "circuit91-order74-refresh-composition60-sonnet": 2214,
+    "circuit91-order74-refresh-composition60-haiku": 4101,
+    "circuit91-order74-refresh-composition60-terra": 2896,
+    "circuit91-order74-refresh-composition60-luna": 964,
+    "circuit91-order74-D-contrast": 2748,
+    "circuit91-order74-F-contrast": 2
+  },
+  "notes": [
+    "Use family as the partition key for any future allocation. Every current parent is training only.",
+    "All indices are zero-based. The first hex digit of SHA-256(parent) selects the accepted archive.",
+    "The source link identifies the original assignment index, input trace and replay shard position.",
+    "Corrected digest receipts replace the first attempt for all contrast assignments. Superseded contains the original attempts.",
+    "Each keep receipt preserves the intact order74 example for boundary supervision. It adds no duplicate scene.",
+    "A split adds one scene per confirmed write, including all its lookups. Rejected partial histories add no scenes.",
+    "The first scene is inline. Later boards are commitments to actual results and must be recreated and checked by the encoder.",
+    "Say joins projected SOP coordinate values for overlap checks. Only the archived syntax and sourceOrder supply language input.",
+    "This is training provenance. No new messages, language models, scored examples or inferred actions were introduced."
+  ]
+}
