@@ -1,0 +1,21 @@
+{
+  "jobs": [
+    {
+      "id": "gpu-1b43b098659a",
+      "state": "done",
+      "started": "2026-12-22T13:17:13.241Z",
+      "end": "2026-12-22T13:23:24.057Z",
+      "script": "set -u; failures=0;ids=()\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 0 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 2 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 4 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 6 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 8 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 10 12 & ids+=($!)\nfor id in \"${ids[@]}\"; do wait \"$id\" || failures=$((failures+1));done;exit \"$failures\"\n"
+    },
+    {
+      "id": "gpu-0cfac672393b",
+      "state": "done",
+      "started": "2026-12-22T13:17:13.251Z",
+      "end": "2026-12-22T13:23:25.345Z",
+      "script": "set -u; failures=0;ids=()\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 1 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 3 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 5 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 7 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 9 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs variationauthor45 11 12 & ids+=($!)\nfor id in \"${ids[@]}\"; do wait \"$id\" || failures=$((failures+1));done;exit \"$failures\"\n"
+    }
+  ],
+  "writer": "Claude Code Opus subscription",
+  "packets": 135,
+  "received": 13443
+}

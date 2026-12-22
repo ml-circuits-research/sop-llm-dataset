@@ -39,3 +39,5 @@ Both boards in a pair request the same new name. The second board exchanges the 
 The `neighbour` field links to the original row and identifies the pair arm, design, affected intent and hint indices, and the distractor ID. Keep the pair and source in training together. Both arms still require independent execution during admission, as moving a label between nodes can change layout constraints or affect later searches.
 
 Run `node tools/simulation/lookup41/neighbours.mjs` in wireVM-webmeet via pworker to reproduce the allocation. Job `gpu-305b79e1d038` wrote 2,858 rows with uncompressed SHA-256 `43ff5660d577c02ee577e225ce2794357bea5944cfc21764530397bd8ff3f57a`. The related `labels.mjs --neighbours` audit reports how many paired origins retain both arms after admission.
+
+[Opus writing, retained synthetic data and failed attempts](writing45.md)

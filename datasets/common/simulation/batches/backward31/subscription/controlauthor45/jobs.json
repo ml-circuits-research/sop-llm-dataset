@@ -1,0 +1,35 @@
+{
+  "jobs": [
+    {
+      "id": "gpu-f105e74630aa",
+      "state": "done",
+      "started": "2026-12-22T13:16:13.229Z",
+      "end": "2026-12-22T13:20:06.690Z",
+      "script": "set -u; failures=0;ids=()\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 0 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 4 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 8 12 & ids+=($!)\nfor id in \"${ids[@]}\"; do wait \"$id\" || failures=$((failures+1));done;exit \"$failures\"\n"
+    },
+    {
+      "id": "gpu-0c794692ebe7",
+      "state": "done",
+      "started": "2026-12-22T13:16:13.249Z",
+      "end": "2026-12-22T13:19:53.453Z",
+      "script": "set -u; failures=0;ids=()\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 1 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 5 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 9 12 & ids+=($!)\nfor id in \"${ids[@]}\"; do wait \"$id\" || failures=$((failures+1));done;exit \"$failures\"\n"
+    },
+    {
+      "id": "gpu-2c93721382e1",
+      "state": "done",
+      "started": "2026-12-22T13:16:28.226Z",
+      "end": "2026-12-22T13:20:02.434Z",
+      "script": "set -u; failures=0;ids=()\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 2 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 6 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 10 12 & ids+=($!)\nfor id in \"${ids[@]}\"; do wait \"$id\" || failures=$((failures+1));done;exit \"$failures\"\n"
+    },
+    {
+      "id": "gpu-6fd8e2158e36",
+      "state": "done",
+      "started": "2026-12-22T13:16:28.247Z",
+      "end": "2026-12-22T13:19:54.256Z",
+      "script": "set -u; failures=0;ids=()\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 3 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 7 12 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs controlauthor45 11 12 & ids+=($!)\nfor id in \"${ids[@]}\"; do wait \"$id\" || failures=$((failures+1));done;exit \"$failures\"\n"
+    }
+  ],
+  "writer": "Claude Code Opus subscription",
+  "packets": 74,
+  "received": 7370
+}
