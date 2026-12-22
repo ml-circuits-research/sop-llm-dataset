@@ -1,0 +1,263 @@
+{
+  "batch": "group-036",
+  "split": "train",
+  "policyDecisions": false,
+  "answers": 1080,
+  "failed": [],
+  "recovered": [
+    {
+      "visitor": "table-028",
+      "missingHints": [
+        "craft",
+        "adaptive",
+        "warmth",
+        "systems",
+        "travel",
+        "resource",
+        "people",
+        "achievement",
+        "trust",
+        "community",
+        "learning",
+        "reasoning"
+      ]
+    },
+    {
+      "visitor": "table-031",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "nature",
+          "extra": "nature"
+        }
+      ]
+    },
+    {
+      "visitor": "table-032",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "nature",
+          "extra": "nature"
+        }
+      ]
+    },
+    {
+      "visitor": "table-035",
+      "missingHints": [
+        "lead",
+        "execute",
+        "mediate",
+        "purpose",
+        "horizon",
+        "science",
+        "team",
+        "mentor"
+      ],
+      "ignored": [
+        {
+          "id": "trust",
+          "extra": "trust"
+        }
+      ]
+    }
+  ],
+  "reader": "19c6deb7d652a1643c5a7acacf9bf1604d758381e7637324b651354ee0a0ea44",
+  "lengths": {
+    "low": {
+      "total": 260,
+      "words": 11710,
+      "short": 64,
+      "medium": 131,
+      "long": 65,
+      "matched": 259
+    },
+    "unspecified": {
+      "total": 560,
+      "words": 25052,
+      "short": 134,
+      "medium": 284,
+      "long": 142,
+      "matched": 556
+    },
+    "high": {
+      "total": 260,
+      "words": 11911,
+      "short": 61,
+      "medium": 134,
+      "long": 65,
+      "matched": 256
+    }
+  },
+  "assigned": {
+    "missed": 40,
+    "matched": 453,
+    "opposite": 27
+  },
+  "unassigned": {
+    "noDirection": 445,
+    "unexpected": 115
+  },
+  "secondary": {
+    "unexpected": 545,
+    "matched": 499,
+    "opposite": 205
+  },
+  "byLength": {
+    "long": {
+      "missed": 3,
+      "matched": 118,
+      "noDirection": 103,
+      "opposite": 9,
+      "unexpected": 39
+    },
+    "short": {
+      "missed": 22,
+      "matched": 97,
+      "noDirection": 114,
+      "unexpected": 20,
+      "opposite": 6
+    },
+    "medium": {
+      "matched": 238,
+      "noDirection": 228,
+      "unexpected": 56,
+      "missed": 15,
+      "opposite": 12
+    }
+  },
+  "byVisitor": {
+    "table-032": {
+      "missed": 5,
+      "matched": 23,
+      "noDirection": 21,
+      "unexpected": 5
+    },
+    "table-026": {
+      "missed": 5,
+      "noDirection": 18,
+      "matched": 21,
+      "unexpected": 8,
+      "opposite": 2
+    },
+    "table-022": {
+      "matched": 21,
+      "noDirection": 22,
+      "unexpected": 8,
+      "opposite": 1,
+      "missed": 2
+    },
+    "table-025": {
+      "noDirection": 17,
+      "matched": 27,
+      "unexpected": 9,
+      "missed": 1
+    },
+    "table-017": {
+      "matched": 22,
+      "noDirection": 24,
+      "unexpected": 6,
+      "opposite": 1,
+      "missed": 1
+    },
+    "table-019": {
+      "noDirection": 25,
+      "matched": 23,
+      "unexpected": 5,
+      "missed": 1
+    },
+    "table-036": {
+      "matched": 22,
+      "noDirection": 21,
+      "unexpected": 9,
+      "opposite": 1,
+      "missed": 1
+    },
+    "table-029": {
+      "matched": 20,
+      "noDirection": 23,
+      "opposite": 4,
+      "missed": 4,
+      "unexpected": 3
+    },
+    "table-023": {
+      "noDirection": 24,
+      "matched": 20,
+      "missed": 2,
+      "unexpected": 6,
+      "opposite": 2
+    },
+    "table-030": {
+      "matched": 24,
+      "noDirection": 21,
+      "unexpected": 5,
+      "opposite": 3,
+      "missed": 1
+    },
+    "table-034": {
+      "missed": 2,
+      "matched": 25,
+      "noDirection": 22,
+      "unexpected": 4,
+      "opposite": 1
+    },
+    "table-021": {
+      "noDirection": 24,
+      "matched": 21,
+      "unexpected": 6,
+      "opposite": 2,
+      "missed": 1
+    },
+    "table-028": {
+      "matched": 24,
+      "unexpected": 4,
+      "noDirection": 22,
+      "opposite": 2,
+      "missed": 2
+    },
+    "table-024": {
+      "matched": 21,
+      "noDirection": 24,
+      "unexpected": 6,
+      "missed": 3
+    },
+    "table-033": {
+      "noDirection": 21,
+      "matched": 25,
+      "unexpected": 5,
+      "opposite": 2,
+      "missed": 1
+    },
+    "table-020": {
+      "unexpected": 4,
+      "noDirection": 26,
+      "matched": 19,
+      "opposite": 3,
+      "missed": 2
+    },
+    "table-018": {
+      "noDirection": 22,
+      "matched": 23,
+      "unexpected": 8,
+      "missed": 1
+    },
+    "table-035": {
+      "matched": 22,
+      "noDirection": 26,
+      "unexpected": 4,
+      "missed": 2
+    },
+    "table-027": {
+      "matched": 25,
+      "noDirection": 20,
+      "unexpected": 6,
+      "missed": 3
+    },
+    "table-031": {
+      "matched": 25,
+      "opposite": 3,
+      "noDirection": 22,
+      "unexpected": 4
+    }
+  }
+}
