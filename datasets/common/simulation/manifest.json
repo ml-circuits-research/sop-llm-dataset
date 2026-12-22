@@ -11,7 +11,89 @@
   "authoring": "Opus and Qwen are the recorded interview authors. Codex wrote the offline sketch checks, scenarios and training fact selections. Opus writes each fresh live message and specifies its intended drawing effects.",
   "labels": "SOL sees the current reply without the private brief. The question calibration adds the actual preceding prompt. Retain agreement on an intended direction. Direct labels require a matching source wire. Knowledge effects use the pinned training program. Every retained trajectory executes in the VM.",
   "costNote": "USD is the pworker meter. A zero for Opus does not establish that the provider charged nothing. Not a billing statement.",
-  "meterUSD": 9.246268,
+  "tables": {
+    "group-008": {
+      "files": {
+        "pilot/job-376f5d4eee5d.author.jsonl": "8c08e7f11dfc58510bc65f2aaf198d4df7388daadc49efc8114aa0155abf2d92",
+        "pilot/prompts.json": "5217dd56c753eed619fb8801ecd511688f51bbe36b285696d0a4daba6e92656c",
+        "pilot/table-001.json": "569067c180931d1079d5a058bdfaefdbad69f33b0ce469e799978817bcca8a83",
+        "pilot/table-002.json": "45eefc8aeef36f23ef3c865e4fee6483303703433bd0fcc5d216b7bd764639fa",
+        "pilot/table-003.json": "6594b33a6aa2e0fafe978b4491a272224b83d8ebfeb04895a49d25980df00259",
+        "pilot/table-004.json": "d302fd249fb89c7ddb58600a57e0678b3e197a18a211e688e9cf706806bad75c",
+        "pilot/table-005.json": "87adb04f5a8a6c887dc43b23961dceb71a5572b862530a054338f375717ef603",
+        "pilot/table-006.json": "f1acc41f5402a9a0e39861f43dfd96f2de7edf397202eab771234a9ba5d12540",
+        "pilot/table-007.json": "616133413209c85a986fc719333e40ddbe89affc96390f68b6c7fe12047febad",
+        "pilot/table-008.json": "907d39fa5700adc03759956a51e520b5052a682b21a27fd80aa192e3f363072e",
+        "pilot/writer.json": "8591f6fef5632884bcb9ce944c5ac5cb000c3fd28b31bb23674c55300770ebd8",
+        "retry-001/job-2e4a3c51f58c.author.jsonl": "7902a26ded3a5e4ad1d1eacb2a096d57faaa9f9fe06c754bd795eb58ea453015",
+        "retry-001/prompts.json": "64a0ab914950adc95225111375dab6cd81e320582d30ef1373609ac6357e5d0b",
+        "retry-001/table-001.json": "990a16e81a070ce2ae3b6752193ca234e0013c6237fd08b013e57862b433e7a1",
+        "retry-001/writer.json": "0127bf276e7e43668d7c5a7c913d43bf6798bc0c41df98112542aac6a239efff",
+        "parts-01/job-79aea3071e0f.author.jsonl": "a979db2c6a394f0b99a9978c65c4912b46021d231f96d55975ac5dd5bb9fb2e8",
+        "parts-01/parts.json": "ecb947b6c539c522934c454928a93947c8824d0973170ce3604e5efb2d77e1a1",
+        "parts-01/table-001-0.json": "da8827490532b22aedf2bad5c3d2ed972fbb61c03b9996e93b4dfe3bd248d4d5",
+        "parts-01/table-001-1.json": "b817e379276d5ffcdcf281c2735d075e2d598577c37460ddbcb961b14877e891",
+        "parts-01/table-001-2.json": "8cf49770fa4edf61f6ff577d25515c58ec89cf63a21931ac0f223f318546ff6d",
+        "parts-01/table-003-0.json": "5a8cfd8afd25a74432df4b83cfea74a7955afd855f9764fa13f78206c2a96f63",
+        "parts-01/table-003-1.json": "e00e048f36c65ea1f7ab33c064748667a1fd12d7bd6186afeadfbfc42dffb9d0",
+        "parts-01/table-003-2.json": "c159a4170f1380ec8c4e27796ba2ba645f015e3e6278894d8fee2b6ffd03a2b6",
+        "parts-01/table-005-0.json": "7dd15a64896bbfcfc3315bb6eefcfce62b35407abf5f272a299c074ed62f36f2",
+        "parts-01/table-005-1.json": "a295df710d3c2db422ec23c4c46f05a35c162dc6a476399b3fe46925cea19361",
+        "parts-01/table-005-2.json": "08ba57816eb00437b8d0da5420a6172bee031e5a60165f014a0a3ce678248a55",
+        "parts-01/writer.json": "3a7075b4f8fba6244402a9e2d0d9f787f48dd3e016d83c43f656180433c8bf28",
+        "parts-02/job-0bb5e6ccf502.author.jsonl": "7ee216155c6c9c78578f1f8612e841148d59f1fd212fd02825572cbfad831a78",
+        "parts-02/parts.json": "5b930dbe4580f079a97dfa73aaa3c3f7c9da2bdadd8bde5fc386877142de5951",
+        "parts-02/table-006-0.json": "694d8bfbe9d10cd12ee5056978e14267dcb1bf68830c6d6e796576a58483b611",
+        "parts-02/table-006-1.json": "3ff84e0b8d746d3b49bb9dbd2738cf0b1c174dfd0b87eae273bc0bd5d3105b22",
+        "parts-02/table-006-2.json": "d3e2d3db802d6acd6b7a4d1e987678fa3f66adf5c2e45bd3884bd34164e83293",
+        "parts-02/table-008-0.json": "ca97cbdbae37cd8dcff10dfe32683bbf86f8cfa661cd535575affe95a2b5cad2",
+        "parts-02/table-008-1.json": "ae7d286de9c73f9c2d26f24c4146f5664ee878f6b8bae78576a80ab0036bfe92",
+        "parts-02/table-008-2.json": "ee97e8e9072c0e4d0e68550aeb425508df56ade11708ed971512f5b9111c9a23",
+        "parts-02/writer.json": "5672503aedeaf3995df7a6f154012e0e48d4bd29f1eac175e2eb4d158a8689ca",
+        "group-008/anonymous-order.json": "5c4b1460ae390c5c16ecebaacf8a236c59c58256f0636aa1d43d826b0fc74249",
+        "group-008/audit.json": "7cedf82d0b8ea280026bfc37455f65fd733c843c7d41c7b3213508d558586fa5",
+        "group-008/blind/job-d4e14d4a83ac.jsonl": "e9d9a0a13da2764dc12a5ce38c0f6b24b956dd337aff2d26b8e9d98a8cfc3b6b",
+        "group-008/blind/rate.job.json": "baaa203c3dce9373dff6847169f93cab7ec6742b743d6a205c02023394f82742",
+        "group-008/blind/rate.json": "7f63b5184fece1fc11a236f27b9f16630def233ecb44c1d6e8d41e191a10f3f4",
+        "group-008/blind/scores.jsonl": "3310b72d34daadd14fa9f4dc6c38006c5b00b9418e73202d8cd44f0a07766a3a",
+        "group-008/confirmation/job-53d0aabe62f8.reader.jsonl": "08a7dd01ce9fd8490875ad44dcdeff66a806a72a7d00667d3344ee6bb2441053",
+        "group-008/confirmation/registration.json": "1ea44e689197307cc7526def5a462fb9585aab9daf3a9784a81f59023d73b057",
+        "group-008/confirmation/results.jsonl": "945e590e93b46c7affe3b6be9aa58053ff58e13cb82b2a08f708bbbcd94a7951",
+        "group-008/coverage.json": "e57af8b500fb8544da4171bcfe1c41158d5da57f0e4c18c46a2241127bd0c279",
+        "group-008/evidence.jsonl": "3edb6cfd9787f2731fc441b8e0a49d8036c39f40ea6e52ce70edd42b61f7a128",
+        "group-008/references.jsonl": "b061ccd808b9568ef8e7bbeab7dbf9f04f1d4aa25bb1c91507da16fae153b9ec",
+        "group-008/selection.json": "4f2dfa9b799cc9f92f1060290dbc8d8422a6d340c8dcd611f36e8b01027862c6",
+        "group-008/syntax-0-of-4.jsonl": "14450797c2d89e5466ada3c7f745520708b27dbf918638357e7fd07f5ef90b99",
+        "group-008/syntax-1-of-4.jsonl": "1a48dca8ddb4fa1f23698b800e9f760958481083cd84b624bbd8c89a3b549bd5",
+        "group-008/syntax-2-of-4.jsonl": "33f5f1f4fc2fc1da529b0ba05fa3577461f856de303b27ad796e6f0e121a794c",
+        "group-008/syntax-3-of-4.jsonl": "623475fa39ab4b125ce32e88b92cab4a175d5a150de584048df9cbd543b98ee3",
+        "group-008/verified.jsonl": "e1b228b4244fb454acfec4c1b17a073ce2be8040b2970e583cac2115e242a585"
+      },
+      "selection": {
+        "ids": [
+          "table-001",
+          "table-002",
+          "table-003",
+          "table-004",
+          "table-005",
+          "table-006",
+          "table-007",
+          "table-008"
+        ],
+        "writers": [
+          "pilot",
+          "retry-001"
+        ],
+        "sections": [
+          "parts-01",
+          "parts-02"
+        ]
+      },
+      "reader": "job-d4e14d4a83ac",
+      "confirmation": "job-53d0aabe62f8"
+    }
+  },
+  "meterUSD": 9.886040000000001,
   "jobs": {
     "job-136da51bf6c5": {
       "model": "claude-opus-5-5",
@@ -254,6 +336,72 @@
       "inTokens": 63136,
       "outTokens": 27626,
       "usd": 0
+    },
+    "job-376f5d4eee5d": {
+      "model": "claude-opus-5-5",
+      "role": "fictional visitor branches",
+      "state": "failed",
+      "requests": 8,
+      "ok": 6,
+      "errors": 2,
+      "inTokens": 20730,
+      "outTokens": 73891,
+      "usd": 0
+    },
+    "job-2e4a3c51f58c": {
+      "model": "claude-opus-5-5",
+      "role": "fictional visitor branches",
+      "state": "failed",
+      "requests": 1,
+      "ok": 0,
+      "errors": 1,
+      "inTokens": 0,
+      "outTokens": 0,
+      "usd": 0
+    },
+    "job-79aea3071e0f": {
+      "model": "claude-opus-5-5",
+      "role": "fictional visitor branches",
+      "state": "completed",
+      "requests": 9,
+      "ok": 9,
+      "errors": 0,
+      "inTokens": 20298,
+      "outTokens": 23380,
+      "usd": 0
+    },
+    "job-0bb5e6ccf502": {
+      "model": "claude-opus-5-5",
+      "role": "fictional visitor branches",
+      "state": "completed",
+      "requests": 6,
+      "ok": 6,
+      "errors": 0,
+      "inTokens": 13401,
+      "outTokens": 12172,
+      "usd": 0
+    },
+    "job-d4e14d4a83ac": {
+      "model": "gpt-6.2-sol",
+      "role": "anonymous visitor branch annotation",
+      "state": "failed",
+      "requests": 54,
+      "ok": 54,
+      "errors": 0,
+      "inTokens": 165841,
+      "outTokens": 30809,
+      "usd": 0.639772
+    },
+    "job-53d0aabe62f8": {
+      "model": "claude-opus-5-5",
+      "role": "secondary training annotation without reference or first vote",
+      "state": "completed",
+      "requests": 54,
+      "ok": 54,
+      "errors": 0,
+      "inTokens": 123451,
+      "outTokens": 15880,
+      "usd": 0
     }
   },
   "authors": {
@@ -445,6 +593,18 @@
         "example.json": "fb80888288cb8f9bd4517961e1f6f881a5ab72ddfd5ff7190e538c9936a08ae2",
         "manifest.json": "05780c5baf138fe6bcbfb5900c582da89fa90b4befcb4590a0b7a9d78375dd21",
         "records.jsonl.gz": "e56d95149143a9736a96468e8288dd6b77c2e843adcd76fbe4f00c2a75ec874b"
+      }
+    },
+    "tables-v1-008": {
+      "purpose": "verified independent visitor branches",
+      "split": "train",
+      "modelDecisions": false,
+      "sessions": 118,
+      "accepted": 118,
+      "files": {
+        "attempts.jsonl": "23e56993534471c94f29b6c75e8b8337ce6e4acd2d5861a5123676e9a34af9af",
+        "manifest.json": "8f875b79c66a377cc7422a69ffa8d50adda7e1a881b00a75a56f3101ea6f656d",
+        "records.jsonl.gz": "ddb8d142fc190b8397e61981e94c8fe184d49f73b819ac5e05196ad8d118e905"
       }
     }
   },

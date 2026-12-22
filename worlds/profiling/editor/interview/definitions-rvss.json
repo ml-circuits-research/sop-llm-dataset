@@ -1,0 +1,1518 @@
+{
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "source": "48f6277c489b6250c741ab45a63a8c3923c1597c2b3c5b61ac79853bdb0e3e4a",
+  "readings": [
+    {
+      "id": "lead",
+      "side": "low",
+      "prompt": "I prefer being an individual contributor to managing anyone",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"being\" complement=$x4\n@x4 syntax.nominal dependent=\"an\" dependent=\"individual\" head=\"contributor\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"managing\" complement=$x7\n@x7 syntax.nominal head=\"anyone\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "lead",
+      "side": "low",
+      "prompt": "I leave the lead to others and focus on my own craft",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"leave\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"the\" head=\"lead\"\n@x3 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x4 syntax.nominal head=\"others\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x6\n@x6 syntax.clause form=declarative verb=\"focus\"\n@x7 syntax.relation marker=\"on\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"craft\"",
+      "error": null
+    },
+    {
+      "id": "lead",
+      "side": "high",
+      "prompt": "I take the lead, set a direction and help my team decide",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"take\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"the\" head=\"lead\"\n@x3 syntax.clause form=imperative verb=\"set\" complement=$x4\n@x4 syntax.nominal dependent=\"a\" head=\"direction\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=imperative verb=\"help\"\n@x7 syntax.nominal dependent=\"my\" head=\"team\"\n@x9 syntax.clause form=nonfinite verb=\"decide\" subject=$x7\n@x8 syntax.relation from=$x6 to=$x9",
+      "error": null
+    },
+    {
+      "id": "lead",
+      "side": "high",
+      "prompt": "I managed a team and delegated responsibilities to colleagues",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"managed\" subject=$x0 complement=$x3\n@x2 syntax.nominal dependent=\"a\" head=\"team\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"delegated\" head=\"responsibilities\"\n@x5 syntax.relation marker=\"to\" from=$x1 to=$x6\n@x6 syntax.nominal head=\"colleagues\"",
+      "error": null
+    },
+    {
+      "id": "team",
+      "side": "low",
+      "prompt": "I much prefer working alone without a team",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"much\" verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"working\" modifier=\"alone\"\n@x4 syntax.relation marker=\"without\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"team\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "team",
+      "side": "low",
+      "prompt": "I do my best work by myself without interruptions",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"do\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" dependent=\"best\" head=\"work\"\n@x3 syntax.relation marker=\"by\" from=$x2 to=$x4\n@x4 syntax.nominal head=\"myself\"\n@x5 syntax.relation marker=\"without\" from=$x1 to=$x6\n@x6 syntax.nominal head=\"interruptions\"",
+      "error": null
+    },
+    {
+      "id": "team",
+      "side": "high",
+      "prompt": "I enjoy collaborating and working closely with other people",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"collaborating\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=nonfinite verb=\"working\" modifier=\"closely\"\n@x5 syntax.relation marker=\"with\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"other\" head=\"people\"",
+      "error": null
+    },
+    {
+      "id": "team",
+      "side": "high",
+      "prompt": "I work with my friends as a team, sharing responsibility and building things together",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"work\" subject=$x0\n@x2 syntax.relation marker=\"with\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"my\" head=\"friends\"\n@x4 syntax.relation marker=\"as\" from=$x1 to=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"team\"\n@x7 syntax.clause form=nonfinite verb=\"sharing\" modifier=\"together\" complement=$x9\n@x8 syntax.nominal head=\"responsibility\"\n@x9 syntax.coordination conjunction=\"and\" conjunct=$x8 conjunct=$x10\n@x10 syntax.nominal dependent=\"building\" head=\"things\"\n@x6 syntax.relation from=$x1 to=$x7",
+      "error": null
+    },
+    {
+      "id": "craft",
+      "side": "low",
+      "prompt": "I move between many subjects instead of specializing",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"move\" subject=$x0\n@x2 syntax.relation marker=\"between\" from=$x1 to=$x4\n@x3 syntax.nominal dependent=\"many\" head=\"subjects\"\n@x4 syntax.coordination conjunction=\"instead of\" conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal head=\"specializing\"",
+      "error": null
+    },
+    {
+      "id": "craft",
+      "side": "low",
+      "prompt": "I enjoy knowing a little about a lot of different areas",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"knowing\" modifier=\"a\" modifier=\"little\"\n@x4 syntax.relation marker=\"about\" from=$x1 to=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"lot\"\n@x6 syntax.relation marker=\"of\" from=$x5 to=$x7\n@x7 syntax.nominal dependent=\"different\" head=\"areas\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "craft",
+      "side": "high",
+      "prompt": "I spend years mastering a specialty and obsess over details",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"spend\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"years\"\n@x4 syntax.clause form=nonfinite verb=\"mastering\" complement=$x6\n@x5 syntax.nominal dependent=\"a\" head=\"specialty\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal head=\"obsess\"\n@x8 syntax.relation marker=\"over\" from=$x4 to=$x9\n@x9 syntax.nominal head=\"details\"\n@x3 syntax.relation from=$x2 to=$x4",
+      "error": null
+    },
+    {
+      "id": "craft",
+      "side": "high",
+      "prompt": "I study a subject deeply until I understand how it really works",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"study\" modifier=\"deeply\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"subject\"\n@x3 syntax.relation marker=\"until\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"I\"\n@x5 syntax.clause form=declarative verb=\"understand\" subject=$x4\n@x7 syntax.clause form=declarative modifier=\"how\" modifier=\"really\" verb=\"works\" subject=$x8\n@x8 syntax.nominal head=\"it\"\n@x6 syntax.relation from=$x5 to=$x7",
+      "error": null
+    },
+    {
+      "id": "execute",
+      "side": "low",
+      "prompt": "I enjoy the initial brainstorming much more than finishing",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" modifier=\"much\" modifier=\"more\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"the\" dependent=\"initial\" head=\"brainstorming\"\n@x3 syntax.relation marker=\"than\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"finishing\"",
+      "error": null
+    },
+    {
+      "id": "execute",
+      "side": "low",
+      "prompt": "I prefer exploring possibilities and often leave projects unfinished",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"exploring\" complement=$x4\n@x4 syntax.nominal head=\"possibilities\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite modifier=\"often\" verb=\"leave\" modifier=\"unfinished\" complement=$x7\n@x7 syntax.nominal head=\"projects\"\n@x2 syntax.relation from=$x1 to=$x5",
+      "error": null
+    },
+    {
+      "id": "execute",
+      "side": "high",
+      "prompt": "I like shipping finished products and meeting deadlines",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"like\" subject=$x0 complement=$x3\n@x2 syntax.nominal dependent=\"shipping\" dependent=\"finished\" head=\"products\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"meeting\" head=\"deadlines\"",
+      "error": null
+    },
+    {
+      "id": "execute",
+      "side": "high",
+      "prompt": "I turn ideas into concrete results and finish projects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"turn\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"ideas\"\n@x3 syntax.relation marker=\"into\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"concrete\" head=\"results\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x6\n@x6 syntax.clause form=imperative verb=\"finish\" complement=$x7\n@x7 syntax.nominal head=\"projects\"",
+      "error": null
+    },
+    {
+      "id": "mentor",
+      "side": "low",
+      "prompt": "I would rather practice my own skills than teach",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"would\" modifier=\"rather\" verb=\"practice\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"skills\"\n@x3 syntax.relation marker=\"than\" from=$x1 to=$x4\n@x4 syntax.clause form=fragment modifier=\"teach\"",
+      "error": null
+    },
+    {
+      "id": "mentor",
+      "side": "low",
+      "prompt": "I leave teaching to others and learn independently",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"leave\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"teaching\"\n@x4 syntax.relation marker=\"to\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"others\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x7\n@x7 syntax.clause form=declarative verb=\"learn\" modifier=\"independently\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "mentor",
+      "side": "high",
+      "prompt": "I coach people and teach junior colleagues what I know",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"coach\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"people\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"teach\" complement=$x5\n@x5 syntax.nominal dependent=\"junior\" head=\"colleagues\"\n@x6 syntax.nominal head=\"what\"\n@x7 syntax.nominal head=\"I\"\n@x9 syntax.clause form=declarative verb=\"know\" complement=$x6 subject=$x7\n@x8 syntax.relation from=$x5 to=$x9",
+      "error": null
+    },
+    {
+      "id": "mentor",
+      "side": "high",
+      "prompt": "I love mentoring younger colleagues and teaching children new skills",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"mentoring\" complement=$x4\n@x4 syntax.nominal dependent=\"younger\" head=\"colleagues\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite verb=\"teaching\" complement=$x7 complement=$x8\n@x7 syntax.nominal head=\"children\"\n@x8 syntax.nominal dependent=\"new\" head=\"skills\"\n@x2 syntax.relation from=$x1 to=$x5",
+      "error": null
+    },
+    {
+      "id": "adaptive",
+      "side": "low",
+      "prompt": "I prefer familiar routines and dislike sudden changes at work",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"familiar\" head=\"routines\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"dislike\" complement=$x5\n@x5 syntax.nominal dependent=\"sudden\" head=\"changes\"\n@x6 syntax.relation marker=\"at\" from=$x4 to=$x7\n@x7 syntax.nominal head=\"work\"",
+      "error": null
+    },
+    {
+      "id": "adaptive",
+      "side": "low",
+      "prompt": "I work best in a predictable environment with a stable routine",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"work\" modifier=\"best\" subject=$x0\n@x2 syntax.relation marker=\"in\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"a\" dependent=\"predictable\" head=\"environment\"\n@x4 syntax.relation marker=\"with\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"a\" dependent=\"stable\" head=\"routine\"",
+      "error": null
+    },
+    {
+      "id": "adaptive",
+      "side": "high",
+      "prompt": "I change plans easily and improvise when things go wrong",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"change\" modifier=\"easily\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"plans\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=imperative verb=\"improvise\"\n@x5 syntax.relation marker=\"when\" from=$x4 to=$x7\n@x6 syntax.nominal head=\"things\"\n@x7 syntax.clause form=declarative verb=\"go\" modifier=\"wrong\" subject=$x6",
+      "error": null
+    },
+    {
+      "id": "adaptive",
+      "side": "high",
+      "prompt": "I thrive in changing environments and pick up new roles quickly",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"thrive\" subject=$x0\n@x2 syntax.relation marker=\"in\" from=$x1 to=$x5\n@x3 syntax.clause form=nonfinite verb=\"changing\" complement=$x4\n@x4 syntax.nominal head=\"environments\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite verb=\"pick\" modifier=\"up\" modifier=\"quickly\" complement=$x7\n@x7 syntax.nominal dependent=\"new\" head=\"roles\"",
+      "error": null
+    },
+    {
+      "id": "mediate",
+      "side": "low",
+      "prompt": "I prefer an open debate about our disagreements",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"an\" dependent=\"open\" head=\"debate\"\n@x3 syntax.relation marker=\"about\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"our\" head=\"disagreements\"",
+      "error": null
+    },
+    {
+      "id": "mediate",
+      "side": "low",
+      "prompt": "I argue my case directly instead of trying to find a compromise",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"argue\" modifier=\"directly\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" head=\"case\"\n@x3 syntax.relation marker=\"instead of\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"trying\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"find\" complement=$x7\n@x7 syntax.nominal dependent=\"a\" head=\"compromise\"",
+      "error": null
+    },
+    {
+      "id": "mediate",
+      "side": "high",
+      "prompt": "I help colleagues resolve conflicts by listening to both sides",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"help\" subject=$x0\n@x2 syntax.nominal head=\"colleagues\"\n@x4 syntax.clause form=nonfinite verb=\"resolve\" subject=$x2 complement=$x5\n@x5 syntax.nominal head=\"conflicts\"\n@x6 syntax.relation marker=\"by\" from=$x4 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"listening\"\n@x8 syntax.relation marker=\"to\" from=$x7 to=$x9\n@x9 syntax.nominal dependent=\"both\" head=\"sides\"\n@x3 syntax.relation from=$x1 to=$x4",
+      "error": null
+    },
+    {
+      "id": "mediate",
+      "side": "high",
+      "prompt": "I mediate disputes and help people reach a compromise",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"mediate\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"disputes\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=imperative verb=\"help\"\n@x5 syntax.nominal head=\"people\"\n@x7 syntax.clause form=nonfinite verb=\"reach\" subject=$x5 complement=$x8\n@x8 syntax.nominal dependent=\"a\" head=\"compromise\"\n@x6 syntax.relation from=$x4 to=$x7",
+      "error": null
+    },
+    {
+      "id": "social",
+      "side": "low",
+      "prompt": "I am introverted and recharge alone after social events",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" modifier=\"introverted\" subject=$x0\n@x2 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3\n@x3 syntax.clause form=declarative verb=\"recharge\" modifier=\"alone\"\n@x4 syntax.relation marker=\"after\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"social\" head=\"events\"",
+      "error": null
+    },
+    {
+      "id": "social",
+      "side": "low",
+      "prompt": "I am quiet around people and prefer time on my own",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" modifier=\"quiet\" subject=$x0\n@x2 syntax.relation marker=\"around\" from=$x1 to=$x3\n@x3 syntax.nominal head=\"people\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x5\n@x5 syntax.clause form=declarative verb=\"prefer\" complement=$x6\n@x6 syntax.nominal head=\"time\"\n@x7 syntax.relation marker=\"on\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"my\" head=\"own\"",
+      "error": null
+    },
+    {
+      "id": "social",
+      "side": "high",
+      "prompt": "I love meeting new people and talking at parties",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"meeting\" complement=$x4\n@x4 syntax.nominal dependent=\"new\" head=\"people\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite verb=\"talking\"\n@x7 syntax.relation marker=\"at\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"parties\"\n@x2 syntax.relation from=$x1 to=$x5",
+      "error": null
+    },
+    {
+      "id": "social",
+      "side": "high",
+      "prompt": "I get energy from social events and starting conversations",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"get\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"energy\"\n@x3 syntax.relation marker=\"from\" from=$x2 to=$x5\n@x4 syntax.nominal dependent=\"social\" head=\"events\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal dependent=\"starting\" head=\"conversations\"",
+      "error": null
+    },
+    {
+      "id": "warmth",
+      "side": "low",
+      "prompt": "I speak bluntly and challenge other people even if it causes conflict",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"speak\" modifier=\"bluntly\" subject=$x0\n@x2 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3\n@x3 syntax.clause form=declarative verb=\"challenge\" modifier=\"even\" complement=$x4\n@x4 syntax.nominal dependent=\"other\" head=\"people\"\n@x5 syntax.relation marker=\"if\" from=$x3 to=$x7\n@x6 syntax.nominal head=\"it\"\n@x7 syntax.clause form=declarative verb=\"causes\" subject=$x6 complement=$x8\n@x8 syntax.nominal head=\"conflict\"",
+      "error": null
+    },
+    {
+      "id": "warmth",
+      "side": "low",
+      "prompt": "I value a frank disagreement more than getting along",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"value\" modifier=\"more\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"frank\" head=\"disagreement\"\n@x3 syntax.relation marker=\"than\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"getting\" modifier=\"along\"",
+      "error": null
+    },
+    {
+      "id": "warmth",
+      "side": "high",
+      "prompt": "I care how other people feel and try to find common ground",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"care\" subject=$x0\n@x3 syntax.clause form=declarative modifier=\"how\" verb=\"feel\" subject=$x4\n@x4 syntax.nominal dependent=\"other\" head=\"people\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x6\n@x6 syntax.clause form=imperative verb=\"try\"\n@x7 syntax.relation marker=\"to\" from=$x6 to=$x8\n@x8 syntax.clause form=nonfinite verb=\"find\" complement=$x9\n@x9 syntax.nominal dependent=\"common\" head=\"ground\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "warmth",
+      "side": "high",
+      "prompt": "I listen patiently and compromise to protect relationships",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"listen\" modifier=\"patiently\" subject=$x0\n@x2 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3\n@x3 syntax.clause form=imperative verb=\"compromise\"\n@x4 syntax.relation marker=\"to\" from=$x3 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"protect\" complement=$x6\n@x6 syntax.nominal head=\"relationships\"",
+      "error": null
+    },
+    {
+      "id": "order",
+      "side": "low",
+      "prompt": "I hate planning and prefer being spontaneous as I go",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"hate\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"planning\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x5\n@x5 syntax.clause form=declarative verb=\"prefer\"\n@x7 syntax.clause form=nonfinite verb=\"being\" modifier=\"spontaneous\"\n@x8 syntax.relation marker=\"as\" from=$x7 to=$x10\n@x9 syntax.nominal head=\"I\"\n@x10 syntax.clause form=declarative verb=\"go\" subject=$x9\n@x2 syntax.relation from=$x1 to=$x3\n@x6 syntax.relation from=$x5 to=$x7",
+      "error": null
+    },
+    {
+      "id": "order",
+      "side": "low",
+      "prompt": "I rarely plan ahead and my desk is usually a mess",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"plan\" modifier=\"ahead\" subject=$x0\n@x2 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x3 syntax.nominal dependent=\"my\" head=\"desk\"\n@x4 syntax.clause form=declarative verb=\"is\" modifier=\"usually\" subject=$x3 complement=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"mess\"",
+      "error": null
+    },
+    {
+      "id": "order",
+      "side": "high",
+      "prompt": "I make schedules, organize everything and plan well in advance",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"make\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"schedules\"\n@x3 syntax.clause form=imperative verb=\"organize\" complement=$x4\n@x4 syntax.nominal head=\"everything\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=imperative verb=\"plan\" modifier=\"well\"\n@x7 syntax.relation marker=\"in\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"advance\"",
+      "error": null
+    },
+    {
+      "id": "order",
+      "side": "high",
+      "prompt": "I stick to my plans, keep lists and follow a routine",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"stick\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"my\" head=\"plans\"\n@x4 syntax.clause form=imperative verb=\"keep\" complement=$x5\n@x5 syntax.nominal head=\"lists\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4 conjunct=$x7\n@x7 syntax.clause form=imperative verb=\"follow\" complement=$x8\n@x8 syntax.nominal dependent=\"a\" head=\"routine\"",
+      "error": null
+    },
+    {
+      "id": "steady",
+      "side": "low",
+      "prompt": "I feel stress intensely and need time to recover",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"feel\" modifier=\"intensely\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"stress\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"need\" complement=$x5\n@x5 syntax.nominal head=\"time\"\n@x6 syntax.relation marker=\"to\" from=$x5 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"recover\"",
+      "error": null
+    },
+    {
+      "id": "steady",
+      "side": "low",
+      "prompt": "I tend to worry about things and feel overwhelmed by pressure",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"tend\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x6\n@x3 syntax.clause form=nonfinite verb=\"worry\"\n@x4 syntax.relation marker=\"about\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"things\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x7\n@x7 syntax.clause form=nonfinite verb=\"feel\" modifier=\"overwhelmed\"\n@x8 syntax.relation marker=\"by\" from=$x7 to=$x9\n@x9 syntax.nominal head=\"pressure\"",
+      "error": null
+    },
+    {
+      "id": "steady",
+      "side": "high",
+      "prompt": "I stay calm when everything goes wrong",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"stay\" modifier=\"calm\" subject=$x0\n@x2 syntax.relation marker=\"when\" from=$x1 to=$x4\n@x3 syntax.nominal head=\"everything\"\n@x4 syntax.clause form=declarative verb=\"goes\" modifier=\"wrong\" subject=$x3",
+      "error": null
+    },
+    {
+      "id": "steady",
+      "side": "high",
+      "prompt": "Under pressure I keep a cool head and recover quickly",
+      "syntax": "@x0 syntax.relation marker=\"Under\" from=$x3 to=$x1\n@x1 syntax.nominal head=\"pressure\"\n@x2 syntax.nominal head=\"I\"\n@x3 syntax.clause form=declarative verb=\"keep\" subject=$x2 complement=$x4\n@x4 syntax.nominal dependent=\"a\" dependent=\"cool\" head=\"head\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=declarative verb=\"recover\" modifier=\"quickly\"",
+      "error": null
+    },
+    {
+      "id": "open",
+      "side": "low",
+      "prompt": "I prefer what I already know and enjoy familiar activities",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x2 syntax.nominal head=\"what\"\n@x3 syntax.nominal head=\"I\"\n@x5 syntax.clause form=declarative modifier=\"already\" verb=\"know\" complement=$x2 subject=$x3\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x5 conjunct=$x7\n@x7 syntax.clause form=declarative verb=\"enjoy\" complement=$x8\n@x8 syntax.nominal dependent=\"familiar\" head=\"activities\"\n@x4 syntax.relation from=$x1 to=$x6",
+      "error": null
+    },
+    {
+      "id": "open",
+      "side": "low",
+      "prompt": "I am drawn to tradition and familiar places rather than novelty",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"am\" verb=\"drawn\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x3 syntax.nominal head=\"tradition\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"familiar\" head=\"places\"\n@x6 syntax.relation marker=\"rather than\" from=$x1 to=$x7\n@x7 syntax.nominal head=\"novelty\"",
+      "error": null
+    },
+    {
+      "id": "open",
+      "side": "high",
+      "prompt": "I love exploring unfamiliar ideas, creative experiences and new perspectives",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"exploring\" complement=$x6\n@x4 syntax.nominal dependent=\"unfamiliar\" head=\"ideas\"\n@x5 syntax.nominal dependent=\"creative\" head=\"experiences\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal dependent=\"new\" head=\"perspectives\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "open",
+      "side": "high",
+      "prompt": "Curiosity drives me to try new things and learn about different cultures",
+      "syntax": "@x0 syntax.nominal head=\"Curiosity\"\n@x1 syntax.clause form=declarative verb=\"drives\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"me\"\n@x3 syntax.relation marker=\"to\" from=$x1 to=$x6\n@x4 syntax.clause form=nonfinite verb=\"try\" complement=$x5\n@x5 syntax.nominal dependent=\"new\" head=\"things\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x7\n@x7 syntax.clause form=nonfinite verb=\"learn\"\n@x8 syntax.relation marker=\"about\" from=$x7 to=$x9\n@x9 syntax.nominal dependent=\"different\" head=\"cultures\"",
+      "error": null
+    },
+    {
+      "id": "practical",
+      "side": "low",
+      "prompt": "I avoid manual work and prefer mental tasks",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"avoid\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"manual\" head=\"work\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"prefer\" complement=$x5\n@x5 syntax.nominal dependent=\"mental\" head=\"tasks\"",
+      "error": null
+    },
+    {
+      "id": "practical",
+      "side": "low",
+      "prompt": "I prefer thinking about ideas to building physical objects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"thinking\"\n@x4 syntax.relation marker=\"about\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"ideas\"\n@x6 syntax.relation marker=\"to\" from=$x3 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"building\" complement=$x8\n@x8 syntax.nominal dependent=\"physical\" head=\"objects\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "practical",
+      "side": "high",
+      "prompt": "I love building things with my hands, repairing machines and learning crafts",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"building\" complement=$x4\n@x4 syntax.nominal head=\"things\"\n@x5 syntax.relation marker=\"with\" from=$x3 to=$x6\n@x6 syntax.nominal dependent=\"my\" head=\"hands\"\n@x8 syntax.clause form=nonfinite verb=\"repairing\" complement=$x10\n@x9 syntax.nominal head=\"machines\"\n@x10 syntax.coordination conjunction=\"and\" conjunct=$x9 conjunct=$x11\n@x11 syntax.nominal dependent=\"learning\" head=\"crafts\"\n@x2 syntax.relation from=$x1 to=$x3\n@x7 syntax.relation from=$x4 to=$x8",
+      "error": null
+    },
+    {
+      "id": "practical",
+      "side": "high",
+      "prompt": "I enjoy cooking, woodworking, fixing bikes and practical projects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"cooking\"\n@x4 syntax.clause form=nonfinite verb=\"woodworking\"\n@x5 syntax.clause form=nonfinite verb=\"fixing\" complement=$x7\n@x6 syntax.nominal head=\"bikes\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal dependent=\"practical\" head=\"projects\"\n@x2 syntax.relation from=$x1 to=$x9\n@x9 syntax.coordination conjunct=$x3 conjunct=$x4 conjunct=$x5",
+      "error": null
+    },
+    {
+      "id": "inquiry",
+      "side": "low",
+      "prompt": "I prefer applying a known solution to researching new ones",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"applying\" complement=$x4\n@x4 syntax.nominal dependent=\"a\" dependent=\"known\" head=\"solution\"\n@x5 syntax.relation marker=\"to\" from=$x3 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"researching\" complement=$x7\n@x7 syntax.nominal dependent=\"new\" head=\"ones\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "inquiry",
+      "side": "low",
+      "prompt": "I avoid analyzing data and doing research",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"avoid\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"analyzing\" head=\"data\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=nonfinite verb=\"doing\" complement=$x5\n@x5 syntax.nominal head=\"research\"",
+      "error": null
+    },
+    {
+      "id": "inquiry",
+      "side": "high",
+      "prompt": "I love investigating, analyzing data and running scientific experiments",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"investigating\"\n@x4 syntax.clause form=nonfinite verb=\"analyzing\" complement=$x5\n@x5 syntax.nominal head=\"data\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x4 conjunct=$x7\n@x7 syntax.clause form=nonfinite verb=\"running\" complement=$x8\n@x8 syntax.nominal dependent=\"scientific\" head=\"experiments\"\n@x2 syntax.relation from=$x1 to=$x6",
+      "error": null
+    },
+    {
+      "id": "inquiry",
+      "side": "high",
+      "prompt": "I enjoy solving puzzles, programming and researching how things work",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"solving\" complement=$x4 complement=$x5\n@x4 syntax.nominal head=\"puzzles\"\n@x5 syntax.nominal head=\"programming\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x7\n@x7 syntax.clause form=nonfinite verb=\"researching\"\n@x9 syntax.clause form=declarative modifier=\"how\" verb=\"work\" subject=$x10\n@x10 syntax.nominal head=\"things\"\n@x2 syntax.relation from=$x1 to=$x6\n@x8 syntax.relation from=$x7 to=$x9",
+      "error": null
+    },
+    {
+      "id": "creative",
+      "side": "low",
+      "prompt": "I prefer following a clear example to making something original",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"following\" complement=$x4\n@x4 syntax.nominal dependent=\"a\" dependent=\"clear\" head=\"example\"\n@x5 syntax.relation marker=\"to\" from=$x3 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"making\" complement=$x7\n@x7 syntax.nominal head=\"something\" dependent=\"original\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "creative",
+      "side": "low",
+      "prompt": "I have little interest in artistic or creative projects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"little\" head=\"interest\"\n@x3 syntax.relation marker=\"in\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"artistic\" dependent=\"or\" dependent=\"creative\" head=\"projects\"",
+      "error": null
+    },
+    {
+      "id": "creative",
+      "side": "high",
+      "prompt": "I write stories, make art, design things and compose music",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"write\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"stories\"\n@x3 syntax.clause form=imperative verb=\"make\" complement=$x4\n@x4 syntax.nominal head=\"art\"\n@x5 syntax.clause form=imperative verb=\"design\" complement=$x6\n@x6 syntax.nominal head=\"things\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3 conjunct=$x5 conjunct=$x8\n@x8 syntax.clause form=imperative verb=\"compose\" complement=$x9\n@x9 syntax.nominal head=\"music\"",
+      "error": null
+    },
+    {
+      "id": "creative",
+      "side": "high",
+      "prompt": "I love drawing, painting and inventing original ideas",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0 complement=$x4\n@x2 syntax.nominal head=\"drawing\"\n@x3 syntax.nominal head=\"painting\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"inventing\" dependent=\"original\" head=\"ideas\"",
+      "error": null
+    },
+    {
+      "id": "helping",
+      "side": "low",
+      "prompt": "I prefer independent work over caring for or advising others",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"independent\" head=\"work\"\n@x3 syntax.relation marker=\"over\" from=$x2 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"caring\"\n@x5 syntax.relation marker=\"for or\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"advising\" complement=$x7\n@x7 syntax.nominal head=\"others\"",
+      "error": null
+    },
+    {
+      "id": "helping",
+      "side": "low",
+      "prompt": "I avoid service and support roles",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"avoid\" subject=$x0 complement=$x3\n@x2 syntax.nominal head=\"service\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"support\" head=\"roles\"",
+      "error": null
+    },
+    {
+      "id": "helping",
+      "side": "high",
+      "prompt": "I spend my spare time volunteering, supporting people and teaching",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"spend\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" dependent=\"spare\" head=\"time\"\n@x4 syntax.clause form=nonfinite verb=\"volunteering\"\n@x6 syntax.clause form=nonfinite verb=\"supporting\" complement=$x8\n@x7 syntax.nominal head=\"people\"\n@x8 syntax.coordination conjunction=\"and\" conjunct=$x7 conjunct=$x9\n@x9 syntax.nominal head=\"teaching\"\n@x3 syntax.relation from=$x2 to=$x4\n@x5 syntax.relation from=$x1 to=$x6",
+      "error": null
+    },
+    {
+      "id": "helping",
+      "side": "high",
+      "prompt": "I enjoy helping people through difficult situations",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"helping\" complement=$x4\n@x4 syntax.nominal head=\"people\"\n@x5 syntax.relation marker=\"through\" from=$x3 to=$x6\n@x6 syntax.nominal dependent=\"difficult\" head=\"situations\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "enterprise",
+      "side": "low",
+      "prompt": "I hate selling and avoid persuading people",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"hate\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"selling\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x5\n@x5 syntax.clause form=nonfinite verb=\"avoid\"\n@x7 syntax.clause form=nonfinite verb=\"persuading\" complement=$x8\n@x8 syntax.nominal head=\"people\"\n@x2 syntax.relation from=$x1 to=$x4\n@x6 syntax.relation from=$x5 to=$x7",
+      "error": null
+    },
+    {
+      "id": "enterprise",
+      "side": "low",
+      "prompt": "I prefer working behind the scenes and leave pitching to others",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"working\"\n@x4 syntax.relation marker=\"behind\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"the\" head=\"scenes\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x7\n@x7 syntax.clause form=declarative verb=\"leave\"\n@x9 syntax.clause form=nonfinite verb=\"pitching\"\n@x10 syntax.relation marker=\"to\" from=$x9 to=$x11\n@x11 syntax.nominal head=\"others\"\n@x2 syntax.relation from=$x1 to=$x3\n@x8 syntax.relation from=$x7 to=$x9",
+      "error": null
+    },
+    {
+      "id": "enterprise",
+      "side": "high",
+      "prompt": "I enjoy negotiating, selling ideas and persuading people",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"negotiating\"\n@x3 syntax.clause form=nonfinite verb=\"selling\" complement=$x4\n@x4 syntax.nominal head=\"ideas\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite verb=\"persuading\" complement=$x7\n@x7 syntax.nominal head=\"people\"",
+      "error": null
+    },
+    {
+      "id": "enterprise",
+      "side": "high",
+      "prompt": "I like pitching projects, convincing clients to try an idea and bringing people on board",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"like\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"pitching\" complement=$x4\n@x4 syntax.nominal head=\"projects\"\n@x6 syntax.clause form=nonfinite verb=\"convincing\" complement=$x7\n@x7 syntax.nominal head=\"clients\"\n@x8 syntax.relation marker=\"to\" from=$x6 to=$x11\n@x9 syntax.clause form=nonfinite verb=\"try\" complement=$x10\n@x10 syntax.nominal dependent=\"an\" head=\"idea\"\n@x11 syntax.coordination conjunction=\"and\" conjunct=$x9 conjunct=$x12\n@x12 syntax.clause form=nonfinite verb=\"bringing\" complement=$x13\n@x13 syntax.nominal head=\"people\"\n@x14 syntax.relation marker=\"on\" from=$x12 to=$x15\n@x15 syntax.nominal head=\"board\"\n@x2 syntax.relation from=$x1 to=$x3\n@x5 syntax.relation from=$x1 to=$x6",
+      "error": null
+    },
+    {
+      "id": "systems",
+      "side": "low",
+      "prompt": "I dislike paperwork and prefer unstructured tasks",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"dislike\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"paperwork\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"prefer\" complement=$x5\n@x5 syntax.nominal dependent=\"unstructured\" head=\"tasks\"",
+      "error": null
+    },
+    {
+      "id": "systems",
+      "side": "low",
+      "prompt": "I avoid administrative work and detailed record keeping",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"avoid\" subject=$x0 complement=$x3\n@x2 syntax.nominal dependent=\"administrative\" head=\"work\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"detailed\" dependent=\"record\" head=\"keeping\"",
+      "error": null
+    },
+    {
+      "id": "systems",
+      "side": "high",
+      "prompt": "I enjoy organizing records, tracking expenses and managing spreadsheets",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"organizing\" complement=$x4\n@x4 syntax.nominal head=\"records\"\n@x6 syntax.clause form=nonfinite verb=\"tracking\" complement=$x7\n@x7 syntax.nominal head=\"expenses\"\n@x8 syntax.coordination conjunction=\"and\" conjunct=$x6 conjunct=$x9\n@x9 syntax.clause form=nonfinite verb=\"managing\" complement=$x10\n@x10 syntax.nominal head=\"spreadsheets\"\n@x2 syntax.relation from=$x1 to=$x3\n@x5 syntax.relation from=$x1 to=$x8",
+      "error": null
+    },
+    {
+      "id": "systems",
+      "side": "high",
+      "prompt": "I like sorting information, building processes and keeping accurate records",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"like\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"sorting\" complement=$x4\n@x4 syntax.nominal head=\"information\"\n@x5 syntax.clause form=nonfinite verb=\"building\" complement=$x6\n@x6 syntax.nominal head=\"processes\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x5 conjunct=$x8\n@x8 syntax.clause form=nonfinite verb=\"keeping\" complement=$x9\n@x9 syntax.nominal dependent=\"accurate\" head=\"records\"\n@x2 syntax.relation from=$x1 to=$x7",
+      "error": null
+    },
+    {
+      "id": "movement",
+      "side": "low",
+      "prompt": "I have little interest in sports or exercise",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"little\" head=\"interest\"\n@x3 syntax.relation marker=\"in\" from=$x2 to=$x5\n@x4 syntax.nominal head=\"sports\"\n@x5 syntax.coordination conjunction=\"or\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"exercise\"",
+      "error": null
+    },
+    {
+      "id": "movement",
+      "side": "low",
+      "prompt": "I prefer resting and quiet activities to physical challenges",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"resting\" dependent=\"and\" dependent=\"quiet\" head=\"activities\"\n@x3 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"physical\" head=\"challenges\"",
+      "error": null
+    },
+    {
+      "id": "movement",
+      "side": "high",
+      "prompt": "I like playing football, cycling and swimming with friends",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"like\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"playing\" complement=$x6\n@x4 syntax.nominal head=\"football\"\n@x5 syntax.nominal head=\"cycling\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal head=\"swimming\"\n@x8 syntax.relation marker=\"with\" from=$x3 to=$x9\n@x9 syntax.nominal head=\"friends\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "movement",
+      "side": "high",
+      "prompt": "I enjoy running, exercising, sports, training and competing",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"running\"\n@x4 syntax.clause form=nonfinite verb=\"exercising\" complement=$x7\n@x5 syntax.nominal head=\"sports\"\n@x6 syntax.nominal head=\"training\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x5 conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal head=\"competing\"\n@x2 syntax.relation from=$x1 to=$x9\n@x9 syntax.coordination conjunct=$x3 conjunct=$x4",
+      "error": null
+    },
+    {
+      "id": "nature",
+      "side": "low",
+      "prompt": "I prefer indoor activities and staying inside",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"indoor\" head=\"activities\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=nonfinite verb=\"staying\" modifier=\"inside\"",
+      "error": null
+    },
+    {
+      "id": "nature",
+      "side": "low",
+      "prompt": "I am not drawn to spending time in nature",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"am\" negation=\"not\" verb=\"drawn\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"spending\" complement=$x4\n@x4 syntax.nominal head=\"time\"\n@x5 syntax.relation marker=\"in\" from=$x3 to=$x6\n@x6 syntax.nominal head=\"nature\"",
+      "error": null
+    },
+    {
+      "id": "nature",
+      "side": "high",
+      "prompt": "I love hiking in the forest, exploring the mountains and camping",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"hiking\"\n@x4 syntax.relation marker=\"in\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"the\" head=\"forest\"\n@x7 syntax.clause form=nonfinite verb=\"exploring\" complement=$x9\n@x8 syntax.nominal dependent=\"the\" head=\"mountains\"\n@x9 syntax.coordination conjunction=\"and\" conjunct=$x8 conjunct=$x10\n@x10 syntax.nominal head=\"camping\"\n@x2 syntax.relation from=$x1 to=$x3\n@x6 syntax.relation from=$x1 to=$x7",
+      "error": null
+    },
+    {
+      "id": "nature",
+      "side": "high",
+      "prompt": "I spend time outdoors gardening and watching wildlife",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"spend\" subject=$x0 complement=$x3\n@x2 syntax.nominal dependent=\"time\" dependent=\"outdoors\" head=\"gardening\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"watching\" head=\"wildlife\"",
+      "error": null
+    },
+    {
+      "id": "travel",
+      "side": "low",
+      "prompt": "I prefer staying close to home instead of travelling",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"staying\"\n@x4 syntax.relation marker=\"close to\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"home\"\n@x6 syntax.relation marker=\"instead of\" from=$x3 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"travelling\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "travel",
+      "side": "low",
+      "prompt": "I rarely travel and enjoy exploring my own neighborhood",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"travel\" subject=$x0\n@x2 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3\n@x3 syntax.clause form=declarative verb=\"enjoy\"\n@x5 syntax.clause form=nonfinite verb=\"exploring\" complement=$x6\n@x6 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"neighborhood\"\n@x4 syntax.relation from=$x3 to=$x5",
+      "error": null
+    },
+    {
+      "id": "travel",
+      "side": "high",
+      "prompt": "I love traveling and visiting new places and countries",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"traveling\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x5\n@x5 syntax.clause form=nonfinite verb=\"visiting\" complement=$x7\n@x6 syntax.nominal dependent=\"new\" head=\"places\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal head=\"countries\"\n@x2 syntax.relation from=$x1 to=$x4",
+      "error": null
+    },
+    {
+      "id": "travel",
+      "side": "high",
+      "prompt": "I enjoy exploring cities, taking trips and learning about other cultures",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"exploring\" complement=$x4\n@x4 syntax.nominal head=\"cities\"\n@x5 syntax.clause form=nonfinite verb=\"taking\" complement=$x6\n@x6 syntax.nominal head=\"trips\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x5 conjunct=$x8\n@x8 syntax.clause form=nonfinite verb=\"learning\"\n@x9 syntax.relation marker=\"about\" from=$x8 to=$x10\n@x10 syntax.nominal dependent=\"other\" head=\"cultures\"\n@x2 syntax.relation from=$x1 to=$x7",
+      "error": null
+    },
+    {
+      "id": "initiative",
+      "side": "low",
+      "prompt": "I usually wait for a clear brief before starting",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"usually\" verb=\"wait\" subject=$x0\n@x2 syntax.relation marker=\"for\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"a\" dependent=\"clear\" head=\"brief\"\n@x4 syntax.relation marker=\"before\" from=$x1 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"starting\"",
+      "error": null
+    },
+    {
+      "id": "initiative",
+      "side": "low",
+      "prompt": "I prefer joining an existing project to starting my own",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"joining\" complement=$x4\n@x4 syntax.nominal dependent=\"an\" dependent=\"existing\" head=\"project\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"starting\" complement=$x7\n@x7 syntax.nominal dependent=\"my\" head=\"own\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "initiative",
+      "side": "high",
+      "prompt": "I launched my own project from scratch without waiting for permission",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"launched\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"project\"\n@x3 syntax.relation marker=\"from\" from=$x1 to=$x4\n@x4 syntax.nominal head=\"scratch\"\n@x5 syntax.relation marker=\"without\" from=$x1 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"waiting\"\n@x7 syntax.relation marker=\"for\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"permission\"",
+      "error": null
+    },
+    {
+      "id": "initiative",
+      "side": "high",
+      "prompt": "I founded a company with my friends and built my own startup",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"founded\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"company\"\n@x3 syntax.relation marker=\"with\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"my\" head=\"friends\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x6\n@x6 syntax.clause form=declarative verb=\"built\" complement=$x7\n@x7 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"startup\"",
+      "error": null
+    },
+    {
+      "id": "risk",
+      "side": "low",
+      "prompt": "I avoid financial risk and choose a steady income",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"avoid\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"financial\" head=\"risk\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"choose\" complement=$x5\n@x5 syntax.nominal dependent=\"a\" dependent=\"steady\" head=\"income\"",
+      "error": null
+    },
+    {
+      "id": "risk",
+      "side": "low",
+      "prompt": "I prefer a secure job and clear guarantees over uncertainty",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x3\n@x2 syntax.nominal dependent=\"a\" dependent=\"secure\" head=\"job\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"clear\" head=\"guarantees\"\n@x5 syntax.relation marker=\"over\" from=$x4 to=$x6\n@x6 syntax.nominal head=\"uncertainty\"",
+      "error": null
+    },
+    {
+      "id": "risk",
+      "side": "high",
+      "prompt": "I took a calculated risk and left a stable job for a startup",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"took\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"calculated\" head=\"risk\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"left\" complement=$x5\n@x5 syntax.nominal dependent=\"a\" dependent=\"stable\" head=\"job\"\n@x6 syntax.relation marker=\"for\" from=$x4 to=$x7\n@x7 syntax.nominal dependent=\"a\" head=\"startup\"",
+      "error": null
+    },
+    {
+      "id": "risk",
+      "side": "high",
+      "prompt": "I am comfortable betting my own time and money on an uncertain idea",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" modifier=\"comfortable\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"betting\" complement=$x5\n@x4 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"time\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"money\"\n@x7 syntax.relation marker=\"on\" from=$x3 to=$x8\n@x8 syntax.nominal dependent=\"an\" dependent=\"uncertain\" head=\"idea\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "experiment",
+      "side": "low",
+      "prompt": "I prefer a detailed plan before showing an unfinished product",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"detailed\" head=\"plan\"\n@x3 syntax.relation marker=\"before\" from=$x2 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"showing\" complement=$x5\n@x5 syntax.nominal dependent=\"an\" dependent=\"unfinished\" head=\"product\"",
+      "error": null
+    },
+    {
+      "id": "experiment",
+      "side": "low",
+      "prompt": "I keep developing privately until everything is polished",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"keep\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"developing\" modifier=\"privately\"\n@x4 syntax.relation marker=\"until\" from=$x3 to=$x6\n@x5 syntax.nominal head=\"everything\"\n@x6 syntax.clause form=declarative auxiliary=\"is\" verb=\"polished\" subject=$x5\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "experiment",
+      "side": "high",
+      "prompt": "I build a prototype quickly, test it with users and iterate",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"build\" modifier=\"quickly\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"prototype\"\n@x3 syntax.clause form=imperative verb=\"test\" complement=$x4\n@x4 syntax.nominal head=\"it\"\n@x5 syntax.relation marker=\"with\" from=$x3 to=$x7\n@x6 syntax.nominal head=\"users\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal head=\"iterate\"",
+      "error": null
+    },
+    {
+      "id": "experiment",
+      "side": "high",
+      "prompt": "I validate ideas by running experiments before committing",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"validate\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"ideas\"\n@x3 syntax.relation marker=\"by\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"running\" head=\"experiments\"\n@x5 syntax.relation marker=\"before\" from=$x1 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"committing\"",
+      "error": null
+    },
+    {
+      "id": "opportunity",
+      "side": "low",
+      "prompt": "I build what interests me regardless of market demand",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"build\" subject=$x0\n@x2 syntax.nominal head=\"what\"\n@x4 syntax.clause form=declarative verb=\"interests\" subject=$x2 complement=$x5\n@x5 syntax.nominal head=\"me\"\n@x6 syntax.relation marker=\"regardless of\" from=$x4 to=$x7\n@x7 syntax.nominal dependent=\"market\" head=\"demand\"\n@x3 syntax.relation from=$x1 to=$x4",
+      "error": null
+    },
+    {
+      "id": "opportunity",
+      "side": "low",
+      "prompt": "I start with my own vision rather than asking customers",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"start\" subject=$x0\n@x2 syntax.relation marker=\"with\" from=$x1 to=$x4\n@x3 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"vision\"\n@x4 syntax.coordination conjunction=\"rather than\" conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"asking\" head=\"customers\"",
+      "error": null
+    },
+    {
+      "id": "opportunity",
+      "side": "high",
+      "prompt": "I search for unmet needs and ask customers about their problems before building",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"search\" subject=$x0\n@x2 syntax.relation marker=\"for\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"unmet\" head=\"needs\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x5\n@x5 syntax.clause form=imperative verb=\"ask\" complement=$x6\n@x6 syntax.nominal head=\"customers\"\n@x7 syntax.relation marker=\"about\" from=$x5 to=$x8\n@x8 syntax.nominal dependent=\"their\" head=\"problems\"\n@x9 syntax.relation marker=\"before\" from=$x5 to=$x10\n@x10 syntax.clause form=nonfinite verb=\"building\"",
+      "error": null
+    },
+    {
+      "id": "opportunity",
+      "side": "high",
+      "prompt": "I interviewed customers and solved a problem they were willing to pay for",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"interviewed\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"customers\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"solved\" complement=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"problem\"\n@x6 syntax.nominal head=\"they\"\n@x8 syntax.clause form=declarative verb=\"were\" modifier=\"willing\" subject=$x6\n@x9 syntax.relation marker=\"to\" from=$x8 to=$x10\n@x10 syntax.clause form=nonfinite verb=\"pay\" modifier=\"for\"\n@x7 syntax.relation from=$x5 to=$x8",
+      "error": null
+    },
+    {
+      "id": "persist",
+      "side": "low",
+      "prompt": "I readily drop an idea when it stops working",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"readily\" verb=\"drop\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"an\" head=\"idea\"\n@x3 syntax.relation marker=\"when\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"it\"\n@x5 syntax.clause form=declarative verb=\"stops\" subject=$x4\n@x7 syntax.clause form=nonfinite verb=\"working\"\n@x6 syntax.relation from=$x5 to=$x7",
+      "error": null
+    },
+    {
+      "id": "persist",
+      "side": "low",
+      "prompt": "I prefer moving on quickly rather than investing more in a failing idea",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"moving\" modifier=\"on\" modifier=\"quickly\"\n@x4 syntax.relation marker=\"rather than\" from=$x3 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"investing\" modifier=\"more\"\n@x6 syntax.relation marker=\"in\" from=$x5 to=$x7\n@x7 syntax.nominal dependent=\"a\" dependent=\"failing\" head=\"idea\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "persist",
+      "side": "high",
+      "prompt": "I kept going for years despite failures and rejection",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"kept\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"going\"\n@x4 syntax.relation marker=\"for\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"years\"\n@x6 syntax.relation marker=\"despite\" from=$x5 to=$x8\n@x7 syntax.nominal head=\"failures\"\n@x8 syntax.coordination conjunction=\"and\" conjunct=$x7 conjunct=$x9\n@x9 syntax.nominal head=\"rejection\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "persist",
+      "side": "high",
+      "prompt": "I tried again and again until I found a way through",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"tried\" modifier=\"again\" discourse=\"and\" modifier=\"again\" subject=$x0\n@x2 syntax.relation marker=\"until\" from=$x1 to=$x4\n@x3 syntax.nominal head=\"I\"\n@x4 syntax.clause form=declarative verb=\"found\" modifier=\"through\" subject=$x3 complement=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"way\"",
+      "error": null
+    },
+    {
+      "id": "resource",
+      "side": "low",
+      "prompt": "I wait until a project has enough funding and staff before starting",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"wait\" subject=$x0\n@x2 syntax.relation marker=\"until\" from=$x1 to=$x4\n@x3 syntax.nominal dependent=\"a\" head=\"project\"\n@x4 syntax.clause form=declarative verb=\"has\" subject=$x3 complement=$x6\n@x5 syntax.nominal dependent=\"enough\" head=\"funding\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal head=\"staff\"\n@x8 syntax.relation marker=\"before\" from=$x4 to=$x9\n@x9 syntax.clause form=nonfinite verb=\"starting\"",
+      "error": null
+    },
+    {
+      "id": "resource",
+      "side": "low",
+      "prompt": "I make sure we have all the resources we need first",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"make\" modifier=\"sure\" subject=$x0\n@x2 syntax.nominal head=\"we\"\n@x4 syntax.clause form=declarative verb=\"have\" subject=$x2 complement=$x5\n@x5 syntax.nominal dependent=\"all\" dependent=\"the\" head=\"resources\"\n@x6 syntax.nominal head=\"we\"\n@x8 syntax.clause form=declarative verb=\"need\" modifier=\"first\" subject=$x6\n@x3 syntax.relation from=$x1 to=$x4\n@x7 syntax.relation from=$x5 to=$x8",
+      "error": null
+    },
+    {
+      "id": "resource",
+      "side": "high",
+      "prompt": "I found a way to launch on a tiny budget with borrowed equipment",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"found\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"way\"\n@x3 syntax.relation marker=\"to\" from=$x2 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"launch\"\n@x5 syntax.relation marker=\"on\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"a\" dependent=\"tiny\" head=\"budget\"\n@x7 syntax.relation marker=\"with\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"borrowed\" head=\"equipment\"",
+      "error": null
+    },
+    {
+      "id": "resource",
+      "side": "high",
+      "prompt": "I reused spare parts and traded favors to get my idea off the ground",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"reused\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"spare\" head=\"parts\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"traded\" complement=$x5\n@x5 syntax.nominal head=\"favors\"\n@x6 syntax.relation marker=\"to\" from=$x4 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"get\" complement=$x8\n@x8 syntax.nominal dependent=\"my\" head=\"idea\"\n@x9 syntax.relation marker=\"off\" from=$x7 to=$x10\n@x10 syntax.nominal dependent=\"the\" head=\"ground\"",
+      "error": null
+    },
+    {
+      "id": "sales",
+      "side": "low",
+      "prompt": "I have never sold anything or negotiated a contract",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" negation=\"never\" verb=\"sold\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"anything\"\n@x3 syntax.coordination conjunction=\"or\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"negotiated\" complement=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"contract\"",
+      "error": null
+    },
+    {
+      "id": "sales",
+      "side": "low",
+      "prompt": "I have no experience dealing with customers",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"no\" head=\"experience\"\n@x4 syntax.clause form=nonfinite verb=\"dealing\"\n@x5 syntax.relation marker=\"with\" from=$x2 to=$x6\n@x6 syntax.nominal head=\"customers\"\n@x3 syntax.relation from=$x2 to=$x4",
+      "error": null
+    },
+    {
+      "id": "sales",
+      "side": "high",
+      "prompt": "I have closed sales, negotiated deals and contracts and won paying clients",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x4\n@x2 syntax.nominal dependent=\"closed\" head=\"sales\"\n@x3 syntax.nominal dependent=\"negotiated\" head=\"deals\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal head=\"contracts\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x7\n@x7 syntax.clause form=declarative verb=\"won\"\n@x9 syntax.clause form=nonfinite verb=\"paying\" complement=$x10\n@x10 syntax.nominal head=\"clients\"\n@x8 syntax.relation from=$x7 to=$x9",
+      "error": null
+    },
+    {
+      "id": "sales",
+      "side": "high",
+      "prompt": "I have managed customers and grown revenue in my business",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" verb=\"managed\" subject=$x0 complement=$x3\n@x2 syntax.nominal head=\"customers\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"grown\" head=\"revenue\"\n@x5 syntax.relation marker=\"in\" from=$x1 to=$x6\n@x6 syntax.nominal dependent=\"my\" head=\"business\"",
+      "error": null
+    },
+    {
+      "id": "money",
+      "side": "low",
+      "prompt": "I have never been responsible for business finances",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" negation=\"never\" verb=\"been\" modifier=\"responsible\" subject=$x0\n@x2 syntax.relation marker=\"for\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"business\" head=\"finances\"",
+      "error": null
+    },
+    {
+      "id": "money",
+      "side": "low",
+      "prompt": "I have no experience managing budgets",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"no\" head=\"experience\"\n@x4 syntax.clause form=nonfinite verb=\"managing\" complement=$x5\n@x5 syntax.nominal head=\"budgets\"\n@x3 syntax.relation from=$x2 to=$x4",
+      "error": null
+    },
+    {
+      "id": "money",
+      "side": "high",
+      "prompt": "I have run budgets, managed cash flow and worked on profit margins",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" verb=\"run\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"budgets\"\n@x3 syntax.clause form=declarative verb=\"managed\" complement=$x4\n@x4 syntax.nominal dependent=\"cash\" head=\"flow\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=declarative verb=\"worked\"\n@x7 syntax.relation marker=\"on\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"profit\" head=\"margins\"",
+      "error": null
+    },
+    {
+      "id": "money",
+      "side": "high",
+      "prompt": "I raised investment and made financial decisions for a business",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"raised\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"investment\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"made\" complement=$x5\n@x5 syntax.nominal dependent=\"financial\" head=\"decisions\"\n@x6 syntax.relation marker=\"for\" from=$x4 to=$x7\n@x7 syntax.nominal dependent=\"a\" head=\"business\"",
+      "error": null
+    },
+    {
+      "id": "people",
+      "side": "low",
+      "prompt": "I have never hired or managed anyone",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" negation=\"never\" verb=\"hired\" subject=$x0\n@x2 syntax.coordination conjunction=\"or\" conjunct=$x1 conjunct=$x3\n@x3 syntax.clause form=declarative verb=\"managed\" complement=$x4\n@x4 syntax.nominal head=\"anyone\"",
+      "error": null
+    },
+    {
+      "id": "people",
+      "side": "low",
+      "prompt": "I have only worked on my own without employees",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" modifier=\"only\" verb=\"worked\" subject=$x0\n@x2 syntax.relation marker=\"on\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"my\" head=\"own\"\n@x4 syntax.relation marker=\"without\" from=$x1 to=$x5\n@x5 syntax.nominal head=\"employees\"",
+      "error": null
+    },
+    {
+      "id": "people",
+      "side": "high",
+      "prompt": "I hired people, supervised employees and led a team at work",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"hired\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"people\"\n@x3 syntax.clause form=declarative verb=\"supervised\" complement=$x4\n@x4 syntax.nominal head=\"employees\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=declarative verb=\"led\" complement=$x7\n@x7 syntax.nominal dependent=\"a\" head=\"team\"\n@x8 syntax.relation marker=\"at\" from=$x6 to=$x9\n@x9 syntax.nominal head=\"work\"",
+      "error": null
+    },
+    {
+      "id": "people",
+      "side": "high",
+      "prompt": "I have built teams, managed performance and trained employees",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" verb=\"built\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"teams\"\n@x3 syntax.clause form=declarative verb=\"managed\" complement=$x5\n@x4 syntax.nominal head=\"performance\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal dependent=\"trained\" head=\"employees\"",
+      "error": null
+    },
+    {
+      "id": "product",
+      "side": "low",
+      "prompt": "I have never worked on a product or service launch",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" negation=\"never\" verb=\"worked\" subject=$x0\n@x2 syntax.relation marker=\"on\" from=$x1 to=$x4\n@x3 syntax.nominal dependent=\"a\" head=\"product\"\n@x4 syntax.coordination conjunction=\"or\" conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"service\" head=\"launch\"",
+      "error": null
+    },
+    {
+      "id": "product",
+      "side": "low",
+      "prompt": "I have no experience developing products for customers",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"no\" head=\"experience\"\n@x4 syntax.clause form=nonfinite verb=\"developing\" complement=$x5\n@x5 syntax.nominal head=\"products\"\n@x6 syntax.relation marker=\"for\" from=$x4 to=$x7\n@x7 syntax.nominal head=\"customers\"\n@x3 syntax.relation from=$x2 to=$x4",
+      "error": null
+    },
+    {
+      "id": "product",
+      "side": "high",
+      "prompt": "I launched products, decided features and delivered updates to users",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"launched\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"products\"\n@x3 syntax.clause form=imperative verb=\"decided\" complement=$x5\n@x4 syntax.nominal head=\"features\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal dependent=\"delivered\" head=\"updates\"\n@x7 syntax.relation marker=\"to\" from=$x3 to=$x8\n@x8 syntax.nominal head=\"users\"",
+      "error": null
+    },
+    {
+      "id": "product",
+      "side": "high",
+      "prompt": "I built a product and changed it based on user feedback",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"built\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"product\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"changed\" complement=$x5\n@x5 syntax.nominal head=\"it\"\n@x7 syntax.clause form=nonfinite verb=\"based\"\n@x8 syntax.relation marker=\"on\" from=$x7 to=$x9\n@x9 syntax.nominal dependent=\"user\" head=\"feedback\"\n@x6 syntax.relation from=$x4 to=$x7",
+      "error": null
+    },
+    {
+      "id": "operations",
+      "side": "low",
+      "prompt": "I have never managed operations or suppliers",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" negation=\"never\" verb=\"managed\" subject=$x0 complement=$x3\n@x2 syntax.nominal head=\"operations\"\n@x3 syntax.coordination conjunction=\"or\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal head=\"suppliers\"",
+      "error": null
+    },
+    {
+      "id": "operations",
+      "side": "low",
+      "prompt": "I am new to running a business day to day",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" modifier=\"new\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"running\" complement=$x4\n@x4 syntax.nominal dependent=\"a\" dependent=\"business\" head=\"day\"\n@x5 syntax.relation marker=\"to\" from=$x3 to=$x6\n@x6 syntax.nominal head=\"day\"",
+      "error": null
+    },
+    {
+      "id": "operations",
+      "side": "high",
+      "prompt": "I ran day to day operations and managed logistics or suppliers",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"ran\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"day\"\n@x3 syntax.relation marker=\"to\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"day\" head=\"operations\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x6\n@x6 syntax.clause form=declarative verb=\"managed\" complement=$x8\n@x7 syntax.nominal head=\"logistics\"\n@x8 syntax.coordination conjunction=\"or\" conjunct=$x7 conjunct=$x9\n@x9 syntax.nominal head=\"suppliers\"",
+      "error": null
+    },
+    {
+      "id": "operations",
+      "side": "high",
+      "prompt": "I organized production, delivery and processes for a growing business",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"organized\" subject=$x0 complement=$x4\n@x2 syntax.nominal head=\"production\"\n@x3 syntax.nominal head=\"delivery\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal head=\"processes\"\n@x6 syntax.relation marker=\"for\" from=$x1 to=$x7\n@x7 syntax.nominal dependent=\"a\" dependent=\"growing\" head=\"business\"",
+      "error": null
+    },
+    {
+      "id": "marketing",
+      "side": "low",
+      "prompt": "I have never run an ad campaign",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" negation=\"never\" verb=\"run\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"an\" dependent=\"ad\" head=\"campaign\"",
+      "error": null
+    },
+    {
+      "id": "marketing",
+      "side": "low",
+      "prompt": "I have no hands-on experience with marketing",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"no\" dependent=\"hands\" dependent=\"on\" head=\"experience\"\n@x3 syntax.relation marker=\"with\" from=$x2 to=$x4\n@x4 syntax.nominal head=\"marketing\"",
+      "error": null
+    },
+    {
+      "id": "marketing",
+      "side": "high",
+      "prompt": "I ran advertising campaigns and tracked conversion rates",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"ran\" subject=$x0 complement=$x3\n@x2 syntax.nominal dependent=\"advertising\" head=\"campaigns\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"tracked\" dependent=\"conversion\" head=\"rates\"",
+      "error": null
+    },
+    {
+      "id": "marketing",
+      "side": "high",
+      "prompt": "I handled branding, promotion and our marketing strategy",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"handled\" subject=$x0 complement=$x4\n@x2 syntax.nominal head=\"branding\"\n@x3 syntax.nominal head=\"promotion\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"our\" dependent=\"marketing\" head=\"strategy\"",
+      "error": null
+    },
+    {
+      "id": "retention",
+      "side": "low",
+      "prompt": "I have never worked in customer support",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"have\" negation=\"never\" verb=\"worked\" subject=$x0\n@x2 syntax.relation marker=\"in\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"customer\" head=\"support\"",
+      "error": null
+    },
+    {
+      "id": "retention",
+      "side": "low",
+      "prompt": "I have no experience dealing with complaints or refunds",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"no\" head=\"experience\"\n@x4 syntax.clause form=nonfinite verb=\"dealing\"\n@x5 syntax.relation marker=\"with\" from=$x4 to=$x7\n@x6 syntax.nominal head=\"complaints\"\n@x7 syntax.coordination conjunction=\"or\" conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal head=\"refunds\"\n@x3 syntax.relation from=$x2 to=$x4",
+      "error": null
+    },
+    {
+      "id": "retention",
+      "side": "high",
+      "prompt": "I handled refund requests, customer complaints and renewals",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"handled\" subject=$x0 complement=$x4\n@x2 syntax.nominal dependent=\"refund\" head=\"requests\"\n@x3 syntax.nominal dependent=\"customer\" head=\"complaints\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal head=\"renewals\"",
+      "error": null
+    },
+    {
+      "id": "retention",
+      "side": "high",
+      "prompt": "I ran our customer support team and kept clients from leaving",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"ran\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"our\" dependent=\"customer\" dependent=\"support\" head=\"team\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"kept\" complement=$x5\n@x5 syntax.nominal head=\"clients\"\n@x6 syntax.relation marker=\"from\" from=$x4 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"leaving\"",
+      "error": null
+    },
+    {
+      "id": "autonomy",
+      "side": "low",
+      "prompt": "I prefer belonging to a close group over personal independence",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"belonging\"\n@x4 syntax.relation marker=\"to\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"a\" dependent=\"close\" head=\"group\"\n@x6 syntax.relation marker=\"over\" from=$x3 to=$x7\n@x7 syntax.nominal dependent=\"personal\" head=\"independence\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "autonomy",
+      "side": "low",
+      "prompt": "Shared decisions matter more to me than doing things my own way",
+      "syntax": "@x0 syntax.nominal dependent=\"Shared\" head=\"decisions\"\n@x1 syntax.clause form=declarative verb=\"matter\" modifier=\"more\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.nominal head=\"me\"\n@x4 syntax.relation marker=\"than\" from=$x1 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"doing\" complement=$x6 complement=$x7\n@x6 syntax.nominal head=\"things\"\n@x7 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"way\"",
+      "error": null
+    },
+    {
+      "id": "autonomy",
+      "side": "high",
+      "prompt": "Freedom and independence matter more to me than status or money",
+      "syntax": "@x0 syntax.nominal head=\"Freedom\"\n@x1 syntax.coordination conjunction=\"and\" conjunct=$x0 conjunct=$x2\n@x2 syntax.nominal head=\"independence\"\n@x3 syntax.clause form=declarative verb=\"matter\" modifier=\"more\" subject=$x1\n@x4 syntax.relation marker=\"to\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"me\"\n@x6 syntax.relation marker=\"than\" from=$x3 to=$x8\n@x7 syntax.nominal head=\"status\"\n@x8 syntax.coordination conjunction=\"or\" conjunct=$x7 conjunct=$x9\n@x9 syntax.nominal head=\"money\"",
+      "error": null
+    },
+    {
+      "id": "autonomy",
+      "side": "high",
+      "prompt": "I want control of my time and the freedom to make my own choices",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"want\" subject=$x0 complement=$x5\n@x2 syntax.nominal head=\"control\"\n@x3 syntax.relation marker=\"of\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"my\" head=\"time\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x6\n@x6 syntax.nominal dependent=\"the\" head=\"freedom\"\n@x7 syntax.relation marker=\"to\" from=$x6 to=$x8\n@x8 syntax.clause form=nonfinite verb=\"make\" complement=$x9\n@x9 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"choices\"",
+      "error": null
+    },
+    {
+      "id": "care",
+      "side": "low",
+      "prompt": "I prioritize self reliance and expect others to look after themselves",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prioritize\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"self\" head=\"reliance\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"expect\" complement=$x5\n@x5 syntax.nominal head=\"others\"\n@x6 syntax.relation marker=\"to\" from=$x5 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"look\"\n@x8 syntax.relation marker=\"after\" from=$x7 to=$x9\n@x9 syntax.nominal head=\"themselves\"",
+      "error": null
+    },
+    {
+      "id": "care",
+      "side": "low",
+      "prompt": "I put my own needs first so I can stay independent",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"put\" modifier=\"first\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"needs\"\n@x3 syntax.relation marker=\"so\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"I\"\n@x5 syntax.clause form=declarative auxiliary=\"can\" verb=\"stay\" modifier=\"independent\" subject=$x4",
+      "error": null
+    },
+    {
+      "id": "care",
+      "side": "high",
+      "prompt": "I put my family, friends and the people I love first",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"put\" modifier=\"first\" subject=$x0 complement=$x4\n@x2 syntax.nominal dependent=\"my\" head=\"family\"\n@x3 syntax.nominal head=\"friends\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"the\" head=\"people\"\n@x6 syntax.nominal head=\"I\"\n@x8 syntax.clause form=declarative verb=\"love\" subject=$x6\n@x7 syntax.relation from=$x5 to=$x8",
+      "error": null
+    },
+    {
+      "id": "care",
+      "side": "high",
+      "prompt": "Making time for my family and caring for my children matters most to me",
+      "syntax": "@x0 syntax.nominal dependent=\"Making\" head=\"time\"\n@x1 syntax.relation marker=\"for\" from=$x0 to=$x2\n@x2 syntax.nominal dependent=\"my\" head=\"family\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x0 conjunct=$x4\n@x4 syntax.nominal head=\"caring\"\n@x5 syntax.relation marker=\"for\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"my\" head=\"children\"\n@x7 syntax.clause form=declarative verb=\"matters\" modifier=\"most\" subject=$x3\n@x8 syntax.relation marker=\"to\" from=$x7 to=$x9\n@x9 syntax.nominal head=\"me\"",
+      "error": null
+    },
+    {
+      "id": "fairness",
+      "side": "low",
+      "prompt": "I prioritize individual merit over equal outcomes",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prioritize\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"individual\" head=\"merit\"\n@x3 syntax.relation marker=\"over\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"equal\" head=\"outcomes\"",
+      "error": null
+    },
+    {
+      "id": "fairness",
+      "side": "low",
+      "prompt": "I would distribute rewards based on results rather than equal shares",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"would\" verb=\"distribute\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"rewards\"\n@x4 syntax.clause form=nonfinite verb=\"based\"\n@x5 syntax.relation marker=\"on\" from=$x4 to=$x7\n@x6 syntax.nominal head=\"results\"\n@x7 syntax.coordination conjunction=\"rather than\" conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal dependent=\"equal\" head=\"shares\"\n@x3 syntax.relation from=$x2 to=$x4",
+      "error": null
+    },
+    {
+      "id": "fairness",
+      "side": "high",
+      "prompt": "I care deeply about equality, justice and giving everyone a fair chance",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"care\" modifier=\"deeply\" subject=$x0 complement=$x7 complement=$x8\n@x2 syntax.relation marker=\"about\" from=$x1 to=$x5\n@x3 syntax.nominal head=\"equality\"\n@x4 syntax.nominal head=\"justice\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"giving\"\n@x7 syntax.nominal head=\"everyone\"\n@x8 syntax.nominal dependent=\"a\" dependent=\"fair\" head=\"chance\"",
+      "error": null
+    },
+    {
+      "id": "fairness",
+      "side": "high",
+      "prompt": "I speak up when someone is treated unfairly",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"speak\" modifier=\"up\" subject=$x0\n@x2 syntax.relation marker=\"when\" from=$x1 to=$x4\n@x3 syntax.nominal head=\"someone\"\n@x4 syntax.clause form=declarative auxiliary=\"is\" verb=\"treated\" modifier=\"unfairly\" subject=$x3",
+      "error": null
+    },
+    {
+      "id": "security",
+      "side": "low",
+      "prompt": "I would choose a life of adventure over security",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"would\" verb=\"choose\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"life\"\n@x3 syntax.relation marker=\"of\" from=$x2 to=$x4\n@x4 syntax.nominal head=\"adventure\"\n@x5 syntax.relation marker=\"over\" from=$x1 to=$x6\n@x6 syntax.nominal head=\"security\"",
+      "error": null
+    },
+    {
+      "id": "security",
+      "side": "low",
+      "prompt": "I value change more than a steady predictable future",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"value\" verb=\"change\" modifier=\"more\" subject=$x0\n@x2 syntax.relation marker=\"than\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"a\" dependent=\"steady\" dependent=\"predictable\" head=\"future\"",
+      "error": null
+    },
+    {
+      "id": "security",
+      "side": "high",
+      "prompt": "Stability and financial security are very important to me",
+      "syntax": "@x0 syntax.nominal head=\"Stability\"\n@x1 syntax.coordination conjunction=\"and\" conjunct=$x0 conjunct=$x2\n@x2 syntax.nominal dependent=\"financial\" head=\"security\"\n@x3 syntax.clause form=declarative verb=\"are\" modifier=\"very\" modifier=\"important\" subject=$x1\n@x4 syntax.relation marker=\"to\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"me\"",
+      "error": null
+    },
+    {
+      "id": "security",
+      "side": "high",
+      "prompt": "I protect familiar routines and want a safe predictable life",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"protect\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"familiar\" head=\"routines\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"want\" complement=$x5\n@x5 syntax.nominal dependent=\"a\" dependent=\"safe\" dependent=\"predictable\" head=\"life\"",
+      "error": null
+    },
+    {
+      "id": "achievement",
+      "side": "low",
+      "prompt": "I prefer a simple quiet life to status or competition",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"simple\" dependent=\"quiet\" head=\"life\"\n@x3 syntax.relation marker=\"to\" from=$x2 to=$x5\n@x4 syntax.nominal head=\"status\"\n@x5 syntax.coordination conjunction=\"or\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"competition\"",
+      "error": null
+    },
+    {
+      "id": "achievement",
+      "side": "low",
+      "prompt": "I value having enough over always achieving more",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"value\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"having\" modifier=\"enough\" modifier=\"over\" modifier=\"always\"\n@x5 syntax.clause form=nonfinite verb=\"achieving\" modifier=\"more\"\n@x2 syntax.relation from=$x1 to=$x3\n@x4 syntax.relation from=$x3 to=$x5",
+      "error": null
+    },
+    {
+      "id": "achievement",
+      "side": "high",
+      "prompt": "I am ambitious and motivated by achieving difficult goals",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" modifier=\"ambitious\" discourse=\"and\" modifier=\"motivated\" subject=$x0\n@x2 syntax.relation marker=\"by\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"achieving\" complement=$x4\n@x4 syntax.nominal dependent=\"difficult\" head=\"goals\"",
+      "error": null
+    },
+    {
+      "id": "achievement",
+      "side": "high",
+      "prompt": "I care about excellence, recognition and making a mark",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"care\" subject=$x0\n@x2 syntax.relation marker=\"about\" from=$x1 to=$x5\n@x3 syntax.nominal head=\"excellence\"\n@x4 syntax.nominal head=\"recognition\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"making\"\n@x8 syntax.nominal dependent=\"a\" head=\"mark\"\n@x7 syntax.relation from=$x6 to=$x8",
+      "error": null
+    },
+    {
+      "id": "purpose",
+      "side": "low",
+      "prompt": "I prefer to focus on my personal goals rather than a wider cause",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"focus\"\n@x4 syntax.relation marker=\"on\" from=$x3 to=$x6\n@x5 syntax.nominal dependent=\"my\" dependent=\"personal\" head=\"goals\"\n@x6 syntax.coordination conjunction=\"rather than\" conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal dependent=\"a\" dependent=\"wider\" head=\"cause\"",
+      "error": null
+    },
+    {
+      "id": "purpose",
+      "side": "low",
+      "prompt": "I see work mainly as a way to support my own life",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"see\" modifier=\"mainly\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"work\"\n@x3 syntax.relation marker=\"as\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"a\" head=\"way\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"support\" complement=$x7\n@x7 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"life\"",
+      "error": null
+    },
+    {
+      "id": "purpose",
+      "side": "high",
+      "prompt": "I want my work to have a positive impact on society and the environment",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"want\" subject=$x0\n@x2 syntax.nominal dependent=\"my\" head=\"work\"\n@x3 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"have\" subject=$x2 complement=$x8\n@x5 syntax.nominal dependent=\"a\" dependent=\"positive\" head=\"impact\"\n@x6 syntax.relation marker=\"on\" from=$x5 to=$x7\n@x7 syntax.nominal head=\"society\"\n@x8 syntax.coordination conjunction=\"and\" conjunct=$x5 conjunct=$x9\n@x9 syntax.nominal dependent=\"the\" head=\"environment\"",
+      "error": null
+    },
+    {
+      "id": "purpose",
+      "side": "high",
+      "prompt": "I care about leaving something useful for future generations",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"care\" subject=$x0\n@x2 syntax.relation marker=\"about\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"leaving\" complement=$x4\n@x4 syntax.nominal head=\"something\" dependent=\"useful\"\n@x5 syntax.relation marker=\"for\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"future\" head=\"generations\"",
+      "error": null
+    },
+    {
+      "id": "agency",
+      "side": "low",
+      "prompt": "I think luck and circumstances largely decide what happens",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"think\" subject=$x0\n@x2 syntax.nominal head=\"luck\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal head=\"circumstances\"\n@x6 syntax.clause form=declarative modifier=\"largely\" verb=\"decide\" subject=$x3\n@x7 syntax.nominal head=\"what\"\n@x9 syntax.clause form=declarative verb=\"happens\" subject=$x7\n@x5 syntax.relation from=$x1 to=$x6\n@x8 syntax.relation from=$x6 to=$x9",
+      "error": null
+    },
+    {
+      "id": "agency",
+      "side": "low",
+      "prompt": "Some things are out of my hands and I prefer accepting them",
+      "syntax": "@x0 syntax.nominal dependent=\"Some\" head=\"things\"\n@x1 syntax.clause form=declarative verb=\"are\" subject=$x0\n@x2 syntax.relation marker=\"out of\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"my\" head=\"hands\"\n@x4 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x6\n@x5 syntax.nominal head=\"I\"\n@x6 syntax.clause form=declarative verb=\"prefer\" subject=$x5\n@x8 syntax.clause form=nonfinite verb=\"accepting\" complement=$x9\n@x9 syntax.nominal head=\"them\"\n@x7 syntax.relation from=$x6 to=$x8",
+      "error": null
+    },
+    {
+      "id": "agency",
+      "side": "high",
+      "prompt": "I believe my choices shape my future and I can change my situation",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"believe\" subject=$x0\n@x2 syntax.nominal dependent=\"my\" head=\"choices\"\n@x4 syntax.clause form=declarative verb=\"shape\" subject=$x2 complement=$x5\n@x5 syntax.nominal dependent=\"my\" head=\"future\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x8\n@x7 syntax.nominal head=\"I\"\n@x8 syntax.clause form=declarative auxiliary=\"can\" verb=\"change\" subject=$x7 complement=$x9\n@x9 syntax.nominal dependent=\"my\" head=\"situation\"\n@x3 syntax.relation from=$x1 to=$x4",
+      "error": null
+    },
+    {
+      "id": "agency",
+      "side": "high",
+      "prompt": "I take action instead of waiting for circumstances to improve",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"take\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"action\"\n@x3 syntax.relation marker=\"instead of\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"waiting\"\n@x5 syntax.relation marker=\"for\" from=$x4 to=$x6\n@x6 syntax.nominal head=\"circumstances\"\n@x7 syntax.relation marker=\"to\" from=$x4 to=$x8\n@x8 syntax.clause form=nonfinite verb=\"improve\"",
+      "error": null
+    },
+    {
+      "id": "trust",
+      "side": "low",
+      "prompt": "People need to earn my trust and I am cautious with strangers",
+      "syntax": "@x0 syntax.nominal head=\"People\"\n@x1 syntax.clause form=declarative verb=\"need\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"earn\" complement=$x4\n@x4 syntax.nominal dependent=\"my\" head=\"trust\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x7\n@x6 syntax.nominal head=\"I\"\n@x7 syntax.clause form=declarative verb=\"am\" modifier=\"cautious\" subject=$x6\n@x8 syntax.relation marker=\"with\" from=$x7 to=$x9\n@x9 syntax.nominal head=\"strangers\"",
+      "error": null
+    },
+    {
+      "id": "trust",
+      "side": "low",
+      "prompt": "I check promises carefully before relying on anyone",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"check\" modifier=\"carefully\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"promises\"\n@x3 syntax.relation marker=\"before\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"relying\"\n@x5 syntax.relation marker=\"on\" from=$x4 to=$x6\n@x6 syntax.nominal head=\"anyone\"",
+      "error": null
+    },
+    {
+      "id": "trust",
+      "side": "high",
+      "prompt": "I usually trust people and assume good intentions",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"usually\" verb=\"trust\" subject=$x0 complement=$x3\n@x2 syntax.nominal head=\"people\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"assume\" dependent=\"good\" head=\"intentions\"",
+      "error": null
+    },
+    {
+      "id": "trust",
+      "side": "high",
+      "prompt": "I give people the benefit of the doubt",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"give\" subject=$x0 complement=$x2 complement=$x3\n@x2 syntax.nominal head=\"people\"\n@x3 syntax.nominal dependent=\"the\" head=\"benefit\"\n@x4 syntax.relation marker=\"of\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"the\" head=\"doubt\"",
+      "error": null
+    },
+    {
+      "id": "optimism",
+      "side": "low",
+      "prompt": "I tend to expect the worst and plan for failure",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"tend\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x5\n@x3 syntax.clause form=nonfinite verb=\"expect\" complement=$x4\n@x4 syntax.nominal dependent=\"the\" head=\"worst\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite verb=\"plan\"\n@x7 syntax.relation marker=\"for\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"failure\"",
+      "error": null
+    },
+    {
+      "id": "optimism",
+      "side": "low",
+      "prompt": "I am skeptical that things will improve on their own",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" modifier=\"skeptical\" subject=$x0\n@x2 syntax.relation marker=\"that\" from=$x1 to=$x4\n@x3 syntax.nominal head=\"things\"\n@x4 syntax.clause form=declarative auxiliary=\"will\" verb=\"improve\" subject=$x3\n@x5 syntax.relation marker=\"on\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"their\" head=\"own\"",
+      "error": null
+    },
+    {
+      "id": "optimism",
+      "side": "high",
+      "prompt": "I am optimistic that the future will get better",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" modifier=\"optimistic\" subject=$x0\n@x2 syntax.relation marker=\"that\" from=$x1 to=$x4\n@x3 syntax.nominal dependent=\"the\" head=\"future\"\n@x4 syntax.clause form=declarative auxiliary=\"will\" verb=\"get\" modifier=\"better\" subject=$x3",
+      "error": null
+    },
+    {
+      "id": "optimism",
+      "side": "high",
+      "prompt": "I see new possibilities even when things go wrong",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"see\" modifier=\"even\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"new\" head=\"possibilities\"\n@x3 syntax.relation marker=\"when\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"things\"\n@x5 syntax.clause form=declarative verb=\"go\" modifier=\"wrong\" subject=$x4",
+      "error": null
+    },
+    {
+      "id": "perspective",
+      "side": "low",
+      "prompt": "I hold firm to my convictions even when others disagree",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"hold\" modifier=\"even\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"firm\"\n@x3 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"my\" head=\"convictions\"\n@x5 syntax.relation marker=\"when\" from=$x1 to=$x7\n@x6 syntax.nominal head=\"others\"\n@x7 syntax.clause form=declarative verb=\"disagree\" subject=$x6",
+      "error": null
+    },
+    {
+      "id": "perspective",
+      "side": "low",
+      "prompt": "I rarely change my mind on things I care about",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"change\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" head=\"mind\"\n@x3 syntax.relation marker=\"on\" from=$x1 to=$x4\n@x4 syntax.nominal head=\"things\"\n@x5 syntax.nominal head=\"I\"\n@x7 syntax.clause form=declarative verb=\"care\" subject=$x5\n@x8 syntax.relation marker=\"about\" from=$x7 to=$x4\n@x6 syntax.relation from=$x4 to=$x7",
+      "error": null
+    },
+    {
+      "id": "perspective",
+      "side": "high",
+      "prompt": "I change my mind when I encounter new evidence or different perspectives",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"change\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" head=\"mind\"\n@x3 syntax.relation marker=\"when\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"I\"\n@x5 syntax.clause form=declarative verb=\"encounter\" subject=$x4 complement=$x7\n@x6 syntax.nominal dependent=\"new\" head=\"evidence\"\n@x7 syntax.coordination conjunction=\"or\" conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal dependent=\"different\" head=\"perspectives\"",
+      "error": null
+    },
+    {
+      "id": "perspective",
+      "side": "high",
+      "prompt": "I try to understand viewpoints very different from my own",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"try\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"understand\" modifier=\"very\" modifier=\"different\" complement=$x4\n@x4 syntax.nominal head=\"viewpoints\"\n@x5 syntax.relation marker=\"from\" from=$x3 to=$x6\n@x6 syntax.nominal dependent=\"my\" head=\"own\"",
+      "error": null
+    },
+    {
+      "id": "community",
+      "side": "low",
+      "prompt": "I believe progress comes mostly from individual effort",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"believe\" subject=$x0\n@x2 syntax.nominal head=\"progress\"\n@x4 syntax.clause form=declarative verb=\"comes\" modifier=\"mostly\" subject=$x2\n@x5 syntax.relation marker=\"from\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"individual\" head=\"effort\"\n@x3 syntax.relation from=$x1 to=$x4",
+      "error": null
+    },
+    {
+      "id": "community",
+      "side": "low",
+      "prompt": "I prefer solving problems independently of a community",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"solving\" head=\"problems\"\n@x3 syntax.relation marker=\"independently of\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"a\" head=\"community\"",
+      "error": null
+    },
+    {
+      "id": "community",
+      "side": "high",
+      "prompt": "I believe cooperation and local communities can solve big problems",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"believe\" subject=$x0 complement=$x3\n@x2 syntax.nominal head=\"cooperation\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal dependent=\"local\" head=\"communities\"\n@x5 syntax.clause form=declarative auxiliary=\"can\" verb=\"solve\" complement=$x6\n@x6 syntax.nominal dependent=\"big\" head=\"problems\"",
+      "error": null
+    },
+    {
+      "id": "community",
+      "side": "high",
+      "prompt": "I organize neighbors and contribute to shared projects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"organize\" subject=$x0 complement=$x3\n@x2 syntax.nominal head=\"neighbors\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal head=\"contribute\"\n@x5 syntax.relation marker=\"to\" from=$x1 to=$x6\n@x6 syntax.nominal dependent=\"shared\" head=\"projects\"",
+      "error": null
+    },
+    {
+      "id": "horizon",
+      "side": "low",
+      "prompt": "I focus on today because the distant future is too hard to predict",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"focus\" subject=$x0\n@x2 syntax.relation marker=\"on\" from=$x1 to=$x3\n@x3 syntax.nominal head=\"today\"\n@x4 syntax.relation marker=\"because\" from=$x1 to=$x6\n@x5 syntax.nominal dependent=\"the\" dependent=\"distant\" head=\"future\"\n@x6 syntax.clause form=declarative verb=\"is\" modifier=\"too\" modifier=\"hard\" subject=$x5\n@x7 syntax.relation marker=\"to\" from=$x6 to=$x8\n@x8 syntax.clause form=nonfinite verb=\"predict\"",
+      "error": null
+    },
+    {
+      "id": "horizon",
+      "side": "low",
+      "prompt": "I prefer solving immediate problems first",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"solving\" modifier=\"first\" complement=$x4\n@x4 syntax.nominal dependent=\"immediate\" head=\"problems\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "horizon",
+      "side": "high",
+      "prompt": "I think about the next generation when I make choices today",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"think\" subject=$x0\n@x2 syntax.relation marker=\"about\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"the\" dependent=\"next\" head=\"generation\"\n@x4 syntax.relation marker=\"when\" from=$x1 to=$x6\n@x5 syntax.nominal head=\"I\"\n@x6 syntax.clause form=declarative verb=\"make\" modifier=\"today\" subject=$x5 complement=$x7\n@x7 syntax.nominal head=\"choices\"",
+      "error": null
+    },
+    {
+      "id": "horizon",
+      "side": "high",
+      "prompt": "I weigh the consequences of decisions decades into the future",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"weigh\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"the\" head=\"consequences\"\n@x3 syntax.relation marker=\"of\" from=$x2 to=$x4\n@x4 syntax.nominal head=\"decisions\"\n@x6 syntax.clause form=nonfinite verb=\"decades\" subject=$x2\n@x7 syntax.relation marker=\"into\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"the\" head=\"future\"\n@x5 syntax.relation from=$x1 to=$x6",
+      "error": null
+    },
+    {
+      "id": "reading",
+      "side": "low",
+      "prompt": "I rarely read books and prefer listening or watching",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"read\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"books\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"prefer\"\n@x6 syntax.clause form=nonfinite verb=\"listening\"\n@x7 syntax.coordination conjunction=\"or\" conjunct=$x6 conjunct=$x8\n@x8 syntax.clause form=nonfinite verb=\"watching\"\n@x5 syntax.relation from=$x4 to=$x7",
+      "error": null
+    },
+    {
+      "id": "reading",
+      "side": "low",
+      "prompt": "I learn mostly by doing instead of reading",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"learn\" modifier=\"mostly\" subject=$x0\n@x2 syntax.relation marker=\"by\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"doing\"\n@x4 syntax.relation marker=\"instead of\" from=$x3 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"reading\"",
+      "error": null
+    },
+    {
+      "id": "reading",
+      "side": "high",
+      "prompt": "I love reading books, novels, essays and literature",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"reading\" complement=$x7\n@x4 syntax.nominal head=\"books\"\n@x5 syntax.nominal head=\"novels\"\n@x6 syntax.nominal head=\"essays\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x5 conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal head=\"literature\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "reading",
+      "side": "high",
+      "prompt": "I spend hours in libraries and read widely for pleasure",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"spend\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"hours\"\n@x3 syntax.relation marker=\"in\" from=$x1 to=$x4\n@x4 syntax.nominal head=\"libraries\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x6\n@x6 syntax.clause form=declarative verb=\"read\" modifier=\"widely\"\n@x7 syntax.relation marker=\"for\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"pleasure\"",
+      "error": null
+    },
+    {
+      "id": "arts",
+      "side": "low",
+      "prompt": "I have little interest in art, music or theater",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"little\" head=\"interest\"\n@x3 syntax.relation marker=\"in\" from=$x2 to=$x6\n@x4 syntax.nominal head=\"art\"\n@x5 syntax.nominal head=\"music\"\n@x6 syntax.coordination conjunction=\"or\" conjunct=$x4 conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal head=\"theater\"",
+      "error": null
+    },
+    {
+      "id": "arts",
+      "side": "low",
+      "prompt": "I rarely spend time on artistic experiences",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"spend\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"time\"\n@x3 syntax.relation marker=\"on\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"artistic\" head=\"experiences\"",
+      "error": null
+    },
+    {
+      "id": "arts",
+      "side": "high",
+      "prompt": "Music, cinema, painting and theater are important parts of my life",
+      "syntax": "@x0 syntax.nominal head=\"Music\"\n@x1 syntax.nominal head=\"cinema\"\n@x2 syntax.nominal head=\"painting\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x0 conjunct=$x1 conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal head=\"theater\"\n@x5 syntax.clause form=declarative verb=\"are\" subject=$x3 complement=$x6\n@x6 syntax.nominal dependent=\"important\" head=\"parts\"\n@x7 syntax.relation marker=\"of\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"my\" head=\"life\"",
+      "error": null
+    },
+    {
+      "id": "arts",
+      "side": "high",
+      "prompt": "I love visiting galleries, concerts and museums",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"visiting\" complement=$x6\n@x4 syntax.nominal head=\"galleries\"\n@x5 syntax.nominal head=\"concerts\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal head=\"museums\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "science",
+      "side": "low",
+      "prompt": "I rarely follow science and prefer practical experience",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"follow\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"science\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"prefer\" complement=$x5\n@x5 syntax.nominal dependent=\"practical\" head=\"experience\"",
+      "error": null
+    },
+    {
+      "id": "science",
+      "side": "low",
+      "prompt": "I am not interested in mathematics or scientific research",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" negation=\"not\" modifier=\"interested\" subject=$x0\n@x2 syntax.relation marker=\"in\" from=$x1 to=$x4\n@x3 syntax.nominal head=\"mathematics\"\n@x4 syntax.coordination conjunction=\"or\" conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"scientific\" head=\"research\"",
+      "error": null
+    },
+    {
+      "id": "science",
+      "side": "high",
+      "prompt": "I enjoy science, mathematics, technology and understanding how nature works",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0 complement=$x5\n@x2 syntax.nominal head=\"science\"\n@x3 syntax.nominal head=\"mathematics\"\n@x4 syntax.nominal head=\"technology\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x3 conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"understanding\"\n@x8 syntax.clause form=declarative modifier=\"how\" verb=\"works\" subject=$x9\n@x9 syntax.nominal head=\"nature\"\n@x7 syntax.relation from=$x1 to=$x8",
+      "error": null
+    },
+    {
+      "id": "science",
+      "side": "high",
+      "prompt": "I follow research and discoveries in physics, astronomy and biology",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"follow\" subject=$x0 complement=$x3\n@x2 syntax.nominal head=\"research\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal head=\"discoveries\"\n@x5 syntax.relation marker=\"in\" from=$x1 to=$x8\n@x6 syntax.nominal head=\"physics\"\n@x7 syntax.nominal head=\"astronomy\"\n@x8 syntax.coordination conjunction=\"and\" conjunct=$x6 conjunct=$x7 conjunct=$x9\n@x9 syntax.nominal head=\"biology\"",
+      "error": null
+    },
+    {
+      "id": "humanities",
+      "side": "low",
+      "prompt": "I focus on current practical issues rather than history or philosophy",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"focus\" subject=$x0\n@x2 syntax.relation marker=\"on\" from=$x1 to=$x4\n@x3 syntax.nominal dependent=\"current\" dependent=\"practical\" head=\"issues\"\n@x4 syntax.coordination conjunction=\"rather than\" conjunction=\"or\" conjunct=$x3 conjunct=$x5 conjunct=$x6\n@x5 syntax.nominal head=\"history\"\n@x6 syntax.nominal head=\"philosophy\"",
+      "error": null
+    },
+    {
+      "id": "humanities",
+      "side": "low",
+      "prompt": "I have little interest in abstract philosophical debates",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"have\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"little\" head=\"interest\"\n@x3 syntax.relation marker=\"in\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"abstract\" dependent=\"philosophical\" head=\"debates\"",
+      "error": null
+    },
+    {
+      "id": "humanities",
+      "side": "high",
+      "prompt": "I am drawn to philosophy, history and the way societies change",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"am\" verb=\"drawn\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x5\n@x3 syntax.nominal head=\"philosophy\"\n@x4 syntax.nominal head=\"history\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal dependent=\"the\" dependent=\"way\" dependent=\"societies\" head=\"change\"",
+      "error": null
+    },
+    {
+      "id": "humanities",
+      "side": "high",
+      "prompt": "I enjoy discussing ethics, literature and big questions about life",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"discussing\" complement=$x6\n@x4 syntax.nominal head=\"ethics\"\n@x5 syntax.nominal head=\"literature\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x4 conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal dependent=\"big\" head=\"questions\"\n@x8 syntax.relation marker=\"about\" from=$x3 to=$x9\n@x9 syntax.nominal head=\"life\"\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    },
+    {
+      "id": "learning",
+      "side": "low",
+      "prompt": "I prefer using what I already know to studying new subjects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"using\"\n@x4 syntax.nominal head=\"what\"\n@x5 syntax.nominal head=\"I\"\n@x7 syntax.clause form=declarative modifier=\"already\" verb=\"know\" subject=$x5\n@x8 syntax.relation marker=\"to\" from=$x7 to=$x9\n@x9 syntax.clause form=nonfinite verb=\"studying\" complement=$x4 complement=$x10\n@x10 syntax.nominal dependent=\"new\" head=\"subjects\"\n@x2 syntax.relation from=$x1 to=$x3\n@x6 syntax.relation from=$x3 to=$x7",
+      "error": null
+    },
+    {
+      "id": "learning",
+      "side": "low",
+      "prompt": "I rarely seek out new learning projects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"seek\" modifier=\"out\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"new\" dependent=\"learning\" head=\"projects\"",
+      "error": null
+    },
+    {
+      "id": "learning",
+      "side": "high",
+      "prompt": "I constantly learn new subjects and teach myself unfamiliar skills",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"constantly\" verb=\"learn\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"new\" head=\"subjects\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"teach\" complement=$x5 complement=$x6\n@x5 syntax.nominal head=\"myself\"\n@x6 syntax.nominal dependent=\"unfamiliar\" head=\"skills\"",
+      "error": null
+    },
+    {
+      "id": "learning",
+      "side": "high",
+      "prompt": "I take courses and spend my free time exploring new ideas",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"take\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"courses\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"spend\" complement=$x5\n@x5 syntax.nominal dependent=\"my\" dependent=\"free\" head=\"time\"\n@x7 syntax.clause form=nonfinite verb=\"exploring\" complement=$x8\n@x8 syntax.nominal dependent=\"new\" head=\"ideas\"\n@x6 syntax.relation from=$x4 to=$x7",
+      "error": null
+    },
+    {
+      "id": "languages",
+      "side": "low",
+      "prompt": "I prefer to read translations in my own language",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"read\" complement=$x4\n@x4 syntax.nominal head=\"translations\"\n@x5 syntax.relation marker=\"in\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"my\" dependent=\"own\" head=\"language\"",
+      "error": null
+    },
+    {
+      "id": "languages",
+      "side": "low",
+      "prompt": "I am not interested in learning other languages",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"am\" negation=\"not\" modifier=\"interested\" subject=$x0\n@x2 syntax.relation marker=\"in\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"learning\" complement=$x4\n@x4 syntax.nominal dependent=\"other\" head=\"languages\"",
+      "error": null
+    },
+    {
+      "id": "languages",
+      "side": "high",
+      "prompt": "I love learning foreign languages and chatting with native speakers",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"love\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"learning\" complement=$x4\n@x4 syntax.nominal dependent=\"foreign\" head=\"languages\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite verb=\"chatting\"\n@x7 syntax.relation marker=\"with\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"native\" head=\"speakers\"\n@x2 syntax.relation from=$x1 to=$x5",
+      "error": null
+    },
+    {
+      "id": "languages",
+      "side": "high",
+      "prompt": "I enjoy translating poems and comparing dialects",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"translating\" complement=$x4\n@x4 syntax.nominal head=\"poems\"\n@x5 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x6\n@x6 syntax.clause form=nonfinite verb=\"comparing\" complement=$x7\n@x7 syntax.nominal head=\"dialects\"\n@x2 syntax.relation from=$x1 to=$x5",
+      "error": null
+    },
+    {
+      "id": "media",
+      "side": "low",
+      "prompt": "I rarely listen to podcasts or watch documentaries",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"rarely\" verb=\"listen\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x3 syntax.nominal head=\"podcasts\"\n@x4 syntax.coordination conjunction=\"or\" conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal dependent=\"watch\" head=\"documentaries\"",
+      "error": null
+    },
+    {
+      "id": "media",
+      "side": "low",
+      "prompt": "I prefer a written article to an interview or podcast",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"prefer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"written\" head=\"article\"\n@x3 syntax.relation marker=\"to\" from=$x2 to=$x5\n@x4 syntax.nominal dependent=\"an\" head=\"interview\"\n@x5 syntax.coordination conjunction=\"or\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"podcast\"",
+      "error": null
+    },
+    {
+      "id": "media",
+      "side": "high",
+      "prompt": "I watch documentary films and listen to long interviews and podcasts",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"watch\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"documentary\" head=\"films\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=declarative verb=\"listen\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x7\n@x6 syntax.nominal dependent=\"long\" head=\"interviews\"\n@x7 syntax.coordination conjunction=\"and\" conjunct=$x6 conjunct=$x8\n@x8 syntax.nominal head=\"podcasts\"",
+      "error": null
+    },
+    {
+      "id": "media",
+      "side": "high",
+      "prompt": "I spend my evenings listening to audio documentaries",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"spend\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" head=\"evenings\"\n@x4 syntax.clause form=nonfinite verb=\"listening\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"audio\" head=\"documentaries\"\n@x3 syntax.relation from=$x1 to=$x4",
+      "error": null
+    },
+    {
+      "id": "reasoning",
+      "side": "low",
+      "prompt": "I usually trust my intuition instead of checking every source",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative modifier=\"usually\" verb=\"trust\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"my\" head=\"intuition\"\n@x3 syntax.relation marker=\"instead of\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"checking\" complement=$x5\n@x5 syntax.nominal dependent=\"every\" head=\"source\"",
+      "error": null
+    },
+    {
+      "id": "reasoning",
+      "side": "low",
+      "prompt": "I go with my gut rather than analyzing each claim",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"go\" subject=$x0 complement=$x6\n@x2 syntax.relation marker=\"with\" from=$x1 to=$x4\n@x3 syntax.nominal dependent=\"my\" head=\"gut\"\n@x4 syntax.coordination conjunction=\"rather than\" conjunct=$x3 conjunct=$x5\n@x5 syntax.nominal head=\"analyzing\"\n@x6 syntax.nominal dependent=\"each\" head=\"claim\"",
+      "error": null
+    },
+    {
+      "id": "reasoning",
+      "side": "high",
+      "prompt": "I check primary sources and compare conflicting evidence",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"check\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"primary\" head=\"sources\"\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x1 conjunct=$x4\n@x4 syntax.clause form=imperative verb=\"compare\" complement=$x5\n@x5 syntax.nominal dependent=\"conflicting\" head=\"evidence\"",
+      "error": null
+    },
+    {
+      "id": "reasoning",
+      "side": "high",
+      "prompt": "I enjoy picking apart an argument to see whether the conclusions follow",
+      "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative verb=\"enjoy\" subject=$x0\n@x3 syntax.clause form=nonfinite verb=\"picking\" modifier=\"apart\" complement=$x4\n@x4 syntax.nominal dependent=\"an\" head=\"argument\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"see\"\n@x7 syntax.relation marker=\"whether\" from=$x6 to=$x9\n@x8 syntax.nominal dependent=\"the\" head=\"conclusions\"\n@x9 syntax.clause form=declarative verb=\"follow\" subject=$x8\n@x2 syntax.relation from=$x1 to=$x3",
+      "error": null
+    }
+  ]
+}
