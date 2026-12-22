@@ -1,0 +1,246 @@
+{
+  "lane": "sol",
+  "attempts": 1059,
+  "verified": 1048,
+  "errors": {
+    "Rejected reading": 7,
+    "No offered query": 4
+  },
+  "turns": {
+    "order74-A-sol": 1048
+  },
+  "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "raw": "a3b2839a812d5852ff766276aeff707f64aa58ffa80d1f76bc13200c9f676677",
+  "packets": [
+    {
+      "slug": "sol-0",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "42e66f8a648d4779ab26d3a31d2eb8ab2963bd0d67b18b65849dcdb8845fbdc4",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "Rejected reading": 2
+      },
+      "prior": "42e66f8a648d4779ab26d3a31d2eb8ab2963bd0d67b18b65849dcdb8845fbdc4",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-1",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9d2ed2e370aeecb34af3dacc1d31f4fd9039cfaa7374e26ef1ab8762ce90ab54",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "9d2ed2e370aeecb34af3dacc1d31f4fd9039cfaa7374e26ef1ab8762ce90ab54",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-2",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "84568736a4d2af5170671576126a1836494a77e5cfcdf491d12571a0b0ad0753",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "84568736a4d2af5170671576126a1836494a77e5cfcdf491d12571a0b0ad0753",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-3",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "01571f156cbe810303e6b2a2e5c21681491db694a1ce9f2c92bf44516d235f9f",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "01571f156cbe810303e6b2a2e5c21681491db694a1ce9f2c92bf44516d235f9f",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-4",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3ab2ddc6a7bfea312f755bab7cab097ea7485abea4fea818aad5b6c0363a23a9",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "3ab2ddc6a7bfea312f755bab7cab097ea7485abea4fea818aad5b6c0363a23a9",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-5",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f9692b135ece91a305be5164c32c123a0078ee106fefb8822e373e9df68dc393",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "f9692b135ece91a305be5164c32c123a0078ee106fefb8822e373e9df68dc393",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-6",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "5d6145d1e40182973ffbebed427500370ba5f5f4db29848e3c02cea50e0511eb",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "5d6145d1e40182973ffbebed427500370ba5f5f4db29848e3c02cea50e0511eb",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-7",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c48888a2d968b03fff5c5a080e23587346a808e3708523df31a0ea2c0cd9e9af",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "c48888a2d968b03fff5c5a080e23587346a808e3708523df31a0ea2c0cd9e9af",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-8",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "96e51a96287254e43dd59f36f5e582513fdf2893cd78c394b8d9b7db75fa0842",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "No offered query": 2
+      },
+      "prior": "96e51a96287254e43dd59f36f5e582513fdf2893cd78c394b8d9b7db75fa0842",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-9",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "953d4768028313eefaa722903bd6949addc95589c4c374c895085b0922bad06f",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "953d4768028313eefaa722903bd6949addc95589c4c374c895085b0922bad06f",
+      "repaired": 0
+    },
+    {
+      "slug": "sol-10",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "cb9e48606039c79cdfce7574e89a654ccd97f198525d21837826cf893fc96804",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "75c1bcddf47c10dab3d761351213cf11e880bb7d27b74dfba0d56d8223f362cb",
+      "counts": {
+        "A": {
+          "n": 59,
+          "accepted": 58
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "75c1bcddf47c10dab3d761351213cf11e880bb7d27b74dfba0d56d8223f362cb",
+      "repaired": 0
+    }
+  ],
+  "scenes": {
+    "order74-A-sol": "3dcfe38fceca3d4fb0b4ef9a1522d183caeed4275e3b3b8b29f90bb9e5612b9d"
+  }
+}

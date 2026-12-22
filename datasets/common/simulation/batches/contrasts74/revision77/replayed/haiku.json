@@ -1,0 +1,657 @@
+{
+  "lane": "haiku",
+  "attempts": 3240,
+  "verified": 3234,
+  "errors": {
+    "No offered query": 4,
+    "Rejected reading": 1,
+    "Unreachable pointer tool.draw-set.value": 1
+  },
+  "turns": {
+    "order74-A-haiku": 3234
+  },
+  "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "raw": "c6929397088db3fbb6d45f5ec5814b0de00d206733bd914253bc41d798a2f51d",
+  "packets": [
+    {
+      "slug": "haiku-0",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "88b3f295090a2e16b036b646d8277a7409fdd90296251fe3ab72934b72e10188",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "88b3f295090a2e16b036b646d8277a7409fdd90296251fe3ab72934b72e10188",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-1",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9d6547badaec66beb27cf875b6baefed78d75b9ba3fa9320674f0b824f4deaad",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "9d6547badaec66beb27cf875b6baefed78d75b9ba3fa9320674f0b824f4deaad",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-2",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f0a1895fd5616d70eb1e2e92bad74dfb9b6211e703d80108f90f58acda4d2eca",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "f0a1895fd5616d70eb1e2e92bad74dfb9b6211e703d80108f90f58acda4d2eca",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-3",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "5ef7db29c5b140983437c7cc4a316add921dbba21d65f5321c52f5a7adfad3d0",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "5ef7db29c5b140983437c7cc4a316add921dbba21d65f5321c52f5a7adfad3d0",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-4",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "473626b376fcf4e942fbfc363e9cb1e9a4111aa2e3e3d3fee82d738c1ac91da6",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "473626b376fcf4e942fbfc363e9cb1e9a4111aa2e3e3d3fee82d738c1ac91da6",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-5",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "41d4a672185bca9329af83630bf2b75099618c25547b6039d187786e3192e15c",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "41d4a672185bca9329af83630bf2b75099618c25547b6039d187786e3192e15c",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-6",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "134ceffa3be316bd8fc617594b737ec4ec94eba980e97165c9982006da7e8847",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "134ceffa3be316bd8fc617594b737ec4ec94eba980e97165c9982006da7e8847",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-7",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "69338acb04a18986d1677aab08c57db7541431a9f59bc9a8adfdeef2470876a4",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "69338acb04a18986d1677aab08c57db7541431a9f59bc9a8adfdeef2470876a4",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-8",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b5f2f9a1a2815b3553c418f9b7778212001557a7e620f1758e48f311ebaf8ee5",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "b5f2f9a1a2815b3553c418f9b7778212001557a7e620f1758e48f311ebaf8ee5",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-9",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "fa0141fd4f9008730efa5c531eeec2f9e4e645161279ec63b14f5b46717c56ce",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "fa0141fd4f9008730efa5c531eeec2f9e4e645161279ec63b14f5b46717c56ce",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-10",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "145bd933525c98ab4bcd6b127a93893ac63b34f394a731414deca3b85f10c59c",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "145bd933525c98ab4bcd6b127a93893ac63b34f394a731414deca3b85f10c59c",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-11",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2bf31289709c146e3768fcb86d4f694b83c78016558b598995f352b9f92f9f36",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "2bf31289709c146e3768fcb86d4f694b83c78016558b598995f352b9f92f9f36",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-12",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "0840562b54f9ba54785738eb2286b9345be0ae6af0b954d09fe80892052a93de",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "0840562b54f9ba54785738eb2286b9345be0ae6af0b954d09fe80892052a93de",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-13",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c963251014beb404602ed41d0c9cfd7bd967d31d0c2842a47f6c95f53883a54a",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "c963251014beb404602ed41d0c9cfd7bd967d31d0c2842a47f6c95f53883a54a",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-14",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7139a4b5508d44ebb3ffe6fe85679d8af01b9b4847168ea0c916ba192ddacac4",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "7139a4b5508d44ebb3ffe6fe85679d8af01b9b4847168ea0c916ba192ddacac4",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-15",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e94a25049421b64cf321747d3276e3fdefb0dc935749b7d21068640152bc5cfe",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "e94a25049421b64cf321747d3276e3fdefb0dc935749b7d21068640152bc5cfe",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-16",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "6ca0f22d667622cb42cdb5c8421d7da36b0594c5ca97c2bb68b909bc573ffe97",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 1
+      },
+      "prior": "6ca0f22d667622cb42cdb5c8421d7da36b0594c5ca97c2bb68b909bc573ffe97",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-17",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "0bac6869d999f883d015c50b134109fd9cc055eccd20a457549bdf702067c9a0",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "0bac6869d999f883d015c50b134109fd9cc055eccd20a457549bdf702067c9a0",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-18",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b11456bfb455ded5d1ab21b749e8213c55b8844f667681fdb32c24a7c6e2a91a",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "b11456bfb455ded5d1ab21b749e8213c55b8844f667681fdb32c24a7c6e2a91a",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-19",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7ac0259f1c096e924c08cc28bfb81d9bac9ab6eeb340f5ba7aa24a4fbcb717d1",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "7ac0259f1c096e924c08cc28bfb81d9bac9ab6eeb340f5ba7aa24a4fbcb717d1",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-20",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9d552bab3fe9a47bd7a082705ad135cd176da45abd9c606e23f92ec87522da41",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "9d552bab3fe9a47bd7a082705ad135cd176da45abd9c606e23f92ec87522da41",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-21",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8bc3486ecbc26af630a23505e2108942b6175b9bb763e8ccace0edaa71136a61",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "8bc3486ecbc26af630a23505e2108942b6175b9bb763e8ccace0edaa71136a61",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-22",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9a1284452bcebe8aebdfb8bff09ca8f46275832c4962690b7d96d65465cf1c68",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "9a1284452bcebe8aebdfb8bff09ca8f46275832c4962690b7d96d65465cf1c68",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-23",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "95cbf8b144b51d646f0c1f6a67b50d39d1246d0ffc261e33b370085fe0c3bd09",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "95cbf8b144b51d646f0c1f6a67b50d39d1246d0ffc261e33b370085fe0c3bd09",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-24",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7ebdae4f6ffc2a31555d1d5bb0a61195d9ee3c664afedb7c6ba364d75782a836",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "7ebdae4f6ffc2a31555d1d5bb0a61195d9ee3c664afedb7c6ba364d75782a836",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-25",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "d2d80951eb15bcba283dab497352709d6b9678368e866c8ff27470c49efd447f",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "d2d80951eb15bcba283dab497352709d6b9678368e866c8ff27470c49efd447f",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-26",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "24d02dea3dfc2dee88d2e5fdc803ba1339988f3b1d4bf2c7f6131ab79f40f5f4",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "24d02dea3dfc2dee88d2e5fdc803ba1339988f3b1d4bf2c7f6131ab79f40f5f4",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-27",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7ed5dd6a7368063f010c9c58190a91e5fd3a137e4f7916ecca733b8561d73f92",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "7ed5dd6a7368063f010c9c58190a91e5fd3a137e4f7916ecca733b8561d73f92",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-28",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "084fce66ba89dd0de1472c37e6d9407e54408ad62b9fe0f27b2cb4ca5c69a7dd",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "084fce66ba89dd0de1472c37e6d9407e54408ad62b9fe0f27b2cb4ca5c69a7dd",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-29",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "aa5c5ea135981b7666767d57062423ecd01e3727fa41e8646a16497b05947ec9",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "aa5c5ea135981b7666767d57062423ecd01e3727fa41e8646a16497b05947ec9",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-30",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "df2c36073cb480b12327dd7a7a1f6191ad9233985aef4abbc0c8f3e808a43c0f",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "df2c36073cb480b12327dd7a7a1f6191ad9233985aef4abbc0c8f3e808a43c0f",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-31",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b1f3c59997a123cddf086c1f1a66359d29cc005b2e6ccb40ae6dd896e750a5c4",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "No offered query": 2
+      },
+      "prior": "b1f3c59997a123cddf086c1f1a66359d29cc005b2e6ccb40ae6dd896e750a5c4",
+      "repaired": 0
+    },
+    {
+      "slug": "haiku-32",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "ec44a478df40fab442f6cf71f25c34f6ad0016ddaacf96d6daedc5983ad2d9a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "fd048ec9775389786b40261d2b69963e8317c50f3cbe9016b0acf62e536a07e1",
+      "counts": {
+        "A": {
+          "n": 40,
+          "accepted": 40
+        }
+      },
+      "errors": {},
+      "prior": "fd048ec9775389786b40261d2b69963e8317c50f3cbe9016b0acf62e536a07e1",
+      "repaired": 0
+    }
+  ],
+  "scenes": {
+    "order74-A-haiku": "53a73add577c60416a2c2fc19d51b0dc2beaaa5b75b03cf2d3c4bc2c4a562bfe"
+  }
+}

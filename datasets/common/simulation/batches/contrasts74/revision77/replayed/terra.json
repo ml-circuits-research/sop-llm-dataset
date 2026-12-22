@@ -1,0 +1,398 @@
+{
+  "lane": "terra",
+  "attempts": 1869,
+  "verified": 1858,
+  "errors": {
+    "Rejected reading": 4,
+    "No offered query": 7
+  },
+  "turns": {
+    "order74-A-terra": 1858
+  },
+  "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "raw": "ec05be83d3f6aec439294d68f36a670875ff47884042e1c330f2a8de43cbd4c3",
+  "packets": [
+    {
+      "slug": "terra-0",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "890a2dd735b4adca08a48f1d44ea554abe637649843c33c55ad707d54e5a1a8a",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "890a2dd735b4adca08a48f1d44ea554abe637649843c33c55ad707d54e5a1a8a",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-1",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "5a693e826f1ff188ebe207ab74bb59513d98dbcf7e6f0c29e1f04f81cdc9753c",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "No offered query": 2
+      },
+      "prior": "5a693e826f1ff188ebe207ab74bb59513d98dbcf7e6f0c29e1f04f81cdc9753c",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-2",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "64c479170350f7e7a7ed6fd56975db50752b536fdc2176dcf45e942671fbb4c6",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "64c479170350f7e7a7ed6fd56975db50752b536fdc2176dcf45e942671fbb4c6",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-3",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "113e97d6155da31a6e5e204d007e4f790ffb7c6d6c59289b043d2c17e6836914",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "113e97d6155da31a6e5e204d007e4f790ffb7c6d6c59289b043d2c17e6836914",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-4",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "694d15a244727e5ce15cb018ab21b1ed3a5205139d026eee6227862235c4d34a",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "694d15a244727e5ce15cb018ab21b1ed3a5205139d026eee6227862235c4d34a",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-5",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "0bdc621a976f2b088afbe9f000daba9c47693ed617494a85444884d056ad409e",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "0bdc621a976f2b088afbe9f000daba9c47693ed617494a85444884d056ad409e",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-6",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f09b1c83575687039e8f133652d68224a89f205ea8b8a5d5d4fbd8dfeb28caf1",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "f09b1c83575687039e8f133652d68224a89f205ea8b8a5d5d4fbd8dfeb28caf1",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-7",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "ea1881ff7a28d89b7a6e1cdebdc57c54b817ee1e621a131ec189896c80a32e1e",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "ea1881ff7a28d89b7a6e1cdebdc57c54b817ee1e621a131ec189896c80a32e1e",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-8",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "343c44aea800445af2c0655574b307abfc3c9fef583c0e4d34dffe8537d6a6b7",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "343c44aea800445af2c0655574b307abfc3c9fef583c0e4d34dffe8537d6a6b7",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-9",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "56890ef14bc846ba42889a20cab6fb4ba93fe8cc51ae45f31cf5eb05c9a4f778",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "56890ef14bc846ba42889a20cab6fb4ba93fe8cc51ae45f31cf5eb05c9a4f778",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-10",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2dbcaf9c74bf4fa06ff150b6f53bd3c1b86980ca242047ec478025a346248d4c",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "2dbcaf9c74bf4fa06ff150b6f53bd3c1b86980ca242047ec478025a346248d4c",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-11",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "d470d8ac6a530a78c495097cfe87b03c2d3c2b768f1fc8e567da698d50df4718",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "d470d8ac6a530a78c495097cfe87b03c2d3c2b768f1fc8e567da698d50df4718",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-12",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "704ccaced91d01066808a2675c174a0781f834eac96db69c9db000761680e0ff",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "No offered query": 2
+      },
+      "prior": "704ccaced91d01066808a2675c174a0781f834eac96db69c9db000761680e0ff",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-13",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7ace5c58ed101d310083628343b737f6531b2c2e45b50aedd076e9cf705aa19a",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "7ace5c58ed101d310083628343b737f6531b2c2e45b50aedd076e9cf705aa19a",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-14",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "22c99de621fbf80aa883c9463b10a77d27e528d075f0c9a1e3bbb4f70cdd1a8e",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "22c99de621fbf80aa883c9463b10a77d27e528d075f0c9a1e3bbb4f70cdd1a8e",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-15",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b3d3a976ecaf07d03d1712afce972cfc6dcd82f42a14173fb24b24dceeeb4007",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "b3d3a976ecaf07d03d1712afce972cfc6dcd82f42a14173fb24b24dceeeb4007",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-16",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "735ae5113a26058e1846817dcbffb1b319b136e5f61097f751ef92d266b12c11",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "735ae5113a26058e1846817dcbffb1b319b136e5f61097f751ef92d266b12c11",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-17",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3cf0e1a11850fa0e0163e89a9e9e3755c2b49259a117b8f46580feb92b4082d2",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "3cf0e1a11850fa0e0163e89a9e9e3755c2b49259a117b8f46580feb92b4082d2",
+      "repaired": 0
+    },
+    {
+      "slug": "terra-18",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "8c23193f69044883e76c46b3ac6b9b2674047f6d835f3ab7efd525eadca0a7ad",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "25c637750beec93763c607a4233e8918bc8921a235a85c2023052d1a8abb2b27",
+      "counts": {
+        "A": {
+          "n": 69,
+          "accepted": 69
+        }
+      },
+      "errors": {},
+      "prior": "25c637750beec93763c607a4233e8918bc8921a235a85c2023052d1a8abb2b27",
+      "repaired": 0
+    }
+  ],
+  "scenes": {
+    "order74-A-terra": "217f0c04bb5aa107ea732883010dce90d2cc51efb829440ce98d0cc56e8013c6"
+  }
+}

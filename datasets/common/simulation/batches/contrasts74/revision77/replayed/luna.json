@@ -1,0 +1,681 @@
+{
+  "lane": "luna",
+  "attempts": 3240,
+  "verified": 3214,
+  "errors": {
+    "Rejected reading": 8,
+    "Unreachable pointer tool.draw-set.value": 11,
+    "No offered query": 7
+  },
+  "turns": {
+    "order74-A-luna": 3214
+  },
+  "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "raw": "a1196bfe53cb92c8d4e7b740e1e153faef1a78aa5c758f414010d860ee613689",
+  "packets": [
+    {
+      "slug": "luna-0",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "eb4f1dc86ba47d34b9e3cb60141b764458516b13067f36d700e322df7880ded7",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "eb4f1dc86ba47d34b9e3cb60141b764458516b13067f36d700e322df7880ded7",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-1",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "76f75c8bf0abf16c3493070356b8c2b2a211155978b90eb3dc94c347b3986aba",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "76f75c8bf0abf16c3493070356b8c2b2a211155978b90eb3dc94c347b3986aba",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-2",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c40fdaea940a08779eabfef1480a0f9363bbb17becf09cf2eb50d12b5a03d6fd",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "c40fdaea940a08779eabfef1480a0f9363bbb17becf09cf2eb50d12b5a03d6fd",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-3",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "ac7a240a139e3b1ff2a505cf3960e4d7bedc4a0ab16257a777cdb5dbf2e4ce9c",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "ac7a240a139e3b1ff2a505cf3960e4d7bedc4a0ab16257a777cdb5dbf2e4ce9c",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-4",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "cd19987857980a182fe79aafccaa7b35564e8fb402f23e3e46b8b5d63c6b6d64",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "cd19987857980a182fe79aafccaa7b35564e8fb402f23e3e46b8b5d63c6b6d64",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-5",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2cf5c7c0b670e02ac2e8e9deced001d3e09409d6cab32d59beb2d60212afcdd5",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "2cf5c7c0b670e02ac2e8e9deced001d3e09409d6cab32d59beb2d60212afcdd5",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-6",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f79a106426e873cdd1490e03c320a280d2bb8077d9e4ea99f78f360017ae2cf3",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "f79a106426e873cdd1490e03c320a280d2bb8077d9e4ea99f78f360017ae2cf3",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-7",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e4a9ae6a110be453f3fa45d30e2ec62498bc0f9ad78f489ca5d7a427ce04adc7",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 1
+      },
+      "prior": "e4a9ae6a110be453f3fa45d30e2ec62498bc0f9ad78f489ca5d7a427ce04adc7",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-8",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9c26ae27b2972a4f36a97c0cccab8872c67df429a3a6f31bf0330c24fea3aada",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 1,
+        "No offered query": 1
+      },
+      "prior": "9c26ae27b2972a4f36a97c0cccab8872c67df429a3a6f31bf0330c24fea3aada",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-9",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "cf1cff136c1add4f3784c8531fee8561d7a0d10ef099a03e38473025126c2a66",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 97
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Rejected reading": 1
+      },
+      "prior": "cf1cff136c1add4f3784c8531fee8561d7a0d10ef099a03e38473025126c2a66",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-10",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "af655c3ca1d69ccc7f7b9700df16ef0f69f8d082096fc7c9a1d4c803eb63d769",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "af655c3ca1d69ccc7f7b9700df16ef0f69f8d082096fc7c9a1d4c803eb63d769",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-11",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "86640a89344d700c8c13b3a4920467a3d23b45baecc9a6c0caada3b8ef291490",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 1
+      },
+      "prior": "86640a89344d700c8c13b3a4920467a3d23b45baecc9a6c0caada3b8ef291490",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-12",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7ecfd1d62e08ca1c309c2c07664559c618835828d46b173d5cbeb2fadb44f7c1",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "Rejected reading": 1,
+        "Unreachable pointer tool.draw-set.value": 1
+      },
+      "prior": "7ecfd1d62e08ca1c309c2c07664559c618835828d46b173d5cbeb2fadb44f7c1",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-13",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "40e3919c26ce6d71729fc4fddd306ec9b875d5b611346544cf1e6026957cbb70",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "40e3919c26ce6d71729fc4fddd306ec9b875d5b611346544cf1e6026957cbb70",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-14",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "539c859d6d42c9b0028553ed139a7a0747542ebc501bf10306ce65d200b11a04",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "539c859d6d42c9b0028553ed139a7a0747542ebc501bf10306ce65d200b11a04",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-15",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "eb7c5464bd8c0fcd12f692b9f5c38b09444e5ac9e3f337d34cdc27703731d0e0",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "eb7c5464bd8c0fcd12f692b9f5c38b09444e5ac9e3f337d34cdc27703731d0e0",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-16",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "d21d232eb9d72a2c98e057cb1e9a6d16965bf5ba3429683fdd1dedada7fe6faf",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "d21d232eb9d72a2c98e057cb1e9a6d16965bf5ba3429683fdd1dedada7fe6faf",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-17",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "81ad67826f08aa7a4b95f15a1a6690c114c78595cf966b650b46cac71ec1316d",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 1
+      },
+      "prior": "81ad67826f08aa7a4b95f15a1a6690c114c78595cf966b650b46cac71ec1316d",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-18",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "5e2ee89274e3563900903bcc9390f39d4a0f44ddd192dca044bc4223024d104c",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "5e2ee89274e3563900903bcc9390f39d4a0f44ddd192dca044bc4223024d104c",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-19",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "d1e87228bbb803be2c6d1accb977463da92ae906c529729668f80edd890cd0ce",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "Rejected reading": 2
+      },
+      "prior": "d1e87228bbb803be2c6d1accb977463da92ae906c529729668f80edd890cd0ce",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-20",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "075a9c038b4f8d5313c7993f5662328ce36989885ba26c88ccca250faf5c8259",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "075a9c038b4f8d5313c7993f5662328ce36989885ba26c88ccca250faf5c8259",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-21",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8cf3e94c5fb537b25899d5f83690aeed7ebe9718b985ab7f81d1ec488109bfb1",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 2
+      },
+      "prior": "8cf3e94c5fb537b25899d5f83690aeed7ebe9718b985ab7f81d1ec488109bfb1",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-22",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e5f9f261cc45df3d462a7789d6f63a19130ab2d30cddc093f94804448a6bc8a4",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "e5f9f261cc45df3d462a7789d6f63a19130ab2d30cddc093f94804448a6bc8a4",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-23",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "25aa2bcf95442e1647518de8ab5b0431665a6eb8f391e57c4fda19f06f5b836e",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 95
+        }
+      },
+      "errors": {
+        "Rejected reading": 2,
+        "Unreachable pointer tool.draw-set.value": 3
+      },
+      "prior": "25aa2bcf95442e1647518de8ab5b0431665a6eb8f391e57c4fda19f06f5b836e",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-24",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b5da750af7710f7a457fdf855874cd96e3082c472c5e5968c6e0cf980340a48e",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "No offered query": 1
+      },
+      "prior": "b5da750af7710f7a457fdf855874cd96e3082c472c5e5968c6e0cf980340a48e",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-25",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "09b98223bddd0f602cd7b3ea903b1b20f0b9eba42aafa07aeaba464a826317fd",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Rejected reading": 1
+      },
+      "prior": "09b98223bddd0f602cd7b3ea903b1b20f0b9eba42aafa07aeaba464a826317fd",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-26",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c8be79107e33060b08572fcfc5798e464ee79c1a8e92b45d7f6cca7159a62e4a",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "c8be79107e33060b08572fcfc5798e464ee79c1a8e92b45d7f6cca7159a62e4a",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-27",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3f230f836866b4de690f0f5a2ec9b572878b3bc8ae438cfe4d82a9bf83b04089",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "3f230f836866b4de690f0f5a2ec9b572878b3bc8ae438cfe4d82a9bf83b04089",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-28",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "6e8f1d61aa133eea7e5bb466fe14d043d62e399b1b7c3d5609d6637c59782974",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "6e8f1d61aa133eea7e5bb466fe14d043d62e399b1b7c3d5609d6637c59782974",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-29",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8c58c24ff4f058389d2036cd9dc8734c5466cf4dd8e6d557103fc4d9a9111394",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 99
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 1
+      },
+      "prior": "8c58c24ff4f058389d2036cd9dc8734c5466cf4dd8e6d557103fc4d9a9111394",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-30",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b6ae7c5e7c1fea1e3c9b4532fc7bc231d98bba6a2f0799ce33630e9e930c0b0e",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 100
+        }
+      },
+      "errors": {},
+      "prior": "b6ae7c5e7c1fea1e3c9b4532fc7bc231d98bba6a2f0799ce33630e9e930c0b0e",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-31",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2d38ea56c6da87e0ef3c9268baf26dcef2dd92e4c88685fac7795e6822f6a965",
+      "counts": {
+        "A": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "No offered query": 2
+      },
+      "prior": "2d38ea56c6da87e0ef3c9268baf26dcef2dd92e4c88685fac7795e6822f6a965",
+      "repaired": 0
+    },
+    {
+      "slug": "luna-32",
+      "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+      "sourceHash": "b34b4856c277ea940dc2b1984c203793e216eda5b114e8a94bf072f6c80ca250",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3eced4b01a8ea7ae2e00a114508802e76cd44adbd663e509b26982e75d5f4750",
+      "counts": {
+        "A": {
+          "n": 40,
+          "accepted": 40
+        }
+      },
+      "errors": {},
+      "prior": "3eced4b01a8ea7ae2e00a114508802e76cd44adbd663e509b26982e75d5f4750",
+      "repaired": 0
+    }
+  ],
+  "scenes": {
+    "order74-A-luna": "3ec61d15fb412ea09c8864b51fe1c7a227460a80dba92e98eac90c2f7afa395b"
+  }
+}
