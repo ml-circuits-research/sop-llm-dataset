@@ -29,3 +29,13 @@ The independent typed replay in `tools/simulation/lookup41/check-plans.mjs` ran 
 | Compound | 7,476/7,480 | 2,336/2,400 | 60 overlaps and four ambiguous grey references after drawing a grey arrow |
 
 This replay provides typed values directly to the editor. It does not measure whether an author expresses the plan unambiguously, whether the SOP reader exposes the right phrase, or whether a policy predicts the calls. Those checks belong to subsequent admission and evaluation. Relative and near-name experiments use separate archives and reports.
+
+## Close labels on matched boards
+
+[neighbours.jsonl.gz](neighbours.jsonl.gz) keeps the parent of each qualifying training row. Each of the 1,429 original boards with a successful typed program and an explicit target name contributes two new boards. Of those pairs, 1,184 have multiple intents and 512 include an arrow. These groups overlap.
+
+Both boards in a pair request the same new name. The second board exchanges the name and a very similar name between the target and an unrelated node. The correct physical location and object ID both change. Of the pairs, 696 also reshuffle object storage. Other instructions retain their original referents. The labels differ by one character in 286 pairs, share a five-character prefix in 286, share a five-character suffix in 286, or share the first or last word in 286 and 285 pairs respectively. The generator excludes words already in node labels or rename values in the active single, compound and relative allocations. These are training variants and the names appear in both siblings.
+
+The `neighbour` field links to the original row and identifies the pair arm, design, affected intent and hint indices, and the distractor ID. Keep the pair and source in training together. Both arms still require independent execution during admission, as moving a label between nodes can change layout constraints or affect later searches.
+
+Run `node tools/simulation/lookup41/neighbours.mjs` in wireVM-webmeet via pworker to reproduce the allocation. Job `gpu-305b79e1d038` wrote 2,858 rows with uncompressed SHA-256 `43ff5660d577c02ee577e225ce2794357bea5944cfc21764530397bd8ff3f57a`. The related `labels.mjs --neighbours` audit reports how many paired origins retain both arms after admission.
