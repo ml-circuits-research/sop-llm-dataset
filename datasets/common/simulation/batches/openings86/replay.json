@@ -1,0 +1,109 @@
+{
+  "parts": [
+    {
+      "counts": {
+        "knowledge": {
+          "total": 40,
+          "ok": 40,
+          "changes": 0
+        },
+        "interview": {
+          "total": 168,
+          "ok": 168,
+          "changes": 0
+        },
+        "greet": {
+          "total": 155,
+          "ok": 155,
+          "changes": 0
+        },
+        "catalog": {
+          "total": 496,
+          "ok": 496,
+          "changes": 0
+        }
+      },
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "source": "399696e23c06a92891675b10bc9972d696daabc7684acd51ebdb8e38bc32b22d",
+      "raw": "0741023817e38d3176ae7e13c0aedb3e0651400e89e9af79f174c126ff459e05"
+    },
+    {
+      "counts": {
+        "knowledge": {
+          "total": 39,
+          "ok": 39,
+          "changes": 0
+        },
+        "interview": {
+          "total": 179,
+          "ok": 179,
+          "changes": 0
+        },
+        "greet": {
+          "total": 144,
+          "ok": 144,
+          "changes": 0
+        },
+        "catalog": {
+          "total": 497,
+          "ok": 495,
+          "changes": 0
+        }
+      },
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "source": "399696e23c06a92891675b10bc9972d696daabc7684acd51ebdb8e38bc32b22d",
+      "raw": "1badf49469f3757e6a31a4da7729c47b4d9ca243a4ff148a54c1e6a58acd8eeb"
+    },
+    {
+      "counts": {
+        "knowledge": {
+          "total": 39,
+          "ok": 39,
+          "changes": 0
+        },
+        "greet": {
+          "total": 149,
+          "ok": 149,
+          "changes": 0
+        },
+        "interview": {
+          "total": 174,
+          "ok": 174,
+          "changes": 0
+        },
+        "catalog": {
+          "total": 497,
+          "ok": 497,
+          "changes": 0
+        }
+      },
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "source": "399696e23c06a92891675b10bc9972d696daabc7684acd51ebdb8e38bc32b22d",
+      "raw": "b62a8bcf416213a1a474c5f16f5ad8d8bc6095504321cb165ab6dba1699c56dc"
+    }
+  ],
+  "accepted": {
+    "knowledge": 118,
+    "interview": 521,
+    "greet": 448,
+    "catalog": 1488
+  },
+  "excluded": {
+    "Excluded repeat": 2
+  },
+  "attempts": 2577,
+  "raw": "679bac8baed2d584eda9d55b85e6a2776b59844aab1be29a3b49776dd12b8ad8",
+  "scenes": {
+    "earlier": "f15f774c52c9bcf2b3f9c7dd299284eae7be6110153dc8168209bda88d122f76",
+    "catalog": "f38c36965965b6ebd7e417f6afad39dd4b747867a2b8abfe7ec5ab84bc533134"
+  }
+}
