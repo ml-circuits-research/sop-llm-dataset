@@ -1,0 +1,1289 @@
+{
+  "lane": "contrast",
+  "attempts": 6000,
+  "verified": 5323,
+  "errors": {
+    "Unreachable pointer tool.draw-rename.name": 525,
+    "No offered query": 83,
+    "Conversation length mismatch": 61,
+    "Unreachable pointer tool.draw-set.value": 3,
+    "Rejected reading": 4,
+    "Missing author wording": 1
+  },
+  "turns": {
+    "renames86-4": 1023,
+    "renames86-3": 999,
+    "renames86-1": 1002,
+    "renames86-2": 1024,
+    "renames86-5": 1022,
+    "renames86-0": 1011
+  },
+  "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+  "raw": "b500c38ef2a49dd08074c3384c981a12a6b5de63f666c9f0176a8156cc93fe29",
+  "packets": [
+    {
+      "slug": "contrast-0",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "a9f7c9eca8ae3f62eb3c01a94c3e7b9d072011730c01db288e4c84a351c8ea29",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3ffed79282ade8ca0b143aefe11999a91e4873655c17ebeff88f1c26b5971de7",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 98
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 2
+      }
+    },
+    {
+      "slug": "contrast-1",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "5d417629ff70d2e992b04dbdfbcb20fcea73f0490a84d5255b46973c5604272a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "6c670925205d45988dc3d1b174e9d95b488a6aa59a49c58f8e1294140ab4a607",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 75
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Unreachable pointer tool.draw-rename.name": 12,
+        "Conversation length mismatch": 11
+      }
+    },
+    {
+      "slug": "contrast-2",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "c3a75f0648123ae124019551ceaa5e545bc06b3a0ed19b4eb8e26e59efef9f54",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a94d198b27c7d0a721815c91ae67063b397ae83eee3e6aab54bd63630f0a5c3c",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 89
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 11
+      },
+      "receiptCorrections": [
+        {
+          "offset": 12360,
+          "from": "",
+          "to": "}"
+        }
+      ],
+      "firstAttempt": "2998c114307784b4377571731949b5c2d47aaeb82e87540ba829b7a47266c258"
+    },
+    {
+      "slug": "contrast-3",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "6c179aa61e46b5dac7122b2a7f83e0f6ffd266228304166ee843850ecef65939",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b455d37395acb73549fea4f2ec049ab5cf1cdc6e13fe6c5a4e04d77f3d1340e6",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 93
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 7
+      }
+    },
+    {
+      "slug": "contrast-4",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "8e229e21c23d7d485880c2e9c931286a83f5ccae5fc9e464436bee367d7385bc",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "93ac3d8c3bd1cedc894fe51c49f793724431dcd43c254439e3f6712850ed17ba",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 84
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 13,
+        "No offered query": 3
+      }
+    },
+    {
+      "slug": "contrast-5",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "e7d62f3f0b6584e6c53bdec4b82200973d058ba2e06f4cff92a1d46223a7f352",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "753a0018705e78574139c52ba2f5dfe75d8de89b5eb7d9b3a1263990ca875ca7",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 91
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 9
+      }
+    },
+    {
+      "slug": "contrast-6",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "4c28782db5d79db7b21b001b12c5fe4450100e6be52e015134125594a9897e05",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "84c877da9b34a39ec7891e9bc25689fb101ebebc5a345bfefcbd0ba3c6cb5a85",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 93
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 5,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-7",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "6d59f647b8e02087541a9f3522cac799cc5998b3869358efd3161270af445d3c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a0c72881cb673e18a8a77fa2277023b63dbcc0210e01cf0d0ed290af8f4e23eb",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 89
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 11
+      }
+    },
+    {
+      "slug": "contrast-8",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "bc33aef45b5e6e94bc4aa52f7df63817077f12e94ee3371e69fe61e923366834",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b0dfd892a139823376e022c41b73f32c4611d11beea3e6a285c90d0ee95438b3",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 91
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 8,
+        "No offered query": 1
+      }
+    },
+    {
+      "slug": "contrast-9",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "68e9ab128de1a9cef12aa680a09bd2340b34ba67e52d3cf14b0646aa3967a749",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a43acd5fda85606d8d7b75dc7c9a11b98fd8cc99dd3417bda0c0012a86c24364",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 88
+        }
+      },
+      "errors": {
+        "No offered query": 4,
+        "Unreachable pointer tool.draw-rename.name": 8
+      }
+    },
+    {
+      "slug": "contrast-10",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "6cd5cb8b4f48755eb039d221d48e2f0f0465bfb1f0e18c9bfd355dcd2cd96996",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "878affabceeea815f4790a506498d1166019844c2622778ad94c2a3061a4edc3",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 87
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 13
+      }
+    },
+    {
+      "slug": "contrast-11",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "c91165daed0af091cd04d1406930da5f90cafedd03dd1e782282e60e9c30357c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8d3f552dfc38974373df13966909ab0fb0cdb21be9a32c6df3fbf4b66c1bfdbe",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 80
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 11,
+        "Conversation length mismatch": 7,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-12",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "632b13f1821641a8c2f244e2d76445e22bdd221792465bb4a5dd97f0838df599",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b717592cf30163e9a1a431f598ea740c4b57ac8e5eca6024392606b5c2d73452",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 93
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 4,
+        "No offered query": 3
+      }
+    },
+    {
+      "slug": "contrast-13",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "334ce8c30c6aeed444676e3ca3e863bced749554df16b96050fceedb172ff231",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "0b6859f6c91c9a20d3b99aa486371ed4430ee5ac036ecf77587aa769d9dc2f45",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 97
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 3
+      }
+    },
+    {
+      "slug": "contrast-14",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "4dff49c333b8d941dc2d0fc884ad4adc6104c23b0f2e6bcce47a6e053551d5f2",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a89f8c018a39913bca7bfc34476349192ef8465b6635f95384a3aef56b6f4922",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 77
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Unreachable pointer tool.draw-rename.name": 7,
+        "Conversation length mismatch": 15
+      },
+      "receiptCorrections": [
+        {
+          "offset": 15296,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "contrast-15",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "04d069a5b6bf4ab1757fe2c0a1f8acd4ead93cdbd9eb926ec01f3394b641730b",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e4537cfe5720946df8a12f5e574c8d54d8dd7cdc76f90602d561f81d07cce333",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 92
+        }
+      },
+      "errors": {
+        "No offered query": 5,
+        "Unreachable pointer tool.draw-rename.name": 3
+      }
+    },
+    {
+      "slug": "contrast-16",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "d4436e9d022367a74bd74abdedfd20c94b604915d7a46b7790950a5f62487687",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4e28767a3aa26db8d98613cd695673a6a5bf22049ad1f835fafa9d54b9338acb",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 88
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 12
+      }
+    },
+    {
+      "slug": "contrast-17",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "e0e4928bf2039a19cc1084bf051c5dbda48fbbcd7b77b92262e103f197f54c5f",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "07ff0967a44b05637203881c44c9f33ebf9d57601484a98d5d92db6a93cf0ff9",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 83
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 12,
+        "No offered query": 1,
+        "Conversation length mismatch": 3,
+        "Unreachable pointer tool.draw-set.value": 1
+      }
+    },
+    {
+      "slug": "contrast-18",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "43ff31490e6e81e908fae679281035251d112b415318ca90dc071d8703e68bc7",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4ec330454a5f4adad87bd60e9c90d395e0590bdf154f41f3dafe42038e0cb093",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 85
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 11,
+        "No offered query": 4
+      }
+    },
+    {
+      "slug": "contrast-19",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "170f70ba3e8b3a541ac798a5f03f8f777e9a5d503f1c6279af60087e292c9691",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "5c88551d08eccf61e2f7289f082f4b731b7bedb678da2c26dde5c4026849de11",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 88
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 12
+      }
+    },
+    {
+      "slug": "contrast-20",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "0f0cd5cba3b92d7a7749f24a7d5143c8684c76d45cf505b9fe5dd433961de8c9",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2d980eb323134676b73ccf0ee2ef610cae2cdeab11161c29e3f5f3b6c9e10b16",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 82
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 7,
+        "Conversation length mismatch": 9,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-21",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "fa623047ce80449bf21c0214c20f68be5333e82998851e06339244fdaa81605b",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e33537a68dc8c456dbbb71d93cfe09e11de280b17868eb6db24a89abee608f12",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 84
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 9,
+        "No offered query": 7
+      }
+    },
+    {
+      "slug": "contrast-22",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "72351ac950e571d648b3df1ee58e92871791a25b429b09ccc5bf01a1097ae25b",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9e1ce3886319cb90e1a24eada92ce1febda649594257b64fdeafa1d397db4f7f",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 92
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 7,
+        "No offered query": 1
+      }
+    },
+    {
+      "slug": "contrast-23",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "64a38231766dacdec1d4cb58d801abd27e4547e5d3ba7fa20fe4e90731394d7d",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "768759ac3c27ae7e29567fe2a691c3b2ddd15b09903e24099b7498a2a6d4322c",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 93
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 7
+      }
+    },
+    {
+      "slug": "contrast-24",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "60b8b9b13dca7a2c111cbceeafa254d62c87fc687ad0a15cf3b3ac152451871a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "769721bf80da657f1482fa2bb31d85beb48b5dad835ec1de258abfa58d715e0d",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 94
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 4,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-25",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "0be4a0a5284dc4f73ba1b649123d64bc3185571033daf30a0e6a2e0ba81f2b42",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "23459323813588b403a6f09ef2f47241ceaac4b58b07971a8ee806724dc1b577",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 14
+      }
+    },
+    {
+      "slug": "contrast-26",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "f502325da5ee5b3f04d14f48466e61822c2d1b32bb20d9d7d858f615549b1bf0",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "bc9b82d0e4d9487f3dd3bce112601552c4d2ec93f59a4203423a4608c6c8e7a4",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 81
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 19
+      },
+      "receiptCorrections": [
+        {
+          "offset": 11715,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "contrast-27",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "bf5b2ff1b4ed1c3ecca1563103e4afa9440b34a0ab947af1198c2032703ff380",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4369241f77c1468d0bb16506c9cddd2bc77851f5eb764652e42b0fe884fafb1d",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 94
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Unreachable pointer tool.draw-rename.name": 5
+      }
+    },
+    {
+      "slug": "contrast-28",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "f95ee0cbeda4cc2039fd3432ad13337b40c1745085c5dc728ca128769b2f7245",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3b53dc13c991898ff537aefba3dc8af8cb2c7b3acbd06044e838ec8f6e1c2357",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 75
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 12,
+        "Conversation length mismatch": 13
+      }
+    },
+    {
+      "slug": "contrast-29",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "a795bc05c5c36cebf19fea4025570e261251c036832be9207cb7be1149baaf55",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3ba30389c690fbb97907acbaac1b94ddf623325dd76d7e61ff03074259c2c3a4",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 13,
+        "No offered query": 1
+      },
+      "receiptCorrections": [
+        {
+          "offset": 13493,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "contrast-30",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "3fc44f11602123854b3cb56f36300626d025c961d60acebe69b370af45f1648c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2a069f6d21e9e09cf151d094593c8358bf5baa718d64f4d44b1f04feffe8893b",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Unreachable pointer tool.draw-rename.name": 12
+      }
+    },
+    {
+      "slug": "contrast-31",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "a97828e55f02a29f70948386f4aa871d69511de17cbeb99ff31c6a7df321586d",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "78db1f348e871eb6a74beaee223eb8ee6a4b24a5a73500ddb37f8361a652d171",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 94
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Unreachable pointer tool.draw-rename.name": 4
+      }
+    },
+    {
+      "slug": "contrast-32",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "b6b1cd02372f2c543971cb355ac42ea39b3f04e23e99e6fcafbd0395078dd980",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "662ac06b4f71592015d39b0352ed2c201fe24d18d54693b9b16dd4d9792b07f0",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 90
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 10
+      },
+      "receiptCorrections": [
+        {
+          "offset": 11113,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "contrast-33",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "65e17d35c766829785f999e1dde1adda94ed6ad991931535363afb12567e7043",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8de19f88d9079ced94b081dd2b6833d7847059132cf812765a380b21ce6092c3",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 96
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 3,
+        "No offered query": 1
+      }
+    },
+    {
+      "slug": "contrast-34",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "d7c3d3e4e181aad3ff75df3acd1bc3395cc51e29e5452a0cbc977101d4bda135",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3c4a86339342ebf2cf8236e6e4119aaba745d569288d3be6e7ebab221a9c49c0",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 88
+        }
+      },
+      "errors": {
+        "Rejected reading": 1,
+        "Unreachable pointer tool.draw-rename.name": 9,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-35",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "1e1ce39596867403bdcf8aa53b8515d5e53a5298c1d202134f8745f1a773b706",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "05b04c67235a95e80ccacb05aae927cfdd4f412ca4591ba793d6a14480abf38b",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 92
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 6,
+        "No offered query": 1,
+        "Unreachable pointer tool.draw-set.value": 1
+      }
+    },
+    {
+      "slug": "contrast-36",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "e351ce0842048c804f3d6810e0454bde15ad04d13c30624a8a7a701f11bf0ba9",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f6de00c6c4a2dc2743228c962c44df9d894fe2a88e4031456f83dbf732d2a670",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 94
+        }
+      },
+      "errors": {
+        "No offered query": 5,
+        "Unreachable pointer tool.draw-rename.name": 1
+      }
+    },
+    {
+      "slug": "contrast-37",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "f94d05cb699cb8e76eab904068711f45448bb851e7bf9f340e0c5effcf786d8b",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "095e6cb445b14213652d6d50365444387ca4a41e3657d4db86de827b7f2bf62f",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 92
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Unreachable pointer tool.draw-rename.name": 7
+      }
+    },
+    {
+      "slug": "contrast-38",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "715d82161bdf187f38958457ded28509fc53eb4a87fcf704c14b368bb6ef62d9",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "fc8100de9c2f85a94006a1551d51b8992a12715897dc2c067f6e954e2847c516",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 84
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 13,
+        "Conversation length mismatch": 1,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-39",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "9d567b3e1e76936b2bd32f2adba4fa07216c70c2fef4d6543783da7d7cbf3c6e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f9cadf1eef88d5cbaa6632f21300d80a71542f25113b7f0b5b55034cad612b5c",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 92
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 8
+      }
+    },
+    {
+      "slug": "contrast-40",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "c71a08fc77277973cbc62ba7cad005c955d9a6fba10e7af73823f2aa47f3bb61",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "bb779021be72870d2fe0f9a32dccfc2350093bd8602cfbad1137f1ba319e69dc",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 91
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 8,
+        "No offered query": 1
+      }
+    },
+    {
+      "slug": "contrast-41",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "87e8b963dac9fe1eb22684f02a38937b35da71e1ada6818dca2021ba5277781c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a66db11af62b1b99ad90bf77d30ca42c0b49324620fe4cb29996440a842beb36",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Unreachable pointer tool.draw-rename.name": 12
+      },
+      "receiptCorrections": [
+        {
+          "offset": 12178,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "contrast-42",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "b4424e4cd005107b44060d84e7b50a66dda7a594aa152a69f85ebf5e0c376348",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "69696f565516ded62e2581a4e12471b69408a112d207f59de8ccf5b76368f045",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 93
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 5,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-43",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "5dcc1341e749f858b91fba14aa82e15e216b2c495c7957a5ab8f0ab3b1612f60",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "98fcb2a7b4c6e8f65f78936fe61fa13a6ffa9f0cc23274b2c29e5480b3631250",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 91
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 8,
+        "No offered query": 1
+      }
+    },
+    {
+      "slug": "contrast-44",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "54cb60cdfd3f97a755192801002fcfc4dcb318b4d98e6d05e7f4bd8e7096f1c2",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "187c748d7d0c1bd1afbcdb840719edc7a886add0035f65766b59b8a9285c0d2d",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "No offered query": 9,
+        "Unreachable pointer tool.draw-rename.name": 4,
+        "Conversation length mismatch": 1
+      }
+    },
+    {
+      "slug": "contrast-45",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "2cc3ced8384f4d752bd3db68e7d6ddf2f28d403798e990e86d8005e26cbcfdd8",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7c243edf2a1cce30f12acf1cad9426a7c10eb6015f459cfd3fc74d138a3c3f22",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 91
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 7,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-46",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "595b1896289773e8e9de418eb6efca6ba60b72bf9649933ff1543179e9053db5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "1b30363d55d3df83288402bfdcab4d80942c79c5aae4f46ea70f2bcc5dd7780a",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 12,
+        "No offered query": 1,
+        "Missing author wording": 1
+      }
+    },
+    {
+      "slug": "contrast-47",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "4d056760f53d245cbfb4c43e8a9f2e13449f213caf23a23f48331bc27b771a61",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "a3743c55ef184eea189613b525c4cf652d66233c5c3a9cf071326535a738b13a",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 89
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 10,
+        "No offered query": 1
+      },
+      "receiptCorrections": [
+        {
+          "offset": 13470,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "contrast-48",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "ad0d985bcb58a6d6afa47151fffc5273c609316c645c175b6f982460c46281f2",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9956b6adab57edc9700932bfd1a839080207ff31712c1639830ae0bd147abce4",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 13,
+        "No offered query": 1
+      }
+    },
+    {
+      "slug": "contrast-49",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "83f5caeaf534d5b40f7205750c41206b7347c7bfd9c8c2afb64d4c7f952d12a9",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "5ae6cdcd0c3dc4dd4b5d790e5951d089e1f446af2dc3e17f4c357d39480d509a",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 89
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 11
+      }
+    },
+    {
+      "slug": "contrast-50",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "1c6cf5cec0c98d93044faf438b50a92652258a7c8f6b659c61fca6ebc963486c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9ab2687c9cffbada5c0dd2bd82903fe0f6acb028ec9402e21381cd072b5873c3",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 89
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 11
+      }
+    },
+    {
+      "slug": "contrast-51",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "f5da316388f322b48eb40c5519df0f3a9656690dbec42f3f66527b766d836cae",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b32f3e7b24a081947af43f537003e5f02aa0e157fbd66695087d2395d834e552",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 91
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 7,
+        "No offered query": 2
+      }
+    },
+    {
+      "slug": "contrast-52",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "a9b0d46625868d9439f0cf6f93be2d5815f544a14704ea4b4c3489c6239cd10e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2650621ec74c931b0b0010f1390ebbd675d101f1a872862f7c1992459b75ad66",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 90
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 10
+      }
+    },
+    {
+      "slug": "contrast-53",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "6c9331d61d45503c7f240b2359ca433695e64262e85fdfd6711758e986c441cc",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3d4da87bbffcd1e0d4d65eca88e2617594fbe1066825f48b173e1aeddee33de3",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 86
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 14
+      }
+    },
+    {
+      "slug": "contrast-54",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "b4533e0d85cd144086a01002dd2195a086a38dcfbf7483f15191b18990919abc",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "49f460a376f05639b5bf0c8686ca94644c2420a67892f7eb9269a49125bb8c26",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 92
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 5,
+        "No offered query": 2,
+        "Rejected reading": 1
+      }
+    },
+    {
+      "slug": "contrast-55",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "ca031a2407197d17b026d133d23b19b215be341acdf9fec993032d97d3fcd0b7",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "154c358d3ac98edb067d8ec8597160c673d0f7d145fde70c6fa0f24cbb3ced9a",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 96
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 4
+      }
+    },
+    {
+      "slug": "contrast-56",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "18172c65f325f280d6f2c83c6ee8613923dc60e75c3ac2f20b226b8873509e53",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "be376caa249324a419e905c4b2784e9e7cf861d21b6d201cf00acfceb920323a",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 89
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 11
+      },
+      "receiptCorrections": [
+        {
+          "offset": 12846,
+          "from": "",
+          "to": "}"
+        }
+      ]
+    },
+    {
+      "slug": "contrast-57",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "f80f8d58c4ba104d3747cffbbb41f29f43661c61eb9cde764a382f1c6f5889fc",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "074a956439b7a72b302ce45424fc839f38b3c1da5cf6a3ad2bc6440b9be6c12d",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 93
+        }
+      },
+      "errors": {
+        "Rejected reading": 1,
+        "No offered query": 1,
+        "Unreachable pointer tool.draw-rename.name": 5
+      }
+    },
+    {
+      "slug": "contrast-58",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "9ecaea2d7822815d98a71b1e735b633832bedab49931c5c20386a7a457c04cc4",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3daf651994a492abc2c8e1af4a97f3c73e10ed667a0c9b49559ef52fe7924f8f",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 84
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 15,
+        "Rejected reading": 1
+      }
+    },
+    {
+      "slug": "contrast-59",
+      "plans": "b9bb3315af22b26546d3731ceb6b30ea87c0ed25b8898efe3068e2a1e999fe4f",
+      "sourceHash": "e970a1cff3e85aad33509fb019b6ee4ecb9d90ef6988a6a1519ab63cddf1ebee",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7a8cd750f0f165a25295cc52bc0a75a479eae75140b58f1afc8401ac1a55b3ed",
+      "counts": {
+        "R": {
+          "n": 100,
+          "accepted": 89
+        }
+      },
+      "errors": {
+        "Unreachable pointer tool.draw-set.value": 1,
+        "Unreachable pointer tool.draw-rename.name": 9,
+        "Conversation length mismatch": 1
+      }
+    }
+  ],
+  "scenes": {
+    "renames86-0": "622fae31fad15437359b92a76715b4a189e76ff4c22d0dafa10097dbf8714108",
+    "renames86-1": "6b7bb660968aab6375a3c616f5a1db9f21f6d86bcc119bec6c30dd4aaa01b8a8",
+    "renames86-2": "ff7d2de49b14f06688cbf047015f3f2006ec98f60de38c780444c38f512fa081",
+    "renames86-3": "094b2e00414de834bdd1697a6c86eaa9d320a5efd72baf83a143d99a26aa5d1d",
+    "renames86-4": "989d4699391755959d89fde4f4535cde38cb04e14e3e96376b5d109fcb86431b",
+    "renames86-5": "bc50dd7b5bfcbdd6d032c532fa99a539a5f0014c150985d1d56a6c7f2845228e"
+  },
+  "openings": {
+    "assistant": 1760,
+    "board": 1787,
+    "visitor": 1776
+  }
+}
