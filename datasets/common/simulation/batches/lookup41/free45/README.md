@@ -16,3 +16,7 @@ In [training.jsonl](training.jsonl), `source` names the archive below and `origi
 For a reproducible random sample, consider only rows with split `train` in table order, with ten remarks followed by ten inspections for controls. Within each stratum sort by ascending SHA-256 of the UTF-8 string `free45/` followed by the original ID. Skip parents already selected in any stratum and stop at the listed quota. The resulting 112 parents, origin IDs and messages are distinct.
 
 All assigned phrases and literal values occur verbatim in their message. The 35 arrow intents include both endpoints. The source programs anticipate 223 unique matches, six missing references and five ambiguous references. The ten remarks request no edit. These are intended outcomes only. Visible phrases may still be inaccessible as SOP arguments, some edits may fail or have no visible effect, and human wording can leave the intended order unclear. The records await SOP reading, executor replay and admission. No model predictions were measured.
+
+## Executor replay on 22 December
+
+[Receipts for every attempt](receipts.jsonl.gz) supersede the pending status above. The corrected portable rVSS reader (module ddde3b428b09) supplied the SOP values. The real executor reached the assigned result for 90 of 112 messages. Twenty had an unavailable description, one operation would overlap two objects, and one rename value could not be selected. These remain training candidates. None of these 112 messages entered the earlier lookup or authored fits. No policy was scored here.
