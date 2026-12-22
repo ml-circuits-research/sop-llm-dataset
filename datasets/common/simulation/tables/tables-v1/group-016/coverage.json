@@ -1,0 +1,146 @@
+{
+  "batch": "group-016",
+  "split": "train",
+  "policyDecisions": false,
+  "answers": 432,
+  "failed": [],
+  "recovered": [
+    {
+      "visitor": "table-009",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "science",
+          "extra": "science"
+        }
+      ]
+    },
+    {
+      "visitor": "table-013",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "movement",
+          "extra": "movement"
+        }
+      ]
+    }
+  ],
+  "reader": "2c0701c07a8db28c913ebcc84bd2aa75431a1daf0bd8163b318f637867358269",
+  "lengths": {
+    "unspecified": {
+      "total": 216,
+      "words": 9744,
+      "short": 51,
+      "medium": 109,
+      "long": 56,
+      "matched": 215
+    },
+    "high": {
+      "total": 108,
+      "words": 4834,
+      "short": 25,
+      "medium": 56,
+      "long": 27,
+      "matched": 106
+    },
+    "low": {
+      "total": 108,
+      "words": 4839,
+      "short": 24,
+      "medium": 57,
+      "long": 27,
+      "matched": 105
+    }
+  },
+  "assigned": {
+    "matched": 195,
+    "opposite": 8,
+    "missed": 13
+  },
+  "unassigned": {
+    "unexpected": 52,
+    "noDirection": 164
+  },
+  "secondary": {
+    "unexpected": 223,
+    "matched": 197,
+    "opposite": 95
+  },
+  "byLength": {
+    "short": {
+      "unexpected": 10,
+      "matched": 41,
+      "noDirection": 41,
+      "opposite": 1,
+      "missed": 7
+    },
+    "long": {
+      "matched": 52,
+      "missed": 1,
+      "noDirection": 38,
+      "unexpected": 18,
+      "opposite": 1
+    },
+    "medium": {
+      "noDirection": 85,
+      "matched": 102,
+      "opposite": 6,
+      "unexpected": 24,
+      "missed": 5
+    }
+  },
+  "byVisitor": {
+    "table-016": {
+      "unexpected": 6,
+      "noDirection": 20,
+      "matched": 25,
+      "opposite": 2,
+      "missed": 1
+    },
+    "table-015": {
+      "matched": 27,
+      "noDirection": 21,
+      "unexpected": 5,
+      "opposite": 1
+    },
+    "table-014": {
+      "noDirection": 20,
+      "matched": 24,
+      "opposite": 1,
+      "unexpected": 6,
+      "missed": 3
+    },
+    "table-011": {
+      "matched": 26,
+      "unexpected": 8,
+      "noDirection": 18,
+      "missed": 2
+    },
+    "table-012": {
+      "matched": 26,
+      "noDirection": 21,
+      "unexpected": 5,
+      "opposite": 2
+    },
+    "table-009": {
+      "opposite": 2,
+      "matched": 20,
+      "noDirection": 23,
+      "unexpected": 7,
+      "missed": 2
+    },
+    "table-010": {
+      "matched": 23,
+      "unexpected": 7,
+      "noDirection": 23,
+      "missed": 1
+    },
+    "table-013": {
+      "missed": 4,
+      "matched": 24,
+      "noDirection": 18,
+      "unexpected": 8
+    }
+  }
+}
