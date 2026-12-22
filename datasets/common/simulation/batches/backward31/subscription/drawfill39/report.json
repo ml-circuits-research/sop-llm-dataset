@@ -1,0 +1,332 @@
+{
+  "contract": "5de9ad497c3b0f66a062a6cc4cfd36338cb276d2618b89fd36dfa3cc2be4a4f4",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "menu": "3d28ebd6e653fa402a98ebd0df70f3391049d240884c293cdcb724beb066e043",
+  "briefs": "1694f010a3e74da51d4b5d61fa7274f4290a3c1fd3dda33ac0888cc727ca40c5",
+  "drafts": "6aa56a19ecf73fb2c546e77e9f46c9bd09232f0ca9b737d4dd83d77b8f7adeb5",
+  "semantics": "Unjudged author labels. Verified pointer reachability, scene, focus, pending question and exact reply.",
+  "worlds": 119,
+  "plans": 76,
+  "totals": {
+    "accepted": 115,
+    "failed": 3,
+    "procedural": 1
+  },
+  "operations": {
+    "tool.draw-at": {
+      "attempted": 2,
+      "accepted": 2
+    },
+    "tool.draw-bend": {
+      "attempted": 11,
+      "accepted": 11
+    },
+    "tool.draw-find": {
+      "attempted": 2,
+      "accepted": 2
+    },
+    "tool.draw-inspect": {
+      "attempted": 1,
+      "accepted": 1
+    },
+    "tool.draw-move": {
+      "attempted": 1,
+      "accepted": 1
+    },
+    "tool.draw-remove": {
+      "attempted": 3,
+      "accepted": 3
+    },
+    "tool.draw-rename": {
+      "attempted": 1,
+      "accepted": 1
+    },
+    "tool.draw-set": {
+      "attempted": 59,
+      "accepted": 56,
+      "failed": 3
+    },
+    "tool.draw-shape": {
+      "attempted": 5,
+      "accepted": 5
+    },
+    "tool.draw-shift": {
+      "attempted": 9,
+      "accepted": 9
+    },
+    "tool.draw-stretch": {
+      "attempted": 24,
+      "accepted": 24
+    },
+    "tool.draw-undo": {
+      "attempted": 1,
+      "procedural": 1
+    }
+  },
+  "byReference": {
+    "selected": {
+      "attempted": 26,
+      "accepted": 25,
+      "failed": 1
+    },
+    "position": {
+      "attempted": 17,
+      "accepted": 16,
+      "failed": 1
+    },
+    "inspected": {
+      "attempted": 13,
+      "accepted": 12,
+      "failed": 1
+    },
+    "shape-label": {
+      "attempted": 13,
+      "accepted": 13
+    },
+    "free": {
+      "attempted": 12,
+      "accepted": 11,
+      "procedural": 1
+    },
+    "colour": {
+      "attempted": 16,
+      "accepted": 16
+    },
+    "name": {
+      "attempted": 10,
+      "accepted": 10
+    },
+    "colour-label": {
+      "attempted": 12,
+      "accepted": 12
+    }
+  },
+  "byWidth": {
+    "7": {
+      "attempted": 14,
+      "accepted": 14
+    },
+    "15": {
+      "attempted": 105,
+      "accepted": 101,
+      "failed": 3,
+      "procedural": 1
+    }
+  },
+  "errors": {
+    "Unreachable pointer tool.draw-set.value": 3
+  },
+  "admittedWithinPlan": {
+    "1": 57,
+    "2": 10,
+    "3": 3,
+    "4": 1,
+    "5": 2,
+    "7": 1,
+    "8": 1
+  },
+  "shapesWithinPlan": {
+    "1": 57,
+    "2": 10,
+    "3": 3,
+    "4": 1,
+    "5": 2,
+    "7": 1,
+    "8": 1
+  },
+  "admittedShapes": 114,
+  "exposure": {
+    "tool.draw-at": {
+      "texts": 2,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 2,
+      "mostFrequent": [
+        [
+          "AlderDale",
+          1
+        ],
+        [
+          "ElmSquare",
+          1
+        ]
+      ]
+    },
+    "tool.draw-bend": {
+      "texts": 11,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 11,
+      "mostFrequent": [
+        [
+          "ElmHill",
+          1
+        ],
+        [
+          "ValeOak",
+          1
+        ],
+        [
+          "JadeRail",
+          1
+        ],
+        [
+          "document",
+          1
+        ],
+        [
+          "FieldHall",
+          1
+        ]
+      ]
+    },
+    "tool.draw-inspect": {
+      "texts": 1,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 1,
+      "mostFrequent": [
+        [
+          "HillDrum",
+          1
+        ]
+      ]
+    },
+    "tool.draw-move": {
+      "texts": 1,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 1,
+      "mostFrequent": [
+        [
+          "ThornStation",
+          1
+        ]
+      ]
+    },
+    "tool.draw-remove": {
+      "texts": 3,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 3,
+      "mostFrequent": [
+        [
+          "CottonHouse",
+          1
+        ],
+        [
+          "DeepPort",
+          1
+        ],
+        [
+          "MarbleBay",
+          1
+        ]
+      ]
+    },
+    "tool.draw-rename": {
+      "texts": 1,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 1,
+      "mostFrequent": [
+        [
+          "WildHarbor",
+          1
+        ]
+      ]
+    },
+    "tool.draw-set": {
+      "texts": 56,
+      "anySeen": 3,
+      "allSeen": 3,
+      "distinct": 53,
+      "mostFrequent": [
+        [
+          "grey",
+          2
+        ],
+        [
+          "teal",
+          2
+        ],
+        [
+          "green",
+          2
+        ],
+        [
+          "AspenCurve",
+          1
+        ],
+        [
+          "trapezoid",
+          1
+        ]
+      ]
+    },
+    "tool.draw-shift": {
+      "texts": 9,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 9,
+      "mostFrequent": [
+        [
+          "OliveView",
+          1
+        ],
+        [
+          "RainWay",
+          1
+        ],
+        [
+          "hexagon",
+          1
+        ],
+        [
+          "HollyHouse",
+          1
+        ],
+        [
+          "parallelogram",
+          1
+        ]
+      ]
+    },
+    "tool.draw-stretch": {
+      "texts": 24,
+      "anySeen": 0,
+      "allSeen": 0,
+      "distinct": 24,
+      "mostFrequent": [
+        [
+          "DriftFleet",
+          1
+        ],
+        [
+          "QuietStation",
+          1
+        ],
+        [
+          "FogWind",
+          1
+        ],
+        [
+          "GoldDale",
+          1
+        ],
+        [
+          "FlintPath",
+          1
+        ]
+      ]
+    }
+  },
+  "hashes": {
+    "accepted.jsonl": "d022dc679a8d5eaf46880f6a2de2202e9501c61243a0b797e947257f15c10944",
+    "procedural.jsonl": "d917769b7f4704024f4df094895347c3e9c5c2e27b6fe0e8837f7a7c79307d2e",
+    "failed.jsonl": "e64a5955247521d7e8af64705fd100b35edc1c0c9b694fe35310c2a852f8ddc9",
+    "groups.jsonl": "31ee108d1a7082ca90ac4fceaa1b7ce7f2520fcd9e6061b6e2bc98034c772d6f",
+    "replay.jsonl": "1a4185906fd73d0fda4b5856df0edef83fada5595055b44a01c2c63a0ee27e4b",
+    "scene.jsonl": "9fa1f3900ee80dd6161a9609dd67c5477e62b561de0a4344f5f0afd422a56625"
+  }
+}
