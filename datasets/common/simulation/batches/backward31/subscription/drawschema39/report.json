@@ -1,0 +1,117 @@
+{
+  "contract": "5de9ad497c3b0f66a062a6cc4cfd36338cb276d2618b89fd36dfa3cc2be4a4f4",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "menu": "3d28ebd6e653fa402a98ebd0df70f3391049d240884c293cdcb724beb066e043",
+  "briefs": "9aa51a3aa4618d5b28527d4d6bb4b59b3dba6193c251475c5e79a4fb386925b9",
+  "drafts": "ffb7c20dc42dad4bab12e3e266c2b9c1d4ffdfd1845778df7a505c61496657cf",
+  "semantics": "Unjudged author labels. Verified pointer reachability, scene, focus, pending question and exact reply.",
+  "worlds": 120,
+  "plans": 15,
+  "totals": {
+    "accepted": 117,
+    "failed": 3
+  },
+  "operations": {
+    "tool.draw-set": {
+      "attempted": 120,
+      "accepted": 117,
+      "failed": 3
+    }
+  },
+  "byReference": {
+    "name": {
+      "attempted": 15,
+      "accepted": 15
+    },
+    "colour": {
+      "attempted": 15,
+      "accepted": 14,
+      "failed": 1
+    },
+    "position": {
+      "attempted": 15,
+      "accepted": 15
+    },
+    "inspected": {
+      "attempted": 15,
+      "accepted": 15
+    },
+    "selected": {
+      "attempted": 15,
+      "accepted": 14,
+      "failed": 1
+    },
+    "colour-label": {
+      "attempted": 15,
+      "accepted": 15
+    },
+    "shape-label": {
+      "attempted": 15,
+      "accepted": 14,
+      "failed": 1
+    },
+    "free": {
+      "attempted": 15,
+      "accepted": 15
+    }
+  },
+  "byWidth": {
+    "15": {
+      "attempted": 120,
+      "accepted": 117,
+      "failed": 3
+    }
+  },
+  "errors": {
+    "Unreachable pointer tool.draw-set.property": 2,
+    "reading": 1
+  },
+  "admittedWithinPlan": {
+    "6": 1,
+    "7": 1,
+    "8": 13
+  },
+  "shapesWithinPlan": {
+    "6": 1,
+    "7": 1,
+    "8": 13
+  },
+  "admittedShapes": 115,
+  "exposure": {
+    "tool.draw-set": {
+      "texts": 117,
+      "anySeen": 7,
+      "allSeen": 7,
+      "distinct": 110,
+      "mostFrequent": [
+        [
+          "trapezoid",
+          3
+        ],
+        [
+          "blue",
+          3
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "circle",
+          2
+        ],
+        [
+          "cloud",
+          2
+        ]
+      ]
+    }
+  },
+  "hashes": {
+    "accepted.jsonl": "4d71dedd67f6826baa0c83a5494ee99f6f15e32c3936a9b5dd98f2e52a4f67d9",
+    "failed.jsonl": "237e0f8795d44faba14e139338bd491e8defd3ab548d1d0e5421115e2e1ec176",
+    "groups.jsonl": "8bba8ba1752901f2581d1573e2b79af747aaa8b61ef8c408ba5c45ef898fbefa",
+    "replay.jsonl": "3cd167fd9ae0f0595958782bdb1469e810e4fbb59abfaf718fd4dcf86c4375af",
+    "scene.jsonl": "4d71dedd67f6826baa0c83a5494ee99f6f15e32c3936a9b5dd98f2e52a4f67d9"
+  }
+}

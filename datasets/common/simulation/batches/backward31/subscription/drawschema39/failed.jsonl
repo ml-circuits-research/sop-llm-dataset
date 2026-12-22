@@ -1,0 +1,3 @@
+{"id":"dp38-f184f2ad12d84363-25","parent":"dp38-f184f2ad12d84363","receipt":{"campaign":"drawschemaauthor39","index":6,"key":9},"stage":"pointer","error":"Unreachable pointer tool.draw-set.property"}
+{"id":"dp38-f184f2ad12d84363-30","parent":"dp38-f184f2ad12d84363","receipt":{"campaign":"drawschemaauthor39","index":4,"key":11},"stage":"reading","error":"Cannot read committed reply \"Oh, um, the arrow \\\"octagon\\\"... could its startcap be circle? Sorry, I mean set startcap to circle.\" The circuit failed the syntax check."}
+{"id":"dp38-9fd91a59804146bf-28","parent":"dp38-9fd91a59804146bf","receipt":{"campaign":"drawschemaauthor39","index":0,"key":6},"stage":"pointer","error":"Unreachable pointer tool.draw-set.property"}
