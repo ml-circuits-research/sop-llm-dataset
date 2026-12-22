@@ -1,0 +1,110 @@
+{"id":"graph36-000","code":"1/","attempts":5,"accepted":["graph36-000-0","graph36-000-1","graph36-000-2","graph36-000-3","graph36-000-4"],"rejected":[],"remaining":0}
+{"id":"graph36-001","code":"2/0>1","attempts":5,"accepted":["graph36-001-0","graph36-001-1","graph36-001-2","graph36-001-3","graph36-001-4"],"rejected":[],"remaining":0}
+{"id":"graph36-002","code":"2/0>1 1>0","attempts":5,"accepted":["graph36-002-0","graph36-002-1","graph36-002-2","graph36-002-3","graph36-002-4"],"rejected":[],"remaining":0}
+{"id":"graph36-003","code":"3/0>1 0>2","attempts":5,"accepted":["graph36-003-0","graph36-003-1","graph36-003-2","graph36-003-3","graph36-003-4"],"rejected":[],"remaining":0}
+{"id":"graph36-004","code":"3/0>1 0>2 1>0","attempts":5,"accepted":["graph36-004-0","graph36-004-1","graph36-004-2","graph36-004-3","graph36-004-4"],"rejected":[],"remaining":0}
+{"id":"graph36-005","code":"3/0>1 0>2 1>0 1>2","attempts":5,"accepted":["graph36-005-0","graph36-005-1","graph36-005-2","graph36-005-3","graph36-005-4"],"rejected":[],"remaining":0}
+{"id":"graph36-006","code":"3/0>1 0>2 1>0 1>2 2>0","attempts":5,"accepted":["graph36-006-0","graph36-006-1","graph36-006-2","graph36-006-3","graph36-006-4"],"rejected":[],"remaining":0}
+{"id":"graph36-007","code":"3/0>1 0>2 1>0 1>2 2>0 2>1","attempts":5,"accepted":["graph36-007-0","graph36-007-1","graph36-007-2","graph36-007-3","graph36-007-4"],"rejected":[],"remaining":0}
+{"id":"graph36-008","code":"3/0>1 0>2 1>0 2>0","attempts":6,"accepted":["graph36-008-1","graph36-008-2","graph36-008-3","graph36-008-4","graph36-008-5"],"rejected":["graph36-008-0"],"remaining":0}
+{"id":"graph36-009","code":"3/0>1 0>2 1>0 2>1","attempts":5,"accepted":["graph36-009-0","graph36-009-1","graph36-009-2","graph36-009-3","graph36-009-4"],"rejected":[],"remaining":0}
+{"id":"graph36-010","code":"3/0>1 0>2 1>2","attempts":5,"accepted":["graph36-010-0","graph36-010-1","graph36-010-2","graph36-010-3","graph36-010-4"],"rejected":[],"remaining":0}
+{"id":"graph36-011","code":"3/0>1 0>2 1>2 2>1","attempts":6,"accepted":["graph36-011-1","graph36-011-2","graph36-011-3","graph36-011-4","graph36-011-5"],"rejected":["graph36-011-0"],"remaining":0}
+{"id":"graph36-012","code":"3/0>1 1>0 2>0","attempts":5,"accepted":["graph36-012-0","graph36-012-1","graph36-012-2","graph36-012-3","graph36-012-4"],"rejected":[],"remaining":0}
+{"id":"graph36-013","code":"3/0>1 1>2","attempts":5,"accepted":["graph36-013-0","graph36-013-1","graph36-013-2","graph36-013-3","graph36-013-4"],"rejected":[],"remaining":0}
+{"id":"graph36-014","code":"3/0>1 1>2 2>0","attempts":5,"accepted":["graph36-014-0","graph36-014-1","graph36-014-2","graph36-014-3","graph36-014-4"],"rejected":[],"remaining":0}
+{"id":"graph36-015","code":"3/0>1 2>1","attempts":5,"accepted":["graph36-015-0","graph36-015-1","graph36-015-2","graph36-015-3","graph36-015-4"],"rejected":[],"remaining":0}
+{"id":"graph36-016","code":"4/0>1 0>2 0>3","attempts":6,"accepted":["graph36-016-0","graph36-016-1","graph36-016-2","graph36-016-3","graph36-016-5"],"rejected":["graph36-016-4"],"remaining":0}
+{"id":"graph36-017","code":"4/0>1 0>2 0>3 1>0","attempts":5,"accepted":["graph36-017-0","graph36-017-1","graph36-017-2","graph36-017-3","graph36-017-4"],"rejected":[],"remaining":0}
+{"id":"graph36-018","code":"4/0>1 0>2 0>3 1>0 1>2","attempts":5,"accepted":["graph36-018-0","graph36-018-1","graph36-018-2","graph36-018-3","graph36-018-4"],"rejected":[],"remaining":0}
+{"id":"graph36-019","code":"4/0>1 0>2 0>3 1>0 2>0","attempts":5,"accepted":["graph36-019-0","graph36-019-1","graph36-019-2","graph36-019-3","graph36-019-4"],"rejected":[],"remaining":0}
+{"id":"graph36-020","code":"4/0>1 0>2 0>3 1>0 2>1","attempts":5,"accepted":["graph36-020-0","graph36-020-1","graph36-020-2","graph36-020-3","graph36-020-4"],"rejected":[],"remaining":0}
+{"id":"graph36-021","code":"4/0>1 0>2 0>3 1>0 2>3","attempts":5,"accepted":["graph36-021-0","graph36-021-1","graph36-021-2","graph36-021-3","graph36-021-4"],"rejected":[],"remaining":0}
+{"id":"graph36-022","code":"4/0>1 0>2 0>3 1>2","attempts":6,"accepted":["graph36-022-0","graph36-022-1","graph36-022-2","graph36-022-3","graph36-022-5"],"rejected":["graph36-022-4"],"remaining":0}
+{"id":"graph36-023","code":"4/0>1 0>2 0>3 1>2 1>3","attempts":5,"accepted":["graph36-023-0","graph36-023-1","graph36-023-2","graph36-023-3","graph36-023-4"],"rejected":[],"remaining":0}
+{"id":"graph36-024","code":"4/0>1 0>2 0>3 1>2 2>1","attempts":5,"accepted":["graph36-024-0","graph36-024-1","graph36-024-2","graph36-024-3","graph36-024-4"],"rejected":[],"remaining":0}
+{"id":"graph36-025","code":"4/0>1 0>2 0>3 1>2 2>3","attempts":5,"accepted":["graph36-025-0","graph36-025-1","graph36-025-2","graph36-025-3","graph36-025-4"],"rejected":[],"remaining":0}
+{"id":"graph36-026","code":"4/0>1 0>2 0>3 1>2 3>2","attempts":5,"accepted":["graph36-026-0","graph36-026-1","graph36-026-2","graph36-026-3","graph36-026-4"],"rejected":[],"remaining":0}
+{"id":"graph36-027","code":"4/0>1 0>2 1>0 1>2 2>3","attempts":5,"accepted":["graph36-027-0","graph36-027-1","graph36-027-2","graph36-027-3","graph36-027-4"],"rejected":[],"remaining":0}
+{"id":"graph36-028","code":"4/0>1 0>2 1>0 1>2 3>0","attempts":5,"accepted":["graph36-028-0","graph36-028-1","graph36-028-2","graph36-028-3","graph36-028-4"],"rejected":[],"remaining":0}
+{"id":"graph36-029","code":"4/0>1 0>2 1>0 1>2 3>2","attempts":5,"accepted":["graph36-029-0","graph36-029-1","graph36-029-2","graph36-029-3","graph36-029-4"],"rejected":[],"remaining":0}
+{"id":"graph36-030","code":"4/0>1 0>2 1>0 1>3","attempts":5,"accepted":["graph36-030-0","graph36-030-1","graph36-030-2","graph36-030-3","graph36-030-4"],"rejected":[],"remaining":0}
+{"id":"graph36-031","code":"4/0>1 0>2 1>0 1>3 2>0","attempts":5,"accepted":["graph36-031-0","graph36-031-1","graph36-031-2","graph36-031-3","graph36-031-4"],"rejected":[],"remaining":0}
+{"id":"graph36-032","code":"4/0>1 0>2 1>0 1>3 2>1","attempts":5,"accepted":["graph36-032-0","graph36-032-1","graph36-032-2","graph36-032-3","graph36-032-4"],"rejected":[],"remaining":0}
+{"id":"graph36-033","code":"4/0>1 0>2 1>0 1>3 2>3","attempts":5,"accepted":["graph36-033-0","graph36-033-1","graph36-033-2","graph36-033-3","graph36-033-4"],"rejected":[],"remaining":0}
+{"id":"graph36-034","code":"4/0>1 0>2 1>0 2>0 3>0","attempts":7,"accepted":["graph36-034-1","graph36-034-2","graph36-034-4","graph36-034-5","graph36-034-6"],"rejected":["graph36-034-0","graph36-034-3"],"remaining":0}
+{"id":"graph36-035","code":"4/0>1 0>2 1>0 2>0 3>1","attempts":5,"accepted":["graph36-035-0","graph36-035-1","graph36-035-2","graph36-035-3","graph36-035-4"],"rejected":[],"remaining":0}
+{"id":"graph36-036","code":"4/0>1 0>2 1>0 2>1 2>3","attempts":6,"accepted":["graph36-036-0","graph36-036-1","graph36-036-2","graph36-036-3","graph36-036-5"],"rejected":["graph36-036-4"],"remaining":0}
+{"id":"graph36-037","code":"4/0>1 0>2 1>0 2>1 3>0","attempts":5,"accepted":["graph36-037-0","graph36-037-1","graph36-037-2","graph36-037-3","graph36-037-4"],"rejected":[],"remaining":0}
+{"id":"graph36-038","code":"4/0>1 0>2 1>0 2>1 3>1","attempts":5,"accepted":["graph36-038-0","graph36-038-1","graph36-038-2","graph36-038-3","graph36-038-4"],"rejected":[],"remaining":0}
+{"id":"graph36-039","code":"4/0>1 0>2 1>0 2>1 3>2","attempts":5,"accepted":["graph36-039-0","graph36-039-1","graph36-039-2","graph36-039-3","graph36-039-4"],"rejected":[],"remaining":0}
+{"id":"graph36-040","code":"4/0>1 0>2 1>0 2>3","attempts":5,"accepted":["graph36-040-0","graph36-040-1","graph36-040-2","graph36-040-3","graph36-040-4"],"rejected":[],"remaining":0}
+{"id":"graph36-041","code":"4/0>1 0>2 1>0 2>3 3>0","attempts":5,"accepted":["graph36-041-0","graph36-041-1","graph36-041-2","graph36-041-3","graph36-041-4"],"rejected":[],"remaining":0}
+{"id":"graph36-042","code":"4/0>1 0>2 1>0 2>3 3>1","attempts":5,"accepted":["graph36-042-0","graph36-042-1","graph36-042-2","graph36-042-3","graph36-042-4"],"rejected":[],"remaining":0}
+{"id":"graph36-043","code":"4/0>1 0>2 1>0 2>3 3>2","attempts":5,"accepted":["graph36-043-0","graph36-043-1","graph36-043-2","graph36-043-3","graph36-043-4"],"rejected":[],"remaining":0}
+{"id":"graph36-044","code":"4/0>1 0>2 1>0 3>0","attempts":5,"accepted":["graph36-044-0","graph36-044-1","graph36-044-2","graph36-044-3","graph36-044-4"],"rejected":[],"remaining":0}
+{"id":"graph36-045","code":"4/0>1 0>2 1>0 3>0 3>1","attempts":6,"accepted":["graph36-045-0","graph36-045-1","graph36-045-2","graph36-045-3","graph36-045-5"],"rejected":["graph36-045-4"],"remaining":0}
+{"id":"graph36-046","code":"4/0>1 0>2 1>0 3>0 3>2","attempts":5,"accepted":["graph36-046-0","graph36-046-1","graph36-046-2","graph36-046-3","graph36-046-4"],"rejected":[],"remaining":0}
+{"id":"graph36-047","code":"4/0>1 0>2 1>0 3>1","attempts":5,"accepted":["graph36-047-0","graph36-047-1","graph36-047-2","graph36-047-3","graph36-047-4"],"rejected":[],"remaining":0}
+{"id":"graph36-048","code":"4/0>1 0>2 1>0 3>1 3>2","attempts":6,"accepted":["graph36-048-0","graph36-048-1","graph36-048-3","graph36-048-4","graph36-048-5"],"rejected":["graph36-048-2"],"remaining":0}
+{"id":"graph36-049","code":"4/0>1 0>2 1>0 3>2","attempts":5,"accepted":["graph36-049-0","graph36-049-1","graph36-049-2","graph36-049-3","graph36-049-4"],"rejected":[],"remaining":0}
+{"id":"graph36-050","code":"4/0>1 0>2 1>2 1>3","attempts":5,"accepted":["graph36-050-0","graph36-050-1","graph36-050-2","graph36-050-3","graph36-050-4"],"rejected":[],"remaining":0}
+{"id":"graph36-051","code":"4/0>1 0>2 1>2 1>3 2>3","attempts":5,"accepted":["graph36-051-0","graph36-051-1","graph36-051-2","graph36-051-3","graph36-051-4"],"rejected":[],"remaining":0}
+{"id":"graph36-052","code":"4/0>1 0>2 1>2 1>3 3>0","attempts":5,"accepted":["graph36-052-0","graph36-052-1","graph36-052-2","graph36-052-3","graph36-052-4"],"rejected":[],"remaining":0}
+{"id":"graph36-053","code":"4/0>1 0>2 1>2 1>3 3>2","attempts":5,"accepted":["graph36-053-0","graph36-053-1","graph36-053-2","graph36-053-3","graph36-053-4"],"rejected":[],"remaining":0}
+{"id":"graph36-054","code":"4/0>1 0>2 1>2 2>1 3>0","attempts":5,"accepted":["graph36-054-0","graph36-054-1","graph36-054-2","graph36-054-3","graph36-054-4"],"rejected":[],"remaining":0}
+{"id":"graph36-055","code":"4/0>1 0>2 1>2 2>1 3>1","attempts":5,"accepted":["graph36-055-0","graph36-055-1","graph36-055-2","graph36-055-3","graph36-055-4"],"rejected":[],"remaining":0}
+{"id":"graph36-056","code":"4/0>1 0>2 1>2 2>3","attempts":5,"accepted":["graph36-056-0","graph36-056-1","graph36-056-2","graph36-056-3","graph36-056-4"],"rejected":[],"remaining":0}
+{"id":"graph36-057","code":"4/0>1 0>2 1>2 2>3 3>0","attempts":5,"accepted":["graph36-057-0","graph36-057-1","graph36-057-2","graph36-057-3","graph36-057-4"],"rejected":[],"remaining":0}
+{"id":"graph36-058","code":"4/0>1 0>2 1>2 2>3 3>1","attempts":5,"accepted":["graph36-058-0","graph36-058-1","graph36-058-2","graph36-058-3","graph36-058-4"],"rejected":[],"remaining":0}
+{"id":"graph36-059","code":"4/0>1 0>2 1>2 2>3 3>2","attempts":5,"accepted":["graph36-059-0","graph36-059-1","graph36-059-2","graph36-059-3","graph36-059-4"],"rejected":[],"remaining":0}
+{"id":"graph36-060","code":"4/0>1 0>2 1>2 3>0","attempts":5,"accepted":["graph36-060-0","graph36-060-1","graph36-060-2","graph36-060-3","graph36-060-4"],"rejected":[],"remaining":0}
+{"id":"graph36-061","code":"4/0>1 0>2 1>2 3>1","attempts":5,"accepted":["graph36-061-0","graph36-061-1","graph36-061-2","graph36-061-3","graph36-061-4"],"rejected":[],"remaining":0}
+{"id":"graph36-062","code":"4/0>1 0>2 1>2 3>1 3>2","attempts":5,"accepted":["graph36-062-0","graph36-062-1","graph36-062-2","graph36-062-3","graph36-062-4"],"rejected":[],"remaining":0}
+{"id":"graph36-063","code":"4/0>1 0>2 1>2 3>2","attempts":5,"accepted":["graph36-063-0","graph36-063-1","graph36-063-2","graph36-063-3","graph36-063-4"],"rejected":[],"remaining":0}
+{"id":"graph36-064","code":"4/0>1 0>2 1>3","attempts":6,"accepted":["graph36-064-0","graph36-064-1","graph36-064-2","graph36-064-3","graph36-064-5"],"rejected":["graph36-064-4"],"remaining":0}
+{"id":"graph36-065","code":"4/0>1 0>2 1>3 2>3","attempts":5,"accepted":["graph36-065-0","graph36-065-1","graph36-065-2","graph36-065-3","graph36-065-4"],"rejected":[],"remaining":0}
+{"id":"graph36-066","code":"4/0>1 0>2 1>3 2>3 3>0","attempts":5,"accepted":["graph36-066-0","graph36-066-1","graph36-066-2","graph36-066-3","graph36-066-4"],"rejected":[],"remaining":0}
+{"id":"graph36-067","code":"4/0>1 0>2 1>3 2>3 3>1","attempts":5,"accepted":["graph36-067-0","graph36-067-1","graph36-067-2","graph36-067-3","graph36-067-4"],"rejected":[],"remaining":0}
+{"id":"graph36-068","code":"4/0>1 0>2 1>3 3>0","attempts":5,"accepted":["graph36-068-0","graph36-068-1","graph36-068-2","graph36-068-3","graph36-068-4"],"rejected":[],"remaining":0}
+{"id":"graph36-069","code":"4/0>1 0>2 1>3 3>1","attempts":5,"accepted":["graph36-069-0","graph36-069-1","graph36-069-2","graph36-069-3","graph36-069-4"],"rejected":[],"remaining":0}
+{"id":"graph36-070","code":"4/0>1 0>2 1>3 3>2","attempts":5,"accepted":["graph36-070-0","graph36-070-1","graph36-070-2","graph36-070-3","graph36-070-4"],"rejected":[],"remaining":0}
+{"id":"graph36-071","code":"4/0>1 0>2 3>0","attempts":5,"accepted":["graph36-071-0","graph36-071-1","graph36-071-2","graph36-071-3","graph36-071-4"],"rejected":[],"remaining":0}
+{"id":"graph36-072","code":"4/0>1 0>2 3>1","attempts":5,"accepted":["graph36-072-0","graph36-072-1","graph36-072-2","graph36-072-3","graph36-072-4"],"rejected":[],"remaining":0}
+{"id":"graph36-073","code":"4/0>1 0>2 3>1 3>2","attempts":6,"accepted":["graph36-073-1","graph36-073-2","graph36-073-3","graph36-073-4","graph36-073-5"],"rejected":["graph36-073-0"],"remaining":0}
+{"id":"graph36-074","code":"4/0>1 1>0 2>0 3>0","attempts":6,"accepted":["graph36-074-0","graph36-074-2","graph36-074-3","graph36-074-4","graph36-074-5"],"rejected":["graph36-074-1"],"remaining":0}
+{"id":"graph36-075","code":"4/0>1 1>0 2>0 3>1","attempts":5,"accepted":["graph36-075-0","graph36-075-1","graph36-075-2","graph36-075-3","graph36-075-4"],"rejected":[],"remaining":0}
+{"id":"graph36-076","code":"4/0>1 1>0 2>0 3>2","attempts":5,"accepted":["graph36-076-0","graph36-076-1","graph36-076-2","graph36-076-3","graph36-076-4"],"rejected":[],"remaining":0}
+{"id":"graph36-077","code":"4/0>1 1>2 2>0 3>0","attempts":5,"accepted":["graph36-077-0","graph36-077-1","graph36-077-2","graph36-077-3","graph36-077-4"],"rejected":[],"remaining":0}
+{"id":"graph36-078","code":"4/0>1 1>2 2>3","attempts":5,"accepted":["graph36-078-0","graph36-078-1","graph36-078-2","graph36-078-3","graph36-078-4"],"rejected":[],"remaining":0}
+{"id":"graph36-079","code":"4/0>1 1>2 2>3 3>0","attempts":5,"accepted":["graph36-079-0","graph36-079-1","graph36-079-2","graph36-079-3","graph36-079-4"],"rejected":[],"remaining":0}
+{"id":"graph36-080","code":"4/0>1 1>2 3>1","attempts":5,"accepted":["graph36-080-0","graph36-080-1","graph36-080-2","graph36-080-3","graph36-080-4"],"rejected":[],"remaining":0}
+{"id":"graph36-081","code":"4/0>1 1>2 3>2","attempts":5,"accepted":["graph36-081-0","graph36-081-1","graph36-081-2","graph36-081-3","graph36-081-4"],"rejected":[],"remaining":0}
+{"id":"graph36-082","code":"4/0>1 2>1 3>1","attempts":5,"accepted":["graph36-082-0","graph36-082-1","graph36-082-2","graph36-082-3","graph36-082-4"],"rejected":[],"remaining":0}
+{"id":"graph36-083","code":"5/0>1 0>2 0>3 0>4","attempts":6,"accepted":["graph36-083-0","graph36-083-2","graph36-083-3","graph36-083-4","graph36-083-5"],"rejected":["graph36-083-1"],"remaining":0}
+{"id":"graph36-084","code":"5/0>1 0>2 0>3 1>4","attempts":5,"accepted":["graph36-084-0","graph36-084-1","graph36-084-2","graph36-084-3","graph36-084-4"],"rejected":[],"remaining":0}
+{"id":"graph36-085","code":"5/0>1 0>2 0>3 4>0","attempts":5,"accepted":["graph36-085-0","graph36-085-1","graph36-085-2","graph36-085-3","graph36-085-4"],"rejected":[],"remaining":0}
+{"id":"graph36-086","code":"5/0>1 0>2 0>3 4>1","attempts":5,"accepted":["graph36-086-0","graph36-086-1","graph36-086-2","graph36-086-3","graph36-086-4"],"rejected":[],"remaining":0}
+{"id":"graph36-087","code":"5/0>1 0>2 1>3 1>4","attempts":6,"accepted":["graph36-087-0","graph36-087-2","graph36-087-3","graph36-087-4","graph36-087-5"],"rejected":["graph36-087-1"],"remaining":0}
+{"id":"graph36-088","code":"5/0>1 0>2 1>3 2>4","attempts":6,"accepted":["graph36-088-0","graph36-088-2","graph36-088-3","graph36-088-4","graph36-088-5"],"rejected":["graph36-088-1"],"remaining":0}
+{"id":"graph36-089","code":"5/0>1 0>2 1>3 3>4","attempts":6,"accepted":["graph36-089-0","graph36-089-1","graph36-089-2","graph36-089-3","graph36-089-5"],"rejected":["graph36-089-4"],"remaining":0}
+{"id":"graph36-090","code":"5/0>1 0>2 1>3 4>0","attempts":5,"accepted":["graph36-090-0","graph36-090-1","graph36-090-2","graph36-090-3","graph36-090-4"],"rejected":[],"remaining":0}
+{"id":"graph36-091","code":"5/0>1 0>2 1>3 4>1","attempts":5,"accepted":["graph36-091-0","graph36-091-1","graph36-091-2","graph36-091-3","graph36-091-4"],"rejected":[],"remaining":0}
+{"id":"graph36-092","code":"5/0>1 0>2 1>3 4>2","attempts":5,"accepted":["graph36-092-0","graph36-092-1","graph36-092-2","graph36-092-3","graph36-092-4"],"rejected":[],"remaining":0}
+{"id":"graph36-093","code":"5/0>1 0>2 1>3 4>3","attempts":5,"accepted":["graph36-093-0","graph36-093-1","graph36-093-2","graph36-093-3","graph36-093-4"],"rejected":[],"remaining":0}
+{"id":"graph36-094","code":"5/0>1 0>2 3>0 4>0","attempts":5,"accepted":["graph36-094-0","graph36-094-1","graph36-094-2","graph36-094-3","graph36-094-4"],"rejected":[],"remaining":0}
+{"id":"graph36-095","code":"5/0>1 0>2 3>0 4>1","attempts":5,"accepted":["graph36-095-0","graph36-095-1","graph36-095-2","graph36-095-3","graph36-095-4"],"rejected":[],"remaining":0}
+{"id":"graph36-096","code":"5/0>1 0>2 3>0 4>3","attempts":6,"accepted":["graph36-096-0","graph36-096-1","graph36-096-3","graph36-096-4","graph36-096-5"],"rejected":["graph36-096-2"],"remaining":0}
+{"id":"graph36-097","code":"5/0>1 0>2 3>1 3>4","attempts":5,"accepted":["graph36-097-0","graph36-097-1","graph36-097-2","graph36-097-3","graph36-097-4"],"rejected":[],"remaining":0}
+{"id":"graph36-098","code":"5/0>1 0>2 3>1 4>1","attempts":5,"accepted":["graph36-098-0","graph36-098-1","graph36-098-2","graph36-098-3","graph36-098-4"],"rejected":[],"remaining":0}
+{"id":"graph36-099","code":"5/0>1 0>2 3>1 4>2","attempts":5,"accepted":["graph36-099-0","graph36-099-1","graph36-099-2","graph36-099-3","graph36-099-4"],"rejected":[],"remaining":0}
+{"id":"graph36-100","code":"5/0>1 0>2 3>1 4>3","attempts":5,"accepted":["graph36-100-0","graph36-100-1","graph36-100-2","graph36-100-3","graph36-100-4"],"rejected":[],"remaining":0}
+{"id":"graph36-101","code":"5/0>1 1>2 2>3 3>4","attempts":5,"accepted":["graph36-101-0","graph36-101-1","graph36-101-2","graph36-101-3","graph36-101-4"],"rejected":[],"remaining":0}
+{"id":"graph36-102","code":"5/0>1 1>2 2>3 4>1","attempts":5,"accepted":["graph36-102-0","graph36-102-1","graph36-102-2","graph36-102-3","graph36-102-4"],"rejected":[],"remaining":0}
+{"id":"graph36-103","code":"5/0>1 1>2 2>3 4>2","attempts":5,"accepted":["graph36-103-0","graph36-103-1","graph36-103-2","graph36-103-3","graph36-103-4"],"rejected":[],"remaining":0}
+{"id":"graph36-104","code":"5/0>1 1>2 2>3 4>3","attempts":5,"accepted":["graph36-104-0","graph36-104-1","graph36-104-2","graph36-104-3","graph36-104-4"],"rejected":[],"remaining":0}
+{"id":"graph36-105","code":"5/0>1 1>2 3>1 4>1","attempts":5,"accepted":["graph36-105-0","graph36-105-1","graph36-105-2","graph36-105-3","graph36-105-4"],"rejected":[],"remaining":0}
+{"id":"graph36-106","code":"5/0>1 1>2 3>1 4>2","attempts":5,"accepted":["graph36-106-0","graph36-106-1","graph36-106-2","graph36-106-3","graph36-106-4"],"rejected":[],"remaining":0}
+{"id":"graph36-107","code":"5/0>1 1>2 3>2 4>2","attempts":5,"accepted":["graph36-107-0","graph36-107-1","graph36-107-2","graph36-107-3","graph36-107-4"],"rejected":[],"remaining":0}
+{"id":"graph36-108","code":"5/0>1 1>2 3>2 4>3","attempts":5,"accepted":["graph36-108-0","graph36-108-1","graph36-108-2","graph36-108-3","graph36-108-4"],"rejected":[],"remaining":0}
+{"id":"graph36-109","code":"5/0>1 2>1 3>1 4>1","attempts":6,"accepted":["graph36-109-0","graph36-109-2","graph36-109-3","graph36-109-4"],"rejected":["graph36-109-1","graph36-109-5"],"remaining":1}
