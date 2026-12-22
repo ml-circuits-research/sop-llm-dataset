@@ -1,0 +1,108 @@
+{
+  "split": "train",
+  "parents": "complete",
+  "campaign": "retry",
+  "summary": {
+    "planned": 72,
+    "written": 72,
+    "matched": 72,
+    "accepted": 71,
+    "parents": 59,
+    "shapes": 55,
+    "sizes": {
+      "1": 62,
+      "2": 9
+    },
+    "statuses": {
+      "matched": 71,
+      "unreachable": 1
+    },
+    "uniqueMessages": 59
+  },
+  "byNodes": {
+    "10": {
+      "planned": 72,
+      "written": 72,
+      "matched": 72,
+      "accepted": 71,
+      "parents": 59,
+      "shapes": 55,
+      "sizes": {
+        "1": 62,
+        "2": 9
+      },
+      "statuses": {
+        "matched": 71,
+        "unreachable": 1
+      },
+      "uniqueMessages": 59
+    }
+  },
+  "generation": null,
+  "writer": {
+    "models": {
+      "claude-opus-5-5": 8
+    },
+    "cost": {
+      "cacheCreation": 36598,
+      "cacheRead": 10502,
+      "calls": 8,
+      "input": 16,
+      "ms": 44706.4761,
+      "output": 3383,
+      "usageReported": 8
+    }
+  },
+  "checker": {
+    "job": {
+      "id": "job-08f096dfa0fa",
+      "task": "sol",
+      "model": "gpt-6.2-sol",
+      "provider": "openai-sol",
+      "total": 8,
+      "purpose": "sop:diagram-verification",
+      "digest": "4cce2c8774dd7ab3ab75f88eb7ae6bd04b0ba39c3e5fd4a1599c6a660491a069"
+    },
+    "cost": {
+      "calls": 8,
+      "input": 12688,
+      "ms": 68061.36609600001,
+      "output": 2434,
+      "usageReported": 8
+    }
+  },
+  "perAccepted": {
+    "generatorMs": 0.0,
+    "writerCalls": 0.1127,
+    "checkerCalls": 0.1127,
+    "writerMs": 629.6687,
+    "checkerMs": 958.6108
+  },
+  "reader": {
+    "count": 84,
+    "readerHash": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "ms": 9254.331258
+  },
+  "files": {
+    "accepted.jsonl": "6c9141710ff270bde5f146674f40f974e8486ec460c181199d3ccb5af97403d2",
+    "goals.jsonl": "1d9b6bf375ca6aacd1037a504a8dbdb7b79de5d1f9a4e2fe2f2c262f844195cd",
+    "inputs.jsonl": "e3cea642706f0db36840b0ed999abad3755af62ce7c31ac66469e810a7ff7bb0",
+    "jobs/sol-a.inputs.jsonl": "a82f518c7bcd04f7aae99f431cea4b49cf3e1f64d7240f4ea2ba397eedef422a",
+    "jobs/sol-a.json": "1cf5cd517d8f5b7d81a0a31672c900c4530584f5a6991c5210d1a136925a2a30",
+    "jobs/sol-a.outputs.jsonl": "6ec9b1dbfd0aa2f809970fba299b246d9ad41061dab0c130305c72874153b5a0",
+    "part-0.jsonl": "b5c0daa3e33e0a1a73967bd437988ea6bab0497a1935bfd7ccc1ce269b23f329",
+    "part-1.jsonl": "e6f805d9ae910bf268d4969aea6391c486f2c8d5ef87d88a66fb8501303924c2",
+    "part-2.jsonl": "411c310b9fc2e935ed88c9b9b90e1ba2b954d62a18481c6d586083a182c0b6b6",
+    "part-3.jsonl": "6e7863fd8cbfa69a0fdc48b78359dce75cac45a1f2144bc34489076ca1a8aca4",
+    "part-4.jsonl": "62a553463ae361b6776d96b1adaa1c55f08d3341f76d6d34164177ca5cffb9a7",
+    "part-5.jsonl": "0710608e0ad43d4e34932ffb6603cfe24b161cd535fb68294436cade7ca5ff07",
+    "part-6.jsonl": "51b25f516a70428d479b193d40eb8a6ba02708f168aad348a40689c08de591de",
+    "part-7.jsonl": "19f90f495984f3ae8244ba5cb8d407e80a2af4d99a62136a0131d923b1c17ca4",
+    "reachable.jsonl": "6c9141710ff270bde5f146674f40f974e8486ec460c181199d3ccb5af97403d2",
+    "reader.json": "4c7dd518366240339f7814a14c8609d171f2ee9aba317293c324d9d687339249",
+    "readings.jsonl": "f7d830c1897b8c644adaaa6d28f188dae11133baa4b08f0d028206a8699de6bc",
+    "requests.jsonl": "459eb228c36b2241b7665865e0ff7481ce289563f7d63b94e5bba023ea7d0b07",
+    "unreachable.jsonl": "0901a88b9a9b080cf274db712d884e00bd134f88148dfa8b1623a5b2bf3c3586",
+    "verification.jsonl": "f9353a2b46092ea723ade23b375c6f41cf7ce4e994f2a0175a41a094ce9fe9c3"
+  }
+}
