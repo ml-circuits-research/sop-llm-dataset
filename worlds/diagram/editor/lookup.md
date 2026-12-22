@@ -18,3 +18,7 @@ The editor inherits [shape aliases and size names](catalog.sop) and the [palette
 A case-insensitive literal search found none of these eleven complete forms in the available training sources for `mass38-names-731`. The check covered the listed packs, their decoded archives and the exchange input sources. It does not establish absence from earlier pretraining or absence of the individual parts of hyphenated words. Recheck before fitting on new sources.
 
 For a comparison, keep the policy weights and requests fixed. Apply the optional entries only to the second book. Record whether the policy supplied the term, what the lookup returned, and the final board. An alias alone cannot make the policy select the right argument.
+
+## Position descriptions
+
+Block, tile, card and step can denote a node. An explicitly named box retains its catalogue shape. Expressions such as “the very first block”, “the third tile in from the right” and “the card all the way to the left” still require a rank, side or other matching property. Position is evaluated on the current board after filtering. The lookup receives only the selected value. Unrecognized qualifiers cannot silently disappear. Labels that overlap kind names and inconsistent constraints need separate ambiguity checks.
