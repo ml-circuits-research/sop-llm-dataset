@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "intents": {
+    "find": {"lookup": "find"},
+    "change": {"property": "set", "relative": "scale", "dimensions": "dimensions"},
+    "name": {"create": "node", "rename": "rename"},
+    "connect": {"create": "arrow", "destination": "redirect", "source": "reconnect", "reverse": "reverse", "answer": "complete-link"},
+    "tell": {"inspect": "inspect", "count": "count", "list": "inventory", "explain": "explain"},
+    "history": {"undo": "undo", "redo": "redo", "reset": "reset"}
+  },
+  "lookups": {
+    "change": {"resolve-target": ["target"]},
+    "name": {"resolve-target": ["target"]},
+    "connect": {"resolve-start": ["from","start"], "resolve-end": ["to"]},
+    "tell": {"resolve-target": ["target"]}
+  },
+  "edgeOnly": {
+    "connect": {"remove-edge": "remove", "delete-edge": "delete"}
+  }
+}
