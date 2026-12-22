@@ -34,3 +34,7 @@ The [timeline writer](timeline/manifest.json) sees the same 670 approved trainin
 | New label | 432 | 430 | 429 |
 
 All 1,512 descriptions were written. 1,509 reached the right scene, 1,508 also used the intended reference. Keeping only complete siblings leaves 1,505 including 429 matched pairs. The remaining descriptions were kept as failures. The row is horizontal throughout.
+
+## Constructing a process diagram in a conversation
+
+[Training conversations, paired variants and replays](stories/README.md) start from blank boards and include the actual editor replies. The [independent development panel](https://github.com/ml-circuits-research/nlu-demo/tree/main/benchmarks/webmeet/cases/context/stories35) uses separate authors and different commands.

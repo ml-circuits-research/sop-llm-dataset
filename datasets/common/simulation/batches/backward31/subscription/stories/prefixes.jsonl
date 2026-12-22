@@ -1,0 +1,178 @@
+{"id":"story35-0-0","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-0-1","planned":8,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-0-2","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-0-3","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-0-4","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-0-5","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-0-6","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-0-7","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-1-0","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-1-1","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-1-2","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-1-3","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-1-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-1-6","planned":6,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-1-7","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-2-0","planned":8,"reachable":0,"admitted":0,"overlap":false,"error":"Cannot read committed reply \"Morning, I'm one of the dispatchers at the depot and we keep having drivers roll out late, so I want to sketch how the morning loads actually move before we start fixing things. Everything starts at Intake, where the overnight trailers get unloaded and parcels are scanned in. From there the"}
+{"id":"story35-2-1","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-2-2","planned":9,"reachable":4,"admitted":4,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-2-3","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-2-4","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-2-5","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-2-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-2-7","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-3-0","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-3-1","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-3-2","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-3-3","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-3-4","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-3-5","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-3-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-3-7","planned":8,"reachable":1,"admitted":1,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-4-0","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-4-1","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-4-2","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-4-3","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-4-4","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-4-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-4-6","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-4-7","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-5-0","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-5-1","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-5-2","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-5-4","planned":6,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-5-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-5-6","planned":8,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-6-0","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-6-1","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-6-2","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-6-3","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-6-4","planned":8,"reachable":1,"admitted":1,"overlap":false,"error":"Cannot read committed reply \"Shooting is where most of the unpredictability lives, weather, access, breaking news, so make it a red cloud to flag that.\" The circuit failed the syntax check."}
+{"id":"story35-6-5","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-6-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-6-7","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-7-0","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-7-1","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-7-2","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-7-3","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-7-4","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-7-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-7-6","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-8-0","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-8-1","planned":6,"reachable":0,"admitted":0,"overlap":false,"error":"Unexpected non-whitespace character after JSON at position 780 (line 3 column 1)"}
+{"id":"story35-8-2","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-8-4","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-8-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-8-6","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-8-7","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-9-0","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-9-1","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-9-2","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-9-3","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-9-4","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-9-5","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-9-6","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-9-7","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-10-0","planned":6,"reachable":3,"admitted":3,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-10-1","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-10-2","planned":8,"reachable":1,"admitted":1,"overlap":false,"error":"Unreachable pointer tool.draw-set.value"}
+{"id":"story35-10-4","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-10-5","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-10-7","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-11-1","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-11-2","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-11-3","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-11-4","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-11-5","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-11-6","planned":7,"reachable":2,"admitted":2,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-11-7","planned":6,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-12-0","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-12-1","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-12-2","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-12-3","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-12-4","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-12-5","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-12-6","planned":9,"reachable":4,"admitted":4,"overlap":false,"error":"Cannot read committed reply \"We also need a path for when a ticket gets sent back. Add a Refire step after Serving. Firing should feed into it with an arrow from Firing to Refire, and then Refire goes back into the line with an arrow from Refire to Cooking.\" The circuit failed the syntax check."}
+{"id":"story35-12-7","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-13-0","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-13-1","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-13-2","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-13-3","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-13-4","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-13-5","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-13-6","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-13-7","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-14-0","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-14-1","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-14-2","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-14-3","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-14-4","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-14-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-14-7","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-15-0","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-15-1","planned":8,"reachable":4,"admitted":4,"overlap":false,"error":"Unreachable pointer tool.draw-rename.name"}
+{"id":"story35-15-2","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-15-3","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-15-4","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-15-5","planned":6,"reachable":2,"admitted":2,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-15-6","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-15-7","planned":8,"reachable":0,"admitted":0,"overlap":false,"error":"Unexpected non-whitespace character after JSON at position 1760 (line 3 column 1)"}
+{"id":"story35-16-0","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-16-1","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-16-2","planned":7,"reachable":3,"admitted":3,"overlap":false,"error":"Cannot read committed reply \"Next, we need a way to show what happens when a batch comes out of proofing under or over. It shouldn't just go straight on, and it shouldn't get thrown away either. Add a step called Dough Rework, with an arrow from Proofing into Dough Rework and another arrow from Dough Rework back to Sha"}
+{"id":"story35-16-3","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-16-4","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-16-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-16-6","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-16-7","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-17-0","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-17-1","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-17-2","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-17-3","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-17-4","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-17-5","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-17-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-17-7","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-18-0","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-18-1","planned":7,"reachable":1,"admitted":1,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-18-2","planned":7,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-18-3","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-18-4","planned":8,"reachable":0,"admitted":0,"overlap":false,"error":"Unreachable pointer tool.draw-node.name"}
+{"id":"story35-18-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-18-7","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-19-0","planned":7,"reachable":2,"admitted":2,"overlap":false,"error":"Cannot read committed reply \"Thanks. A couple of tweaks: rename Sketch to Design Sketch so nobody confuses it with the quick doodles we pin up, and change Final Sample to a triangle so it stands out as the end point. The arrows should still connect the same way, Design Sketch into Pattern Draft and so on.\" The circuit "}
+{"id":"story35-19-1","planned":9,"reachable":8,"admitted":8,"overlap":false,"error":"Cannot read committed reply \"Oops, one more thing: Remeasure should be a square, not rounded.\" The circuit failed the syntax check."}
+{"id":"story35-19-2","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-19-3","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-19-4","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-19-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-19-6","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-19-7","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-20-0","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-20-1","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-20-3","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-20-4","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-20-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-20-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-21-0","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-21-1","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-21-2","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-21-3","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-21-4","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-21-5","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-21-6","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-21-7","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-22-0","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-22-1","planned":9,"reachable":9,"admitted":9,"overlap":false}
+{"id":"story35-22-2","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-22-3","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-22-4","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-22-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-22-6","planned":7,"reachable":4,"admitted":4,"overlap":false,"error":"Unreachable pointer tool.draw-rename.name"}
+{"id":"story35-23-0","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-23-1","planned":6,"reachable":6,"admitted":6,"overlap":false}
+{"id":"story35-23-3","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-23-4","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-23-5","planned":8,"reachable":8,"admitted":8,"overlap":false}
+{"id":"story35-23-6","planned":7,"reachable":7,"admitted":7,"overlap":false}
+{"id":"story35-23-7","planned":7,"reachable":7,"admitted":7,"overlap":false}

@@ -1,0 +1,93 @@
+{
+  "concepts": {
+    "jobCount": 24,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 24
+    },
+    "files": 24,
+    "sha256": "e0b78d2c3e537d2fb64c1a6de8dbe77d7536ee9fe5dd9add3609fa9a6ef349c5"
+  },
+  "stories": {
+    "jobCount": 178,
+    "errors": 2,
+    "models": {
+      "claude-opus-5-5": 178
+    },
+    "files": 356,
+    "sha256": "366ffa0cc2ffb229cc23c9821e1a75a16301601ff689e99e4dc69fa8132f1d4e"
+  },
+  "audit1": {
+    "jobCount": 48,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 48
+    },
+    "files": 48,
+    "sha256": "ef750e71654cbf8872ea9913b73d8d0cebd89987376516b990200e848c419d76"
+  },
+  "audit2": {
+    "jobCount": 54,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 54
+    },
+    "files": 54,
+    "sha256": "02593e71c4994abe1295c8222ccdcd5cfc51edfcfe12c218c38c980b50d3ca00"
+  },
+  "audit3": {
+    "jobCount": 53,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 53
+    },
+    "files": 53,
+    "sha256": "76c459de98ef6823c4c73f215432cc327c4b45653b30a26b8b0afa27a88310cb"
+  },
+  "gaps": {
+    "jobCount": 222,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 222
+    },
+    "files": 444,
+    "sha256": "1753fd811d97f5b2243924643df4dda051b6ca17bcca47f4615dc7ec776649c4"
+  },
+  "confirm": {
+    "jobCount": 222,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 222
+    },
+    "files": 444,
+    "sha256": "07d9a95777063ccf3d8bf4b25f6eef1536dad28144dc19a65a3a2c42932fa2f2"
+  },
+  "linked": {
+    "jobCount": 14,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 14
+    },
+    "files": 28,
+    "sha256": "447fdf71b94b082feee6e04622457d054be5b6baa6b64107bb24b96583c88b95"
+  },
+  "proof": {
+    "jobCount": 14,
+    "errors": 0,
+    "models": {
+      "claude-opus-5-5": 14
+    },
+    "files": 28,
+    "sha256": "1ff86e3ad453ff11f37794b79d464e9dc86798b689cf8eb2fb7d0f0d42c9403b"
+  },
+  "expanded.jsonl.gz": {
+    "rows": 2488,
+    "sha256": "442e67d15805a21e03a6479907bfc8fcda075fe56a29e32cf739af2c82437d1f",
+    "compressed": "152f651a2a1158233cdc972f483bdd02f26447a26076840adfe194e4d9bfd830"
+  },
+  "admission.jsonl.gz": {
+    "rows": 1412,
+    "sha256": "7772adbbdacd8ef9d6e4f87e638545a4c5d7ccb27064067d5f66c47a8558185a",
+    "compressed": "c3d35f6de73cb623a97169e70708270d44ed4a90644592cf77e06081bb7988b0"
+  }
+}
