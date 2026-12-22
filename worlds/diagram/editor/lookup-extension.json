@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "ignore": [],
+  "kind": {},
+  "colour": {
+    "vermilion": "red",
+    "cerulean": "blue",
+    "chestnut": "brown"
+  },
+  "shape": {
+    "lozenge": "diamond",
+    "trigon": "triangle",
+    "octangle": "octagon"
+  },
+  "size": {},
+  "side": {},
+  "ordinal": {
+    "first-place": 1,
+    "second-place": 2,
+    "third-place": 3
+  },
+  "rank": {
+    "foremost": "first",
+    "rearmost": "last"
+  },
+  "extremum": {}
+}
