@@ -1,0 +1,2595 @@
+{
+  "lane": "contrast",
+  "source": "interleave88",
+  "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+  "reader": {
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e",
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c"
+  },
+  "attempts": 6000,
+  "verified": 5707,
+  "errors": {
+    "Missing knowledge subject": 75,
+    "Rejected reading": 7,
+    "Missing typed literal tool.draw-rename.name": 104,
+    "No offered query": 99,
+    "Ambiguous knowledge subject": 4,
+    "Missing typed literal tool.draw-set.value": 3,
+    "Partial execution": 1
+  },
+  "packets": [
+    {
+      "slug": "joint-0",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "55320d75102f4840d4f87f4d6f072242e9bbe9b95b8b6aa49f0d52c1320e134a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "30fd16aa0f9e1db5e600333063b9e5184df156561f398883c0ee7ca601a65a27",
+      "counts": {
+        "fact-draw": {
+          "n": 30,
+          "accepted": 27
+        },
+        "three": {
+          "n": 40,
+          "accepted": 36
+        },
+        "fact-profile": {
+          "n": 21,
+          "accepted": 21
+        },
+        "profile-edits": {
+          "n": 9,
+          "accepted": 7
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 3,
+        "Rejected reading": 1,
+        "Missing typed literal tool.draw-rename.name": 4,
+        "No offered query": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 0
+    },
+    {
+      "slug": "joint-1",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "83e524cf01d9deecac9e706d4d8a667d0eb80d9104f33a670a3966f235a562f4",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "96fc0f0125c7307d9a2177defa43ca7828fe597ace5127702ab9affa71acdaa2",
+      "counts": {
+        "three": {
+          "n": 35,
+          "accepted": 29
+        },
+        "profile-edits": {
+          "n": 16,
+          "accepted": 16
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 14
+        },
+        "fact-draw": {
+          "n": 35,
+          "accepted": 32
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Missing knowledge subject": 4,
+        "Missing typed literal tool.draw-rename.name": 3
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 0
+    },
+    {
+      "slug": "joint-2",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "7bab71d26c5197a9c24a705292fec8160fd524c04f096fe0e2c0351a2e8be187",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8ccfaa1a2461b88feaf3a6f2b57e4a73ff3bfd9a5afc07381738258905736433",
+      "counts": {
+        "fact-draw": {
+          "n": 28,
+          "accepted": 26
+        },
+        "three": {
+          "n": 38,
+          "accepted": 36
+        },
+        "fact-profile": {
+          "n": 12,
+          "accepted": 12
+        },
+        "profile-edits": {
+          "n": 22,
+          "accepted": 21
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 2,
+        "No offered query": 1,
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 0
+    },
+    {
+      "slug": "joint-3",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "cf1ff831481c1ec2a15cc69df96be54414185d54101665bf3fc0fb4244b3dd8f",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "04161db33db9999ec76291d6a4cede245eb4b830ac71f499273e74eb4c3dafcc",
+      "counts": {
+        "three": {
+          "n": 31,
+          "accepted": 29
+        },
+        "fact-draw": {
+          "n": 41,
+          "accepted": 41
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 14
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 14
+        }
+      },
+      "errors": {
+        "Ambiguous knowledge subject": 1,
+        "Missing typed literal tool.draw-rename.name": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 1
+    },
+    {
+      "slug": "joint-4",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "2a90b6f4196e2f9f3148fd07646227ba367c27db3cad18c7c3c587d62070c9ed",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f6e39f59df0f0d8b068a84f077a74a5c062434c6082f68f5463be208bf80a239",
+      "counts": {
+        "three": {
+          "n": 29,
+          "accepted": 27
+        },
+        "fact-profile": {
+          "n": 18,
+          "accepted": 18
+        },
+        "fact-draw": {
+          "n": 39,
+          "accepted": 38
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 11
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Missing typed literal tool.draw-rename.name": 4
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 1
+    },
+    {
+      "slug": "joint-5",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "a280ad213e8e56f83de4d4cf32a249d866a8bf7b48c41059ffcf2f5fe5c3d399",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "43595896b4317ab1cf92345ec3006ed2ab23bf12060107205773eb1e7016ea63",
+      "counts": {
+        "three": {
+          "n": 40,
+          "accepted": 36
+        },
+        "fact-profile": {
+          "n": 15,
+          "accepted": 15
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 13
+        },
+        "fact-draw": {
+          "n": 31,
+          "accepted": 30
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1,
+        "No offered query": 2,
+        "Missing typed literal tool.draw-rename.name": 3
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 1
+    },
+    {
+      "slug": "joint-6",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "e3bc8b6f921b8f9f54a8e4734a9c3bf6783d722cc956174bf505a34134fa23f5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8cf4d0fef3186e9c2f254a5de7a366997ade0904b12f9a63a01217ed3a35d4dd",
+      "counts": {
+        "three": {
+          "n": 38,
+          "accepted": 35
+        },
+        "fact-draw": {
+          "n": 31,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 12,
+          "accepted": 12
+        },
+        "fact-profile": {
+          "n": 19,
+          "accepted": 18
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 4,
+        "No offered query": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 2
+    },
+    {
+      "slug": "joint-7",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "5cfc329931d4db5c32e9f274da075511a6e5fc18faaad0bab7bf6a572c3e2625",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "240a9d0dffd50c4033a51ea12b0fcfee18759d6b8dc9fa545118aa038b737875",
+      "counts": {
+        "three": {
+          "n": 34,
+          "accepted": 32
+        },
+        "fact-draw": {
+          "n": 42,
+          "accepted": 39
+        },
+        "profile-edits": {
+          "n": 8,
+          "accepted": 8
+        },
+        "fact-profile": {
+          "n": 16,
+          "accepted": 16
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 4,
+        "Missing knowledge subject": 1
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 2
+    },
+    {
+      "slug": "joint-8",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "9575ef9761749fe1d8e9bf9fa9d182c100583ad95cd1c9d582b7e5241556640c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "096a94a57a74a21546d3c00912d2b0ef446c46073e3f2d76b19bb49b03642bbc",
+      "counts": {
+        "profile-edits": {
+          "n": 16,
+          "accepted": 16
+        },
+        "fact-draw": {
+          "n": 32,
+          "accepted": 31
+        },
+        "fact-profile": {
+          "n": 17,
+          "accepted": 17
+        },
+        "three": {
+          "n": 35,
+          "accepted": 33
+        }
+      },
+      "errors": {
+        "No offered query": 3
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 2
+    },
+    {
+      "slug": "joint-9",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "7658bb310e423b57acf105177fc6255922544cd57d2662ff3c2739301c978479",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e406ddc242afd23389654b0dabb88d1593f9f4459d5534304954a54f2c486b46",
+      "counts": {
+        "fact-draw": {
+          "n": 27,
+          "accepted": 27
+        },
+        "fact-profile": {
+          "n": 23,
+          "accepted": 23
+        },
+        "three": {
+          "n": 31,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 19,
+          "accepted": 18
+        }
+      },
+      "errors": {
+        "No offered query": 2
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 3
+    },
+    {
+      "slug": "joint-10",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "7e4bbef1def7420820084f0a4448a0a67fb355b2b2d73503e379c3222476a25a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "aaa4f8906ccd52208f19e62276708a46b99d0f8f204056a6feae0f052deb9077",
+      "counts": {
+        "fact-profile": {
+          "n": 20,
+          "accepted": 20
+        },
+        "fact-draw": {
+          "n": 39,
+          "accepted": 38
+        },
+        "profile-edits": {
+          "n": 21,
+          "accepted": 21
+        },
+        "three": {
+          "n": 20,
+          "accepted": 18
+        }
+      },
+      "errors": {
+        "No offered query": 3
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 3
+    },
+    {
+      "slug": "joint-11",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "18ce5ac77456370b7a11e4c799041ef16e819cd04c4021f94aa25c51d5997726",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4e39d50bbc3134afde8b5ac77e9dee5e833ffba4fa5549c43dc63cc7f3a26b1d",
+      "counts": {
+        "fact-profile": {
+          "n": 17,
+          "accepted": 17
+        },
+        "profile-edits": {
+          "n": 15,
+          "accepted": 12
+        },
+        "fact-draw": {
+          "n": 28,
+          "accepted": 27
+        },
+        "three": {
+          "n": 40,
+          "accepted": 38
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Missing knowledge subject": 2,
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 3
+    },
+    {
+      "slug": "joint-12",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "a78f4124001b6913732c7e58512fd36f7dad8599e6bdb252aef219f518d46504",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4862b556d6ba1031fb2e7108c89caa4a59ecd5fd822da02b84e9a92a17e7bdb8",
+      "counts": {
+        "fact-profile": {
+          "n": 22,
+          "accepted": 22
+        },
+        "three": {
+          "n": 35,
+          "accepted": 33
+        },
+        "fact-draw": {
+          "n": 32,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 11,
+          "accepted": 11
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing knowledge subject": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 4
+    },
+    {
+      "slug": "joint-13",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "d00d968098fede7bbcf2c135c1d2fe9cf4bcdc55fae996e01ff10f3cee6310a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b8dc07113f101eb5fe740dd8232a2349e0aa667d05322a1727dccb0d9c39c809",
+      "counts": {
+        "profile-edits": {
+          "n": 19,
+          "accepted": 18
+        },
+        "fact-draw": {
+          "n": 35,
+          "accepted": 32
+        },
+        "fact-profile": {
+          "n": 12,
+          "accepted": 12
+        },
+        "three": {
+          "n": 34,
+          "accepted": 33
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-set.value": 1,
+        "No offered query": 2,
+        "Missing knowledge subject": 2
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 4
+    },
+    {
+      "slug": "joint-14",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "d1954756d47c640dd07f3882ec31af84e3194375bc594495d5e814303b6c6a1d",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c7a3792a9350c5b9663e3347a48285b19b28e2244e4c54cc44e3c8526d168bee",
+      "counts": {
+        "fact-draw": {
+          "n": 29,
+          "accepted": 28
+        },
+        "fact-profile": {
+          "n": 19,
+          "accepted": 19
+        },
+        "three": {
+          "n": 30,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 22,
+          "accepted": 21
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Partial execution": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 4
+    },
+    {
+      "slug": "joint-15",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "5ff64a358e0f19aeb3dc97cfc7f65b2500a5019bef6a19bf4154e94b459c81da",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "14ed0845f3d8a30e8d2cf39c4c61ef399e1981ecab72e38ff3969cd2b64a7c56",
+      "counts": {
+        "profile-edits": {
+          "n": 13,
+          "accepted": 13
+        },
+        "fact-draw": {
+          "n": 36,
+          "accepted": 36
+        },
+        "fact-profile": {
+          "n": 19,
+          "accepted": 18
+        },
+        "three": {
+          "n": 32,
+          "accepted": 30
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 2,
+        "No offered query": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 5
+    },
+    {
+      "slug": "joint-16",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "1bc55131e09440e15028e040b26eef55104e9c7e63bf7f2530698e86abbf3286",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4b8fa6f2aea5cc8ea55c463293f1b8e3443145df6285f27cd7187f78e1787bc1",
+      "counts": {
+        "three": {
+          "n": 34,
+          "accepted": 32
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 14
+        },
+        "fact-draw": {
+          "n": 35,
+          "accepted": 33
+        },
+        "fact-profile": {
+          "n": 17,
+          "accepted": 17
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1,
+        "Missing typed literal tool.draw-rename.name": 3
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 5
+    },
+    {
+      "slug": "joint-17",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "bcdbb5abdb3f351a39f0a6e1791bb95207b412b43a374f1548c1059ca2e0cd30",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "91f7ab8dd2ccbf5b2fac538fdaee34747938f4685c1b1b92b5a35610c2ad8375",
+      "counts": {
+        "three": {
+          "n": 36,
+          "accepted": 34
+        },
+        "fact-profile": {
+          "n": 18,
+          "accepted": 18
+        },
+        "profile-edits": {
+          "n": 15,
+          "accepted": 12
+        },
+        "fact-draw": {
+          "n": 31,
+          "accepted": 30
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing typed literal tool.draw-rename.name": 1,
+        "Missing knowledge subject": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 5
+    },
+    {
+      "slug": "joint-18",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "855a124a6f2b40e256011df418c248373cd34f3a149d72cd5ea349b757ad350e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "2d9ac49cc9702810d31a2420b96d287b53a243aa5e379f5515196d1572204d81",
+      "counts": {
+        "three": {
+          "n": 27,
+          "accepted": 26
+        },
+        "profile-edits": {
+          "n": 20,
+          "accepted": 20
+        },
+        "fact-draw": {
+          "n": 35,
+          "accepted": 31
+        },
+        "fact-profile": {
+          "n": 18,
+          "accepted": 17
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 1,
+        "Missing knowledge subject": 2,
+        "No offered query": 3
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 6
+    },
+    {
+      "slug": "joint-19",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "6e7e98e4d0ed3a97f56c04aa330fc5494763953eb897003da3279f8315330d94",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "75c94565f07b4222c8af93f517bf169d47fa9f0683d62c8bfd1d5170d4a47f58",
+      "counts": {
+        "three": {
+          "n": 24,
+          "accepted": 23
+        },
+        "fact-draw": {
+          "n": 45,
+          "accepted": 42
+        },
+        "profile-edits": {
+          "n": 19,
+          "accepted": 18
+        },
+        "fact-profile": {
+          "n": 12,
+          "accepted": 12
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 6
+    },
+    {
+      "slug": "joint-20",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "fe86f37c6ecff8624fa52bf8d1caa605e3b7382a76e2fe7f764ac3ac816d8464",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b3dd6971e32e0e558cd1f0464b79fe758c4cb9b34cfd95956e0454a7b6d3018c",
+      "counts": {
+        "three": {
+          "n": 29,
+          "accepted": 28
+        },
+        "fact-draw": {
+          "n": 40,
+          "accepted": 37
+        },
+        "fact-profile": {
+          "n": 12,
+          "accepted": 11
+        },
+        "profile-edits": {
+          "n": 19,
+          "accepted": 18
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 1,
+        "Missing knowledge subject": 3,
+        "No offered query": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 6
+    },
+    {
+      "slug": "joint-21",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "f1b6c943b610b1d5943191da1235cc6b638fb685727100b27b2ec48a510b6d25",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "0daaa7c01802e11d447ef242fae785472b7ab2e14285aeccce48c65aa6cb616f",
+      "counts": {
+        "fact-draw": {
+          "n": 28,
+          "accepted": 27
+        },
+        "fact-profile": {
+          "n": 23,
+          "accepted": 23
+        },
+        "three": {
+          "n": 31,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 18,
+          "accepted": 15
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Missing typed literal tool.draw-rename.name": 1,
+        "Missing knowledge subject": 2
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 7
+    },
+    {
+      "slug": "joint-22",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "642dabc3d36f0bdedf2b709a095d595cc5ce470452f14bf7d8ee7b77c85c78e4",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "696121e45a4bbbea120357043b842df22dc27a7757512b4ef5f5e1da76eef497",
+      "counts": {
+        "fact-draw": {
+          "n": 33,
+          "accepted": 33
+        },
+        "fact-profile": {
+          "n": 19,
+          "accepted": 19
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 12
+        },
+        "three": {
+          "n": 34,
+          "accepted": 34
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 7
+    },
+    {
+      "slug": "joint-23",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "ad0e7b94241651367a0e38451f072227334f286070de350ac114c87ced5343e4",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "5c7e4393986eeb3004c4d27a062c48b8d6af51c694f2d5dd00e6af674d834b75",
+      "counts": {
+        "three": {
+          "n": 40,
+          "accepted": 39
+        },
+        "profile-edits": {
+          "n": 11,
+          "accepted": 9
+        },
+        "fact-draw": {
+          "n": 37,
+          "accepted": 35
+        },
+        "fact-profile": {
+          "n": 12,
+          "accepted": 12
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Missing knowledge subject": 1,
+        "Rejected reading": 1,
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 7
+    },
+    {
+      "slug": "joint-24",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "20ad7b84697c0ae08e3a4ee680653f3e99e29cf44c594fde3d8ddd820d9c0634",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e115b3e72f3ee64a3ee2f5eed41d927c23d2e93e802ada65f0af34d2b8a24316",
+      "counts": {
+        "three": {
+          "n": 36,
+          "accepted": 33
+        },
+        "fact-draw": {
+          "n": 27,
+          "accepted": 26
+        },
+        "profile-edits": {
+          "n": 22,
+          "accepted": 19
+        },
+        "fact-profile": {
+          "n": 15,
+          "accepted": 15
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 2,
+        "No offered query": 3,
+        "Missing knowledge subject": 1,
+        "Ambiguous knowledge subject": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 8
+    },
+    {
+      "slug": "joint-25",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "130e756f1926693158d067bf4efe61f8dbe2e29af9acb1235abbf496ee75e282",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "0b4d15733474a7196a91d4e893939a1421aae5776eabd5fcf0adfab3b6912209",
+      "counts": {
+        "three": {
+          "n": 30,
+          "accepted": 29
+        },
+        "fact-draw": {
+          "n": 39,
+          "accepted": 36
+        },
+        "fact-profile": {
+          "n": 17,
+          "accepted": 17
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 14
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 2,
+        "Missing knowledge subject": 1,
+        "No offered query": 1
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 8
+    },
+    {
+      "slug": "joint-26",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "6dae543b1b0707166e0927ceb2c031f0cc213020488b03151b744916fd9f2def",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4110b826bcfedd2224a472e84ca4fc215d018d2cd4acdc46e544b1be4c362046",
+      "counts": {
+        "three": {
+          "n": 30,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 21,
+          "accepted": 19
+        },
+        "fact-draw": {
+          "n": 31,
+          "accepted": 30
+        },
+        "fact-profile": {
+          "n": 18,
+          "accepted": 18
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1,
+        "Rejected reading": 1,
+        "No offered query": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 8
+    },
+    {
+      "slug": "joint-27",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "0ff7acb9ded78e14c0f520c6a9068d996c139f46cabfe2260f240ab130ff15c2",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3007886d29ae8e2668e6c847aa89edf04889a3b4bd8af429cad7521f1fe9eada",
+      "counts": {
+        "fact-draw": {
+          "n": 39,
+          "accepted": 38
+        },
+        "profile-edits": {
+          "n": 19,
+          "accepted": 19
+        },
+        "three": {
+          "n": 29,
+          "accepted": 28
+        },
+        "fact-profile": {
+          "n": 13,
+          "accepted": 13
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 9
+    },
+    {
+      "slug": "joint-28",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "c780b57916e0e015a95ad3292ac026788e30f24040f605b96011c3ccdfa6b82e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b9dac6e99c02f1b1f4f4d105c37f4ae8bd8740a9e00cf83ee6d662465909e993",
+      "counts": {
+        "fact-profile": {
+          "n": 19,
+          "accepted": 19
+        },
+        "three": {
+          "n": 37,
+          "accepted": 33
+        },
+        "fact-draw": {
+          "n": 30,
+          "accepted": 26
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 12
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 5,
+        "No offered query": 4,
+        "Missing knowledge subject": 1
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 9
+    },
+    {
+      "slug": "joint-29",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "07a23c191981049300cf2bd98e0192568329286d77e0ed9156b40f8c4c8b4087",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "fbef3e2d900e69bd245eb570ae9e24f600d8463712f4d56468e35871e83db03a",
+      "counts": {
+        "fact-profile": {
+          "n": 15,
+          "accepted": 15
+        },
+        "profile-edits": {
+          "n": 15,
+          "accepted": 14
+        },
+        "fact-draw": {
+          "n": 38,
+          "accepted": 37
+        },
+        "three": {
+          "n": 32,
+          "accepted": 31
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 2,
+        "No offered query": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 9
+    },
+    {
+      "slug": "joint-30",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "7ecf1e6d33703995b32447fdc93f617ca229b7772d722d52405d8ef1547a44f3",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7686021c0bef5ca3a9604456f9dac3f0757ddf97c4b9763c496f603fda33cfeb",
+      "counts": {
+        "fact-draw": {
+          "n": 28,
+          "accepted": 28
+        },
+        "profile-edits": {
+          "n": 18,
+          "accepted": 18
+        },
+        "three": {
+          "n": 41,
+          "accepted": 41
+        },
+        "fact-profile": {
+          "n": 13,
+          "accepted": 13
+        }
+      },
+      "errors": {},
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 10
+    },
+    {
+      "slug": "joint-31",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "050b41f27f83fb3a950ce207da7d5b428d450b9a84022d72544d1ff911812ff4",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7ba6edf6d10eb5bbb173a2f057d8796a50639ebbae87fb42ee8b74cf71969c16",
+      "counts": {
+        "fact-profile": {
+          "n": 16,
+          "accepted": 16
+        },
+        "fact-draw": {
+          "n": 28,
+          "accepted": 23
+        },
+        "profile-edits": {
+          "n": 23,
+          "accepted": 22
+        },
+        "three": {
+          "n": 33,
+          "accepted": 30
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 4,
+        "No offered query": 3,
+        "Missing knowledge subject": 2
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 10
+    },
+    {
+      "slug": "joint-32",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "58508aa952085e4d2d0d673b0fc144e007dfbf102922852559889fb722c5a074",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "c835ba3c4c7b14621dbec124bdfefac1d6106a851aab48477899be0c2ab5f1a9",
+      "counts": {
+        "three": {
+          "n": 41,
+          "accepted": 39
+        },
+        "profile-edits": {
+          "n": 11,
+          "accepted": 8
+        },
+        "fact-profile": {
+          "n": 15,
+          "accepted": 14
+        },
+        "fact-draw": {
+          "n": 33,
+          "accepted": 30
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 2,
+        "Rejected reading": 1,
+        "Missing typed literal tool.draw-rename.name": 4,
+        "No offered query": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 10
+    },
+    {
+      "slug": "joint-33",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "d6dbeaff58e5239402f9f3b0d8bf388c984af06a8e7a500dbe975b1735841e41",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "acacdca54162ae0343efc22b4de1c9b62d6d5b276de6b84b2fa3a0877e68411e",
+      "counts": {
+        "three": {
+          "n": 36,
+          "accepted": 36
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 14
+        },
+        "fact-draw": {
+          "n": 41,
+          "accepted": 38
+        },
+        "fact-profile": {
+          "n": 9,
+          "accepted": 9
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 3
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 11
+    },
+    {
+      "slug": "joint-34",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "4c1c372bcbcc642868d5492aea899ae1ffdc7f7199d8153db3a829d4865372a7",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3b3362ef9b5a5c88f9e1eeae054b1b8abe9287aaa8811daf4c6ce38549ceb9a2",
+      "counts": {
+        "three": {
+          "n": 39,
+          "accepted": 37
+        },
+        "fact-draw": {
+          "n": 33,
+          "accepted": 32
+        },
+        "fact-profile": {
+          "n": 16,
+          "accepted": 15
+        },
+        "profile-edits": {
+          "n": 12,
+          "accepted": 12
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 2,
+        "No offered query": 2
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 11,
+      "receiptCorrections": [
+        {
+          "offset": 5278,
+          "from": "\\",
+          "to": ""
+        },
+        {
+          "offset": 5626,
+          "from": "\\",
+          "to": ""
+        }
+      ]
+    },
+    {
+      "slug": "joint-35",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "a5575267e9f9742c22c4cdcdc6e147aa452ceacbdbf884a90b07555283379a0a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8f78510a3db29dd8e678b38660ceeb35960e1f1917e2d61c3848f1ce9c2c2983",
+      "counts": {
+        "profile-edits": {
+          "n": 21,
+          "accepted": 21
+        },
+        "fact-profile": {
+          "n": 18,
+          "accepted": 18
+        },
+        "fact-draw": {
+          "n": 35,
+          "accepted": 34
+        },
+        "three": {
+          "n": 26,
+          "accepted": 24
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 1,
+        "Missing knowledge subject": 1,
+        "No offered query": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 11
+    },
+    {
+      "slug": "joint-36",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "de7617d0416ffca3904c6ec1a11dd6656cf0440699524d6ae41674ffff3c425e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e17673d17d7d38f3ac4737c28f8a544d8470e7c9ab349537b17cfe7e870c35c2",
+      "counts": {
+        "fact-profile": {
+          "n": 18,
+          "accepted": 17
+        },
+        "profile-edits": {
+          "n": 18,
+          "accepted": 16
+        },
+        "fact-draw": {
+          "n": 36,
+          "accepted": 33
+        },
+        "three": {
+          "n": 28,
+          "accepted": 26
+        }
+      },
+      "errors": {
+        "No offered query": 2,
+        "Missing knowledge subject": 2,
+        "Missing typed literal tool.draw-rename.name": 3,
+        "Rejected reading": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 12
+    },
+    {
+      "slug": "joint-37",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "789f1c2abc9f092cc233db0a64a9b7270e807161d1a6a130014256ed29354ce6",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "739b6928e653eb7e413d7ff51ecbf6ea946a66ab7c19f86a98b483f5ffcb5eda",
+      "counts": {
+        "profile-edits": {
+          "n": 19,
+          "accepted": 18
+        },
+        "fact-profile": {
+          "n": 18,
+          "accepted": 18
+        },
+        "fact-draw": {
+          "n": 32,
+          "accepted": 31
+        },
+        "three": {
+          "n": 31,
+          "accepted": 28
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 1,
+        "No offered query": 4
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 12
+    },
+    {
+      "slug": "joint-38",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "0773e7e683c79eea4079cd80e79641c5ddb3e7b188d64dfdc863d978b5392699",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "bf4ce2a3edfdb336b17b2c5329470ede26d03c49fe4b1816ecfc31d4549e71e4",
+      "counts": {
+        "three": {
+          "n": 33,
+          "accepted": 33
+        },
+        "profile-edits": {
+          "n": 17,
+          "accepted": 17
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 14
+        },
+        "fact-draw": {
+          "n": 36,
+          "accepted": 33
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Missing knowledge subject": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 12
+    },
+    {
+      "slug": "joint-39",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "8e1ab0168b1a1e4e7808466ccd0bcf99985927330b32925909c0d4eb5d36ba8a",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "d638e3222d1c7aca02ca407998f8432351db61c4cfcf4020b82b6fa7f243223f",
+      "counts": {
+        "three": {
+          "n": 28,
+          "accepted": 25
+        },
+        "fact-draw": {
+          "n": 42,
+          "accepted": 40
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 14
+        },
+        "profile-edits": {
+          "n": 16,
+          "accepted": 14
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing typed literal tool.draw-rename.name": 2,
+        "Missing knowledge subject": 2
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 13
+    },
+    {
+      "slug": "joint-40",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "69413184e0d9b00e664919609b48d6a483df709c0a2f58853b14d332279f8fc9",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "1e11d9ca8c30942fb2a1ace03bb1662787d9a56cfae8107160761aa481a19e11",
+      "counts": {
+        "three": {
+          "n": 38,
+          "accepted": 38
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 14
+        },
+        "fact-draw": {
+          "n": 33,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 15,
+          "accepted": 15
+        }
+      },
+      "errors": {
+        "Ambiguous knowledge subject": 1,
+        "Missing knowledge subject": 1,
+        "Missing typed literal tool.draw-rename.name": 1
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 13
+    },
+    {
+      "slug": "joint-41",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "d3aeee7c172cbc8a0d15f48c3264edb6d67f0396cc60f8caecf2c31423b97cd0",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "24c638aa178858fce48e8348c6ed7dcd8856b42f69b8cd632cffa3e2be598ed7",
+      "counts": {
+        "three": {
+          "n": 45,
+          "accepted": 44
+        },
+        "fact-draw": {
+          "n": 27,
+          "accepted": 25
+        },
+        "profile-edits": {
+          "n": 16,
+          "accepted": 15
+        },
+        "fact-profile": {
+          "n": 12,
+          "accepted": 12
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1,
+        "Missing typed literal tool.draw-rename.name": 2,
+        "Rejected reading": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 13
+    },
+    {
+      "slug": "joint-42",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "0ac81a55935031ba284f798a6a83c7b3ad84d514a9aa4cf1c36b3c9e117a0ab8",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "3ff2557e1fec8153eb28de013f8e46a8a1f1f22030b635b0302ecfee1dec873e",
+      "counts": {
+        "three": {
+          "n": 33,
+          "accepted": 31
+        },
+        "fact-draw": {
+          "n": 32,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 16,
+          "accepted": 16
+        },
+        "fact-profile": {
+          "n": 19,
+          "accepted": 19
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing typed literal tool.draw-rename.name": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 14
+    },
+    {
+      "slug": "joint-43",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "2316741373081deb9beaa59448e8c6aa0427ce53570c83bae5d5f7eeb9c89b24",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f22e0072b919044179822bf93a87d9d6a0d3083f811740d9c417f4fd956dc294",
+      "counts": {
+        "three": {
+          "n": 24,
+          "accepted": 22
+        },
+        "fact-draw": {
+          "n": 33,
+          "accepted": 32
+        },
+        "profile-edits": {
+          "n": 15,
+          "accepted": 14
+        },
+        "fact-profile": {
+          "n": 28,
+          "accepted": 27
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 2,
+        "Missing knowledge subject": 1,
+        "No offered query": 2
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 14
+    },
+    {
+      "slug": "joint-44",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "e8ecc710569fce7e1b24a47dd3efefefc606f81a202815759efbfc49ce09f440",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "4b6c6aea61e2bf6e38e35bdb28dca9b25610bfedcbacb4bb5f626738401425cf",
+      "counts": {
+        "fact-profile": {
+          "n": 20,
+          "accepted": 19
+        },
+        "three": {
+          "n": 36,
+          "accepted": 32
+        },
+        "fact-draw": {
+          "n": 30,
+          "accepted": 29
+        },
+        "profile-edits": {
+          "n": 14,
+          "accepted": 13
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 3,
+        "Missing typed literal tool.draw-rename.name": 3,
+        "No offered query": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 14
+    },
+    {
+      "slug": "joint-45",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "80fa6a50ad3e15685ca9e671773aee5ad8da7e1750d4b111f49821b00f0e7d65",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "20f96b8c40c407f61f3775c70caf58e1dc26847b20cb7289e71d6aac196f8e33",
+      "counts": {
+        "fact-profile": {
+          "n": 15,
+          "accepted": 15
+        },
+        "profile-edits": {
+          "n": 17,
+          "accepted": 16
+        },
+        "three": {
+          "n": 33,
+          "accepted": 30
+        },
+        "fact-draw": {
+          "n": 35,
+          "accepted": 34
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing typed literal tool.draw-rename.name": 1,
+        "Missing knowledge subject": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 15
+    },
+    {
+      "slug": "joint-46",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "9e806d4da3966df90793d6c743a61547c25f36dec25fec651e6a0cc9f14161b9",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "e09acdc80b9afc68b29b7d5ffbfaf5dc44502729e72028069307c04e811f0fc3",
+      "counts": {
+        "profile-edits": {
+          "n": 18,
+          "accepted": 18
+        },
+        "three": {
+          "n": 29,
+          "accepted": 28
+        },
+        "fact-draw": {
+          "n": 34,
+          "accepted": 33
+        },
+        "fact-profile": {
+          "n": 19,
+          "accepted": 19
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Missing typed literal tool.draw-rename.name": 1
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 15
+    },
+    {
+      "slug": "joint-47",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "59326f788be005351c903690097622f2e7fb836c6a2e59699bc2ffbc29a90e11",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "dff57714f92686f6752486518f85b7f038c074fbf218566a6b76cfb4bc2e1189",
+      "counts": {
+        "three": {
+          "n": 32,
+          "accepted": 31
+        },
+        "fact-draw": {
+          "n": 30,
+          "accepted": 27
+        },
+        "profile-edits": {
+          "n": 26,
+          "accepted": 26
+        },
+        "fact-profile": {
+          "n": 12,
+          "accepted": 12
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1,
+        "Missing typed literal tool.draw-rename.name": 3
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 15
+    },
+    {
+      "slug": "joint-48",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "7591873deb9a35eae8f39563c742208e45bac1b206f2ec441fc7c44e383d0607",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "43df80e4e85cb195d58e2030deab964591c9e74352f84b48b7bf43825dba73a2",
+      "counts": {
+        "fact-draw": {
+          "n": 32,
+          "accepted": 30
+        },
+        "fact-profile": {
+          "n": 16,
+          "accepted": 15
+        },
+        "three": {
+          "n": 33,
+          "accepted": 31
+        },
+        "profile-edits": {
+          "n": 19,
+          "accepted": 18
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing knowledge subject": 3
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 16
+    },
+    {
+      "slug": "joint-49",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "a2575ad480c84f74dd0b0e454eaa6ad75167100b4507d113717ab385d037a3a5",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "b199b66cc7656ca0c62b4e45e6c57cd65aa6f3542796855abe7c9e35e61e41ed",
+      "counts": {
+        "profile-edits": {
+          "n": 21,
+          "accepted": 20
+        },
+        "fact-draw": {
+          "n": 34,
+          "accepted": 32
+        },
+        "three": {
+          "n": 30,
+          "accepted": 30
+        },
+        "fact-profile": {
+          "n": 15,
+          "accepted": 14
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1,
+        "No offered query": 1,
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 16
+    },
+    {
+      "slug": "joint-50",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "125042d6abf8bf0875152c6322f0ca3cacc70399f91b875ac6c48bc72ef90a96",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f34bd0e0682ddb69a8eb00e72744e24cf02a12f90fb8fbe40524b4b3b671913b",
+      "counts": {
+        "fact-draw": {
+          "n": 32,
+          "accepted": 32
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 13
+        },
+        "three": {
+          "n": 35,
+          "accepted": 32
+        },
+        "profile-edits": {
+          "n": 19,
+          "accepted": 15
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 3,
+        "No offered query": 2,
+        "Missing knowledge subject": 2,
+        "Ambiguous knowledge subject": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 16
+    },
+    {
+      "slug": "joint-51",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "30afd1172b6f731dbaa17d01c2917675deca35e585e7482051797b00e6f7c6ab",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "7c15e8a6f175a35f8fb170394d4b54e006d9e946817ee6051f003c71a85356b0",
+      "counts": {
+        "fact-draw": {
+          "n": 28,
+          "accepted": 26
+        },
+        "fact-profile": {
+          "n": 18,
+          "accepted": 18
+        },
+        "three": {
+          "n": 35,
+          "accepted": 33
+        },
+        "profile-edits": {
+          "n": 19,
+          "accepted": 18
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 2,
+        "No offered query": 1,
+        "Missing knowledge subject": 2
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 17
+    },
+    {
+      "slug": "joint-52",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "9c078b90ae70de7c66699e640bd74ca64f67805edae01765fc36eb14b739e224",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "8f5e5a07a4172351a35c7732dafa94e8b9282577758795abeb5f948f4b341f60",
+      "counts": {
+        "fact-profile": {
+          "n": 27,
+          "accepted": 27
+        },
+        "fact-draw": {
+          "n": 41,
+          "accepted": 39
+        },
+        "profile-edits": {
+          "n": 9,
+          "accepted": 8
+        },
+        "three": {
+          "n": 23,
+          "accepted": 22
+        }
+      },
+      "errors": {
+        "No offered query": 3,
+        "Missing typed literal tool.draw-rename.name": 1
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 17
+    },
+    {
+      "slug": "joint-53",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "90895dcf58c8e49125eec6c2b4192a196e4c2d4ac79cdf9bc227f005d7ebf08c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "312679c23d159889a098aacae0e98bc695517d8d709ab628559a4f6f0241848d",
+      "counts": {
+        "three": {
+          "n": 35,
+          "accepted": 30
+        },
+        "profile-edits": {
+          "n": 20,
+          "accepted": 17
+        },
+        "fact-draw": {
+          "n": 35,
+          "accepted": 32
+        },
+        "fact-profile": {
+          "n": 10,
+          "accepted": 10
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 4,
+        "Missing typed literal tool.draw-rename.name": 5,
+        "No offered query": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 17
+    },
+    {
+      "slug": "joint-54",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "068293e33989fd033675cb8fdc9f4640a08af9fdf63cf61492cf1214aec4d97c",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "50454d48cc420f7b1ca365a089e9b8705d8982bd6a4bfaf2d76f1f7bc75a32f4",
+      "counts": {
+        "three": {
+          "n": 45,
+          "accepted": 43
+        },
+        "fact-profile": {
+          "n": 17,
+          "accepted": 17
+        },
+        "fact-draw": {
+          "n": 26,
+          "accepted": 25
+        },
+        "profile-edits": {
+          "n": 12,
+          "accepted": 11
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 2,
+        "Missing typed literal tool.draw-set.value": 2
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 18
+    },
+    {
+      "slug": "joint-55",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "6f26425abe8b0d3edd1a6e94290a8242e36bd6dc5e647dfe94f32efae17c46d7",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "f8c8e1ce5be91ff1a03304280e2e6402b5bb974f6bef9566d2f187ea85a789d1",
+      "counts": {
+        "three": {
+          "n": 40,
+          "accepted": 36
+        },
+        "fact-draw": {
+          "n": 29,
+          "accepted": 28
+        },
+        "profile-edits": {
+          "n": 17,
+          "accepted": 16
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 14
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 3,
+        "No offered query": 3
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 18
+    },
+    {
+      "slug": "joint-56",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "573c922f8c2c295751016f11f8a25605873bc42db2320dc6272bb624c317182f",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "18ab52764695b052d675096a52860a4706094d4ce1890c16e0ed64c218aa0f30",
+      "counts": {
+        "fact-draw": {
+          "n": 26,
+          "accepted": 25
+        },
+        "fact-profile": {
+          "n": 21,
+          "accepted": 20
+        },
+        "profile-edits": {
+          "n": 21,
+          "accepted": 19
+        },
+        "three": {
+          "n": 32,
+          "accepted": 32
+        }
+      },
+      "errors": {
+        "Rejected reading": 1,
+        "No offered query": 1,
+        "Missing typed literal tool.draw-rename.name": 2
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 18
+    },
+    {
+      "slug": "joint-57",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "68bc5be2d807f09de6b78c1af40b182ac6c5c2670084bcdab43fe1b35383a572",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "6bd88f6960b01b58fc4d54eee324b7b97bc9446b55cce0df66464bebe0d4c680",
+      "counts": {
+        "fact-profile": {
+          "n": 18,
+          "accepted": 17
+        },
+        "three": {
+          "n": 27,
+          "accepted": 27
+        },
+        "profile-edits": {
+          "n": 22,
+          "accepted": 21
+        },
+        "fact-draw": {
+          "n": 33,
+          "accepted": 33
+        }
+      },
+      "errors": {
+        "No offered query": 1,
+        "Missing knowledge subject": 1
+      },
+      "campaign": "opusinterleave88",
+      "writer": "claude-opus-5-5",
+      "part": 19
+    },
+    {
+      "slug": "joint-58",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "43a23cf5460b16a827d5c2047c159c300095b5a6adbf7c7c6ce663ee7fefa77e",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "9b8079c6d2482e77bcc16ea4fc20d3f4070fc651ef22c999320865fb16a0158b",
+      "counts": {
+        "fact-draw": {
+          "n": 38,
+          "accepted": 35
+        },
+        "three": {
+          "n": 37,
+          "accepted": 33
+        },
+        "fact-profile": {
+          "n": 14,
+          "accepted": 14
+        },
+        "profile-edits": {
+          "n": 11,
+          "accepted": 10
+        }
+      },
+      "errors": {
+        "Missing typed literal tool.draw-rename.name": 4,
+        "Missing knowledge subject": 1,
+        "No offered query": 3
+      },
+      "campaign": "sonnetinterleave88",
+      "writer": "claude-sonnet-5-5",
+      "part": 19
+    },
+    {
+      "slug": "joint-59",
+      "plans": "c40e3c228fe8c6743502834e1c3834113974dc5216f82cb18a59f15fd9c25b00",
+      "sourceHash": "9f5739ee85d96bbce9e829c4651137d1aa93b406f4687dd7d1c6f2cc20267273",
+      "reader": {
+        "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+        "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+      },
+      "raw": "637310aac4e57d0010eb118468964b519b03fc8f79559bcd625a2d0b61b6515a",
+      "counts": {
+        "fact-draw": {
+          "n": 25,
+          "accepted": 25
+        },
+        "three": {
+          "n": 31,
+          "accepted": 29
+        },
+        "fact-profile": {
+          "n": 20,
+          "accepted": 20
+        },
+        "profile-edits": {
+          "n": 24,
+          "accepted": 23
+        }
+      },
+      "errors": {
+        "Missing knowledge subject": 1,
+        "No offered query": 1,
+        "Missing typed literal tool.draw-rename.name": 1
+      },
+      "campaign": "haikuinterleave88",
+      "writer": "claude-haiku-5-5",
+      "part": 19
+    }
+  ],
+  "raw": "ca6000664017514fc9ae4ae8fa115ff67749a826be590baaaddd00c06bb5ea73",
+  "turns": {
+    "interleave88-4": 941,
+    "interleave88-5": 1012,
+    "interleave88-3": 907,
+    "interleave88-0": 886,
+    "interleave88-1": 965,
+    "interleave88-2": 996
+  },
+  "families": 2444,
+  "partition": "sha256(UTF-8 family) modulo 6",
+  "openings": {
+    "assistant": 627,
+    "board": 633,
+    "visitor": 4447
+  },
+  "authorLedgers": {
+    "haikuinterleave88": {
+      "models": {
+        "claude-haiku-5-5": 2000
+      },
+      "assignments": 2000,
+      "authored": 2000,
+      "distinctMessages": 2000,
+      "verified": 1899,
+      "rejected": 101,
+      "lengths": {
+        "counts": {
+          "7": 3,
+          "8": 5,
+          "9": 24,
+          "10": 25,
+          "11": 21,
+          "12": 21,
+          "13": 34,
+          "14": 40,
+          "15": 45,
+          "16": 40,
+          "17": 43,
+          "18": 35,
+          "19": 45,
+          "20": 44,
+          "21": 51,
+          "22": 48,
+          "23": 61,
+          "24": 52,
+          "25": 57,
+          "26": 41,
+          "27": 40,
+          "28": 63,
+          "29": 47,
+          "30": 60,
+          "31": 60,
+          "32": 54,
+          "33": 61,
+          "34": 60,
+          "35": 43,
+          "36": 48,
+          "37": 52,
+          "38": 48,
+          "39": 57,
+          "40": 51,
+          "41": 37,
+          "42": 52,
+          "43": 43,
+          "44": 47,
+          "45": 33,
+          "46": 42,
+          "47": 38,
+          "48": 27,
+          "49": 36,
+          "50": 12,
+          "51": 12,
+          "52": 17,
+          "53": 13,
+          "54": 13,
+          "55": 13,
+          "56": 9,
+          "57": 16,
+          "58": 5,
+          "59": 7,
+          "60": 9,
+          "61": 6,
+          "62": 5,
+          "63": 1,
+          "64": 2,
+          "65": 5,
+          "66": 5,
+          "67": 2,
+          "68": 3,
+          "69": 3,
+          "70": 1,
+          "72": 2,
+          "73": 1,
+          "76": 1,
+          "77": 1,
+          "78": 1,
+          "82": 1
+        },
+        "total": 63993,
+        "min": 7,
+        "median": 31.0,
+        "max": 82
+      },
+      "openings": {
+        "n": 2000,
+        "distinct": 899,
+        "mostCommon": "draw an",
+        "count": 278
+      },
+      "byCategory": {
+        "fact-draw": {
+          "n": 634,
+          "distinct": 272,
+          "mostCommon": "draw an",
+          "count": 121
+        },
+        "fact-profile": {
+          "n": 311,
+          "distinct": 142,
+          "mostCommon": "what's the",
+          "count": 35
+        },
+        "profile-edits": {
+          "n": 359,
+          "distinct": 284,
+          "mostCommon": "draw an",
+          "count": 50
+        },
+        "three": {
+          "n": 696,
+          "distinct": 335,
+          "mostCommon": "draw an",
+          "count": 106
+        }
+      },
+      "calls": 14455,
+      "distinctForms": 11,
+      "typedForms": {
+        "tool.draw-arrow(from,to)": 1284,
+        "tool.draw-find(query)": 4013,
+        "tool.draw-node(name)": 165,
+        "tool.draw-rename(name,target)": 418,
+        "tool.draw-scale(direction,target)": 174,
+        "tool.draw-set(property,target,value)": 853,
+        "tool.knowledge-find(query,source)": 1830,
+        "tool.knowledge-get(batch,direction,field)": 1830,
+        "tool.profile-ask(action)": 1296,
+        "tool.profile-close(question,status)": 1296,
+        "tool.profile-infer(axis,score)": 1296
+      },
+      "distinctTypedSequences": 426
+    },
+    "opusinterleave88": {
+      "models": {
+        "claude-opus-5-5": 2000
+      },
+      "assignments": 2000,
+      "authored": 2000,
+      "distinctMessages": 2000,
+      "verified": 1911,
+      "rejected": 89,
+      "lengths": {
+        "counts": {
+          "7": 9,
+          "8": 21,
+          "9": 25,
+          "10": 26,
+          "11": 31,
+          "12": 39,
+          "13": 29,
+          "14": 43,
+          "15": 39,
+          "16": 42,
+          "17": 46,
+          "18": 59,
+          "19": 45,
+          "20": 40,
+          "21": 41,
+          "22": 53,
+          "23": 36,
+          "24": 42,
+          "25": 56,
+          "26": 42,
+          "27": 43,
+          "28": 34,
+          "29": 48,
+          "30": 49,
+          "31": 69,
+          "32": 53,
+          "33": 53,
+          "34": 67,
+          "35": 60,
+          "36": 45,
+          "37": 51,
+          "38": 59,
+          "39": 41,
+          "40": 43,
+          "41": 40,
+          "42": 26,
+          "43": 38,
+          "44": 39,
+          "45": 36,
+          "46": 36,
+          "47": 32,
+          "48": 30,
+          "49": 27,
+          "50": 23,
+          "51": 30,
+          "52": 18,
+          "53": 12,
+          "54": 16,
+          "55": 21,
+          "56": 10,
+          "57": 13,
+          "58": 14,
+          "59": 13,
+          "60": 3,
+          "61": 3,
+          "62": 5,
+          "63": 1,
+          "64": 5,
+          "65": 4,
+          "66": 3,
+          "67": 4,
+          "68": 2,
+          "69": 4,
+          "70": 1,
+          "71": 1,
+          "72": 1,
+          "73": 1,
+          "74": 1,
+          "77": 1,
+          "78": 1,
+          "79": 1,
+          "81": 3,
+          "85": 1,
+          "87": 1
+        },
+        "total": 63599,
+        "min": 7,
+        "median": 31.0,
+        "max": 87
+      },
+      "openings": {
+        "n": 2000,
+        "distinct": 998,
+        "mostCommon": "arrow from",
+        "count": 228
+      },
+      "byCategory": {
+        "fact-draw": {
+          "n": 659,
+          "distinct": 312,
+          "mostCommon": "which country",
+          "count": 90
+        },
+        "fact-profile": {
+          "n": 344,
+          "distinct": 185,
+          "mostCommon": "what's the",
+          "count": 35
+        },
+        "profile-edits": {
+          "n": 328,
+          "distinct": 251,
+          "mostCommon": "arrow from",
+          "count": 48
+        },
+        "three": {
+          "n": 669,
+          "distinct": 367,
+          "mostCommon": "arrow from",
+          "count": 91
+        }
+      },
+      "calls": 14396,
+      "distinctForms": 11,
+      "typedForms": {
+        "tool.draw-arrow(from,to)": 1340,
+        "tool.draw-find(query)": 3990,
+        "tool.draw-node(name)": 165,
+        "tool.draw-rename(name,target)": 390,
+        "tool.draw-scale(direction,target)": 153,
+        "tool.draw-set(property,target,value)": 767,
+        "tool.knowledge-find(query,source)": 1874,
+        "tool.knowledge-get(batch,direction,field)": 1874,
+        "tool.profile-ask(action)": 1281,
+        "tool.profile-close(question,status)": 1281,
+        "tool.profile-infer(axis,score)": 1281
+      },
+      "distinctTypedSequences": 397
+    },
+    "sonnetinterleave88": {
+      "models": {
+        "claude-sonnet-5-5": 2000
+      },
+      "assignments": 2000,
+      "authored": 2000,
+      "distinctMessages": 2000,
+      "verified": 1897,
+      "rejected": 103,
+      "lengths": {
+        "counts": {
+          "7": 1,
+          "8": 5,
+          "9": 15,
+          "10": 32,
+          "11": 23,
+          "12": 32,
+          "13": 40,
+          "14": 47,
+          "15": 34,
+          "16": 59,
+          "17": 52,
+          "18": 47,
+          "19": 53,
+          "20": 58,
+          "21": 53,
+          "22": 73,
+          "23": 62,
+          "24": 66,
+          "25": 58,
+          "26": 65,
+          "27": 61,
+          "28": 47,
+          "29": 61,
+          "30": 55,
+          "31": 49,
+          "32": 38,
+          "33": 50,
+          "34": 54,
+          "35": 50,
+          "36": 60,
+          "37": 60,
+          "38": 45,
+          "39": 35,
+          "40": 56,
+          "41": 45,
+          "42": 44,
+          "43": 30,
+          "44": 31,
+          "45": 32,
+          "46": 23,
+          "47": 27,
+          "48": 24,
+          "49": 18,
+          "50": 13,
+          "51": 19,
+          "52": 10,
+          "53": 8,
+          "54": 14,
+          "55": 10,
+          "56": 11,
+          "57": 11,
+          "58": 7,
+          "59": 3,
+          "60": 1,
+          "61": 8,
+          "62": 2,
+          "63": 2,
+          "64": 5,
+          "65": 1,
+          "67": 1,
+          "68": 1,
+          "69": 1,
+          "70": 1,
+          "73": 1
+        },
+        "total": 59958,
+        "min": 7,
+        "median": 29.0,
+        "max": 73
+      },
+      "openings": {
+        "n": 2000,
+        "distinct": 871,
+        "mostCommon": "which country",
+        "count": 176
+      },
+      "byCategory": {
+        "fact-draw": {
+          "n": 707,
+          "distinct": 284,
+          "mostCommon": "which country",
+          "count": 94
+        },
+        "fact-profile": {
+          "n": 345,
+          "distinct": 164,
+          "mostCommon": "what's the",
+          "count": 48
+        },
+        "profile-edits": {
+          "n": 313,
+          "distinct": 235,
+          "mostCommon": "arrow from",
+          "count": 26
+        },
+        "three": {
+          "n": 635,
+          "distinct": 314,
+          "mostCommon": "which country",
+          "count": 54
+        }
+      },
+      "calls": 14021,
+      "distinctForms": 11,
+      "typedForms": {
+        "tool.draw-arrow(from,to)": 1267,
+        "tool.draw-find(query)": 3850,
+        "tool.draw-node(name)": 167,
+        "tool.draw-rename(name,target)": 383,
+        "tool.draw-scale(direction,target)": 162,
+        "tool.draw-set(property,target,value)": 771,
+        "tool.knowledge-find(query,source)": 1861,
+        "tool.knowledge-get(batch,direction,field)": 1861,
+        "tool.profile-ask(action)": 1233,
+        "tool.profile-close(question,status)": 1233,
+        "tool.profile-infer(axis,score)": 1233
+      },
+      "distinctTypedSequences": 395
+    }
+  },
+  "scenes": {
+    "interleave88-0": "ed43af72e59c3e14882784f566f392b8e912cb096ffa09cb66923f115c0312ca",
+    "interleave88-1": "c59ce99c69e4817bed5c3f90d7428c9162a7d7ebbd08204929122c9ee09b97fc",
+    "interleave88-2": "1e5ffa0c65ce53206826fc124551040fa12c52121f4ea4ae9a1909e7a3f95af7",
+    "interleave88-3": "8ea694e519bee463bd937657d93219c2f9a20aa4858871ac62d140c4593a6058",
+    "interleave88-4": "0a8501ce458bb17652f8d7a4639c42e2b6088fec57eb1d5150d1a5b7a0a1d9ed",
+    "interleave88-5": "5ced85ccf3a1a6655c1fd7d5cee73a926470682c2f9ac768a09b779cbf56d8a7"
+  }
+}
