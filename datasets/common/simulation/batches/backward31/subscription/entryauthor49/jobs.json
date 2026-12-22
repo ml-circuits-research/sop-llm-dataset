@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-5",
+  "packets": 11,
+  "items": [
+    {
+      "task": "entryauthor49-0",
+      "id": "gpu-6f02f65018bd",
+      "kind": "author38",
+      "state": "done",
+      "queued": "2026-12-22T13:41:29.731Z",
+      "start": "2026-12-22T13:41:43.744Z",
+      "end": "2026-12-22T13:44:15.705Z",
+      "script": "set -u; failures=0;ids=()\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs entryauthor49 0 3 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs entryauthor49 1 3 & ids+=($!)\nnode wireVM-webmeet/tools/simulation/author38/lane.mjs entryauthor49 2 3 & ids+=($!)\nfor id in \"${ids[@]}\"; do wait \"$id\" || failures=$((failures+1));done;exit \"$failures\"\n"
+    }
+  ]
+}

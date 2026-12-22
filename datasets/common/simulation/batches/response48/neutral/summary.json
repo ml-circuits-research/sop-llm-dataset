@@ -1,0 +1,633 @@
+{
+  "kind": "neutral",
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "inputs": "c2ca888e5ac1fe98d527dd436f4b33c8c997f6b936865506591a743d8397ad40",
+  "archive": "4bfe81daaa5023dca009772a3a13e6aa7517725f00a5ccfa33e02704518af906",
+  "total": {
+    "id": "all",
+    "n": 540,
+    "admitted": 534,
+    "committed": 534,
+    "withUnreachablePointer": 0,
+    "silentCommits": 0,
+    "shapes": 531,
+    "texts": 534,
+    "failures": {
+      "soplang-nlu Cannot read committed reply \"ha wait is this like a career thing or more like holiday plans?? typing w one thumb on the bus so bear w me lol\" The circ": 1,
+      "soplang-nlu Cannot read committed reply \"First thing: I love that you said 'if I saw' — like my calendar is a diary you'd be peeking into. Second thing: what coun": 1,
+      "soplang-nlu Cannot read committed reply \"That's a lovely thought, an afternoon all to yourself. I wonder if 'of your own' means for yourself or made entirely by y": 1,
+      "soplang-nlu Cannot read committed reply \"hmm is this about like personal budget stuff or proper business money? cos those feel pretty different\" The circuit faile": 1,
+      "soplang-nlu Cannot read committed reply \"Part one: you mean my very first sale ever? Part two: I'm curious why that moment in particular, it feels like a question": 1,
+      "soplang-nlu Cannot read committed reply \"smallest thing someone built?? my neighbour once made a paper model of a bridge on the train lol, i was watching the whol": 1
+    }
+  },
+  "empty": [],
+  "rows": [
+    {
+      "id": "neutral.lead",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.team",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.craft",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.execute",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.mentor",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.adaptive",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.mediate",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.social",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.warmth",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.order",
+      "n": 10,
+      "admitted": 9,
+      "committed": 9,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 9,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"First thing: I love that you said 'if I saw' — like my calendar is a diary you'd be peeking into. Second thing: what coun": 1
+      }
+    },
+    {
+      "id": "neutral.steady",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.open",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.practical",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.inquiry",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.creative",
+      "n": 10,
+      "admitted": 9,
+      "committed": 9,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 9,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"That's a lovely thought, an afternoon all to yourself. I wonder if 'of your own' means for yourself or made entirely by y": 1
+      }
+    },
+    {
+      "id": "neutral.helping",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.enterprise",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.systems",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.movement",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.nature",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.travel",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.initiative",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.risk",
+      "n": 10,
+      "admitted": 9,
+      "committed": 9,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 9,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"ha wait is this like a career thing or more like holiday plans?? typing w one thumb on the bus so bear w me lol\" The circ": 1
+      }
+    },
+    {
+      "id": "neutral.experiment",
+      "n": 10,
+      "admitted": 9,
+      "committed": 9,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 9,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"smallest thing someone built?? my neighbour once made a paper model of a bridge on the train lol, i was watching the whol": 1
+      }
+    },
+    {
+      "id": "neutral.opportunity",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.persist",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.resource",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.sales",
+      "n": 10,
+      "admitted": 9,
+      "committed": 9,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 9,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"Part one: you mean my very first sale ever? Part two: I'm curious why that moment in particular, it feels like a question": 1
+      }
+    },
+    {
+      "id": "neutral.money",
+      "n": 10,
+      "admitted": 9,
+      "committed": 9,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 9,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"hmm is this about like personal budget stuff or proper business money? cos those feel pretty different\" The circuit faile": 1
+      }
+    },
+    {
+      "id": "neutral.people",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.product",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.operations",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.marketing",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.retention",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.autonomy",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.care",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.fairness",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.security",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.achievement",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.purpose",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.agency",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.trust",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.optimism",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.perspective",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.community",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.horizon",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.reading",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.arts",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.science",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.humanities",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.learning",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.languages",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.media",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "neutral.reasoning",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    }
+  ]
+}
