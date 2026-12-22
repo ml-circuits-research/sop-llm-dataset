@@ -1,0 +1,51 @@
+{
+  "count": 22092,
+  "sha256": "57db98b4894c765a02639f022e52fd8d558b01ddca7c9e973641a58f2a8ebe0c",
+  "summary": {
+    "B": {
+      "situations": 6000,
+      "boards": 3000,
+      "failures": 0
+    },
+    "C": {
+      "situations": 2400,
+      "boards": 1200,
+      "failures": 0
+    },
+    "D": {
+      "situations": 2592,
+      "boards": 1296,
+      "failures": 95
+    },
+    "E": {
+      "situations": 3000,
+      "boards": 3000,
+      "failures": 0
+    },
+    "F": {
+      "situations": 2500,
+      "boards": 2500,
+      "failures": 8
+    },
+    "G": {
+      "situations": 2400,
+      "boards": 1200,
+      "failures": 0
+    },
+    "H": {
+      "situations": 1200,
+      "boards": 600,
+      "failures": 0
+    },
+    "I": {
+      "situations": 1200,
+      "boards": 600,
+      "failures": 0
+    },
+    "J": {
+      "situations": 800,
+      "boards": 400,
+      "failures": 0
+    }
+  }
+}
