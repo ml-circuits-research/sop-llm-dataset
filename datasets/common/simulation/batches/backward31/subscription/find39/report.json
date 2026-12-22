@@ -1,0 +1,286 @@
+{
+  "worlds": 2200,
+  "development": {
+    "eligible": 194,
+    "failed": 6
+  },
+  "plans": 275,
+  "admitted": 2195,
+  "prefixes": 1387,
+  "errors": {
+    "Unreachable pointer tool.draw-find.query": 13,
+    "draft or reading": 5
+  },
+  "references": {
+    "name": {
+      "worlds": 800,
+      "direct": 800,
+      "search": 800
+    },
+    "position": {
+      "worlds": 800,
+      "direct": 795,
+      "search": 0
+    },
+    "property": {
+      "worlds": 600,
+      "direct": 600,
+      "search": 587
+    }
+  },
+  "actions": {
+    "colour": {
+      "worlds": 440,
+      "direct": 440,
+      "search": 277
+    },
+    "shape": {
+      "worlds": 440,
+      "direct": 439,
+      "search": 277
+    },
+    "size": {
+      "worlds": 440,
+      "direct": 436,
+      "search": 277
+    },
+    "rename": {
+      "worlds": 440,
+      "direct": 440,
+      "search": 276
+    },
+    "arrow": {
+      "worlds": 440,
+      "direct": 440,
+      "search": 280
+    }
+  },
+  "byBoard": {
+    "4": {
+      "worlds": 440,
+      "direct": 440,
+      "search": 275
+    },
+    "5": {
+      "worlds": 440,
+      "direct": 438,
+      "search": 278
+    },
+    "6": {
+      "worlds": 440,
+      "direct": 440,
+      "search": 277
+    },
+    "8": {
+      "worlds": 440,
+      "direct": 439,
+      "search": 277
+    },
+    "10": {
+      "worlds": 440,
+      "direct": 438,
+      "search": 280
+    }
+  },
+  "byPosition": {
+    "4/0": {
+      "worlds": 104,
+      "direct": 104,
+      "search": 63
+    },
+    "4/1": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 70
+    },
+    "4/2": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 70
+    },
+    "4/3": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 72
+    },
+    "5/0": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 71
+    },
+    "5/1": {
+      "worlds": 104,
+      "direct": 104,
+      "search": 63
+    },
+    "5/2": {
+      "worlds": 45,
+      "direct": 45,
+      "search": 24
+    },
+    "5/3": {
+      "worlds": 67,
+      "direct": 65,
+      "search": 48
+    },
+    "5/4": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 72
+    },
+    "6/0": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 72
+    },
+    "6/1": {
+      "worlds": 53,
+      "direct": 53,
+      "search": 34
+    },
+    "6/2": {
+      "worlds": 59,
+      "direct": 59,
+      "search": 37
+    },
+    "6/3": {
+      "worlds": 54,
+      "direct": 54,
+      "search": 35
+    },
+    "6/4": {
+      "worlds": 50,
+      "direct": 50,
+      "search": 29
+    },
+    "6/5": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 70
+    },
+    "8/0": {
+      "worlds": 112,
+      "direct": 112,
+      "search": 70
+    },
+    "8/2": {
+      "worlds": 33,
+      "direct": 33,
+      "search": 19
+    },
+    "8/1": {
+      "worlds": 38,
+      "direct": 38,
+      "search": 25
+    },
+    "8/3": {
+      "worlds": 41,
+      "direct": 41,
+      "search": 28
+    },
+    "8/6": {
+      "worlds": 40,
+      "direct": 40,
+      "search": 21
+    },
+    "8/5": {
+      "worlds": 29,
+      "direct": 29,
+      "search": 24
+    },
+    "8/4": {
+      "worlds": 43,
+      "direct": 42,
+      "search": 26
+    },
+    "8/7": {
+      "worlds": 104,
+      "direct": 104,
+      "search": 64
+    },
+    "10/0": {
+      "worlds": 104,
+      "direct": 104,
+      "search": 64
+    },
+    "10/1": {
+      "worlds": 22,
+      "direct": 22,
+      "search": 16
+    },
+    "10/3": {
+      "worlds": 39,
+      "direct": 39,
+      "search": 27
+    },
+    "10/4": {
+      "worlds": 27,
+      "direct": 27,
+      "search": 12
+    },
+    "10/2": {
+      "worlds": 24,
+      "direct": 24,
+      "search": 17
+    },
+    "10/8": {
+      "worlds": 29,
+      "direct": 29,
+      "search": 18
+    },
+    "10/6": {
+      "worlds": 26,
+      "direct": 25,
+      "search": 19
+    },
+    "10/7": {
+      "worlds": 22,
+      "direct": 22,
+      "search": 12
+    },
+    "10/5": {
+      "worlds": 35,
+      "direct": 35,
+      "search": 23
+    },
+    "10/9": {
+      "worlds": 112,
+      "direct": 111,
+      "search": 72
+    }
+  },
+  "exposure": {
+    "tool.draw-set": {
+      "texts": 879,
+      "anySeen": 76,
+      "distinct": 803
+    },
+    "tool.draw-scale": {
+      "texts": 436,
+      "anySeen": 26,
+      "distinct": 410
+    },
+    "tool.draw-rename": {
+      "texts": 440,
+      "anySeen": 24,
+      "distinct": 416
+    },
+    "tool.draw-arrow": {
+      "texts": 440,
+      "anySeen": 94,
+      "distinct": 785
+    }
+  },
+  "hashes": {
+    "accepted.jsonl": "0391fb1e0ed01a2619a39cdc293c3005ef3f3eb7afc008b3539d8438d0a6811c",
+    "development.jsonl": "fb7cecb1afa2ad95c061c39986fb85e824119e1d4b7f2638a65b25a12fe01c59",
+    "development-failed.jsonl": "dfd4e4efe942d488de371c77eecb86c094f305bb230e0c5be5c92b340edbb86d",
+    "prefixes.jsonl": "76e8a9148365af0976040947e35449b6f52cb833c6efc740fd176ce3eba379b9",
+    "failed.jsonl": "e717ddf6cb97466483c78fbfe56f80c11e8642fc540f9af6968b23c1879c737b",
+    "groups.jsonl": "4d98c050137be931038214a9938eeab3a995597c4d1871456bc23ed57380f58f",
+    "fresh.jsonl": "0391fb1e0ed01a2619a39cdc293c3005ef3f3eb7afc008b3539d8438d0a6811c",
+    "fresh-colour.jsonl": "3222ed3c3b5276c322dfe8608357b66529ae06f9912daadb3780435dd78b6397",
+    "fresh-both.jsonl": "c022d10f0c8f81157c7d1b70acff4364665cb71ae3e6f9d2f7531aa7f970e025",
+    "replay.jsonl": "1bfa822610fb1d6f5f266509c04564c1f7e689794463160fa22c75e83b0a78a9"
+  }
+}
