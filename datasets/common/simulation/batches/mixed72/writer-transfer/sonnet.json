@@ -1,0 +1,120 @@
+{
+  "writer": "sonnet",
+  "split": "writer-transfer",
+  "model": "claude-sonnet-5-5",
+  "formalizer": "27d992fc2be4e988fc86e5530cb76f458aebfca1da660c20f949f4895c7fca5a",
+  "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "raw": "77c1fb662faac5bdc01ca838469cc09a0c1d7764867988bd6c9cc5e333640731",
+  "counts": {
+    "infer": {
+      "n": 648,
+      "accepted": 641,
+      "errors": {
+        "unavailable description": 3,
+        "Rejected reading": 4
+      }
+    },
+    "observe": {
+      "n": 324,
+      "accepted": 300,
+      "errors": {
+        "Missing or ambiguous explicit score source": 21,
+        "Unreachable pointer tool.draw-rename.name": 1,
+        "unavailable description": 2
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "sonnetmixdev72",
+      "inputs": "496ede8cbe37aa230759843d0e435b5843c639e4b9aa494c5b7ca68306da739d",
+      "receipts": [
+        [
+          0,
+          "46037e332d0170ed9f9607c3046c660134f0bc3ee68b1d6576b96bf9c262154c"
+        ],
+        [
+          1,
+          "f4a6f36f6416d250918e322fc73cadd6e94b38a783c9f2861fb303b9ddf8b862"
+        ],
+        [
+          2,
+          "facbe6cf7746e3f14df3a6215d9f2fae38fa249eb6ec803419003c72574b6921"
+        ],
+        [
+          3,
+          "89214763c9508f619e01dd617cdf9673b6eb38dc9be19908e043c8affb004259"
+        ],
+        [
+          4,
+          "f95b2f1a7853fc5b39ac8e9afbc3ae52589938a2e16e0112a29fb3b49ab9b9e1"
+        ],
+        [
+          5,
+          "091018dfdcbf6d89dd688d2ebfd8a948138b82c54abfbe050bac25237d08e177"
+        ],
+        [
+          6,
+          "4b54aed704d3cc01f911fc7dc2dca51a168b42daf69f5177fb6265ca4809f11d"
+        ],
+        [
+          7,
+          "9f229758912e30680e54470ba2dcb7542f162aba5bba0040b936ff354fe37b67"
+        ],
+        [
+          8,
+          "ed6eb3a9a3a71b8bcd0704a0423cfa82725513fd27d1d87825485bbef22d0898"
+        ],
+        [
+          9,
+          "3f5ac61690baceb7fb81ff844fe06c0e85b4bf241fa0acea8337ccc25e4ed827"
+        ]
+      ],
+      "missing": [],
+      "replays": [
+        [
+          0,
+          "f9ac1ed39dce9093f692abef95914c334f7e5c337e2c654c5cdbccdafcfc20ff"
+        ],
+        [
+          1,
+          "26d1f60638263c26793b68610f1db00ae9ed87c74157881a11ef7c44f619fbb7"
+        ],
+        [
+          2,
+          "d145dc9cc6c2ebf2ea89f46d53bc4ce7384f71d861e5ee46f923414df1a02b2c"
+        ],
+        [
+          3,
+          "1130a9c4548b5881702249403bab970619d0c6a9d9adcdef9244d83339106c86"
+        ],
+        [
+          4,
+          "6a13d71d7f3149305a2acac7e9800ab5ec6f1d1bc4c9993d440fe28b651b318d"
+        ],
+        [
+          5,
+          "cffb8f4481a8aee57b828dbb2e4240aa79fbf25855201e1e91286f6d326c74bd"
+        ],
+        [
+          6,
+          "a11387710968fef4049a362d31ff3d8bd44c574bd6df4dc422d8ea39398ca8e7"
+        ],
+        [
+          7,
+          "0887418b6f4d75935a221dc3050d6a95c481977cd5beced03328aee07a74f1ef"
+        ],
+        [
+          8,
+          "c8c44e5690948b1bca54c2ebb4c44254f25f18aeb3e01ce0fb252d0715aefb83"
+        ],
+        [
+          9,
+          "827bf1ed0d5903629bee764ada1f32823879a2def4656ae7287e2784cb5acdb5"
+        ]
+      ]
+    }
+  ],
+  "previous": 0,
+  "attempts": null
+}

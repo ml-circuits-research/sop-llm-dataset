@@ -1,0 +1,121 @@
+{
+  "writer": "haiku",
+  "split": "writer-transfer",
+  "model": "claude-haiku-5-5",
+  "formalizer": "27d992fc2be4e988fc86e5530cb76f458aebfca1da660c20f949f4895c7fca5a",
+  "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "raw": "6bb8d2088e3f47c339692228365867c516e4bf034f5b960bd7415b6f07d447a5",
+  "counts": {
+    "infer": {
+      "n": 648,
+      "accepted": 641,
+      "errors": {
+        "unavailable description": 5,
+        "Unreachable pointer tool.draw-set.value": 2
+      }
+    },
+    "observe": {
+      "n": 324,
+      "accepted": 319,
+      "errors": {
+        "Missing or ambiguous explicit score source": 1,
+        "Rejected reading": 2,
+        "Unreachable pointer tool.draw-rename.name": 1,
+        "unavailable description": 1
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "haikumixdev72",
+      "inputs": "132b4bb1fae74e1455c454314a040b520767727341bbe14404f2302b56655fe8",
+      "receipts": [
+        [
+          0,
+          "febb9ae82417328412ccc942bbdc48955fdaa5f5a417b7720c1452b22ca48499"
+        ],
+        [
+          1,
+          "d896781f72d9de27f3e97de8e5e256b2c1a655a55c88aa7ee63f75075e9aaae9"
+        ],
+        [
+          2,
+          "967a78d27f33cabd6e9e3e028866a65d3c21ff9207d7692604f200960fba6291"
+        ],
+        [
+          3,
+          "a66f1006f130f04697a39d2b2b96a1cf9983cc8f72aa0e9276e9dd82a207f570"
+        ],
+        [
+          4,
+          "0fd17c0e44e9064f40d8c7cbdc2144556b24992d56f2d16c6e33a8abbd35ddee"
+        ],
+        [
+          5,
+          "822522a73be471e0dea0417008f06c6349a2df766e4016dc03996845eb5ef600"
+        ],
+        [
+          6,
+          "f35eb4937fcf7a6ad9eaa19922f2b56c667d93c7ea0064b545bca20afe362f6c"
+        ],
+        [
+          7,
+          "a098866b2ad93b5e330303d6248346087fd4e952873ed421d6adaa9989ef2698"
+        ],
+        [
+          8,
+          "8b0cf130e2af441c842ec2ed164d6181b90251e97d14904c9385761d496ec11b"
+        ],
+        [
+          9,
+          "efc618935c150af00a74d4438dc72362fb0469bba0ab22a6a229613f71d99f55"
+        ]
+      ],
+      "missing": [],
+      "replays": [
+        [
+          0,
+          "29a71230199f1a429adceaef67cd4dd2d4cae7490c1bee27b68c996ceafe60ee"
+        ],
+        [
+          1,
+          "d3ea41ddebf0cc99572e28d877e8159b1369c3ed0b61f09cbf3c0bed6a454963"
+        ],
+        [
+          2,
+          "8c3b198feeae89a4f5c2450fe9d0018c4d25401d5b4c69e10f58ad448709d098"
+        ],
+        [
+          3,
+          "ef9649c90cfce65413d1aca7743667c15f7547d72aaec0cd9df97fef6bdd4af4"
+        ],
+        [
+          4,
+          "27ea8e2ccd33751521163761e57fa76ba9b9332216d31244a7a646e70825aa4b"
+        ],
+        [
+          5,
+          "a183cbb3489c69034895568f04737f078fab69a32462910e076cbceae66d5aa5"
+        ],
+        [
+          6,
+          "fc0bf8135ac447153e81df3a80dfb06fa7a7561fef7cf074eeca6721db136682"
+        ],
+        [
+          7,
+          "0bb8811dc93e2b1b1a0441fa5d23213ad1f176a31d69ae6e80993e043cec9a57"
+        ],
+        [
+          8,
+          "11210e3d6440e13bb28182b09a4dfab2caa81e4f7a430abdb3b629d67ec47021"
+        ],
+        [
+          9,
+          "dbd4d1b1b0fdfc3887dd72e2c7526cb666370e4757cee6ce932feb4e3d739adb"
+        ]
+      ]
+    }
+  ],
+  "previous": 0,
+  "attempts": null
+}

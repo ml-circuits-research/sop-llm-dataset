@@ -1,0 +1,121 @@
+{
+  "writer": "opus",
+  "split": "writer-transfer",
+  "model": "claude-opus-5-5",
+  "formalizer": "27d992fc2be4e988fc86e5530cb76f458aebfca1da660c20f949f4895c7fca5a",
+  "plans": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "raw": "15b2a325e27054b1a0b7ba43e9d8aa33727749974d6f073784de56e426092675",
+  "counts": {
+    "infer": {
+      "n": 648,
+      "accepted": 637,
+      "errors": {
+        "unavailable description": 8,
+        "Rejected reading": 1,
+        "Unreachable pointer tool.draw-node.name": 2
+      }
+    },
+    "observe": {
+      "n": 324,
+      "accepted": 321,
+      "errors": {
+        "Unreachable pointer tool.draw-rename.name": 1,
+        "unavailable description": 1,
+        "Rejected reading": 1
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "opusmixdev72",
+      "inputs": "62a737e222fa19d57b31a298783bc7f28a387d3f28e5040dea0483eae12ec2d9",
+      "receipts": [
+        [
+          0,
+          "9be61e9bce15296204339c42aa017f09fa8add586f1c316cbe87fb3b921f7eed"
+        ],
+        [
+          1,
+          "c2bbb3fb39f7c5f54758f8c94fa33319abea7a6be213f07626eb27f54584d3aa"
+        ],
+        [
+          2,
+          "d55bbcd217f14d637d99f06a3c1a419a3629a508e3e5365911b9e84f23bc1fd3"
+        ],
+        [
+          3,
+          "cd73e1c1781c3ec9ef385fdc628138c45fe67942b15aadbb117cd9e1b05c937a"
+        ],
+        [
+          4,
+          "712e5b549f3d2d007f8ddc786e961589cd52bd0a560fec2adbcaa4b6bc114b42"
+        ],
+        [
+          5,
+          "1fe4e67d7dd5cd00e73dc6890bb5f6e3db0f3dc80530da057f48cf725f5fb80f"
+        ],
+        [
+          6,
+          "769d6c05fb1bcc346147e4da3c781f64588ba40892c26f81a881d4326a953f8b"
+        ],
+        [
+          7,
+          "2338536ce76b130db9b363b24b2cfe830c59312b5bac71f3ed1340ee6bb58d5d"
+        ],
+        [
+          8,
+          "9d50bf35c68221de42100780ca96987b2a442589e23fe1ef30b009c795374ec8"
+        ],
+        [
+          9,
+          "d9d858ae4b94ff5147c3055fb3ffa356a64a53a51c3840fd7a49c6fafe40eae2"
+        ]
+      ],
+      "missing": [],
+      "replays": [
+        [
+          0,
+          "b8e69b0c5c1e010f0c9001df3e3c19197b249ebc2df3833e3d7d4909adb39905"
+        ],
+        [
+          1,
+          "293a0f445268835d476b4e778ffd6d2558456e9819f3f7e65c60dfcb47319bf7"
+        ],
+        [
+          2,
+          "c24a18dcbafcd89cacadef5d178cd9f9b864b57e92ce0cf13ab30bd93192c0f7"
+        ],
+        [
+          3,
+          "cfde64af6ea103210e91ab0117e00b71d8ebf643d734693715cba72035447108"
+        ],
+        [
+          4,
+          "a0f2e3de02e60ba99a1351dcc2c707b585a4a6e6846d3aeea97522d49e2d13e8"
+        ],
+        [
+          5,
+          "e4cff33ad4cd6487ce2491fb7bb0d609d6d9e72fece056be4e737b2d6dc39e0f"
+        ],
+        [
+          6,
+          "17a4e4665ef345aef225125f4c449458ac992921d512fd28f569d8b2bdf9f8c6"
+        ],
+        [
+          7,
+          "200c84c28810ed3a86aafdca832905ea10b4999c6d3fcf25158e1b9259fb3fbf"
+        ],
+        [
+          8,
+          "39a20c1bfc515b801e3dcc721bbfbdd274aa14c32cdb9c06c0ffcb1a6ecd82da"
+        ],
+        [
+          9,
+          "f8983bd2f837c27469175962610bf8290b70dbfc4024421c5f82f4d203df73fe"
+        ]
+      ]
+    }
+  ],
+  "previous": 0,
+  "attempts": null
+}
