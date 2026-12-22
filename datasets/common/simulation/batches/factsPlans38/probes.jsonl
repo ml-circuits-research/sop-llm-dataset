@@ -1,0 +1,4 @@
+{"name":"inverse","calls":[{"type":"tool.frame-inverse","args":{"field":"field.city","value":{"text":"Lisbon"}}}]}
+{"name":"related-out","calls":[{"type":"tool.frame-related","args":{"subject":"party.user","relation":"relation.role","direction":"direction.out"}}]}
+{"name":"related-in","calls":[{"type":"tool.frame-related","args":{"subject":"party.user","relation":"relation.role","direction":"direction.in"}}]}
+{"name":"reply","calls":[{"type":"tool.dialog-reply","args":{"choice":"speech.ack","source":"user"}}]}
