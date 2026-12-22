@@ -1,0 +1,112 @@
+{"id":"b31-opus-4-37-0","error":"Missing user reading"}
+{"id":"b31-opus-4-144-0","error":"Unreachable pointer tool.draw-set.value"}
+{"id":"b31-opus-4-144-1","error":"Unreachable pointer tool.draw-set.value"}
+{"id":"b31-opus-10-0-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-1-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-6-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-7-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-8-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-11-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-12-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-13-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-14-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-17-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-18-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-21-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-25-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-32-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-33-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-35-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-37-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-39-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-41-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-42-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-43-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-46-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-53-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-59-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-61-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-62-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-63-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-65-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-67-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-72-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-73-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-74-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-76-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-79-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-80-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-89-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-94-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-112-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-113-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-114-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-115-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-117-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-127-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-130-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-133-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-135-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-136-0","error":"writer: pworker 400 invalid_request_error"}
+{"id":"b31-opus-10-138-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-144-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-144-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-145-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-145-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-146-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-146-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-147-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-147-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-148-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-148-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-149-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-149-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-150-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-150-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-151-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-151-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-152-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-152-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-153-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-153-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-154-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-154-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-155-0","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-opus-10-155-1","error":"writer: pworker 402 credit_balance_required"}
+{"id":"b31-qwen-4-144-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-144-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-146-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-146-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-149-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-149-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-150-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-150-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-151-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-151-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-155-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-4-155-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-146-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-146-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-147-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-147-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-148-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-148-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-152-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-152-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-153-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-153-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-154-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-6-154-1","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-10-64-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-10-121-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-10-127-0","error":"writer: Incomplete user request"}
+{"id":"b31-qwen-10-144-0","error":"Unreachable pointer tool.draw-set.value"}
+{"id":"b31-qwen-10-144-1","error":"Unreachable pointer tool.draw-set.value"}
+{"id":"b31-qwen-10-148-0","error":"Unreachable pointer tool.draw-set.value"}
+{"id":"b31-qwen-10-148-1","error":"Unreachable pointer tool.draw-set.value"}
+{"id":"b31-qwen-10-151-0","error":"writer: Missing or duplicate key"}
+{"id":"b31-qwen-10-151-1","error":"writer: Missing or duplicate key"}
+{"id":"b31-qwen-10-152-0","error":"writer: Missing or duplicate key"}
+{"id":"b31-qwen-10-152-1","error":"writer: Missing or duplicate key"}
+{"id":"b31-qwen-10-153-0","error":"Unreachable pointer tool.draw-set.value"}
+{"id":"b31-qwen-10-153-1","error":"Unreachable pointer tool.draw-set.value"}

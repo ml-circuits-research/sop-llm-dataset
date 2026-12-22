@@ -1,0 +1,666 @@
+{
+  "split": "train",
+  "protocol": "backward31",
+  "jobs": {
+    "qwen": {
+      "id": "job-ae184a1acab9",
+      "task": "qwen",
+      "model": "qwen4-35b-a3b",
+      "provider": "qwen",
+      "total": 60,
+      "purpose": "sop:diagram-description",
+      "digest": "62b21e2905193448a4d554bc232fd91a7b9d8925320d95a0f82089fd75d89549",
+      "totals": {
+        "batchErrors": 0,
+        "calls": 60,
+        "inputTokens": 97724,
+        "ms": 925450.961,
+        "outputTokens": 12489,
+        "withUsage": 60
+      },
+      "branches": 504
+    },
+    "opus": {
+      "id": "job-4af1900c0ffe",
+      "task": "opus",
+      "model": "claude-opus-5-5",
+      "provider": "anthropic-opus",
+      "total": 60,
+      "purpose": "sop:diagram-description",
+      "digest": "ed58b0d2df56a5b3ac8e3b9cd247a98138dcf5401a9f1e7eeaa5fd9c3d0b70b8",
+      "totals": {
+        "batchErrors": 8,
+        "calls": 60,
+        "inputTokens": 134547,
+        "ms": 768379.605,
+        "outputTokens": 31247,
+        "withUsage": 52
+      },
+      "branches": 504
+    },
+    "sol": {
+      "id": "job-b34e74e4e46f",
+      "task": "sol",
+      "model": "gpt-6.2-sol",
+      "provider": "openai-sol",
+      "total": 91,
+      "purpose": "sop:diagram-verification",
+      "digest": "fc52b2ee03d7f19bde167f9ffcf390b7ab3ed9593a8fe4b407ca2703f37ad1d1",
+      "totals": {
+        "batchErrors": 0,
+        "calls": 91,
+        "inputTokens": 122521,
+        "ms": 892863.715,
+        "outputTokens": 30140,
+        "withUsage": 91
+      },
+      "branches": 905
+    }
+  },
+  "reader": {
+    "count": 949,
+    "readerHash": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "ms": 57907.018822
+  },
+  "groups": {
+    "all": {
+      "planned": 1008,
+      "authored": 905,
+      "uniqueAuthor": {
+        "say": 857,
+        "shape": 624
+      },
+      "matched": 849,
+      "accepted": 846,
+      "parents": 823,
+      "uniqueAccepted": {
+        "say": 821,
+        "shape": 591
+      },
+      "acceptedByBrief": {
+        "name": 634,
+        "position": 86,
+        "property": 80,
+        "pronoun": 46
+      },
+      "acceptedCalls": {
+        "1": 720,
+        "2": 126
+      },
+      "statuses": {
+        "matched": 846,
+        "unreachable": 3,
+        "generation": 103,
+        "differentScene": 36,
+        "invalidPlan": 2,
+        "unsupported": 17,
+        "ambiguous": 1
+      },
+      "authorErrors": {
+        "pworker 402 credit_balance_required": 56,
+        "pworker 400 invalid_request_error": 16,
+        "Incomplete user request": 27,
+        "Missing or duplicate key": 4
+      },
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 91.0,
+        "check_inputTokens": 122521.0,
+        "check_ms": 892863.715,
+        "check_outputTokens": 30140.0,
+        "check_withUsage": 91.0,
+        "generator_ms": 10341.762,
+        "write_batchErrors": 8.0,
+        "write_calls": 120.0,
+        "write_inputTokens": 232271.0,
+        "write_ms": 1693830.566,
+        "write_outputTokens": 43736.0,
+        "write_withUsage": 112.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.108,
+        "check_inputTokens": 144.824,
+        "check_ms": 1055.394,
+        "check_outputTokens": 35.626,
+        "check_withUsage": 0.108,
+        "generator_ms": 12.224,
+        "write_batchErrors": 0.009,
+        "write_calls": 0.142,
+        "write_inputTokens": 274.552,
+        "write_ms": 2002.164,
+        "write_outputTokens": 51.697,
+        "write_withUsage": 0.132
+      }
+    },
+    "opus": {
+      "planned": 504,
+      "authored": 432,
+      "uniqueAuthor": {
+        "say": 407,
+        "shape": 340
+      },
+      "matched": 432,
+      "accepted": 429,
+      "parents": 406,
+      "uniqueAccepted": {
+        "say": 405,
+        "shape": 339
+      },
+      "acceptedByBrief": {
+        "name": 300,
+        "position": 41,
+        "property": 42,
+        "pronoun": 46
+      },
+      "acceptedCalls": {
+        "1": 366,
+        "2": 63
+      },
+      "statuses": {
+        "matched": 429,
+        "unreachable": 3,
+        "generation": 72
+      },
+      "authorErrors": {
+        "pworker 402 credit_balance_required": 56,
+        "pworker 400 invalid_request_error": 16
+      },
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 43.544,
+        "check_inputTokens": 58535.3,
+        "check_ms": 428172.007,
+        "check_outputTokens": 14419.956,
+        "check_withUsage": 43.544,
+        "generator_ms": 5170.881,
+        "write_batchErrors": 8.0,
+        "write_calls": 60.0,
+        "write_inputTokens": 134547.0,
+        "write_ms": 768379.605,
+        "write_outputTokens": 31247.0,
+        "write_withUsage": 52.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.102,
+        "check_inputTokens": 136.446,
+        "check_ms": 998.07,
+        "check_outputTokens": 33.613,
+        "check_withUsage": 0.102,
+        "generator_ms": 12.053,
+        "write_batchErrors": 0.019,
+        "write_calls": 0.14,
+        "write_inputTokens": 313.629,
+        "write_ms": 1791.095,
+        "write_outputTokens": 72.837,
+        "write_withUsage": 0.121
+      }
+    },
+    "opus4": {
+      "planned": 168,
+      "authored": 168,
+      "uniqueAuthor": {
+        "say": 156,
+        "shape": 145
+      },
+      "matched": 168,
+      "accepted": 165,
+      "parents": 154,
+      "uniqueAccepted": {
+        "say": 154,
+        "shape": 144
+      },
+      "acceptedByBrief": {
+        "name": 112,
+        "position": 15,
+        "property": 16,
+        "pronoun": 22
+      },
+      "acceptedCalls": {
+        "1": 141,
+        "2": 24
+      },
+      "statuses": {
+        "matched": 165,
+        "unreachable": 3
+      },
+      "authorErrors": {},
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 16.822,
+        "check_inputTokens": 22530.933,
+        "check_ms": 166768.589,
+        "check_outputTokens": 5612.211,
+        "check_withUsage": 16.822,
+        "generator_ms": 1723.627,
+        "write_batchErrors": 0.0,
+        "write_calls": 20.0,
+        "write_inputTokens": 40320.0,
+        "write_ms": 293679.952,
+        "write_outputTokens": 11823.0,
+        "write_withUsage": 20.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.102,
+        "check_inputTokens": 136.551,
+        "check_ms": 1010.719,
+        "check_outputTokens": 34.013,
+        "check_withUsage": 0.102,
+        "generator_ms": 10.446,
+        "write_batchErrors": 0.0,
+        "write_calls": 0.121,
+        "write_inputTokens": 244.364,
+        "write_ms": 1779.878,
+        "write_outputTokens": 71.655,
+        "write_withUsage": 0.121
+      }
+    },
+    "opus6": {
+      "planned": 168,
+      "authored": 168,
+      "uniqueAuthor": {
+        "say": 156,
+        "shape": 141
+      },
+      "matched": 168,
+      "accepted": 168,
+      "parents": 156,
+      "uniqueAccepted": {
+        "say": 156,
+        "shape": 141
+      },
+      "acceptedByBrief": {
+        "name": 112,
+        "position": 16,
+        "property": 16,
+        "pronoun": 24
+      },
+      "acceptedCalls": {
+        "1": 144,
+        "2": 24
+      },
+      "statuses": {
+        "matched": 168
+      },
+      "authorErrors": {},
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 17.1,
+        "check_inputTokens": 22870.933,
+        "check_ms": 167109.735,
+        "check_outputTokens": 5610.833,
+        "check_withUsage": 17.1,
+        "generator_ms": 1723.627,
+        "write_batchErrors": 0.0,
+        "write_calls": 20.0,
+        "write_inputTokens": 52587.0,
+        "write_ms": 306329.427,
+        "write_outputTokens": 12123.0,
+        "write_withUsage": 20.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.102,
+        "check_inputTokens": 136.137,
+        "check_ms": 994.701,
+        "check_outputTokens": 33.398,
+        "check_withUsage": 0.102,
+        "generator_ms": 10.26,
+        "write_batchErrors": 0.0,
+        "write_calls": 0.119,
+        "write_inputTokens": 313.018,
+        "write_ms": 1823.389,
+        "write_outputTokens": 72.161,
+        "write_withUsage": 0.119
+      }
+    },
+    "opus10": {
+      "planned": 168,
+      "authored": 96,
+      "uniqueAuthor": {
+        "say": 96,
+        "shape": 93
+      },
+      "matched": 96,
+      "accepted": 96,
+      "parents": 96,
+      "uniqueAccepted": {
+        "say": 96,
+        "shape": 93
+      },
+      "acceptedByBrief": {
+        "name": 76,
+        "property": 10,
+        "position": 10
+      },
+      "acceptedCalls": {
+        "1": 81,
+        "2": 15
+      },
+      "statuses": {
+        "generation": 72,
+        "matched": 96
+      },
+      "authorErrors": {
+        "pworker 402 credit_balance_required": 56,
+        "pworker 400 invalid_request_error": 16
+      },
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 9.622,
+        "check_inputTokens": 13133.433,
+        "check_ms": 94293.683,
+        "check_outputTokens": 3196.911,
+        "check_withUsage": 9.622,
+        "generator_ms": 1723.627,
+        "write_batchErrors": 8.0,
+        "write_calls": 20.0,
+        "write_inputTokens": 41640.0,
+        "write_ms": 168370.226,
+        "write_outputTokens": 7301.0,
+        "write_withUsage": 12.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.1,
+        "check_inputTokens": 136.807,
+        "check_ms": 982.226,
+        "check_outputTokens": 33.301,
+        "check_withUsage": 0.1,
+        "generator_ms": 17.954,
+        "write_batchErrors": 0.083,
+        "write_calls": 0.208,
+        "write_inputTokens": 433.75,
+        "write_ms": 1753.857,
+        "write_outputTokens": 76.052,
+        "write_withUsage": 0.125
+      }
+    },
+    "qwen": {
+      "planned": 504,
+      "authored": 473,
+      "uniqueAuthor": {
+        "say": 450,
+        "shape": 312
+      },
+      "matched": 417,
+      "accepted": 417,
+      "parents": 417,
+      "uniqueAccepted": {
+        "say": 416,
+        "shape": 279
+      },
+      "acceptedByBrief": {
+        "name": 334,
+        "position": 45,
+        "property": 38
+      },
+      "acceptedCalls": {
+        "1": 354,
+        "2": 63
+      },
+      "statuses": {
+        "matched": 417,
+        "differentScene": 36,
+        "invalidPlan": 2,
+        "unsupported": 17,
+        "generation": 31,
+        "ambiguous": 1
+      },
+      "authorErrors": {
+        "Incomplete user request": 27,
+        "Missing or duplicate key": 4
+      },
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 47.456,
+        "check_inputTokens": 63985.7,
+        "check_ms": 464691.708,
+        "check_outputTokens": 15720.044,
+        "check_withUsage": 47.456,
+        "generator_ms": 5170.881,
+        "write_batchErrors": 0.0,
+        "write_calls": 60.0,
+        "write_inputTokens": 97724.0,
+        "write_ms": 925450.961,
+        "write_outputTokens": 12489.0,
+        "write_withUsage": 60.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.114,
+        "check_inputTokens": 153.443,
+        "check_ms": 1114.369,
+        "check_outputTokens": 37.698,
+        "check_withUsage": 0.114,
+        "generator_ms": 12.4,
+        "write_batchErrors": 0.0,
+        "write_calls": 0.144,
+        "write_inputTokens": 234.35,
+        "write_ms": 2219.307,
+        "write_outputTokens": 29.95,
+        "write_withUsage": 0.144
+      }
+    },
+    "qwen4": {
+      "planned": 168,
+      "authored": 156,
+      "uniqueAuthor": {
+        "say": 150,
+        "shape": 117
+      },
+      "matched": 139,
+      "accepted": 139,
+      "parents": 139,
+      "uniqueAccepted": {
+        "say": 139,
+        "shape": 106
+      },
+      "acceptedByBrief": {
+        "name": 110,
+        "position": 15,
+        "property": 14
+      },
+      "acceptedCalls": {
+        "1": 117,
+        "2": 22
+      },
+      "statuses": {
+        "matched": 139,
+        "differentScene": 14,
+        "invalidPlan": 1,
+        "unsupported": 2,
+        "generation": 12
+      },
+      "authorErrors": {
+        "Incomplete user request": 12
+      },
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 15.6,
+        "check_inputTokens": 20702.9,
+        "check_ms": 153292.263,
+        "check_outputTokens": 5180.6,
+        "check_withUsage": 15.6,
+        "generator_ms": 1723.627,
+        "write_batchErrors": 0.0,
+        "write_calls": 20.0,
+        "write_inputTokens": 24509.0,
+        "write_ms": 393290.326,
+        "write_outputTokens": 4146.0,
+        "write_withUsage": 20.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.112,
+        "check_inputTokens": 148.942,
+        "check_ms": 1102.822,
+        "check_outputTokens": 37.271,
+        "check_withUsage": 0.112,
+        "generator_ms": 12.4,
+        "write_batchErrors": 0.0,
+        "write_calls": 0.144,
+        "write_inputTokens": 176.324,
+        "write_ms": 2829.427,
+        "write_outputTokens": 29.827,
+        "write_withUsage": 0.144
+      }
+    },
+    "qwen6": {
+      "planned": 168,
+      "authored": 156,
+      "uniqueAuthor": {
+        "say": 150,
+        "shape": 124
+      },
+      "matched": 139,
+      "accepted": 139,
+      "parents": 139,
+      "uniqueAccepted": {
+        "say": 139,
+        "shape": 113
+      },
+      "acceptedByBrief": {
+        "name": 112,
+        "position": 16,
+        "property": 11
+      },
+      "acceptedCalls": {
+        "1": 119,
+        "2": 20
+      },
+      "statuses": {
+        "matched": 139,
+        "unsupported": 5,
+        "differentScene": 12,
+        "generation": 12
+      },
+      "authorErrors": {
+        "Incomplete user request": 12
+      },
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 15.611,
+        "check_inputTokens": 20934.567,
+        "check_ms": 151280.686,
+        "check_outputTokens": 5166.956,
+        "check_withUsage": 15.611,
+        "generator_ms": 1723.627,
+        "write_batchErrors": 0.0,
+        "write_calls": 20.0,
+        "write_inputTokens": 31239.0,
+        "write_ms": 314732.013,
+        "write_outputTokens": 4136.0,
+        "write_withUsage": 20.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.112,
+        "check_inputTokens": 150.608,
+        "check_ms": 1088.35,
+        "check_outputTokens": 37.172,
+        "check_withUsage": 0.112,
+        "generator_ms": 12.4,
+        "write_batchErrors": 0.0,
+        "write_calls": 0.144,
+        "write_inputTokens": 224.741,
+        "write_ms": 2264.259,
+        "write_outputTokens": 29.755,
+        "write_withUsage": 0.144
+      }
+    },
+    "qwen10": {
+      "planned": 168,
+      "authored": 161,
+      "uniqueAuthor": {
+        "say": 151,
+        "shape": 129
+      },
+      "matched": 139,
+      "accepted": 139,
+      "parents": 139,
+      "uniqueAccepted": {
+        "say": 139,
+        "shape": 117
+      },
+      "acceptedByBrief": {
+        "name": 112,
+        "position": 14,
+        "property": 13
+      },
+      "acceptedCalls": {
+        "1": 118,
+        "2": 21
+      },
+      "statuses": {
+        "matched": 139,
+        "ambiguous": 1,
+        "generation": 7,
+        "unsupported": 10,
+        "invalidPlan": 1,
+        "differentScene": 10
+      },
+      "authorErrors": {
+        "Incomplete user request": 3,
+        "Missing or duplicate key": 4
+      },
+      "cost": {
+        "check_batchErrors": 0.0,
+        "check_calls": 16.244,
+        "check_inputTokens": 22348.233,
+        "check_ms": 160118.759,
+        "check_outputTokens": 5372.489,
+        "check_withUsage": 16.244,
+        "generator_ms": 1723.627,
+        "write_batchErrors": 0.0,
+        "write_calls": 20.0,
+        "write_inputTokens": 41976.0,
+        "write_ms": 217428.621,
+        "write_outputTokens": 4207.0,
+        "write_withUsage": 20.0
+      },
+      "perAccepted": {
+        "check_batchErrors": 0.0,
+        "check_calls": 0.117,
+        "check_inputTokens": 160.779,
+        "check_ms": 1151.934,
+        "check_outputTokens": 38.651,
+        "check_withUsage": 0.117,
+        "generator_ms": 12.4,
+        "write_batchErrors": 0.0,
+        "write_calls": 0.144,
+        "write_inputTokens": 301.986,
+        "write_ms": 1564.235,
+        "write_outputTokens": 30.266,
+        "write_withUsage": 0.144
+      }
+    }
+  },
+  "sha256": {
+    "accepted.jsonl": "2f4ddff6cd6a705dc73498b9ed68e0a5b7baa8c562f4d9bd3749257a4a9f86ba",
+    "generation.json": "2859d7352dae181cef90e44711317640ff5c51510c044f452288e62a380e8bef",
+    "goals.jsonl": "fdc55aaeda10f48e5f616d1bf451047d047065ad6a1ade35cf831d95499d7ae2",
+    "jobs/opus-a.inputs.jsonl": "5ef5f1b60366eed06381b9ba9ce73a1721ad23b2a4fa3d6e662cb807b09b934a",
+    "jobs/opus-a.json": "138a78a87deb1da927a55620b331162868269755e9fe651ef4a20f5011f24d93",
+    "jobs/opus-a.outputs.jsonl": "77ce85a4017b6eb00eb6556f1450639b825df5576ab8a8d64404b9a14dbe6534",
+    "jobs/qwen-a.inputs.jsonl": "3b0f476afc7c5444791e8c922ff6ac01f3fac8eaf06b37779a77d75f1992c49b",
+    "jobs/qwen-a.json": "3073da61e2f5776560b6049989f768c388dc67aaca1ba6f3d7c52fff689ffd58",
+    "jobs/qwen-a.outputs.jsonl": "533e86a1c2d8232924a356b2085c9f841207e9380945ebbd5d9f6ef214318ca9",
+    "jobs/sol-a.inputs.jsonl": "176c6e33b405b6163edbe744eb8ca10c9a0a2437d61c18c1c65d6ae49b4f087f",
+    "jobs/sol-a.json": "80fe7d586fad8f6b5a13f3c848139e3ce2f1727041769c2764527c72b074a82e",
+    "jobs/sol-a.outputs.jsonl": "7cd6bb0831c8a6f80fc69cd86a11c411dfab39c5e0b675f43c36e0844f9ae256",
+    "reachable.jsonl": "ac908131cfe94bbaa2226714c5fc063044684121782ef699eded1ef92a550b8c",
+    "reader.json": "7bf12e030e7ad7b9d426a26cc83d0d813bedf56d70472f1c4fa2849a38c5754e",
+    "readings.jsonl": "78f356214a7760ad242994e066ef44e41d3989078e4d7e3b6083315b9059aa00",
+    "requests.jsonl": "47afc5912fc3a45345dab018815a71cf92018801af10b64249c249750ace575f",
+    "smoke-reachable.jsonl": "a3dd8caf72f8b343e22ebac187b24d32fc54cf7508d1f035170943c9a0bb9237",
+    "smoke-reader.json": "c56f851491e688bbafd5fdd7faff73796e2a5a7af13b653dd7086638c733565d",
+    "smoke-readings.jsonl": "1593e9888f9d5b3fea86587b64485dfb08e42259b2caaf3bc6f4810fe6e87405",
+    "smoke-requests.jsonl": "f8c56392761a8d734dff7c536bca3cb04e0981cb8e3a53fd6e305bad2d7ae0c1",
+    "smoke-unreachable.jsonl": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "unreachable.jsonl": "b42dd2f74cf77c3a6795b64e2b01e735090b1105998635cd61b82985655d68b6",
+    "verification.jsonl": "1bbe5fdd6ce8b6a80befde90137356f9137ffef8a5889f2bacea20d6724b94ca"
+  }
+}
