@@ -1,0 +1,225 @@
+{
+  "campaign": "returnbalanced38",
+  "plans": "0cbf4ba32df2099e8bdb002a10a3644d40a709ec9124e5c5accac7540cdd8776",
+  "jobs": "903625d9d1db7bbc99c74cddec6573213eb572cc583ba359eb06e46aae644f1a",
+  "parts": [
+    {
+      "part": 0,
+      "sha256": "51e5f9cadb348c0200ed1fd346618a34beff2406be0d9cb8e0817adcc3eed99a",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 1,
+      "sha256": "62a669e44c4bc1cb0594c2719cd042f450b3ee5b23a28f867f0459a022dfaa8f",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 2,
+      "sha256": "3d4055416a109d4884a91c68f124dd712442f41c1e66733e215811ff16501aee",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 3,
+      "sha256": "2572d582873c9d6f137c279a9f4f5d676ab7a03dde7d0eb0be947e1ca91f5ed6",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 4,
+      "sha256": "16d42db7c4842b218fe3859765969b50135272f8c825f325f4733198cd85f14f",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 5,
+      "sha256": "c24986aa1036e9c647d174539efd913a70d165282d8a700302c589b1e929a937",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 6,
+      "sha256": "3145634154642d9ef7cdd666f42354e163a14bf9b145958a4d1e2225a32b35df",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 7,
+      "sha256": "8621ca3b885e0051f224c721910efe94648519d199e52f4edc84094c30eefc71",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 8,
+      "sha256": "3d8ed54f1bb78fe2c0a011d4890d6999873df19bd3f1dc93765dbd115f359d1a",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 9,
+      "sha256": "1ce2b1167c9b9671bd31b897ef55fb7085e5908dc7a20e72562d1578c59e8044",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 10,
+      "sha256": "a6eeec1007c304045b206a391bd8867e02bdc1a845ad9e87e9e617514ea1a8a7",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 11,
+      "sha256": "cdbabc1800663f26731f390650fa936642f67dd3bf36eebb387b31d7c941366a",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 12,
+      "sha256": "b5210b56b0e06aa844b821af1f7f080df5f311896ce7a6965c946e4811ae33b7",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 13,
+      "sha256": "090a858522732e989441c81d23167bb204d31a3d6bc91f0051bf9fa3665e44ba",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 14,
+      "sha256": "30cd45a6502cfe87225c29a3cca7a444f56447ecbe3fcbb00fb54d29e5c6c7d1",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 15,
+      "sha256": "c329568154df715da505a2d0ebcf3dc7fa7d1e2eedb8a66ac1ee6d0b248e7d27",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 16,
+      "sha256": "3bf810b35247fb27c41d8f1e6a89d6361b6b7d8f347bce562ecd0e64dcc469b5",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 17,
+      "sha256": "4c6b9276826e9afd03ff79cfac75f5697cae860a3d4a301170561c6946d1376f",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 18,
+      "sha256": "9b29068645909bf4962449e35bb5bf69a000d44bd0253174aa08b8f3edcd1887",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 19,
+      "sha256": "e6742895790cc00dad68417fc74bca627466d7eeb8c8cc5289c343f2ee5781ea",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 20,
+      "sha256": "30b3e73e274c585f04015610d1e6ef6d6089f5e66bd981b7c9593b979ff7d9a5",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 21,
+      "sha256": "2e165ab8f2f573cd2f457e13543de6ed2bd7c63f98a3c1262a8e78a5e08ad7a0",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 22,
+      "sha256": "ba1c5f2e4892fd57d75b1a24a79fea02bbd05110dc25d894e945813d229d8246",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 23,
+      "sha256": "4cc1281c2dc74a52b95a840da37bfd17998bd0f8de84f3f510ea7380858be1d5",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 24,
+      "sha256": "1b647ebcd777719e954b57dab6e0e60f8930f4553afd6819d8e37c7daa8a8b82",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 25,
+      "sha256": "53108529ffd58b2f3ea6a8aef858e5aff82d73080ece31f77d1d6e02a38ca87a",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 26,
+      "sha256": "85dd0dcf807b244fd298d0ce83d7b100b465a95a038db04e443ba1e3d017eaab",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 27,
+      "sha256": "18daca5d6d6e81209a66a924fda89c4e9bdeef5583397a8c9c25bbaa16821cb8",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 28,
+      "sha256": "1ae60a95b1015569902bd4c1bfde099a54ce268b9af8a3503f403e4a948c9281",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 29,
+      "sha256": "50a642436ce7b9a25d3851647c32660dc17796ae1a7201dd1c49e3ccf2653308",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 30,
+      "sha256": "3a5ba654635e6ca360178bf9b917c1dcafef06c44619e0b30c20815155d921e0",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 31,
+      "sha256": "9cce4eedfec35f9437a26a301d37e8c1e435b95ab1ab250c6f4a25a9fdab4084",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 32,
+      "sha256": "5d7c7c7d8da51ba817584e2197f4c7c4231ed6578ccd5a47ea87191f677f668f",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 33,
+      "sha256": "519836e091b69ce72c2610569c326dff2b83eefd841b5977654148171960201a",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 34,
+      "sha256": "2bc5c04beb3abf204bdbe795202bc33e99601eeda54ea87069d5ee3755a1f45d",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 35,
+      "sha256": "17eccd3c25fcf030c965369016253446e6399481e68fb0d40b582fd38333fc3a",
+      "transport": "original",
+      "missing": []
+    }
+  ],
+  "total": 432,
+  "unavailable": 0
+}
