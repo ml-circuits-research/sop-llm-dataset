@@ -1,0 +1,4 @@
+# Optional reference domains for the two positions in tools/drawing.sop.
+# This overlay owns no operations. Both slots still hold exactly one reference.
+@endpoints.from state.domain of=tool.draw-arrow key=from target=draw.node target=vm.value
+@endpoints.to state.domain of=tool.draw-arrow key=to target=draw.node target=vm.value
