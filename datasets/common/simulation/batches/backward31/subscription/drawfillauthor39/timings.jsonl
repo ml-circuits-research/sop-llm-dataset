@@ -1,0 +1,9 @@
+{"packet":0,"width":15,"model":"claude-opus-5-5","request":"7bddd7fa0244c67587372711d20ffef026b762e6495d6153490cb87f5a5bb897","elapsed":8255.732381,"valid":15,"format":"direct"}
+{"packet":1,"width":15,"model":"claude-opus-5-5","request":"24cd1bee048672082efcf25cb1f64b13806521bf17b38fb5527c6803eb631074","elapsed":8472.849287,"valid":15,"format":"direct"}
+{"packet":2,"width":7,"model":"claude-opus-5-5","request":"0b8b24be7d6fc7b38a38d437374394b113789fecf573c84c79b17121a061b014","elapsed":4837.827863,"valid":7,"format":"direct"}
+{"packet":3,"width":15,"model":"claude-opus-5-5","request":"05911aef87d36f2b727b3042c031c378ce40b4b3a7c6479cf1a077457a98bd89","elapsed":6148.05754,"valid":15,"format":"direct"}
+{"packet":4,"width":15,"model":"claude-opus-5-5","request":"b1f752b3377c7c32d285ee7dbf18192590d9c6751365a601843c16b3913ae057","elapsed":8103.9272550000005,"valid":15,"format":"direct"}
+{"packet":5,"width":15,"model":"claude-opus-5-5","request":"6f4913b28d8c58481934c1e94e28406968c7abb23faf57aa1fed621c9f1f1de9","elapsed":7527.2878359999995,"valid":15,"format":"direct"}
+{"packet":6,"width":15,"model":"claude-opus-5-5","request":"79766ac374e8db03c9ae108f56a0a68d5bf6ad9db123510176eac13fbf45e864","elapsed":7052.743545,"valid":15,"format":"direct"}
+{"packet":7,"width":15,"model":"claude-opus-5-5","request":"1cb09a33d3fc4541a4b7f11a20d64992bad962fa3f577986c52d628dce09d539","elapsed":10260.019089,"valid":15,"format":"direct"}
+{"packet":8,"width":7,"model":"claude-opus-5-5","request":"862336e06592171a38aa6eebcb145358d15fa3b0bdb7fdd6b818bc58c0aa246b","elapsed":4427.903004,"valid":7,"format":"direct"}
