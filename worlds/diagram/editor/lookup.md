@@ -22,3 +22,9 @@ For a comparison, keep the policy weights and requests fixed. Apply the optional
 ## Position descriptions
 
 Block, tile, card and step can denote a node. An explicitly named box retains its catalogue shape. Expressions such as “the very first block”, “the third tile in from the right” and “the card all the way to the left” still require a rank, side or other matching property. Position is evaluated on the current board after filtering. The lookup receives only the selected value. Unrecognized qualifiers cannot silently disappear. Labels that overlap kind names and inconsistent constraints need separate ambiguity checks.
+
+## When an exact lookup has no matches
+
+The live tool preserves any exact result, including a tie. On a miss it can retry with the known attributes, keeping the first conflicting value. If that fails, it compares distinct words in the supplied argument with each node label. A positive maximum returns all tied nodes. A side shared by all nodes on a flat axis can also be narrowed by positive label evidence. Zero shared words never pick a node.
+
+The optional `draw.outcome.guessed` field records `attributes` or `overlap`. Repeated `skipped` values record discarded words. The `basis` values describe the matches. A lookup itself makes no edit. The selected policy must choose the next action.

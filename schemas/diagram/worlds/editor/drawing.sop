@@ -30,6 +30,8 @@
 @draw.outcome.object core.slot of=draw.outcome key=object kind=ref to=draw.object many=true
 # A lookup can give one space-separated list of matching attributes per object, in object order.
 @draw.outcome.basis core.slot of=draw.outcome key=basis kind=string many=true
+@draw.outcome.guessed core.slot of=draw.outcome key=guessed enum=attributes enum=overlap
+@draw.outcome.skipped core.slot of=draw.outcome key=skipped kind=string many=true
 @draw.outcome.problem core.slot of=draw.outcome key=problem kind=ref to=draw.issue
 @draw.outcome.issue core.slot of=draw.outcome key=issue kind=string many=true
 
