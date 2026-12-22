@@ -4,3 +4,4 @@ wirevm.sop,arithmetic,tool.add tool.sub tool.mul tool.div tool.pct tool.drop too
 wirevm.sop,knowledge,tool.kb-find tool.ctx-find tool.deduce
 worlds/editor/session.sop,host,state.scope
 worlds/editor/effects.sop,host,state.domain state.effect
+worlds/editor/rejection.sop,host,host.rejection

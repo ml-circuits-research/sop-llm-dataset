@@ -1,0 +1,8 @@
+# Host observation for one rejected decision. It grants no editable handle.
+@host.rejection core.type of=host.rejection closed=true
+@host.rejection.position core.slot of=host.rejection key=position kind=integer min=1 required=true
+@host.rejection.operation core.slot of=host.rejection key=operation kind=string required=true
+@host.rejection.status core.slot of=host.rejection key=status enum=failed enum=skipped enum=incomplete required=true
+@host.rejection.issue core.slot of=host.rejection key=issue kind=string required=true
+@host.rejection.argument core.slot of=host.rejection key=argument kind=string many=true
+@host.rejection.unavailable core.slot of=host.rejection key=unavailable kind=string many=true
