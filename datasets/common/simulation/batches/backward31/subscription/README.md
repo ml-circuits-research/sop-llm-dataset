@@ -21,3 +21,16 @@ The [timeline writer](timeline/manifest.json) sees the same 670 approved trainin
 ## What if the user already names the target?
 
 [Named controls](control/manifest.json) preserve both prior exchanges from 192 pairs. The next request names a third node directly. 384 of 384 branches passed blind verification, with 192 distinct final requests and 168 syntax shapes. The intended scene is identical across both histories. Training on these controls makes it possible to measure whether references become less reliable when a last request sometimes overrides an earlier inspection.
+
+## Existing objects versus new labels
+
+[Balanced references](balanced/manifest.json) started from 1,080 parent boards. On 432 of these, a second request uses the same colour or shape as a new node name. The blind reader receives neither that alternative nor the planned reference manner.
+
+| Intended reference | Proposed | Scene and manner recovered | Admitted with sibling |
+|---|---:|---:|---:|
+| Name | 360 | 360 | 360 |
+| Position | 360 | 359 | 358 |
+| Existing colour | 360 | 359 | 358 |
+| New label | 432 | 430 | 429 |
+
+All 1,512 descriptions were written. 1,509 reached the right scene, 1,508 also used the intended reference. Keeping only complete siblings leaves 1,505 including 429 matched pairs. The remaining descriptions were kept as failures. The row is horizontal throughout.
