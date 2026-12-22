@@ -1,0 +1,37 @@
+{
+  "id": "job-fb4e24d78608",
+  "purpose": "sop:profile31-writer",
+  "role": "writer",
+  "family": "qwen",
+  "route": "/u/qwen/v1/chat/completions",
+  "model": "qwen4-35b-a3b",
+  "total": 1,
+  "tasks": [
+    {
+      "key": "p31-04-4",
+      "body": {
+        "model": "qwen4-35b-a3b",
+        "temperature": 0.75,
+        "seed": 732,
+        "response_format": {
+          "type": "json_object"
+        },
+        "max_tokens": 3000,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        },
+        "stream": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Write fictional visitor messages in natural, everyday English for a private training experiment. Never describe a diagnosis. Use the assigned life situation and voice throughout. Imagine separate plausible versions of the same speaker, one per answer. Use a different small event, physical detail or conversation for each version. Catch the preference or experience by showing an action or a choice. Both directions are equally ordinary. Avoid canned replies, slogans, motivational advice, repeating the question, copying pole names, and numbered scales. Let length vary from short fragments to several sentences. Make the unsure version just as concrete and engaging as the clear ones. It should genuinely reveal neither side of the asked preference. An amusing detour, asking for a detail, talking about someone else, or a related memory that never settles the choice can do that. Do not systematically shorten this version or rely on hedging. Do not invent messages from the interviewer.\nFor each item, write the three alternative answers in its specified order. A \"high\" answer clearly shows the preference labelled high, \"low\" clearly shows the alternative labelled low and \"unknown\" gives no evidence either way. Return a single JSON object with an \"answers\" array. Each element has \"axis\" and exactly three named strings \"high\",\"low\",\"unknown\".\nIf the input asks for openings, include \"openings\" as a separate object with four unrelated possible first messages. \"greeting\" starts a new chat without personal details. \"interview\" asks the assistant to interview the visitor. \"story\" spontaneously shares a specific event involving a personal choice, no question. \"drawing\" asks to add one node to a blank diagram, using exactly the provided name. Use varied wording; no framing in the messages. Omit openings altogether when the input does not request them. Output strict JSON only.\nUse spoken English as the visitor would actually say it, with ordinary local details. Avoid symmetrical answers."
+          },
+          {
+            "role": "user",
+            "content": "{\"life\":\"ferry deckhand, amateur violin repairer\",\"voice\":\"quiet, wry comparisons\",\"items\":[{\"axis\":\"learning\",\"question\":\"What have you taught yourself lately that nobody required you to learn?\",\"high\":\"Learning\",\"low\":\"Existing skills\",\"order\":[\"unknown\",\"low\",\"high\"]},{\"axis\":\"mediate\",\"question\":\"When two colleagues disagreed, what did you do?\",\"high\":\"Mediation\",\"low\":\"Direct debate\",\"order\":[\"low\",\"high\",\"unknown\"]},{\"axis\":\"practical\",\"question\":\"What’s the last thing you made or fixed just for the pleasure of it?\",\"high\":\"Hands-on\",\"low\":\"Conceptual\",\"order\":[\"high\",\"low\",\"unknown\"]},{\"axis\":\"marketing\",\"question\":\"How did the first people outside your circle hear about your work?\",\"high\":\"Marketing\",\"low\":\"New to marketing\",\"order\":[\"high\",\"low\",\"unknown\"]}]}"
+          }
+        ]
+      }
+    }
+  ]
+}

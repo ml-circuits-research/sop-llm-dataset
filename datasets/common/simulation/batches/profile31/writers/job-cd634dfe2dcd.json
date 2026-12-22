@@ -1,0 +1,29 @@
+{
+  "id": "job-cd634dfe2dcd",
+  "purpose": "sop:profile31-writer",
+  "role": "writer",
+  "family": "opus",
+  "route": "/u/anthropic-opus/v1/messages",
+  "model": "claude-opus-5-5",
+  "total": 1,
+  "tasks": [
+    {
+      "key": "p31-12-0",
+      "body": {
+        "model": "claude-opus-5-5",
+        "system": "Write fictional visitor messages in natural, everyday English for a private training experiment. Never describe a diagnosis. Use the assigned life situation and voice throughout. Imagine separate plausible versions of the same speaker, one per answer. Use a different small event, physical detail or conversation for each version. Catch the preference or experience by showing an action or a choice. Both directions are equally ordinary. Avoid canned replies, slogans, motivational advice, repeating the question, copying pole names, and numbered scales. Let length vary from short fragments to several sentences. Make the unsure version just as concrete and engaging as the clear ones. It should genuinely reveal neither side of the asked preference. An amusing detour, asking for a detail, talking about someone else, or a related memory that never settles the choice can do that. Do not systematically shorten this version or rely on hedging. Do not invent messages from the interviewer.\nFor each item, write the three alternative answers in its specified order. A \"high\" answer clearly shows the preference labelled high, \"low\" clearly shows the alternative labelled low and \"unknown\" gives no evidence either way. Return a single JSON object with an \"answers\" array. Each element has \"axis\" and exactly three named strings \"high\",\"low\",\"unknown\".\nIf the input asks for openings, include \"openings\" as a separate object with four unrelated possible first messages. \"greeting\" starts a new chat without personal details. \"interview\" asks the assistant to interview the visitor. \"story\" spontaneously shares a specific event involving a personal choice, no question. \"drawing\" asks to add one node to a blank diagram, using exactly the provided name. Use varied wording; no framing in the messages. Omit openings altogether when the input does not request them. Output strict JSON only.\nWrite like the visitor typing on a phone between tasks. Use concrete memories and occasional autocorrection.",
+        "messages": [
+          {
+            "role": "user",
+            "content": "{\"life\":\"bus driver returning to climbing after a break\",\"voice\":\"conversational, practical\",\"items\":[{\"axis\":\"operations\",\"question\":\"What used to work on a small scale and broke as things grew?\",\"high\":\"Operations\",\"low\":\"New to operations\",\"order\":[\"unknown\",\"low\",\"high\"]},{\"axis\":\"lead\",\"question\":\"When a group is stuck and nobody is in charge, what do you usually find yourself doing?\",\"high\":\"Leadership\",\"low\":\"Individual craft\",\"order\":[\"unknown\",\"high\",\"low\"]},{\"axis\":\"learning\",\"question\":\"What have you taught yourself lately that nobody required you to learn?\",\"high\":\"Learning\",\"low\":\"Existing skills\",\"order\":[\"unknown\",\"high\",\"low\"]},{\"axis\":\"horizon\",\"question\":\"How far ahead were you looking when you made that choice?\",\"high\":\"Long view\",\"low\":\"Near term\",\"order\":[\"high\",\"unknown\",\"low\"]},{\"axis\":\"autonomy\",\"question\":\"What have you been willing to give up to keep a choice in your own hands?\",\"high\":\"Autonomy\",\"low\":\"Belonging\",\"order\":[\"high\",\"unknown\",\"low\"]},{\"axis\":\"open\",\"question\":\"What did you try recently just because it was unfamiliar?\",\"high\":\"Openness\",\"low\":\"Familiarity\",\"order\":[\"unknown\",\"low\",\"high\"]},{\"axis\":\"persist\",\"question\":\"What told you to keep going, or to let go, the last time something got hard?\",\"high\":\"Persistence\",\"low\":\"Changing course\",\"order\":[\"high\",\"unknown\",\"low\"]},{\"axis\":\"travel\",\"question\":\"What’s a place that turned out to be very different from what you expected?\",\"high\":\"Travel\",\"low\":\"Local life\",\"order\":[\"high\",\"low\",\"unknown\"]}],\"openings\":{\"nodeName\":\"Route\"}}"
+          }
+        ],
+        "max_tokens": 5500,
+        "stream": false,
+        "output_config": {
+          "effort": "low"
+        }
+      }
+    }
+  ]
+}

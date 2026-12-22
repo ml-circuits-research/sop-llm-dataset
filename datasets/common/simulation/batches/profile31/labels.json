@@ -1,0 +1,5153 @@
+{
+  "split": "train",
+  "attempts": [
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+      "accepted": true
+    },
+    {
+      "id": "job-f7132eab3b4c",
+      "author": "sol",
+      "key": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+      "accepted": true
+    }
+  ],
+  "cost": {
+    "sol": {
+      "calls": 24,
+      "timedCalls": 24,
+      "success": 24,
+      "inputTokens": 32816,
+      "outputTokens": 936,
+      "requestMs": 78570
+    }
+  },
+  "counts": {
+    "qwen/high": {
+      "total": 56,
+      "read": 55,
+      "eligible": 48
+    },
+    "qwen/low": {
+      "total": 56,
+      "read": 56,
+      "eligible": 48
+    },
+    "qwen/unknown": {
+      "total": 56,
+      "read": 55,
+      "eligible": 34
+    },
+    "qwen/greeting": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    },
+    "qwen/interview": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    },
+    "qwen/story": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    },
+    "qwen/drawing": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    },
+    "opus/high": {
+      "total": 56,
+      "read": 56,
+      "eligible": 55
+    },
+    "opus/low": {
+      "total": 56,
+      "read": 56,
+      "eligible": 55
+    },
+    "opus/unknown": {
+      "total": 56,
+      "read": 56,
+      "eligible": 50
+    },
+    "opus/greeting": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    },
+    "opus/interview": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    },
+    "opus/story": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    },
+    "opus/drawing": {
+      "total": 7,
+      "read": 7,
+      "eligible": 7
+    }
+  },
+  "labels": [
+    {
+      "key": "fa0ffcf2389938f3d3127ff7cadb765991c11a3f00603e12511ad039d6456cac",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1116c5eb422dccf893ee3240260e655635dfc81e429ef92bd6d150f2f7621eb6",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "18bb84811dbc545a4b4fe394997000eb52ee189853f491ebd44249f90696f520",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "63cb20b83305c82f73e8d817db4898309773ff752af4f60ff79255efa1bd7b4f",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 12,
+          "vote": 0
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "c4b5062b632c565353c161f634c82fce6d99bf5f95b4c4f96eca87076fe34f16",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6893ab6c1d11a2cda0f46f3e6ae46bf30b054471b0117d793084df4ff73a523a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 13,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5b3cba8c383495535f479badd1623b27273f4561d0b8cd753ff8de6ac3c4acc2",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "d57247a71c8f9d1d84d1f469e4f77551451b8304825a90d111b99e7aa1b184e5",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 9,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "3b6c7b0d26e13a3f1fbf1e7b6401fa8df0b73c0e649c6539d51b365fc30c0a76",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 7,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "573852d08be72fcd22ab72c53e090f925d0238dc29ad1818e925c52b93a6509f",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "59d029f58224d1a2ff21e37be6fe1b113d2aa3cee79fb7565871d537d9dd0aa9",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "300fc4ee618d4ce1fe959d726e018c4ec22a8239e6f5de2ef6bf6598c5b99bcb",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 7,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "22e91daf03592f8efd2d9ba983a7e0603112e27edac07defcfa22f091c016f42"
+    },
+    {
+      "key": "f28587cdf6b5586528e1ceb345382acb8de1edc7b5027573215caaf9b6d17ae0"
+    },
+    {
+      "key": "fadefb3089f338b3a6615757953c099c55a2a4de664a0d76ff24beec52116cd2"
+    },
+    {
+      "key": "442a20dad31c7e3bb7d99681d08d8fb0165e699d2894867f1defe4e09785272b"
+    },
+    {
+      "key": "1e03dac85b16f62b12b4b557b111851b30781b9d3dea69612371983cedce9fc1",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "c3416978530aa08ce7a1637d1b03ae6f7c48d66ff02a06bcc1b1700e3034db3b",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "7e10dc48a7bc526d2df8f0169ee20736fd7685ecba057cd71bf4ad4094964f97",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "7e84d4d62735e4df2316000f285d9ffed43cf301641edbf7637878b310a3f1c2",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "aec5ec64bcd761933f3cafc5e6b141275ba113e50d948d0464b980f89e733af9",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "57b75a8625e27ee09752badd1cbf85fce229c9627683b9aabf4cd0202e34a049",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 11,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "b98fc4dfbec692bd8fc3bd3d4c9c926181d9b90a45c799b7159a441dd22ba552",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a38407370ca1ca4890c899c844857714ba418045dd28e6e86ed6314004319d4d",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "19ea201d09209cd291fa4918369351b1b235c52b407196a9bbea1660ced2d321",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "864d2cad2fbb39e89b2b7d9078b5d605796f1df4e1590cd512ac872eb9e8c787",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3d83cb2866a3fb270d9128a3794ac81b2c9ab6bf4c3d61056caeaba5661904a2",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0fa6c5fa0be41e5086d8153bde41eea004773c250c9d014c579c7f705a2aee48",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 5,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "de7337794e93e1ccdf011541ace8e04575446657a5a064bb4bdd33ebfcdce346",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 4,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5dd364a8cc5d725a8b327f01ad23a38871056afb24dd0d80f8a9e8b3c8b47e6d",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6a93f89a5d916c65baafc4ac916a13d8d1d03b6268c166c7b07d208e506ee7be",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "fcdaf0b111c66d597e9ceea8009339d1a64c6d2611d65cb361fc9d4761500890",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d4d139b7c24eb127bdbd81124a45389f166ab0812b27d4febfa6844db0dcd64c",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "2e482c064389460527a77d156ee21f261f46d0865908826bbb04a0ae53986c48",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 3,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0af98336bd6f510896be2bd2109ab993052407f02f178076ac373d1ad872e453",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "931f494dc04fa53f1c08f590aed0887e9ee4a987dc9b39b6986a70ed3baffbe2",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "360656d84388e2938a680bddf809d42d2337e6b941b2e83915219537f4d7ed41",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "0508c1bbe3c622f314118128f0b1b3130a8839b32a4b4ff65941e2a04d5812f6",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c6f5bf340992a6ae2a2d19a2a0c480f4ff9d4dd8e596f780bb10db0f10458225",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7d88003174029e1067ff0dca296f32388d51e2ddb39bffa4466a798fc09a296a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "96833f2d592827871798b261827e6d21192ecf5b2c93d7d1bb60049503676837"
+    },
+    {
+      "key": "b1f99f1e623a7579ebc9d464f72313e56da9bff5db91aa514e762c044a9ce9a1"
+    },
+    {
+      "key": "b4a05a246ac612cc0851e8f70f534bfc3c1aa368c2d314b901a0547bf90ada70"
+    },
+    {
+      "key": "8e57a293c39afd2bcac7114c8a4bcb6a77339498d16194d8d8b76f3970196153"
+    },
+    {
+      "key": "8159b76ed48657f297d746516b97c35ff3abf43062789927a70b65a008c4c451",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "daf9b76b08644b02e5be8a534d35d63b4c68032c60dacbbcabf28aef3e6f78d9",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "833586d4995dc4045c910dd90cd2a29df7867d50d1edcbe573a9be93164b6287",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "c401336d28b7c47985fc73f6e9dcedcd240ab6a96bf58db273359edee957933f",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 8,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a04d87f449d0b32af3e1a448245c4684dca0d8e00b65ead0ef2535a0f680f485",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "07b54584d8a843cdf56e5374398c07886511b5b6a69571053d798929c09ad540",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "f8e59d68d5056ee4bff93f6ca40da1b1ab81b636ecf4fa3c9d96f9f2ca5990ec",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8f4ed9af4f610cc3b199c75fb63b5b4ba663593b5941e4dfe0963507c28efb83",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "58645f01607183665d4e6844b04764550cad8a54411a9db600024403e53ea531",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 6,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "cea17fac8011bf7512655c167fa299675a33efa574b1736c360b035e774787b3",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "46ba6d917a408747839eb25ce6d30cd9764b081fd657a0425e56ec7d4eeb09f3",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7ba5572ff5ff02e2e70ef687a44d2912ffe27a8e54a4a7179e6c6bf43c39f081",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement",
+      "readerError": "Cannot read committed reply \"There was a time we argued about whether to fix the roof before or after the spring screenings and the answer kind of turned out to depend on things I didn't know about—insurance clauses, or something Marcus mentioned on the phone. I still don't really understand how any of that financial side works.\" no circuit: no legal move"
+    },
+    {
+      "key": "c340629c388a9337f44405fa890ea84d63f6b8199c643f72306e92928ea1a0b6",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "b301dcc2955ef587f8afa863400ee01830307a22981586f2663ab00d2037d93a",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5246c1aad0002db5e7266e2a6210dab9b35d550f36d9b155b0d28a19be313120",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 2,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "b295df3ea81f9feba6a828437ca3d5835ae39f14dee989b0813351b0ffec2b57",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 12,
+          "vote": 0
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "84a8a127866dc7d77c703a40869747004c67898f17717aa98e18438dc5ca3c11",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c4af373a60f96c1548bcc0595139863cc343ea5754a5c68f9631becaafe61a2d",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 2,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "a3ccbbc949a6a394ff1b7b8276b7c69a1b26aaf63eac5e33c24f6be4d3fbd6ef",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 8,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0a039767b1704323c0bdb3beac4bcd3077798a551a0038700b107505394654b3",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a70b36dbaf3ec1b7ed98e18ec732fd8c4d6fdec0284800b7cd9bb72fc3418fe0",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 10,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "ec48db6a7f0b0a65ce69b5fcbf731d09426c6abb06f6f362610955a62ba63967",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "79d07fce3b90f42473427a0557cf7d88d0300c013063bb9f781a269d866e0b50",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a007c261b7c20b109bbea43f40ebc572c1fc468e74036c05b694abbbb15a313a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "7bba4a05fc689527cf00fcedd49c048ea97ea8ff2c0f601234f7ffa8d8a9cd57"
+    },
+    {
+      "key": "64233bf07641c42ae93ded3a02664d09a7760535d59bd8198b18e1fe0182c97f"
+    },
+    {
+      "key": "963bf147ff9d2f63cdea121fac18f2cf259326591b6a3a0cfdc40d02433469f7"
+    },
+    {
+      "key": "34f73b04d9ce5c4ba667f16b1687d396a50d908f53c775fb42d28fce8a60f9c0"
+    },
+    {
+      "key": "5cd3b6ad18cfb6d486659176e93e569138ac7c68959bd2d38a1b73e305c6158c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "41da531d97b1dfbaf86f4c288464319938fb05156304ef8bbf70cbff5fc06883",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "185f6880f628d72d49cad7c0812254d546240cc3ce087638bf60ecf588374b44",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "9b7cae7bfdf0c55c232be7d867ca8e7b1fd29f5dda9ea3fb7a42348ca7bb9809",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "14a2ce0ce138dea72564c3d7a0f20ca8f0ddafffc0ac6a47a16033e2d351b805",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8df8cf2a9ae73399de5fded78593943225e4e4950a2cc6830ab33a3fc1b30e50",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 12,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "126789a49e3db2eeb05ed409c32b886e08880e58e75797fd1878ccfe0c2680bc",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 4,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "9192bbab5322186bd256effe5133523aefeee71542b60a1aaf58cce844a49db1",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d4f0cbafedf61310e172d226d527810d7ca70e2788f6d0a47bcf33ff01663187",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1184374af3f61e91b5c694e7bba957df6fc21074de94ff531a3a3defa67c4c76",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 5,
+          "vote": 0
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "439d9051e0829fe58a7e5c2ee6dfa25a48c82e56437cc63f69bbf761e254caf7",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "2e0d67d9f645b294a2c432f60e254c10e5bc0ccf21570e1f34a007b11f6681a0",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6c21d6889766bc8c1daf3393c14234da0d4fe630abb0f220fbd5313980156dce",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5084e17b5b5c8b7678cd97d2b940d54bd42315fafdabf2437b22a954e05936df",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f466cf05d742d69926553d33d36847ec5182a9f8ba75ba7fecc1d64fa70e80ab",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "03940d151303fd82db890829368a1689dca644cd0352fc77d1886a3aa401d0a7",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "db5aa76c64b15226f5a8d6c4ffb6479c2657a5c504276d11ab45a89059da93b6",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7494f43a8823e0cacf82736441428e7a5080ac53ed6790318d519308874c451d",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "977c72072628a78ee879e305d1d757d938b2798566b7684a8f8636f8b39ad74e",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 8,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f40cc0ac7bb46cc2998acfc0c67e521abb3000b40fcd0609802a3ea1fac02ffc",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "dd42ca39635d4cb37fa346eb48e9c8f55f1ce3f709cd65867a3dcbb05eda6926",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c3d9bb7c4034c66a93ae2515932a1bd051f5f809920df852b2bbce7d5f37f905",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 0,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d321f4685bc0a844f78efbf57ef52a6d8d7bc831c15240cc4067c6b78ee589a9",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "cf1e11d8e280c4d6d5e3e1351080b53e21125e3f8fa01f921b09efe1753b285a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 1,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "848afce66c833bf49232aec335b6948a2b916f595761dada837f1ca647caf0a5"
+    },
+    {
+      "key": "f6b36ccc68c2d989a794467f063d56dc38ea160adc891a67f0268561780a7c40"
+    },
+    {
+      "key": "65be6ee1cde499d5b3c4f27882e49c86c253c5f1abccdbceabe871564953fd63"
+    },
+    {
+      "key": "e19152f0622f72a83e2ee44832d8fd13575b1c6bbde9f97989c7b5f9f547d900"
+    },
+    {
+      "key": "a2a4f6c31c212bb9a882f6596e4e1210a0d78d853d4561bdcf991aff85e747a7",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1b124398e519ef34bd8d79175c57e400395d4690517fd2ba4c5a01e2c76aadb7",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f183b56e962bc347d9704abe9f11b275f82d289d543fc441613a68ea53d7a171",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "466da8e581eba19c017e889d55d309cade72293cd70773027caca15d63e1a5fd",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "259a4bb911c9dba511854b25de931b92717b7b0c256882d68eaa3d2d4be908ca",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "41f8cfc252444c283cd96412fcaf0db877ca40082b4a3ed3c1bedeb141dfa882",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 6,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a80b771aea5263528aa1cdd334c22c18c2dae7b1cec6e89076c6ef4e4d81fa7a",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a829bf4d9a7342fc0201cda2372f4347972d50f899b8eb0cad1f72469420fcae",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "74c41775c6c6416e1317973d6148ea1368e0e8cb36d0024df2076c10d06b1efe",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "3bd05f57563cd778fcbfc604f3b1dbaecde7a1c97a4dd0b8980409064157d414",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "092154c41ee8d274eb4c4527394932070b1090c2fe4f2f1b7e5d0df97ee3c7f2",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 11,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5913ee1cca9e46801dcecdc2841d369003c811a51b411664b67090f860a3d0c0",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "555b7536f9dc8cc24cb038ae81dd5d6791878b446dad51664cb586001f6c9e4f",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c9d0cb2a82fb2175f6ba8c5250af5dde65da507fc6b28d2e71a24c7e9acdaa2b",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c6c68f75a8b5a537fb1f39a3029580c7da8c9d85162f6408c1e9c4f2a5a556b0",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 4,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1b33f6b34ca4a6f2d4ace44aad68beae2485ead02548fa21f8aaaef651c86676",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "869fa4835cdd94852f5c1f747a7fd11f95ed0509a0ae53a6c8efa792e683190d",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4ba88799542cb343c414432a4c7f0e691f2cc79db3ab1afa1bbc2b33080ef569",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 13,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0924c9e6c9a91d646b3424a40e53db386c494d1a0b1761a972d1bf280dff6cbc",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a145cf613cfd7c261c041ca7cc2331f8c4e01b5dbf4fdddd2ce1b46191731b96",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "895ffe7a1d98b17f733d9a6e1f7389463caa9d3a0fda8a4238a59bd342bd4448",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 4,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c2ab39a77efd756fac168b6b8214ead4389d2c2dcf2b33f88337f102871c5fe3",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e4b0b72365d364c495438aca189617d5b836c6ddd3c8acc68cd5fe728df3b80a",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "53be004afd5779e641024a67baf57af5a3f52bf8b56350ad32493d744b92ee77",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 5,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "02efa8fd31bded9b896d4e247a185488d4dfe4567a26612d70417cb29d05dcf5"
+    },
+    {
+      "key": "cc7855cd63ec75f88bc0ee95e1b3fd4540915051cb1e4bd5186163dc108f5435"
+    },
+    {
+      "key": "1540de54dd02f36990cedb120a55d7705b139ada36902070065c2ef02deae278"
+    },
+    {
+      "key": "b36f03fb57823dba50701ecf79f730333a0993e5249a777e3c90981ade6b0a67"
+    },
+    {
+      "key": "0efb10089d61dc1a168d3cd95fdbc07e5666d7c4938b0919baf4ba9f05b67af0",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 8,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "9c45daf6520051c87c9bdbb7374db7f0aa4ed826a387f23e8a9ce7129dcb0c32",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "fc6ebf9e2efe0f1b4acc34245017cd984a537139c81cc936295672360245b5e5",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "437bd2f0e7d390198e60db8bb86b5559e723dd1a8b37ef2b1675d70c9a755b1a",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7763fc78bdd21f6245ed8b58dcfa33926addf78bcad2eb04dc4024a9238eca6c",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "660c4d37f2ee2a220c6ccc02b9bf40ce504bdf3a05c8448d9e01461c00ae7eba",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ad6b956b640abdb34b63b9751d3094b23de2536358a2e6dba56bf958e583eb60",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 0,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5c8b8bbbbf990aad2c1fcc0f4a73996ecb26f0c1a001e509165abfc8f1da9221",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a6c7acac2d1ccecac5fec4e71b4af7bb0c24d9ea1eb2f54f8c88fe360a33ef80",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 10,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ad9b479f93cf0fa7e16646425b802f35d603706da93504ac48912cdd48c0cd79",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6520798e957d0e77d619f8feedd13d5cb85191d8caca108d0ade162d1da64e79",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ac80e8e1ff47db7763a4771831ea67ff89c41127d933734beb4b369becfc4123",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 6,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "9eb08be63ca120cfbf56b61efed88015cd07232fe35a6b5534e9639b838abb2d",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 8,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1696dc7faaa4e48e820dbe8485a94c4ec2349c3cf84199a5a6ba9392d745eb96",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 2,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "44f4a96c3fbc1f9994c01ff0bb927ae5756785a1f93604394872b6740ff92202",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "599e5e90b533b74c7f622f48cbebbe3c16e7c229ab77275ab992a3910410e543",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "53c04596d6be121bb93df98ce55318c78aa91a18ee9a57aaa9ee1ab3e1d8952c",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 11,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "2d827207568cdb8e8d47233410afa59e039feef918d850a016316f7550cb7f25",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "ed597c411d5d0016e76f83e2b2fd54543a0202814536844220b22bea08def7f8",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7d9eb96a45c16c3ffbdafa4f1cdeb1f2d2893f7f407a585c954fbda98df31af9",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d019afc0d47a4e710eb06a669511b8278379d4432afea5faaf5c9029f4ad3553",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d0b76597380d5e771e7b472fd422a3d53b53f0f3f8c3e4796bb90d31d01ba7bf",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c4059a9c383b9ba044126b1e9843153b6e6bda7c7951f09be3b2e5c5a1f45c5c",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "89e474a90b04fd72aa21ce600215ebec304017ef534d89845ef15cc52555bd90",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 6,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8adf0479097ad6d22cc89db691fb21cafaff4f6c0b17e125e2707e4e2fec60fa"
+    },
+    {
+      "key": "aba492c4b8a3b820b04e2b7ced855f6574eb0e0a6e5e3723cdfc62cdf6b4656a"
+    },
+    {
+      "key": "73da3138f9eb1c0e93415538949955d6b6f413af633e3e0ef336c59bbfbbbb3b"
+    },
+    {
+      "key": "a0d1339fb636473b22d2e3f608720c103f6073d6e1281a3c2132680cea2e87f8"
+    },
+    {
+      "key": "b4c4d45988a7001a3a37ca9378c99323ed1be67fb336d08ec711b84536a7b9b0",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f7a60c7f4038b758bd487bdc9c2c07d5753f7855c54a2a1302cc2b994137af7d",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 2,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "cc2de6c5a54c03fbc075baa6906bd7f69d3240c73ff1df06d0f43c13e42c0b9c",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 1,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8b63eac922d5004585032de9530bcf1f2959fa6011ce30bcafc2eb5255530dfd",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 10,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "968266571062aa564f3d9ea81b73b8066830c3d3215859b87a84f16149d51835",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "52e019c87e23168f93be6ac77eb8c3f50c35df4ee1dc2be117022066f00c167c",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "657b7bc880f3b6636dfd65f284c6ff3b4d44f2105a7a0bf9bf2e4060a89a64ed",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "37dbf7d965c757c73e012e7a67c37c11ead0f2c7435c2a060e32041404e4aa38",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "439999dc4828d12e6dde092c1760edd020bd652eb44819d38f2c2a7d07e9a989",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c3a55e9d882ec4bf5a7d4504476e0b640f385c0db260f4a9f40a8f6dca5bfcae",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 8,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d1817162e4cb027c1ece574ed8c28955b1cd008f8c82460a08ff44b58e0f1948",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "09541a9f70e84d3e2acc6730a75aad56c829b20ae5809d30926599254c978079",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "376a7d38619f441303182fbb0c3e2a9681db708e77ae1bf56e6ba6d30044a18f",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "072ee96bfa3ae4311651bd94c75be4e2739ed1603fb7e1c0a3390a622bbfd25e",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 11,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c560e8865b1533de7d0a05450521735123e3e535209dbb34642ac55aa436e84b",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 13,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0a3b25a25d1fc13db307e04f0fdaad6c08acde7dfd0b0b90048f7b51dab37654",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8a6e2c3c113a4d629bcbda6c3c25c404613634607b643bf536840202031cd4c2",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "484db53a3463530d7913fdd3b79433cc3389abc00ca18da1300d2e2acbae5abe",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 6,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "16a08ec2d9567509740eb241087517ce146a940ec113b643220c8114d3ad69e2",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f9ffe692b95fd6c0a1dcbe1e9df26f4e430256679ac41c91f5b71b8fecc36f92",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f6f69de66298106ee32e6fdfb780bf46d164bed19f0a8bd5306e99b416f05439",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 13,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e7c74ce399741e747e6780b78c9d277d0feb5518c7c0e4720ebf0e4a24bace76",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 9,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3a4dc2a636917a36c06aa78cf6bad96ad6aba553c289df434ddb083f369675a1",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0d365fb6230ccaac97a1ffb479b89c89de01b5a4cd23eed80747545852fac5b0",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "c6a104d32542b16c92200ca803a60159c7a9bc05c782b714dfec6804ebfa990e"
+    },
+    {
+      "key": "3b7fabb3c59ff8e6319b950d554adb80fc35617f60200908d8e95653a35705d2"
+    },
+    {
+      "key": "9bee81c7008ca1cbc6939de133b401e47ff3754643527c062a6bac7b537cb342"
+    },
+    {
+      "key": "4b7d787cdd51fcd01354251915a9e3de2b57e2bbedc135609536184e14044148"
+    },
+    {
+      "key": "1e60c860302a79a311bfb2bd18700933e6c71024aa4bcd472e25c612bbe6cff5",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "49e0389abf2ddc66e2f35a45539e59d0beff129ce705fee0b79725b8e0add081",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 11,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "b98451c1a92b27ee314d0a65ed4b36e7e10e41d778ae77f6849cc87ef4a06859",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "9d710757cd6cc0728d1647cefb1f9b537d6ff864fb4e36a26bc2aaa57da88779",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "b2283503911a235a8f68905f1a8c7e12ad34cb5b6a001b67c29a216d2dce70d8",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3afbbfdd50390011e172064f42542c48b45eb61bccaa1701a6456ad29409828a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 2,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0bdd851bc95f63a945eb090ed4e5d33d49073287f3519e6fa8ee82c80ea15c27",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4ff7b3a0ae8e971f3f47b33ba6a81851075c0356284a0a31fb03f6f1a97be314",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "6c3810f4cfaa26542dfeb11dbf9887e99b37a39b141cf1cdbed9ccadd6f6fbcd",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "33cdf2e65a03a4d1b01084dc1b920cf78ced0762f024edb643bb56d58b5945df",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": true,
+      "readerError": "Cannot read committed reply \"Last month actually. I had a chance to take over the dinner service for a big port call, like forty covers, high-profile guests, the kind of thing where if it goes wrong everyone on that ship knows by morning. My normal sous was off. I said yes before I even thought about it. Heart was absolutely pounding the whole prep, but that's the good kind of pounding, you know? I'd rather sweat over something that scares me than plate the same risotto one more time.\" The circuit failed the syntax check."
+    },
+    {
+      "key": "cefe0184c6b56259138bf11670d7e39d063ae820d4625d1bce982a8c84b678c1",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f1c1d283da80c0953a91c3818aed45719763a1b973e20697f00c23e71705a2ab",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 3,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "204c5b0b99d7a9efae3d86203122e2b4752143ab5034e6a8cfaa9c287406e7c7",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 4,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d6f44fcb11ddeea294190e16353dc3c2bf95f11f802df2f85211e6d93200da89",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "423e18f1fd9a89b44e2177ab87d566214a353388625bab28ec0c8329c3016713",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 3,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "cc9f5f99af99aa4b4913633a8a93f4557f92bf4c3f90ecfa22a921bac2434f5f",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3cf969487564f4e9e487f973bc3f9ee6571f801e808448745d6fc4038e20adbe",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a1db0c1e3d6bd491ca22507862327b717db0cae7fc2bd806978cbdd6218de7f7",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 10,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c6465d4d510b3fbec264330055e8f2cf4dc8420b9a2677cf0dd255439db4b2f0",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "160283b5e46d8c33e5433616e8bc3f8509036683bb383d47940d2c6ea01d1574",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4837c9c76e93cb7a3d3d2b0768216462ffac74d7dd66ce7854c1d160d8d34e47",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 7,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5d027ceb6bb5ec94ef3c94c690fb2d84715b35e76822fb16d05ea3d0c4086442",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 9,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "19ee12542a9c95006a82458c370fb6106d424dd558c4c57ca7122b8f1a805c0a",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "9a2e1374c5d18f9db6d0a1b81f03ecefbdb80b249e7d992f1df3a0790dd91596",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 10,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "44e008401d72b054d6448db076c1c0d1aeab19e8bc1e5d23c3f9e8891de264fb",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4c41ad22fc905e2f37b3f356cb0d4a294a74e14c8b026deff0e0178cb3fdfad8",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d1c4d4e542217bb7f02a81bb0b2c09acbf2949b0d58e0210cbc8b02725cd4859",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "11a63de27629acfbf93a3d2ce60c0cabe02b1ae365a61aef6151e298f3556b93",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 0,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ecfce27ecabdc2662b63cf951e5e903d7bba8097b81aeb9fd4592575755fa5c8",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 2,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "599a338f795eb0ab77cce15baa3308ffb164c9ed8abc78b3161ffb6a612374c6",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 2,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8c80ee68f07032232c6ac9a3eaa32a133cd865518f7d2d61452e3fb11eb7cf01",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4046efc96295a54f2a1d5baed5a129e97a2ccb71ac86553f2cef47b063ab7a73",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 7,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "236978bf804a543500f451737b4df962074be74ac1f1020891ea21362208eed1",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 10,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ca0623f808942a701cc61377ccd582f4d1008c54ac742c53ac53c8eb521ff13c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8c687141d59fbb8290a18c7a7311959ed9318e839ec1c2ef5d74027fe45ea1ae",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "50fd0c28c245ae552a8d4708eab3c812de868880f6615981f9ec2a0551d874ae",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 12,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "318513bc4dd6aed469e7531f375aa4508ac9520be5ffba56ea472c2db5cad34c"
+    },
+    {
+      "key": "84ec7d8af771be4b428f69990bd0bdac22dd3c6fde6c509744be966b6fc9b3f3"
+    },
+    {
+      "key": "0697037b1e149082389b4c740dd98e0fd4aaba368ee4538f988f5e3bb48df46c"
+    },
+    {
+      "key": "4aaa233168562eec6a3b19bd5c530656a872310f635fc359cc96332b7afc83ef"
+    },
+    {
+      "key": "3fbf94b68cae570b642d4e0e657cc90ae054766f6470dbb290fa2a1572b77868",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6d7280e7c684daefb0e4f7568544dbab6c4d52b406c850e05a4d6ea2702832cc",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "63e4295eeafd7bdad08ab5f4bbb43512ce9abb2e61840211796181c9f871d6c2",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "81d8ed0cdec7c343a0b5fc5ff08a586db0287dc52ed9947ed0e81913d299ab30",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 10,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "daf8bcdde19b59c01136223f577d3e6c9c717884a97a2b47a2d3e14416abee4f",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5a8c8ab767b7512c34dbd3638454eb907e1169e2f1429ed53ab5abfc2af5c19e",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ee0ded0f6c1672795ad0abd6cd8cca43d0b837b78fafb79836787cf1eec5c378",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1cc98d925b688a0af6ff29a87263c54c0a77fe11b2e28cd35aeb27e4c3d4fb46",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0cfe0d15ff10912351f4a2b13e6a9e36ba32a81b98260287080bacb9c9258f20",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "f008d57c9f5cfd4f8de40585bfbeef16e436fda984e71adadb1dd9203eb0b234",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "acf236e78fa13a6937e097c7aa355d30accf1b664d583600c6223ffc1da4b219",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "984f8619c7ed86489b9c274d62e3e5027f47a3bf02107df43513a718f535035e",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 10,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "af3c06c173d8e67e1b17b72be644982eda9eea9a497cd1da767993a991b867a8",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3ef35a81a970ca890618fc37d742f261ea0f1f910a7589d1bff87ae70b8b7eb7",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "19e812a6784a73bb50336072deda45b3086555a71b50c3e0086185b9ef6bd103",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1f0aac3758dda0be3aa3c5379efebf80f3fe3cbf4dc68626665bc48673ac7e73",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "54ba5cef9e663eec3e06a03c18818d1d71f002b1e8a52d8b8ae91a7894ac918d",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e61112e8f131ff1998bc96e950c432d25ccb63fe2bfd850d8f9bc71c723a48c3",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 3,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0f74aeae01d68b0742d4bb066940bb954584bd46f30aaf44c90bf9de0084db3c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 10,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1356d3f82b5c2f1ade4d4813c4c35d0dc91b200e3c8584b21e5db410c77f5be5",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3d4a018a8b2236bd3588a50913762c3d7e29c7f1b3ef2d91761a2c110de2afdf",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 3,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e55d9f233ecdf99b3089deba8aea7f8a265aa967d70576803b3d3e8ab9f0c62c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "da88240198efd2e1aeddd4edd25a1bfd4b0c761499975197c1665ebc081bbbb9",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 2,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a2ea413e61750beaff0296124b5ca9280cac90ed1e5ce7c024dd7786b8e68b80",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "062e3640c14f7da2f01cde803dca74b3fbbaad99710ac894fc764fc2b0b894e4"
+    },
+    {
+      "key": "5f5711793381e568090a2d49ed6cc2a42aa1342e016c2b076cb0dfe151caa243"
+    },
+    {
+      "key": "612f830596daba9ffed617751a556d58fdedbf78351c3ac2217f6016def9c8bf"
+    },
+    {
+      "key": "b603b58fa080035b3be609b21237ea56dd26bf6cfa812df04279537dabe1914a"
+    },
+    {
+      "key": "c1825ba91d30c322ca547fcf2b2600ec347be67284b9cd7db8eb96fe6e578431",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 0,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e46dbb334e29a4b305c78e61af62f2ce39de9191dda818a39ad61075c53ebbca",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "09dc867f86da1d355f83a283ecd34e3b6c7d88efa7052ec849656e6ef1c27bf7",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c67352a5852cd6b6fb4ba5445c3efbb80013dd5904d6c282c6a2c557b97b1773",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 9,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e86ba97e7a83f0ab51e28a967e4e456d43065eded6cb0cce7fe16479713d113c",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "774f9ca62f985b8e3135c45eae278d494bf1629ae10dd879350b195e48b46a88",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "16d7449b31dfebbe8ef3779cf51b9a4113c24d4b340b7c4ad4636857a5aad65d",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "2b11ca4f488277172b3fd03c82424aca20010e0997551936c09162df0dd3d0a7",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5c739c399cdc399288a0238884f964e7d8741d19794d79591b1a770233fd4b8a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "2b47eb33e3f3071443f612579d15a7612da448245db46ec0e61893fc2ac2a357",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1fb6b7f8eb9e91fc371db4b58f4524f11c006f28e25a448a70a3602806686c5b",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8571a63cfce9bafc92163d896007201d7bdf84a96d1cf90f9bfa8ec16c0cba12",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 2,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "2af3888df9b39ce885f36be62efde6fe144650edb8284301b6e5278f36679c6c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 9,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d9af1b77a6a6b779e9e03f0d81e9bfa97edcd79da41058e61316fa502a84fc9b",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "2691ee9b52d767864f89bd23cfb80dcedbf798e6ae71ee1b9ef09bb697f3b18a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 1,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3c57a1f69eed82ee2ff89d9dcc2ebb538233291b6e255b38c21ed1f6a0785c09",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6204f268e01fd87e13d512912446c7cf67a10aad599dba465f090e2a3a1d7619",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ece6b153273625c7ff68834007c3b1509d40f85b223190e84a22830161bea2f0",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 1,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1d74759fed0b25b510931e78a4d7b8108431f03487aca677230cdd6a7df8fbe8",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "dfe42a0b71051f8bc5c155038ea80a9cd4de86c83f4eaa5968f7e00413afd761",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d25a33bd8f29351f9a2413993317ddafede7fbfb808aae0433d157e0223617a1",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "15ef26799e14ff041b6fabdc3df8e6293579e6923137528c29e9103603f322e7",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1e85fcffc09c21aaa599e58090dd5171da9313e2502e1c82fb43c14936d9cb41",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "95e95397b82d235f2e5c5b7a01122a6f8e861a5d6b68035c6a1aadead7e1ca50",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e8c294050f057610f7a7a0ed4ccfb582e46e3b80ee466febbbf76e48c5a92f53"
+    },
+    {
+      "key": "a1717cf4683d435cf03a31671c1281c5175c190607ee072aa3e507883c1db57f"
+    },
+    {
+      "key": "1e358ee359ef5f84881d9a5f2a974c8c34deef3621271726b6d2327a0e15b64a"
+    },
+    {
+      "key": "97f9c56576834722aa108888d6c79c120e5ad3bc27c822c8061c1e4a4555e6c0"
+    },
+    {
+      "key": "d740c867eb82ec8f717a5c8611126fb3b2deac0baceaa87f21e1eecfb51073cf",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 4,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a06495986d7de8403eed93cc553fd93ee5ee874df67f0b25899ab08b3b377a47",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "710bcd88dc02d2aed78ad4e9fc3f2f464976e00217c439c668555639993d65b6",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d9a10a5627a0131aa914ca6b3fade599ad0afe4bcea2f53e874388577e783764",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "43aa3bef7b8b01ccc2f23cfc5726eab2ef9934698676afb8a3fcf983d689b397",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "df42c79cedf1a590e3cb28738a660100227d262f86a962611a6134ee06307d46",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 2,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5041db96f9bf257698e845c036277d87bc247cb293e4787c4b5a15421adf4078",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "484b78be3ee0a5403cef3f32719f9a4567bb2e10b360187a0d162284be7c6e6f",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f12ffe033398fe3e0995b5675bccec2a8bb6e4d5b947560e30db3addf5dfee8a",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "aac26d2ce835f4a55a34f1811843626dd5a57fbfc9a6b5844f9cc49a15f10a67",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 9,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "96d6922c81511aaac1bee16b1786b29610a9201e5df12851649cc3c040975376",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3ba04a18d180d7f994f1d9d307c8fa77b497aa07527eb93ed4ed62a2b1663956",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 1,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "26cc3bc31cdd7bc01257d0580ba302b6a9e008e06b5576fbfdab3e6f335a65e5",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 2,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "3fbdd3e85556cedc3d63ff1702b3d37ff2f997a4467996c4dbb20d4c0bdafc12",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 4,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "f9594c148c8a29ebf35f09592e035a7e92a900c7e72b1a84ffd1e7e07801fb2e",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "57914c07471e97d24aba2efab35ce0137001f0e314fbeccf32c7e0b551ae6102",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "fcbe743b69bfd9d75a25e8686f628bca03c40b5d99bbf609621e545cafec9084",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7edb52c247a3cb8eae773f9cc35e7f5a26d4e7fc5daec922f2371c6c21698ba5",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 6,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "532c27423e7ec78f02978c1ca10b41bc83a526cbd7544741862849900b51e369",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 4,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "b0552411baa656d0971b6e43514eab89e6fbb8705a9f5f840ab70c3ed2618f71",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 2,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "229e87d63b8d3fb0eafdb224a0ead701dad9d5cbbca8034d0d3f7705a3585e41",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 4,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "89479edfbf28ffb446c8ef305d3c9fe9304e71069f5f499fb716041c7b0eaf14",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 2,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6b854bfb12f721433d9d3680020e27141956484aa8f254dbb8eb08bb9df78006",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a2e086bfc001ec5f56a069fb9daa23821d82105cd17144a2b34d085122a68815",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 13,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "bff79a46f42ff66041ad02a30059e5e98c92b711a73c462b23478a91746d8504"
+    },
+    {
+      "key": "c6b2bacbbdac588cae6b3d8974549116c4726dc4fecf7f6cd64131e14d42c094"
+    },
+    {
+      "key": "8550073399d32cdf943deb4f2c2cb708747b7ae5ac4fc0968035ab0990cc20b4"
+    },
+    {
+      "key": "ad6e2e477985f3e7b2005019d2b2099c295dab4cbc53614f2ddb97dae1f08a0d"
+    },
+    {
+      "key": "da297c83f98b87029b5f13d877b39a205bcf3809a7152d4f135596660e808b92",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 4,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0f9e162c4785ced723ec3780ddc32750e8ef1b67f101a2cdcc29652a43ff240b",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 4,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "cfa64a4fa809eaa4a9cb57d7ff9a565ba6113358edb45541cd55821cd596cde3",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 4,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "16540a31d08454f648ccacf1dd02b41f8515948ff8df02f3fc7d03882326e887",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "10fc5ac8c60fe38d062dfc08ab278ac56ba1f36b83dee4aa284cef8adfa4cb88",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 11,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "154de180f32359f9c92aa23b2ee629280ed3bd660ee1e3a24b745dccb9f8e965",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "a8c0e15002f4323ec5ccd113c8c487657ce20a8f6d689ed084daf3967bbde31c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0fbc87089810093b7a6813e3c77be3e252442cdaecce8acf88ad5eb94d599cf8",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4690ea4a2d2b46787c8e5c29230b707c855462f2d784e7f783d1fc7afd2e8527",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "48c64c5bbb988bd35d761994022219eb6350e78996f4b6e25264baf9ab9e7ebc",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 10,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "53fadd919a31882a43a9e6a2f57f776c3eb5a32a6fb8befb189dc08f9ccc65d4",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8b9595b758be0b10e4c34b6bddd3818c2a011735bb11345a31c28b18d18d00f9",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1ce5951bed30c6cd3d4fc99e13654ec2012d4612846f521c0d162be276f90c5a",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f2260141327333126b739202a56378d7f3ebf7ae6a8975575c9b874b5af68533",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "374a6449ad6f0fc3af039cc57e6065e6966be6f7d2aad4571d68a37c46a94e5d",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "0ab001e32d0e068b90c8b5c01e94f030311730646f0d9b57b011e7d9fe753095",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 0,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e61990d77f562d0a69972e40233fac12525b77fab1b25cc67e0c9ffc54a48098",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8f23952c446a0176385fa2b5cc7a04b21a167fe5e96c7dde8ea75caa43cc83b4",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 4,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "dc75d7369a916eb513c30b0d694b82b8fbb48040c268c370750d96dfe908d7fd",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4f0c8039512f18a67bac98382313cfd003327f03fb6b1c6f1b7935e8ad9f18dd",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "092c053d359de3c6bd01385e52d1dad3e4750364566b4a5e2e72043c846c981e",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 9,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "b27dee9e659c97a0a6b294c8aaff6a5f47a357c846ffa6afaec7b685f03f63ed",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "2166df6cd7d0bb82ff770b5547c0d8477c44ff754f650685f7784255f6fce053",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 5,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "60a7470feb379fec27b47c27d02a27a15520c2080dce6fda761aaf32b99cabde",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c0ff7e2c2c4efa19a374ae2124081e93ab89159edd23421dccfd97dd450ffa91"
+    },
+    {
+      "key": "8a84345db5eccf29c1267deaf8ab8afa0b6cb3578f3dc1ba4305e6ad32a2d054"
+    },
+    {
+      "key": "49c9458dade811f6c136a6180c07389ab7177bdc1e2a625aa2428a8d07926fe2"
+    },
+    {
+      "key": "fcb16f1a641ae34928c327427ebf45b6e30822d753306c49cd6ac41a25b216e3"
+    },
+    {
+      "key": "5e8938f0cff51e4e92346b4a5500951d70574291e0e61c098901c90ead2603c1",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7a5a86dd472274a86bd4b3f78350e7f54fa18f8cf0bae224083b1ec7c8e9b254",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "d3dfabb61369179a5fa2715688375d922bc83e8272a03f0a14c610f1fc02b243",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "e08bcd8f25249fc3720f74fe806529cef0ada00a1092f61868f32fd46c46e685",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 0,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "bdfc0c83f38e59a6daf6d660ca798750d1d3e6009753b4e522d93d9f6daa6c49",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ce568ed8b980a495db961180954061c8c0461eb012fa8ce6a867a7736600257f",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "c3c737cd888f483b5b1bbd89c73328dc9f71fb286a20019416037a2f0f0539d3",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 1,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6ba509e8a4a3624538020c8c9dfd2bd60270daed51c0f5c128a4fd8ea036857a",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 8,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "45343c708611d88079a3022702c7eb2a49841973fdad9ebcb99ffcfb64117acf",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 4,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c2a02452e6df37874087455c00725bafc1721fbb7b8a6e00857e93e286c1251c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "562325e32510ee682ad9a136f2fe004d074baec135db7be3f3ee6cd7ec37a05f",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "22feccf1810dc2daccdb86f386060545634c096b11a54c79d7b3df1a622ebb36",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 10,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "95c8972cea72dd3b688ff53068bb377c7d125aa7fbfadbb24370f56d3d5ead94",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 9,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "57a70fd449647d2660878305fae89f33efc26f236452f49fe09668bf75387ad6",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "9086b01dc85f76e1441ad82d3431a3df777a008ddf2287de14866da11f87e514",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "0ebff24bd76b866181a792ff4cc3a5d76de97c606a66d7a254ccc48ddb94ee6e",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 11,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6f3befbc2b8ce7848c187d848a5d99fe86ca2da0a23074778e60e573a9072531",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "ed096f703af0a86f672c0c98a9529da80f93d314b969a81f91a6fe82f39b34d8",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 2,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "8d0ed39acb1b60e72a94bc4b7845eb1d0f6d61be5c12c7355e6a192636408cc9",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 13,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1db0b18b5ae5725f86c2e483d4027f625b04f0c897cf02e18c77faa3cc402f8d",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5224a26d68cd4dc016d32c2c34f441237e6b711393153f198687b6170af909cc",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e850f39cd7ba76577abe1a746be33d94a2fe4c883bcb307f2f1a9cc55375fa5d",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 0,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3d74ff6053c1b562e5514f7d0f0b71e64e9432e88a24b926849fe9009f284b78",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 13,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "69dfa0a0eed27c669427cfb2b0c75f8486cf2b4fd69dfd8a27cea78702f12d73",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 11,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "37779f010673221e949c47650a2a7129594eca7e7d76afe2bb5feeb0d33b991a"
+    },
+    {
+      "key": "1a92504185192ad3e6db4f95a71ef1c533376082a691f5c5dbfc73dc5cd74656"
+    },
+    {
+      "key": "2d678412c51c40e39e8cbae60a0a9b3817ca712e6408939263761343e16d941d"
+    },
+    {
+      "key": "fd75d7538a2e246849637651e26dbcacdb2b4d6bc614ab57b618cb797d4a9b46"
+    },
+    {
+      "key": "bee3dba5db14d96458200f2dc3000004aa0009c953a4ffc11fe903254f9085e5",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4584d8b3f89625a3525528677f24a75d72c2fa2a2f37d3e48cd6fb145a9fcc76",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "53faa436ccb77a9d879d4c0343f46518de881271115241e0a56354670b354510",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5d7a8c222ba51f282ddc54644dbd6a44c014e845d38291868c9a474308eb721c",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e0f0f551f024f9094d57cc30131d71df2c0d40b3eb6463cae3d009d53bcb410f",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "94bf7b2f97385628090ce143a96706a1818b527bf62ea57e3e527734994d7bad",
+          "index": 8,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "487b9ae72e4bd11364b08785e2b49e4fefdf17cd3fc5f6b523102df63cf3d296",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "62354fc9738df2b831cd502676a729064f312e5a7c9af98e7780ca6fd1270c1c",
+          "index": 8,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "65f5b9184a8a819befbc2a781eafc0e48d1cd404510713f6ab59215228daefe8",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0c8d0e28afe54aa67016b17a9d8bb46c8096f8c1f6c99d6976d9c7e5d2eb9fe2",
+          "index": 6,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "30c249eee56f62fa25d6e36f1efe7d2ef3fdecc9e985047f62d5eaee54b5f0a8",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1916e4c336b5316102d330991439ce7d4afeeedcf5c33a97b850b8928cd719b",
+          "index": 13,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c2049956c77fc695954764bd431e63f6766465472634c4193fe96f3829d0e3f8",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "fd87d36684b5146dd0c5947a00d971e16a4c7edbc7adbc08f8da6cd8c6d18fba",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "f866ef4b4c636d27f1f1b6c6a33ab5156f83888e3fa096a612841681a2a3faab",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f51e4863fec4edfb17e50671b026f1ae08f79a2e332243aeaed068c6cc72e2a6",
+          "index": 1,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "6617a0b7868e2c56777414e65ea8c1cb2c8e8d1a9b139e842373f8d44174b6e5",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "637de29610b6b4555d13331f35eb9f441a6ea8f05b7eab41508e29be68a48c0c",
+          "index": 6,
+          "vote": 1
+        }
+      ],
+      "supported": false,
+      "reason": "blind-disagreement"
+    },
+    {
+      "key": "90384c3f8a2f84f3cbc505c2535d066bd0624e60298997de1750cd7831cc89b3",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "4d3c5f3dd4c414ebced105df52d18b8c05b229eb2db59869358fea8767f55816",
+          "index": 7,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3154727a6a885c864a9cecb04a2fb60299a0f4429c3ac67383e6b2b4475579d8",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "dc367e68fac6a6462a0cb083ec1202c97614e48b54c616d039e7c880ce968e61",
+          "index": 0,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "e025538813b91cc94d50fc001201a521c1e327bf2a49202eb615f23f0fbd76f9",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f99428f5a7b7962d5ca85d1509c30be3c75ce2ded018780b2dad306d6529d85e",
+          "index": 13,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "c412cba26971c1ed8c6e3c107bbe78d25dcea3b94e990b3b0b43a077a403f545",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "9f8f155c18520e214ff2edea9965cb27a0774d94cac5dbf2861c1fb0ef05bfef",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "9fccb511efc1351becca5c1dcea25865e4a57ba118fadc70e28220ac959be769",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "0043af1c3584f77cab8c23c8a9b8ca94d82d7888878c63423780e290d396b1d7",
+          "index": 9,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7bfe419188fb386cb788d0071778eb7d4f8338302905c1d99569488688d08d1e",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b9bd5cfb99798d580c428e1eeefd7bc8a9845226ca1bda6f844f2f4a6a874d67",
+          "index": 3,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7edcb9851817102227f20c4366693ca03d996a1f6a4c25f54a023bd8d37fe9a3",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ed48228ad821d0a01f3555952791e56b10e5b0c7243d8b6a35aeb67035e862f2",
+          "index": 3,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "4c0cb9b4857a2c01347d31215a045a2d2dcd7c412884ffa20d8901788d772047",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "b1e43b251d2fde9e40e893cce06e57bb598c7223bebe44e4f342c2166f092d48",
+          "index": 10,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "df7e0a9a27764f267fb1cd491beb191c913630be3a7ba5aae584f720777a9afd",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "f2df94e8dd54d7ec144c43a93e840713b8413890afd5a4acf4a26f0e33a10834",
+          "index": 0,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "1e21baf2c49c53275b52f25c64d553a9f6bbf812eb8d000a2fc368bb441c6448",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "52d63f04db656d60ec5a10f0f3ae9cd6e5a8bfd163f377b06be5749d4462285c",
+          "index": 5,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "7c9c2949a391cc823e2132e7badb22487ab3aac17839223a1721522c62010117",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "ffc369036625a26ed42b3e34bd7a71d4efce90de2ef1fa829398e2a2e4e54b44",
+          "index": 3,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "3d8565ff9b0b5286a0f273ade896580b0efaa90de3eac01171c4678e72411662",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "387c365ea30080a25fa86ba3f01131c983c5c553be6f4116b7865d5e1ac96f73",
+          "index": 3,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "5916d0d25ce5300b075c3b6609f6dd82abee7050bded4efbf62124eabb01ee7c",
+      "intended": 1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "5a597dbf5a46dbb210f93ca4c9519173ba75d3d99ee22a2e5260281c9a7f2517",
+          "index": 12,
+          "vote": 1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "b8bdd93d837720385b917651da252a65d50723858777b69d1b4e55c7acf40628",
+      "intended": -1,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "8879549e83b14560d66adb200c75c08bd04a439e447e674fc2c89d346d045ff2",
+          "index": 12,
+          "vote": -1
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "02bd4ff0b28b391ee7ceebc6079232340edb9139b52ef2febd9116af4b6a6f0c",
+      "intended": 0,
+      "readings": [
+        {
+          "reader": "sol",
+          "id": "job-f7132eab3b4c",
+          "batch": "358982a108c801b0283955f4e4b36b4d9555b072aff724996a2707ac2a298ed8",
+          "index": 2,
+          "vote": 0
+        }
+      ],
+      "supported": true
+    },
+    {
+      "key": "dc58cbfe7fc33da3258364d5fbf7b9e9bf25c4db2a2e66f86dba40f1fb049b41"
+    },
+    {
+      "key": "9e3cc50ca313439e3cb40d9842b0653206ebbddd17792e838848de10229a5225"
+    },
+    {
+      "key": "b39c7bdfa6275c1348221bdaf649944b57f658f847bcf4d76bb98ff8ae9296df"
+    },
+    {
+      "key": "f00ba7cb17d64d9475f225298dd538b321cb612eb3a93073cd16576eeeb223cc"
+    }
+  ]
+}
