@@ -1,0 +1,206 @@
+[
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour"
+    ],
+    "attempt": 0,
+    "error": "SouthEnd and West Drum would overlap."
+  },
+  {
+    "split": "train",
+    "seq": [
+      "colour",
+      "colour",
+      "colour",
+      "size"
+    ],
+    "attempt": 0,
+    "error": "Cedar Hill and Pearl-Harbor would overlap."
+  },
+  {
+    "split": "train",
+    "seq": [
+      "colour",
+      "colour",
+      "colour",
+      "shape"
+    ],
+    "attempt": 0,
+    "error": "Teal Sky and OnyxStar would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "colour",
+      "node"
+    ],
+    "attempt": 0,
+    "error": "STA11 and Sand-Cape would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "size"
+    ],
+    "attempt": 0,
+    "error": "GreyPlane and deltasignal would overlap."
+  },
+  {
+    "split": "train",
+    "seq": [
+      "colour",
+      "colour",
+      "size",
+      "size"
+    ],
+    "attempt": 0,
+    "error": "Rush Bolt and Vale Link would overlap."
+  },
+  {
+    "split": "train",
+    "seq": [
+      "colour",
+      "colour",
+      "size",
+      "size"
+    ],
+    "attempt": 1,
+    "error": "Rush-Square and Fire Drum would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "size",
+      "size"
+    ],
+    "attempt": 0,
+    "error": "EAG38 and Valley Cell would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "size",
+      "size"
+    ],
+    "attempt": 1,
+    "error": "Sea Dot and Fern-Bend would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "size",
+      "size"
+    ],
+    "attempt": 2,
+    "error": "northmint and mistyard would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "size",
+      "size"
+    ],
+    "attempt": 3,
+    "error": "TwinWall and Amber Shore would overlap."
+  },
+  {
+    "split": "train",
+    "seq": [
+      "colour",
+      "colour",
+      "size",
+      "node"
+    ],
+    "attempt": 0,
+    "error": "ReedWater and Pond Song would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "shape"
+    ],
+    "attempt": 0,
+    "error": "Quiet Ford and ThornLake would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "shape",
+      "colour"
+    ],
+    "attempt": 0,
+    "error": "TAL71 and Forest Sail would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "shape",
+      "rename"
+    ],
+    "attempt": 0,
+    "error": "SOL11 and Delta Bloom would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "shape",
+      "rename"
+    ],
+    "attempt": 1,
+    "error": "MIS46 and Spring-Circle would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "shape",
+      "rename"
+    ],
+    "attempt": 2,
+    "error": "fernroot and Tall-Lake would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "shape",
+      "rename"
+    ],
+    "attempt": 3,
+    "error": "Copper Brook and QUI24 would overlap."
+  },
+  {
+    "split": "writer-transfer",
+    "seq": [
+      "colour",
+      "colour",
+      "shape",
+      "rename"
+    ],
+    "attempt": 4,
+    "error": "broadvale and coralisle would overlap."
+  }
+]

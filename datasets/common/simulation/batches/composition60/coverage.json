@@ -1,0 +1,19 @@
+{
+  "parents": 3108,
+  "actions": [
+    "colour",
+    "size",
+    "shape",
+    "rename",
+    "node",
+    "arrow"
+  ],
+  "eachSplit": [
+    6,
+    36,
+    216,
+    1296
+  ],
+  "failures": 0,
+  "sha256": "eb23a8f5b9c3b07735ed5ac9c3361b05af15cd5a330d4895b5462a6deef3cb45"
+}
