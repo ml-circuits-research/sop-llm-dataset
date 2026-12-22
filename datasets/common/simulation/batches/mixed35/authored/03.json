@@ -1,0 +1,206 @@
+{
+  "id": "mixed35-03",
+  "visitor": "p31-03",
+  "split": "train",
+  "title": "Night shift, class, and a parrot",
+  "turns": [
+    {
+      "body": "hey i need a picture of who does what for Mango when i’m on nights. can you start with a circle called Mango and put Home and College on there too? no lines yet.",
+      "edits": [
+        [
+          "add",
+          "Mango"
+        ],
+        [
+          "shape",
+          "Mango",
+          "circle"
+        ],
+        [
+          "add",
+          "Home"
+        ],
+        [
+          "add",
+          "College"
+        ]
+      ]
+    },
+    {
+      "body": "Mango’s the parrot btw. colour him yellow. he’s got a very high opinion of himself.",
+      "edits": [
+        [
+          "colour",
+          "Mango",
+          "yellow"
+        ]
+      ]
+    },
+    {
+      "index": 69,
+      "ask": "continue"
+    },
+    {
+      "index": 65,
+      "ask": "switch"
+    },
+    {
+      "body": "wait i can actually show you who i turn to. add Mum, in pink, then draw the arrow from Home to Mum. give me a sec on the question.",
+      "edits": [
+        [
+          "add",
+          "Mum"
+        ],
+        [
+          "colour",
+          "Mum",
+          "pink"
+        ],
+        [
+          "arrow",
+          "Home",
+          "Mum"
+        ]
+      ]
+    },
+    {
+      "index": 57,
+      "body": "can we put Nights on the board as well and give it a line pointing to Mum? she doesn't know what shift i'm on by now, just where her phone is.",
+      "edits": [
+        [
+          "add",
+          "Nights"
+        ],
+        [
+          "arrow",
+          "Nights",
+          "Mum"
+        ]
+      ]
+    },
+    {
+      "body": "draw an arrow from College to Nights. that's the trip i make twice a week with my uniform in my backpack. hit me with another question when that's in.",
+      "edits": [
+        [
+          "arrow",
+          "College",
+          "Nights"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 78,
+      "body": "so now i have a backup! put Liv on the map, show College leading to Liv and Liv leading to Mango.",
+      "edits": [
+        [
+          "add",
+          "Liv"
+        ],
+        [
+          "arrow",
+          "College",
+          "Liv"
+        ],
+        [
+          "arrow",
+          "Liv",
+          "Mango"
+        ]
+      ]
+    },
+    {
+      "body": "turn Liv green. just means she has a spare key.",
+      "edits": [
+        [
+          "colour",
+          "Liv",
+          "green"
+        ]
+      ]
+    },
+    {
+      "body": "same green for Mum please. then can we go back to your questions?",
+      "edits": [
+        [
+          "colour",
+          "Mum",
+          "green"
+        ]
+      ],
+      "ask": "resume"
+    },
+    {
+      "body": "nah not going into that when i'm at work. pick a different one?",
+      "ask": "switch",
+      "decline": true
+    },
+    {
+      "index": 76,
+      "body": "i keep saying notebook but i wrote Log on the cover. add Log after Mango with a little arrow over to it.",
+      "edits": [
+        [
+          "add",
+          "Log"
+        ],
+        [
+          "arrow",
+          "Mango",
+          "Log"
+        ]
+      ]
+    },
+    {
+      "body": "and put Vet on the receiving end of an arrow out of Log. oh make Log look like a document. you’ve got time for one more question.",
+      "edits": [
+        [
+          "add",
+          "Vet"
+        ],
+        [
+          "arrow",
+          "Log",
+          "Vet"
+        ],
+        [
+          "shape",
+          "Log",
+          "document"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 72,
+      "body": "turns out there’s a bit of me that can take charge. can you change Nights to Dispatch and make it blue? the shift's about to start.",
+      "edits": [
+        [
+          "rename",
+          "Nights",
+          "Dispatch"
+        ],
+        [
+          "colour",
+          "Dispatch",
+          "blue"
+        ]
+      ]
+    },
+    {
+      "body": "last thing. i’d rather you didn’t keep that bit about how i cope with things going wrong. take it off my profile, leave Mum where she is and make Mango bigger. thanks.",
+      "edits": [
+        [
+          "size",
+          "Mango",
+          "large"
+        ]
+      ],
+      "correct": [
+        [
+          "steady",
+          null
+        ]
+      ]
+    }
+  ]
+}

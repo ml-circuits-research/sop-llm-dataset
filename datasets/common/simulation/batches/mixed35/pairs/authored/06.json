@@ -1,0 +1,33 @@
+{
+  "parent": "mixed35-06",
+  "turn": 7,
+  "axis": "persist",
+  "replies": [
+    149,
+    150,
+    151
+  ],
+  "lead": true,
+  "body": "can you make Wrap a circle and turn it brown like Rack, same cardboard just a different job.",
+  "edits": [
+    [
+      "shape",
+      "Wrap",
+      "circle"
+    ],
+    [
+      "colour",
+      "Wrap",
+      "brown"
+    ]
+  ],
+  "decline": "let me skip that one, thanks",
+  "more": "what else are you curious about, something different?",
+  "action": "switch",
+  "provisional": {
+    "value": 3,
+    "body": "half and half on sticking at things, like a 3 out of five. don't close that question yet, i can explain.",
+    "more": "ok let's get back to questions about the way i go about making things happen",
+    "action": "resume"
+  }
+}

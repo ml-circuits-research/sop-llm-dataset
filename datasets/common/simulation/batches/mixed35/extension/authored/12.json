@@ -1,0 +1,68 @@
+{
+  "id": "mixed35-extension-12",
+  "visitor": "p31-12",
+  "split": "train",
+  "title": "A club card and a set of shoes",
+  "turns": [
+    {
+      "body": "Got a new climbing membership and a diagram to make for the club noticeboard. Can you ask me a few things about myself first?",
+      "ask": "continue"
+    },
+    {
+      "index": 317,
+      "ask": "switch"
+    },
+    {
+      "index": 315,
+      "body": "Stick a box marked Practice on our drawing. Would you ask me about something else?",
+      "edits": [
+        [
+          "add",
+          "Practice"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 329,
+      "body": "Add Forest and connect Practice to Forest with an arrow, that's the aim now. What else?",
+      "edits": [
+        [
+          "add",
+          "Forest"
+        ],
+        [
+          "arrow",
+          "Practice",
+          "Forest"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 323,
+      "body": "Make Forest a green triangle. On the other side add Park with an arrow from Park to Practice. Good for the balance, I hope.",
+      "edits": [
+        [
+          "shape",
+          "Forest",
+          "triangle"
+        ],
+        [
+          "colour",
+          "Forest",
+          "green"
+        ],
+        [
+          "add",
+          "Park"
+        ],
+        [
+          "arrow",
+          "Park",
+          "Practice"
+        ]
+      ]
+    }
+  ]
+}

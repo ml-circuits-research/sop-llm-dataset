@@ -1,0 +1,255 @@
+{
+  "id": "mixed35-14",
+  "visitor": "p31-14",
+  "split": "train",
+  "title": "The chopping board test bench",
+  "turns": [
+    {
+      "index": 389,
+      "ask": "continue"
+    },
+    {
+      "index": 364,
+      "body": "draw a box called Intake then another one called Iron and point the first at the second for me. this is the side hustle, if you can call it that",
+      "edits": [
+        [
+          "add",
+          "Intake"
+        ],
+        [
+          "add",
+          "Iron"
+        ],
+        [
+          "arrow",
+          "Intake",
+          "Iron"
+        ]
+      ]
+    },
+    {
+      "body": "think Iron should be a triangle cos its hot. can you do that and make it orange? next question when youre ready",
+      "edits": [
+        [
+          "shape",
+          "Iron",
+          "triangle"
+        ],
+        [
+          "colour",
+          "Iron",
+          "orange"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 367,
+      "body": "add Bench with an arrow coming from Iron. and another arrow going straight to Bench from Intake for stuff that just needs a clean",
+      "edits": [
+        [
+          "add",
+          "Bench"
+        ],
+        [
+          "arrow",
+          "Iron",
+          "Bench"
+        ],
+        [
+          "arrow",
+          "Intake",
+          "Bench"
+        ]
+      ]
+    },
+    {
+      "body": "make Bench a diamond, all the yes or no stuff happens there. what else you got?",
+      "edits": [
+        [
+          "shape",
+          "Bench",
+          "diamond"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 371,
+      "body": "show that bit on the drawing too. a green box called Sold and an arrow from Bench going into it.",
+      "edits": [
+        [
+          "add",
+          "Sold"
+        ],
+        [
+          "colour",
+          "Sold",
+          "green"
+        ],
+        [
+          "arrow",
+          "Bench",
+          "Sold"
+        ]
+      ]
+    },
+    {
+      "body": "sold is a bit hopeful lol. rename Sold to Listed, ask away",
+      "edits": [
+        [
+          "rename",
+          "Sold",
+          "Listed"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 373,
+      "ask": "switch"
+    },
+    {
+      "index": 377,
+      "body": "on mine you usually find out the screens fine and its something else thats gone. can we have an arrow from Bench back to Iron?",
+      "edits": [
+        [
+          "arrow",
+          "Bench",
+          "Iron"
+        ]
+      ]
+    },
+    {
+      "body": "mate wants me to call it all Repairs on the price list, replace Iron with Repairs but keep the triangle. carry on with the questions",
+      "edits": [
+        [
+          "rename",
+          "Iron",
+          "Repairs"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 379,
+      "body": "put another box called Parts with an arrow into it from Bench. thats where the dodgy ones go",
+      "edits": [
+        [
+          "add",
+          "Parts"
+        ],
+        [
+          "arrow",
+          "Bench",
+          "Parts"
+        ]
+      ]
+    },
+    {
+      "body": "turn Parts into a red circle, make it smaller too, dont want customers thinking its the main business. another question?",
+      "edits": [
+        [
+          "colour",
+          "Parts",
+          "red"
+        ],
+        [
+          "shape",
+          "Parts",
+          "circle"
+        ],
+        [
+          "size",
+          "Parts",
+          "small"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 383,
+      "ask": "resume"
+    },
+    {
+      "body": "sorry rather skip that. can you add an arrow from Parts to Repairs while i check my messages",
+      "edits": [
+        [
+          "arrow",
+          "Parts",
+          "Repairs"
+        ]
+      ],
+      "decline": true
+    },
+    {
+      "body": "ok still got ten mins it turns out. anything else you wanted to ask me?",
+      "ask": "switch"
+    },
+    {
+      "index": 385,
+      "body": "add a box called Lamp with an arrow from Parts to Lamp. one of these days i swear",
+      "edits": [
+        [
+          "add",
+          "Lamp"
+        ],
+        [
+          "arrow",
+          "Parts",
+          "Lamp"
+        ]
+      ]
+    },
+    {
+      "body": "make Lamp a star",
+      "edits": [
+        [
+          "shape",
+          "Lamp",
+          "star"
+        ]
+      ]
+    },
+    {
+      "body": "yellow too please",
+      "edits": [
+        [
+          "colour",
+          "Lamp",
+          "yellow"
+        ]
+      ]
+    },
+    {
+      "body": "actually i sound more of a hermit than i am. change the social bit to a 3 out of five. and i really dont read much at all so put reading at 1 out of five. keep the rest. make Bench blue while we're here.",
+      "edits": [
+        [
+          "colour",
+          "Bench",
+          "blue"
+        ]
+      ],
+      "correct": [
+        [
+          "social",
+          3
+        ],
+        [
+          "reading",
+          1
+        ]
+      ]
+    },
+    {
+      "body": "thats the guy at the door. last arrow please from Lamp to Listed, might as well try my luck. enough questions for one shift!",
+      "edits": [
+        [
+          "arrow",
+          "Lamp",
+          "Listed"
+        ]
+      ]
+    }
+  ]
+}

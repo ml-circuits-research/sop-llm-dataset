@@ -1,0 +1,33 @@
+{
+  "parent": "mixed35-12",
+  "turn": 13,
+  "axis": "persist",
+  "replies": [
+    326,
+    327,
+    328
+  ],
+  "lead": false,
+  "body": "Can you draw two wee arrows from Cord, one into Base and the other into Wall? I don't mind where they leave the spare rope as long as it's one of those two.",
+  "edits": [
+    [
+      "arrow",
+      "Cord",
+      "Base"
+    ],
+    [
+      "arrow",
+      "Cord",
+      "Wall"
+    ]
+  ],
+  "decline": "I'll give that one a miss if you don't mind.",
+  "more": "Go on, something else along those lines?",
+  "action": "continue",
+  "provisional": {
+    "value": 2,
+    "body": "Give me a 2 out of five for persistence. I'll come back to your question, leave it open a tick.",
+    "more": "Ask me something completely different, my tea's still hot.",
+    "action": "switch"
+  }
+}

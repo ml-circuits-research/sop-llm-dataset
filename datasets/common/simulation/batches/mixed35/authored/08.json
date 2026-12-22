@@ -1,0 +1,218 @@
+{
+  "id": "mixed35-08",
+  "visitor": "p31-08",
+  "split": "train",
+  "title": "One door for every parent",
+  "turns": [
+    {
+      "body": "I'm laying out the coats for a children's clothes swap in a lecture hall. Put Entrance, Rail and Exit in a diagram and join them in walking order, from Entrance to Rail and from there to Exit.",
+      "edits": [
+        [
+          "add",
+          "Entrance"
+        ],
+        [
+          "add",
+          "Rail"
+        ],
+        [
+          "add",
+          "Exit"
+        ],
+        [
+          "arrow",
+          "Entrance",
+          "Rail"
+        ],
+        [
+          "arrow",
+          "Rail",
+          "Exit"
+        ]
+      ]
+    },
+    {
+      "index": 221,
+      "ask": "continue"
+    },
+    {
+      "index": 199,
+      "body": "That straight line is deliberate. Some people bring bags, some don't. Add a box named Donations with an arrow to Rail, leaving the original direct route untouched.",
+      "edits": [
+        [
+          "add",
+          "Donations"
+        ],
+        [
+          "arrow",
+          "Donations",
+          "Rail"
+        ]
+      ]
+    },
+    {
+      "body": "I want the main route to be easier to spot than the donation point. Enlarge Entrance and turn it green, then make Donations smaller.",
+      "edits": [
+        [
+          "size",
+          "Entrance",
+          "large"
+        ],
+        [
+          "colour",
+          "Entrance",
+          "green"
+        ],
+        [
+          "size",
+          "Donations",
+          "small"
+        ]
+      ]
+    },
+    {
+      "body": "The babies’ clothes get their own table. Add Babies as another stop people can choose from Entrance and give it a way out to Exit. You're welcome to ask about the swap as we go.",
+      "edits": [
+        [
+          "add",
+          "Babies"
+        ],
+        [
+          "arrow",
+          "Entrance",
+          "Babies"
+        ],
+        [
+          "arrow",
+          "Babies",
+          "Exit"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 196,
+      "ask": "switch"
+    },
+    {
+      "index": 203,
+      "body": "I want a calmer place to sort that kind of thing out. Put a blue circle called Help on there, with arrows from Babies and Rail to Help.",
+      "edits": [
+        [
+          "add",
+          "Help"
+        ],
+        [
+          "shape",
+          "Help",
+          "circle"
+        ],
+        [
+          "colour",
+          "Help",
+          "blue"
+        ],
+        [
+          "arrow",
+          "Babies",
+          "Help"
+        ],
+        [
+          "arrow",
+          "Rail",
+          "Help"
+        ]
+      ]
+    },
+    {
+      "body": "Help needs an arrow to Exit. I was about to send everyone round the tables twice.",
+      "edits": [
+        [
+          "arrow",
+          "Help",
+          "Exit"
+        ]
+      ]
+    },
+    {
+      "body": "Rename Rail to Coats. Obviously I know what's on the rail but nobody else does. How about another question while I've got the inventory screen open?",
+      "edits": [
+        [
+          "rename",
+          "Rail",
+          "Coats"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 208,
+      "ask": "switch"
+    },
+    {
+      "index": 211,
+      "body": "Actually, give Donations an outgoing arrow to a new document called Ledger. The dry cleaner would like the hangers counted before they get them back.",
+      "edits": [
+        [
+          "add",
+          "Ledger"
+        ],
+        [
+          "shape",
+          "Ledger",
+          "document"
+        ],
+        [
+          "arrow",
+          "Donations",
+          "Ledger"
+        ]
+      ]
+    },
+    {
+      "body": "Make Ledger gold. I’d rather not have that mistaken for another clothing table.",
+      "edits": [
+        [
+          "colour",
+          "Ledger",
+          "gold"
+        ]
+      ]
+    },
+    {
+      "body": "On reflection please remove that earlier note about how I recover when something goes wrong. That was a bad day and I don't want it in there. Have you got one final question?",
+      "ask": "switch",
+      "correct": [
+        [
+          "steady",
+          null
+        ]
+      ]
+    },
+    {
+      "index": 214,
+      "body": "Let's put that in the picture. Draw an arrow out of Exit to a new star called Home. Colour it purple, my daughter picked that.",
+      "edits": [
+        [
+          "add",
+          "Home"
+        ],
+        [
+          "arrow",
+          "Exit",
+          "Home"
+        ],
+        [
+          "shape",
+          "Home",
+          "star"
+        ],
+        [
+          "colour",
+          "Home",
+          "purple"
+        ]
+      ]
+    }
+  ]
+}

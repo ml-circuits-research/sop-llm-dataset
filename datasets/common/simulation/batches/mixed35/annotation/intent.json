@@ -1,0 +1,16 @@
+{
+  "writer": "Codex agent",
+  "decision": "pending blind confirmation",
+  "intended": {
+    "m35-62": "high",
+    "m35-81": "low",
+    "m35-27": "unknown"
+  },
+  "edits": [
+    [
+      "colour",
+      "Soup",
+      "orange"
+    ]
+  ]
+}

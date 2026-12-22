@@ -1,0 +1,17 @@
+{
+  "id": "mixed35-annotation-01",
+  "visitor": "m35-kitchen",
+  "split": "train",
+  "title": "Ten minutes before the lunch rush",
+  "axisOrder": ["inquiry"],
+  "turns": [
+    {
+      "body": "We've got a new lad on cold lunches and he's forever asking what goes where. Can you sketch two boxes for me, Salad and Soup, with an arrow from each into a circle called Counter?",
+      "edits": [["add", "Salad"], ["add", "Soup"], ["add", "Counter"], ["shape", "Counter", "circle"], ["arrow", "Salad", "Counter"], ["arrow", "Soup", "Counter"]]
+    },
+    {
+      "body": "Actually I've got ten minutes while the last batch cools down. Will you ask me a bit about myself?",
+      "ask": "continue"
+    }
+  ]
+}

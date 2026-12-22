@@ -1,0 +1,201 @@
+{
+  "id": "mixed35-01",
+  "visitor": "p31-01",
+  "split": "train",
+  "title": "The marshal who waits for the last runner",
+  "turns": [
+    {
+      "index": 13,
+      "ask": "continue"
+    },
+    {
+      "index": 0,
+      "ask": "switch"
+    },
+    {
+      "index": 4,
+      "body": "I do like being out there, just on dry land. I’m on the relay rota this Sunday and I want to sketch our wet route. Can you put Gate, Pines and Bridge on the board, in that order, with arrows showing the run from Gate through Pines to Bridge?",
+      "edits": [
+        [
+          "add",
+          "Gate"
+        ],
+        [
+          "add",
+          "Pines"
+        ],
+        [
+          "add",
+          "Bridge"
+        ],
+        [
+          "arrow",
+          "Gate",
+          "Pines"
+        ],
+        [
+          "arrow",
+          "Pines",
+          "Bridge"
+        ]
+      ]
+    },
+    {
+      "body": "At Bridge the paths split. There’s a muddy little stretch on the left where a trainer went missing last year. Give Bridge a diamond and make it orange.",
+      "edits": [
+        [
+          "shape",
+          "Bridge",
+          "diamond"
+        ],
+        [
+          "colour",
+          "Bridge",
+          "orange"
+        ]
+      ]
+    },
+    {
+      "body": "Take the short route first. Put in Hall and lead the runners straight there from Bridge. You can ask me another one while I find the rota.",
+      "edits": [
+        [
+          "add",
+          "Hall"
+        ],
+        [
+          "arrow",
+          "Bridge",
+          "Hall"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 19,
+      "body": "That’s who I want at the fork on race day. Enlarge the orange diamond for me, so his post stands out.",
+      "edits": [
+        [
+          "size",
+          "Bridge",
+          "large"
+        ]
+      ]
+    },
+    {
+      "body": "Got the rota. Juniors head for Hall, adults carry on round the water. For the longer leg add a stop called Reservoir between Bridge and Hall. Show both arrows for the detour and leave the shortcut in.",
+      "edits": [
+        [
+          "add",
+          "Reservoir"
+        ],
+        [
+          "arrow",
+          "Bridge",
+          "Reservoir"
+        ],
+        [
+          "arrow",
+          "Reservoir",
+          "Hall"
+        ]
+      ]
+    },
+    {
+      "body": "Reservoir wants to be blue. Enough about marshals for a minute, try me with something about the rest of my life.",
+      "edits": [
+        [
+          "colour",
+          "Reservoir",
+          "blue"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 22,
+      "body": "Funny, that’s also how I remember the entrance to the course. Can we change Gate to Carpark and colour it purple? That’s what my lot call the meeting point.",
+      "edits": [
+        [
+          "rename",
+          "Gate",
+          "Carpark"
+        ],
+        [
+          "colour",
+          "Carpark",
+          "purple"
+        ]
+      ]
+    },
+    {
+      "body": "We need the volunteers’ walk as well. Give them a new starting point called Pool. They cut straight across to Bridge, so point Pool at Bridge.",
+      "edits": [
+        [
+          "add",
+          "Pool"
+        ],
+        [
+          "arrow",
+          "Pool",
+          "Bridge"
+        ]
+      ]
+    },
+    {
+      "body": "Shrink Pool a bit. It's a side note for the team, not another leg of the race.",
+      "edits": [
+        [
+          "size",
+          "Pool",
+          "small"
+        ]
+      ]
+    },
+    {
+      "body": "Hall is where everyone comes back together. Round it into a circle and make it green. One more question before I get the bibs out of storage?",
+      "edits": [
+        [
+          "shape",
+          "Hall",
+          "circle"
+        ],
+        [
+          "colour",
+          "Hall",
+          "green"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 25,
+      "body": "That’s missing from the drawing, actually. Once the runners reach Hall, the crew still have to sign out. Put a box called Checkout after Hall and connect them that way round.",
+      "edits": [
+        [
+          "add",
+          "Checkout"
+        ],
+        [
+          "arrow",
+          "Hall",
+          "Checkout"
+        ]
+      ]
+    },
+    {
+      "body": "The last person back gets the last biscuit. Make Checkout a gold star, will you?",
+      "edits": [
+        [
+          "shape",
+          "Checkout",
+          "star"
+        ],
+        [
+          "colour",
+          "Checkout",
+          "gold"
+        ]
+      ]
+    }
+  ]
+}

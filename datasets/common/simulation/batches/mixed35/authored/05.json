@@ -1,0 +1,206 @@
+{
+  "id": "mixed35-05",
+  "visitor": "p31-05",
+  "split": "train",
+  "title": "The costume nobody can find",
+  "turns": [
+    {
+      "index": 125,
+      "ask": "continue"
+    },
+    {
+      "index": 112,
+      "ask": "switch"
+    },
+    {
+      "index": 116,
+      "body": "It’s funny because I love moving but I absolutely hate moving costumes. Help me explain this to the wardrobe supervisor? Start with a box for Store and two for the places we send things, Theatre and Tour. Arrows out of Store to each, please.",
+      "edits": [
+        [
+          "add",
+          "Store"
+        ],
+        [
+          "add",
+          "Theatre"
+        ],
+        [
+          "add",
+          "Tour"
+        ],
+        [
+          "arrow",
+          "Store",
+          "Theatre"
+        ],
+        [
+          "arrow",
+          "Store",
+          "Tour"
+        ]
+      ]
+    },
+    {
+      "body": "Tour in purple, Theatre in red. Those are the colours on our trunk stickers. Ask me another one?",
+      "edits": [
+        [
+          "colour",
+          "Tour",
+          "purple"
+        ],
+        [
+          "colour",
+          "Theatre",
+          "red"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 118,
+      "body": "See why I wanted that picture? Now I’d like a separate document called Register. Make it a document shape, I mean. Give Theatre and Tour each an arrow into Register so there’s one record of what came back.",
+      "edits": [
+        [
+          "add",
+          "Register"
+        ],
+        [
+          "shape",
+          "Register",
+          "document"
+        ],
+        [
+          "arrow",
+          "Theatre",
+          "Register"
+        ],
+        [
+          "arrow",
+          "Tour",
+          "Register"
+        ]
+      ]
+    },
+    {
+      "body": "Make it bigger. The person who actually gets stuck reconciling these things is usually me.",
+      "edits": [
+        [
+          "size",
+          "Register",
+          "large"
+        ]
+      ]
+    },
+    {
+      "body": "Wait, rename Store to Wardrobe. Upstairs call their prop room Store too and that's asking for trouble.",
+      "edits": [
+        [
+          "rename",
+          "Store",
+          "Wardrobe"
+        ]
+      ]
+    },
+    {
+      "body": "Add a diamond called Fit, with an arrow from Wardrobe to Fit. Can we talk about something other than moving boxes now?",
+      "edits": [
+        [
+          "add",
+          "Fit"
+        ],
+        [
+          "shape",
+          "Fit",
+          "diamond"
+        ],
+        [
+          "arrow",
+          "Wardrobe",
+          "Fit"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 134,
+      "body": "That performer is why there has to be a way back. Show Fit leading to a box called Alterations, and give Alterations an arrow back into Fit.",
+      "edits": [
+        [
+          "add",
+          "Alterations"
+        ],
+        [
+          "arrow",
+          "Fit",
+          "Alterations"
+        ],
+        [
+          "arrow",
+          "Alterations",
+          "Fit"
+        ]
+      ]
+    },
+    {
+      "body": "Colour that new box orange for now. And yes, I’ve still got a minute for a question.",
+      "edits": [
+        [
+          "colour",
+          "Alterations",
+          "orange"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 122,
+      "ask": "switch"
+    },
+    {
+      "index": 132,
+      "body": "Actually put a little circle labelled Test before Alterations and connect Test to Alterations. I always want a scrap of the real fabric tried first.",
+      "edits": [
+        [
+          "add",
+          "Test"
+        ],
+        [
+          "shape",
+          "Test",
+          "circle"
+        ],
+        [
+          "arrow",
+          "Test",
+          "Alterations"
+        ]
+      ]
+    },
+    {
+      "body": "Could you take back that last assessment about science? I was talking about one fabric, that’s a bit thin to go on. Also shrink Test down, it only needs to be a footnote.",
+      "edits": [
+        [
+          "size",
+          "Test",
+          "small"
+        ]
+      ],
+      "correct": [
+        [
+          "science",
+          null
+        ]
+      ]
+    },
+    {
+      "body": "And finally run an arrow from Register back into Wardrobe. Nothing counts as returned until it's actually hanging up. That's me done before the second show.",
+      "edits": [
+        [
+          "arrow",
+          "Register",
+          "Wardrobe"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "mixed35-03",
+  "turn": 11,
+  "axis": "initiative",
+  "replies": [
+    75,
+    76,
+    77
+  ],
+  "lead": true,
+  "body": "can you put a direct arrow from Mum to Mango too, that’s his other sitter",
+  "edits": [
+    [
+      "arrow",
+      "Mum",
+      "Mango"
+    ]
+  ],
+  "decline": "skip the question sorry, that's too much thinking for this hour",
+  "more": "i can do one more if it's on something else?",
+  "action": "switch",
+  "provisional": {
+    "value": 2,
+    "body": "put 2 out of five down for initiative. i haven't forgotten the actual question, i'll get to it in a sec.",
+    "more": "ok back to questions about my little projects then?",
+    "action": "resume"
+  }
+}

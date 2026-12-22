@@ -1,0 +1,46 @@
+{
+  "id": "mixed35-extension-16",
+  "visitor": "p31-08",
+  "split": "train",
+  "title": "The part after the finish line",
+  "turns": [
+    {
+      "body": "There's a photo of the department outing that sums me up pretty well. Could you ask me a question about myself?",
+      "ask": "continue"
+    },
+    {
+      "index": 206,
+      "body": "I want that on the drawing! Please add a box called Finish with an arrow to a star called Breakfast.",
+      "edits": [
+        [
+          "add",
+          "Finish"
+        ],
+        [
+          "add",
+          "Breakfast"
+        ],
+        [
+          "shape",
+          "Breakfast",
+          "star"
+        ],
+        [
+          "arrow",
+          "Finish",
+          "Breakfast"
+        ]
+      ]
+    },
+    {
+      "body": "Make Breakfast gold, of course. Finance will see the joke.",
+      "edits": [
+        [
+          "colour",
+          "Breakfast",
+          "gold"
+        ]
+      ]
+    }
+  ]
+}

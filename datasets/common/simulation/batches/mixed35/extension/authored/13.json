@@ -1,0 +1,61 @@
+{
+  "id": "mixed35-extension-13",
+  "visitor": "p31-13",
+  "split": "train",
+  "title": "How the huskies got out",
+  "turns": [
+    {
+      "body": "ask me how things are going at the shelter? i can show you on a drawing if i get stuck",
+      "ask": "continue"
+    },
+    {
+      "index": 345,
+      "body": "draw a box called Yard pointing at Gate then another arrow back from Gate to Yard. make Gate red. could i have another question?",
+      "edits": [
+        [
+          "add",
+          "Yard"
+        ],
+        [
+          "add",
+          "Gate"
+        ],
+        [
+          "arrow",
+          "Yard",
+          "Gate"
+        ],
+        [
+          "arrow",
+          "Gate",
+          "Yard"
+        ],
+        [
+          "colour",
+          "Gate",
+          "red"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 354,
+      "body": "can you add a separate arrow from a box called Freezer to a box called Clinics please. two very different emergencies in one week!",
+      "edits": [
+        [
+          "add",
+          "Freezer"
+        ],
+        [
+          "add",
+          "Clinics"
+        ],
+        [
+          "arrow",
+          "Freezer",
+          "Clinics"
+        ]
+      ]
+    }
+  ]
+}

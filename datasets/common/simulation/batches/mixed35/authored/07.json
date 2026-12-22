@@ -1,0 +1,233 @@
+{
+  "id": "mixed35-07",
+  "visitor": "p31-07",
+  "split": "train",
+  "title": "Recipes I take to sea",
+  "turns": [
+    {
+      "index": 181,
+      "ask": "continue"
+    },
+    {
+      "index": 171,
+      "ask": "switch"
+    },
+    {
+      "index": 178,
+      "body": "Let me show you the difference. Could you sketch two menus for me? Start with a circle called Rice, give it one arrow to Crew and one to Cabin. Crew is dinner for everyone on board and Cabin is just me with a bowl.",
+      "edits": [
+        [
+          "add",
+          "Rice"
+        ],
+        [
+          "shape",
+          "Rice",
+          "circle"
+        ],
+        [
+          "add",
+          "Crew"
+        ],
+        [
+          "add",
+          "Cabin"
+        ],
+        [
+          "arrow",
+          "Rice",
+          "Crew"
+        ],
+        [
+          "arrow",
+          "Rice",
+          "Cabin"
+        ]
+      ]
+    },
+    {
+      "body": "Make Cabin small and put an arrow into it from a new box called Egg. That's my entire contribution to the washing up.",
+      "edits": [
+        [
+          "size",
+          "Cabin",
+          "small"
+        ],
+        [
+          "add",
+          "Egg"
+        ],
+        [
+          "arrow",
+          "Egg",
+          "Cabin"
+        ]
+      ]
+    },
+    {
+      "body": "Now the other side. Give Crew a bigger box and make it navy. What else would you like to know about life on here?",
+      "edits": [
+        [
+          "size",
+          "Crew",
+          "large"
+        ],
+        [
+          "colour",
+          "Crew",
+          "navy"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "body": "Can you put in a diamond named Catch while I think about how to explain it? Connect Catch to Crew.",
+      "edits": [
+        [
+          "add",
+          "Catch"
+        ],
+        [
+          "shape",
+          "Catch",
+          "diamond"
+        ],
+        [
+          "arrow",
+          "Catch",
+          "Crew"
+        ]
+      ]
+    },
+    {
+      "index": 194,
+      "body": "There's no ice blue on my paper chart, so let's just go with blue for Catch. Draw a separate box for Herbs and point it to Crew as well.",
+      "edits": [
+        [
+          "colour",
+          "Catch",
+          "blue"
+        ],
+        [
+          "add",
+          "Herbs"
+        ],
+        [
+          "arrow",
+          "Herbs",
+          "Crew"
+        ]
+      ]
+    },
+    {
+      "body": "Herbs should be green of course. Ask me something else, I’m here till the rest of them get back from the deck.",
+      "edits": [
+        [
+          "colour",
+          "Herbs",
+          "green"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 187,
+      "body": "The jar has to make it in. Put Miso between two new boxes called Log and Tasting. I want Miso with an arrow out to Log and a second arrow to Tasting.",
+      "edits": [
+        [
+          "add",
+          "Log"
+        ],
+        [
+          "add",
+          "Miso"
+        ],
+        [
+          "add",
+          "Tasting"
+        ],
+        [
+          "arrow",
+          "Miso",
+          "Log"
+        ],
+        [
+          "arrow",
+          "Miso",
+          "Tasting"
+        ]
+      ]
+    },
+    {
+      "body": "Then have Tasting feed into Crew. I let one of the engineers try everything first. He's got opinions and he doesn't mind sharing.",
+      "edits": [
+        [
+          "arrow",
+          "Tasting",
+          "Crew"
+        ]
+      ]
+    },
+    {
+      "body": "Turn Log into a document and paint Miso gold. Let’s pick up the conversation again.",
+      "edits": [
+        [
+          "shape",
+          "Log",
+          "document"
+        ],
+        [
+          "colour",
+          "Miso",
+          "gold"
+        ]
+      ],
+      "ask": "resume"
+    },
+    {
+      "body": "Ooh, can we pass on that? It’s a sore subject right now. Ask me about something completely different.",
+      "ask": "switch",
+      "decline": true
+    },
+    {
+      "index": 174,
+      "ask": "switch"
+    },
+    {
+      "index": 184,
+      "body": "Can we name Crew something a bit more generous? Change it to Supper. Then add Garage with an arrow to Supper. I can trace what we do on board back to that first evening.",
+      "edits": [
+        [
+          "rename",
+          "Crew",
+          "Supper"
+        ],
+        [
+          "add",
+          "Garage"
+        ],
+        [
+          "arrow",
+          "Garage",
+          "Supper"
+        ]
+      ]
+    },
+    {
+      "body": "Before I go, change what you have down for my cooking skills. If it’s hours put into my craft I’d say a full 5. And make Garage a star. Mum would get a kick out of that.",
+      "edits": [
+        [
+          "shape",
+          "Garage",
+          "star"
+        ]
+      ],
+      "correct": [
+        [
+          "craft",
+          5
+        ]
+      ]
+    }
+  ]
+}

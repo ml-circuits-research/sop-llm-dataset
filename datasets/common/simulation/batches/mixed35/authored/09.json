@@ -1,0 +1,286 @@
+{
+  "id": "mixed35-09",
+  "visitor": "p31-09",
+  "split": "train",
+  "title": "A cold chapel and a warm organ",
+  "turns": [
+    {
+      "index": 249,
+      "ask": "continue"
+    },
+    {
+      "index": 239,
+      "body": "Would you help me draw our little routine for the next apprentice? Begin with a box named Keys, an arrow to a box named Chapel and another arrow from Chapel to an oval named Organ. Use an ellipse for the oval.",
+      "edits": [
+        [
+          "add",
+          "Keys"
+        ],
+        [
+          "add",
+          "Chapel"
+        ],
+        [
+          "add",
+          "Organ"
+        ],
+        [
+          "arrow",
+          "Keys",
+          "Chapel"
+        ],
+        [
+          "arrow",
+          "Chapel",
+          "Organ"
+        ],
+        [
+          "shape",
+          "Organ",
+          "ellipse"
+        ]
+      ]
+    },
+    {
+      "body": "Colour Keys gold. Graham insists all important things in a notebook should be underlined twice, but I think gold will do.",
+      "edits": [
+        [
+          "colour",
+          "Keys",
+          "gold"
+        ]
+      ]
+    },
+    {
+      "body": "Make that one smaller as well, please. Was there anything else you wondered about?",
+      "edits": [
+        [
+          "size",
+          "Keys",
+          "small"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 225,
+      "body": "Just to show why we check the temperature, add a diamond called Heat. Draw an arrow from Chapel to Heat, leaving the direct arrow to Organ alone.",
+      "edits": [
+        [
+          "add",
+          "Heat"
+        ],
+        [
+          "shape",
+          "Heat",
+          "diamond"
+        ],
+        [
+          "arrow",
+          "Chapel",
+          "Heat"
+        ]
+      ]
+    },
+    {
+      "body": "If it’s cold we wait. Put Wait in blue and connect Heat to Wait. The next morning you check again, so I’d like an arrow back from Wait to Heat.",
+      "edits": [
+        [
+          "add",
+          "Wait"
+        ],
+        [
+          "colour",
+          "Wait",
+          "blue"
+        ],
+        [
+          "arrow",
+          "Heat",
+          "Wait"
+        ],
+        [
+          "arrow",
+          "Wait",
+          "Heat"
+        ]
+      ]
+    },
+    {
+      "body": "There’s another path out of that diamond. Take it to Organ. And feel free to change the subject.",
+      "edits": [
+        [
+          "arrow",
+          "Heat",
+          "Organ"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 247,
+      "body": "I think she deserves a place in the handbook. Give Biscuit her own circle, with an arrow to Chapel.",
+      "edits": [
+        [
+          "add",
+          "Biscuit"
+        ],
+        [
+          "shape",
+          "Biscuit",
+          "circle"
+        ],
+        [
+          "arrow",
+          "Biscuit",
+          "Chapel"
+        ]
+      ]
+    },
+    {
+      "body": "She's a brindle, so brown for Biscuit would be lovely. Could you carry on with the questions?",
+      "edits": [
+        [
+          "colour",
+          "Biscuit",
+          "brown"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "body": "Let me draw a branch before I answer that. From Organ, take one arrow to Flutes and another to Reeds, both new boxes.",
+      "edits": [
+        [
+          "add",
+          "Flutes"
+        ],
+        [
+          "add",
+          "Reeds"
+        ],
+        [
+          "arrow",
+          "Organ",
+          "Flutes"
+        ],
+        [
+          "arrow",
+          "Organ",
+          "Reeds"
+        ]
+      ]
+    },
+    {
+      "index": 227,
+      "body": "Make Flutes a little larger, please. I still have that page.",
+      "edits": [
+        [
+          "size",
+          "Flutes",
+          "large"
+        ]
+      ]
+    },
+    {
+      "body": "Then add Notebook as a document. Give Flutes and Reeds an arrow each to Notebook, where I record the tuning.",
+      "edits": [
+        [
+          "add",
+          "Notebook"
+        ],
+        [
+          "shape",
+          "Notebook",
+          "document"
+        ],
+        [
+          "arrow",
+          "Flutes",
+          "Notebook"
+        ],
+        [
+          "arrow",
+          "Reeds",
+          "Notebook"
+        ]
+      ]
+    },
+    {
+      "body": "Set Notebook to green. One of my less successful experiments with a fountain pen. I'm ready for another question.",
+      "edits": [
+        [
+          "colour",
+          "Notebook",
+          "green"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 231,
+      "ask": "switch"
+    },
+    {
+      "index": 242,
+      "body": "Link Notebook back to Keys, would you? A return visit means you start again at the cupboard.",
+      "edits": [
+        [
+          "arrow",
+          "Notebook",
+          "Keys"
+        ]
+      ]
+    },
+    {
+      "body": "On second thoughts the first box ought to read Cupboard. Please rename Keys.",
+      "edits": [
+        [
+          "rename",
+          "Keys",
+          "Cupboard"
+        ]
+      ]
+    },
+    {
+      "body": "I think the part about handling money needs a correction. I really am at 1 for managing a budget, I’ve never even opened the accounts. Change your estimate to that and ask me something less mortifying.",
+      "ask": "switch",
+      "correct": [
+        [
+          "money",
+          1
+        ]
+      ]
+    },
+    {
+      "index": 234,
+      "body": "So a last box, please, called Sunday. Give it an arrow coming from Biscuit. She's my one exception.",
+      "edits": [
+        [
+          "add",
+          "Sunday"
+        ],
+        [
+          "arrow",
+          "Biscuit",
+          "Sunday"
+        ]
+      ]
+    },
+    {
+      "body": "Can you make Sunday a purple star? That's the part of the week I'd keep exactly as it is.",
+      "edits": [
+        [
+          "shape",
+          "Sunday",
+          "star"
+        ],
+        [
+          "colour",
+          "Sunday",
+          "purple"
+        ]
+      ]
+    }
+  ]
+}

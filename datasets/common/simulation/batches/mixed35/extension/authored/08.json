@@ -1,0 +1,71 @@
+{
+  "id": "mixed35-extension-08",
+  "visitor": "p31-08",
+  "split": "train",
+  "title": "The charity number on my fridge",
+  "turns": [
+    {
+      "body": "What would you like to know about me? Give me a question or two while I sort out this pile of old photos.",
+      "ask": "continue"
+    },
+    {
+      "index": 205,
+      "body": "Put Coast in a blue circle and label a box Fridge with an arrow from Coast into it. I want to keep track of where to find each of these things. Another question?",
+      "edits": [
+        [
+          "add",
+          "Coast"
+        ],
+        [
+          "shape",
+          "Coast",
+          "circle"
+        ],
+        [
+          "colour",
+          "Coast",
+          "blue"
+        ],
+        [
+          "add",
+          "Fridge"
+        ],
+        [
+          "arrow",
+          "Coast",
+          "Fridge"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 212,
+      "ask": "switch"
+    },
+    {
+      "index": 200,
+      "body": "Please change Fridge to Kitchen and give me a little box named Drawer pointing to Kitchen as well, for the postcards.",
+      "edits": [
+        [
+          "rename",
+          "Fridge",
+          "Kitchen"
+        ],
+        [
+          "add",
+          "Drawer"
+        ],
+        [
+          "size",
+          "Drawer",
+          "small"
+        ],
+        [
+          "arrow",
+          "Drawer",
+          "Kitchen"
+        ]
+      ]
+    }
+  ]
+}

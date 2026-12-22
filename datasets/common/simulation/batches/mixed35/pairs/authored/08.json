@@ -1,0 +1,33 @@
+{
+  "parent": "mixed35-08",
+  "turn": 13,
+  "axis": "execute",
+  "replies": [
+    214,
+    215,
+    216
+  ],
+  "lead": true,
+  "body": "Tiny change to the floor plan please. Rename Exit to Goodbye and make it green like the entrance.",
+  "edits": [
+    [
+      "rename",
+      "Exit",
+      "Goodbye"
+    ],
+    [
+      "colour",
+      "Goodbye",
+      "green"
+    ]
+  ],
+  "decline": "Can we skip this one? I'm too close to the swap to tell yet.",
+  "more": "Actually I can fit in another if it's about something totally different.",
+  "action": "switch",
+  "provisional": {
+    "value": 2,
+    "body": "For carrying things through to the end I'd put a 2 out of five. Keep your question there a moment so I can answer properly.",
+    "more": "I've a little longer now. You can pick up the questions about work again.",
+    "action": "resume"
+  }
+}

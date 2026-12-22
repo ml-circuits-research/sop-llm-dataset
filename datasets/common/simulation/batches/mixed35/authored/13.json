@@ -1,0 +1,243 @@
+{
+  "id": "mixed35-13",
+  "visitor": "p31-13",
+  "split": "train",
+  "title": "A dog is still ours after he goes home",
+  "turns": [
+    {
+      "index": 361,
+      "ask": "continue"
+    },
+    {
+      "index": 337,
+      "body": "can i show you how he got adopted? sketch three boxes, Biscuit, Photos and Board. run an arrow from Biscuit to Photos, then another from Photos to Board",
+      "edits": [
+        [
+          "add",
+          "Biscuit"
+        ],
+        [
+          "add",
+          "Photos"
+        ],
+        [
+          "add",
+          "Board"
+        ],
+        [
+          "arrow",
+          "Biscuit",
+          "Photos"
+        ],
+        [
+          "arrow",
+          "Photos",
+          "Board"
+        ]
+      ]
+    },
+    {
+      "body": "make Biscuit a star, which he is, and gold. i'm still here, what's your next question?",
+      "edits": [
+        [
+          "shape",
+          "Biscuit",
+          "star"
+        ],
+        [
+          "colour",
+          "Biscuit",
+          "gold"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 339,
+      "body": "put a box called Walkers on there as well, with an arrow to Board, as they put flyers up in every shop for him",
+      "edits": [
+        [
+          "add",
+          "Walkers"
+        ],
+        [
+          "arrow",
+          "Walkers",
+          "Board"
+        ]
+      ]
+    },
+    {
+      "body": "scratch that name Board, it's our Window. use Window instead please. ask me something else?",
+      "edits": [
+        [
+          "rename",
+          "Board",
+          "Window"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 342,
+      "ask": "switch"
+    },
+    {
+      "body": "sorry give me a sec on that one. draw a circle called Tom and add an arrow from Tom to Walkers. he got them all knocking on doors for Biscuit",
+      "edits": [
+        [
+          "add",
+          "Tom"
+        ],
+        [
+          "shape",
+          "Tom",
+          "circle"
+        ],
+        [
+          "arrow",
+          "Tom",
+          "Walkers"
+        ]
+      ]
+    },
+    {
+      "index": 346,
+      "body": "that was where we met Biscuit's new mum actually. put Hall in a box and link it with an arrow from Window to Hall.",
+      "edits": [
+        [
+          "add",
+          "Hall"
+        ],
+        [
+          "arrow",
+          "Window",
+          "Hall"
+        ]
+      ]
+    },
+    {
+      "body": "show the other route to the sale too, Walkers to Hall, they got people through the door in the end. what else would you like to know?",
+      "edits": [
+        [
+          "arrow",
+          "Walkers",
+          "Hall"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 348,
+      "body": "wouldn't go fancy putting me in charge of the roof. next question?",
+      "ask": "switch"
+    },
+    {
+      "index": 352,
+      "body": "that reminds me, after Hall draw an arrow to a new box called Visit for the first meeting at the shelter. tiny thing but i reckon that's what did it.",
+      "edits": [
+        [
+          "add",
+          "Visit"
+        ],
+        [
+          "arrow",
+          "Hall",
+          "Visit"
+        ]
+      ]
+    },
+    {
+      "body": "we did a second visit at her house before he went. add a Home circle with an arrow from Visit. what do you want to ask me next?",
+      "edits": [
+        [
+          "add",
+          "Home"
+        ],
+        [
+          "shape",
+          "Home",
+          "circle"
+        ],
+        [
+          "arrow",
+          "Visit",
+          "Home"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 355,
+      "body": "can we leave questions for a bit? colour Visit orange for now. Juniper used to come charging in for the biscuits when we had people in",
+      "edits": [
+        [
+          "colour",
+          "Visit",
+          "orange"
+        ]
+      ]
+    },
+    {
+      "body": "i don't want losing one dog on a bad day to stand in for how steady i am all the time. can we drop that observation please? i can do one more question.",
+      "ask": "switch",
+      "correct": [
+        [
+          "steady",
+          null
+        ]
+      ]
+    },
+    {
+      "index": 357,
+      "body": "add a little box called Call and an arrow from Home to Call. i always ring a week in, even if they seem fine.",
+      "edits": [
+        [
+          "add",
+          "Call"
+        ],
+        [
+          "size",
+          "Call",
+          "small"
+        ],
+        [
+          "arrow",
+          "Home",
+          "Call"
+        ]
+      ]
+    },
+    {
+      "body": "remember i made myself out to be a bit of a loner earlier? put me at a 4 out of five for teamwork actually, it's just photos i do best on my own. and add the arrow going back from Call to Visit for when they need us.",
+      "edits": [
+        [
+          "arrow",
+          "Call",
+          "Visit"
+        ]
+      ],
+      "correct": [
+        [
+          "team",
+          4
+        ]
+      ]
+    },
+    {
+      "body": "ooh time's up. one last thing, make Home gold to match our star and make it bigger. no more questions, got dogs waiting for me",
+      "edits": [
+        [
+          "colour",
+          "Home",
+          "gold"
+        ],
+        [
+          "size",
+          "Home",
+          "large"
+        ]
+      ]
+    }
+  ]
+}

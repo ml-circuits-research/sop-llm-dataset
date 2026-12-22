@@ -1,0 +1,33 @@
+{
+  "parent": "mixed35-09",
+  "turn": 10,
+  "axis": "achievement",
+  "replies": [
+    227,
+    228,
+    229
+  ],
+  "lead": true,
+  "body": "I'd like the two pipe families to be easier to tell apart on here. Please colour the Flutes blue and the Reeds red.",
+  "edits": [
+    [
+      "colour",
+      "Flutes",
+      "blue"
+    ],
+    [
+      "colour",
+      "Reeds",
+      "red"
+    ]
+  ],
+  "decline": "Would you mind dropping that question? It was a long time ago.",
+  "more": "Is there another question about what matters to me personally?",
+  "action": "continue",
+  "provisional": {
+    "value": 5,
+    "body": "Mark me a 5 out of five on achievement. I'd like to sit with your question a little longer, there's a story in it somewhere.",
+    "more": "Could we come back to the personal questions now?",
+    "action": "resume"
+  }
+}

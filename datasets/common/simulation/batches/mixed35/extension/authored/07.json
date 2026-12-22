@@ -1,0 +1,58 @@
+{
+  "id": "mixed35-extension-07",
+  "visitor": "p31-07",
+  "split": "train",
+  "title": "What I read when the ship rolls",
+  "turns": [
+    {
+      "body": "I'm the one making lunch on a shipful of hungry people. Draw me a little box named Galley then give me a question to take my mind off the clock.",
+      "edits": [
+        [
+          "add",
+          "Galley"
+        ]
+      ],
+      "ask": "continue"
+    },
+    {
+      "index": 190,
+      "body": "Show that as a loop please, Galley to a new box called Reading and then back to Galley. Give me a different question?",
+      "edits": [
+        [
+          "add",
+          "Reading"
+        ],
+        [
+          "arrow",
+          "Galley",
+          "Reading"
+        ],
+        [
+          "arrow",
+          "Reading",
+          "Galley"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 172,
+      "ask": "switch"
+    },
+    {
+      "index": 175,
+      "body": "So add a box named Service on the other side of things, just an arrow from Galley to Service. Got to go.",
+      "edits": [
+        [
+          "add",
+          "Service"
+        ],
+        [
+          "arrow",
+          "Galley",
+          "Service"
+        ]
+      ]
+    }
+  ]
+}

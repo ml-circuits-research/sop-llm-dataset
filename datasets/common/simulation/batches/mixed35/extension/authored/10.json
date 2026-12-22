@@ -1,0 +1,66 @@
+{
+  "id": "mixed35-extension-10",
+  "visitor": "p31-10",
+  "split": "train",
+  "title": "The keys stay in my pocket",
+  "turns": [
+    {
+      "body": "locksmith here waiting outside a flat. got a question for me? i can tell you about the job if you like",
+      "ask": "continue"
+    },
+    {
+      "index": 270,
+      "body": "give me two boxes on a drawing called Stock and Returns and an arrow from Stock to Returns. another question while i wait?",
+      "edits": [
+        [
+          "add",
+          "Stock"
+        ],
+        [
+          "add",
+          "Returns"
+        ],
+        [
+          "arrow",
+          "Stock",
+          "Returns"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 256,
+      "body": "add a new diamond called Owner on its own. thats the decision on a doorstep, i need to know who im letting in",
+      "edits": [
+        [
+          "add",
+          "Owner"
+        ],
+        [
+          "shape",
+          "Owner",
+          "diamond"
+        ]
+      ]
+    },
+    {
+      "body": "make it orange and draw an arrow from Owner to a box called Keys. he's here now cheers",
+      "edits": [
+        [
+          "colour",
+          "Owner",
+          "orange"
+        ],
+        [
+          "add",
+          "Keys"
+        ],
+        [
+          "arrow",
+          "Owner",
+          "Keys"
+        ]
+      ]
+    }
+  ]
+}

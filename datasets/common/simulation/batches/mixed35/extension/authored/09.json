@@ -1,0 +1,76 @@
+{
+  "id": "mixed35-extension-09",
+  "visitor": "p31-09",
+  "split": "train",
+  "title": "A walk before tuning",
+  "turns": [
+    {
+      "body": "Draw a line from a box named Home to a box named Church, arrow at Church please. I'm trying to draw what I do first thing.",
+      "edits": [
+        [
+          "add",
+          "Home"
+        ],
+        [
+          "add",
+          "Church"
+        ],
+        [
+          "arrow",
+          "Home",
+          "Church"
+        ]
+      ]
+    },
+    {
+      "body": "Can you ask a little about my life too? Might help me decide what belongs on here.",
+      "ask": "continue"
+    },
+    {
+      "index": 240,
+      "body": "Add a small box named Bag and make an arrow from Bag to Church. What else would you like to ask?",
+      "edits": [
+        [
+          "add",
+          "Bag"
+        ],
+        [
+          "size",
+          "Bag",
+          "small"
+        ],
+        [
+          "arrow",
+          "Bag",
+          "Church"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 237,
+      "body": "Ah, put in our walk too with a loop from Home to a new circle called Lock and back to Home.",
+      "edits": [
+        [
+          "add",
+          "Lock"
+        ],
+        [
+          "shape",
+          "Lock",
+          "circle"
+        ],
+        [
+          "arrow",
+          "Home",
+          "Lock"
+        ],
+        [
+          "arrow",
+          "Lock",
+          "Home"
+        ]
+      ]
+    }
+  ]
+}

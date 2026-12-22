@@ -1,0 +1,66 @@
+{
+  "id": "mixed35-extension-06",
+  "visitor": "p31-06",
+  "split": "train",
+  "title": "I let someone else pick the route",
+  "turns": [
+    {
+      "body": "hey, i finish work in about half an hour. ask me a couple of things, see what comes out?",
+      "ask": "continue"
+    },
+    {
+      "index": 140,
+      "body": "Draw the race as a circle called Ride, then arrows into it from two new boxes called Legs and Map. what else you got?",
+      "edits": [
+        [
+          "add",
+          "Ride"
+        ],
+        [
+          "shape",
+          "Ride",
+          "circle"
+        ],
+        [
+          "add",
+          "Legs"
+        ],
+        [
+          "add",
+          "Map"
+        ],
+        [
+          "arrow",
+          "Legs",
+          "Ride"
+        ],
+        [
+          "arrow",
+          "Map",
+          "Ride"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 143,
+      "ask": "switch"
+    },
+    {
+      "index": 157,
+      "body": "change Map to Dispatch. give Dispatch an orange background, actually i mean make the whole box orange. same setup for the day job really.",
+      "edits": [
+        [
+          "rename",
+          "Map",
+          "Dispatch"
+        ],
+        [
+          "colour",
+          "Dispatch",
+          "orange"
+        ]
+      ]
+    }
+  ]
+}

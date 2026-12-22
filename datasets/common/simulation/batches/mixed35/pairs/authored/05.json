@@ -1,0 +1,33 @@
+{
+  "parent": "mixed35-05",
+  "turn": 4,
+  "axis": "operations",
+  "replies": [
+    118,
+    119,
+    120
+  ],
+  "lead": false,
+  "body": "Can you do the returns while I go and find the truck keys? Arrows back to Store from Tour and Theatre, unless I can persuade them to bring the trunks back by magic.",
+  "edits": [
+    [
+      "arrow",
+      "Tour",
+      "Store"
+    ],
+    [
+      "arrow",
+      "Theatre",
+      "Store"
+    ]
+  ],
+  "decline": "I might get myself into trouble answering that one. Let's skip it.",
+  "more": "Could we keep going with the business questions?",
+  "action": "continue",
+  "provisional": {
+    "value": 1,
+    "body": "I'm giving myself a 1 out of five for managing operations at the moment. Don't move on just yet, I'll answer that properly in a second.",
+    "more": "Have you got something to ask that doesn't involve the business side?",
+    "action": "switch"
+  }
+}

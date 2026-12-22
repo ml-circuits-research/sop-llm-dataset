@@ -1,0 +1,37 @@
+{
+  "parent": "mixed35-14",
+  "turn": 15,
+  "axis": "creative",
+  "replies": [
+    385,
+    386,
+    387
+  ],
+  "lead": false,
+  "body": "can you stick a small box on the side called Spares with the arrow from Parts into Spares. thats all the bits im keeping for myself",
+  "edits": [
+    [
+      "add",
+      "Spares"
+    ],
+    [
+      "size",
+      "Spares",
+      "small"
+    ],
+    [
+      "arrow",
+      "Parts",
+      "Spares"
+    ]
+  ],
+  "decline": "im skipping this one, would spoil a surprise for someone",
+  "more": "got another one about what im into?",
+  "action": "continue",
+  "provisional": {
+    "value": 5,
+    "body": "for creativity ill go 5 out of five, easy. leave that question there though ive got an example to give you.",
+    "more": "ok fire away with one on a different subject",
+    "action": "switch"
+  }
+}

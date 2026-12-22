@@ -1,0 +1,37 @@
+{
+  "parent": "mixed35-04",
+  "turn": 6,
+  "axis": "experiment",
+  "replies": [
+    87,
+    88,
+    89
+  ],
+  "lead": false,
+  "body": "I should put the offcuts somewhere. Draw an arrow from Bench to a little box named Kindling.",
+  "edits": [
+    [
+      "add",
+      "Kindling"
+    ],
+    [
+      "arrow",
+      "Bench",
+      "Kindling"
+    ],
+    [
+      "size",
+      "Kindling",
+      "small"
+    ]
+  ],
+  "decline": "I'm keeping that one to myself, if it's all the same to you.",
+  "more": "Go on with the questions about trying out ideas, I'm enjoying this.",
+  "action": "continue",
+  "provisional": {
+    "value": 4,
+    "body": "As an experimenter I would give myself a 4 on a scale of five. Hold on to the question for me while I finish this bit.",
+    "more": "Perhaps you could ask me about something other than the workshop now.",
+    "action": "switch"
+  }
+}

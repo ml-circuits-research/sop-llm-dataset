@@ -1,0 +1,362 @@
+{
+  "version": 1,
+  "source": "mixed35-extension",
+  "split": "train",
+  "fictional": true,
+  "policyDecisions": 0,
+  "author": "Codex agent",
+  "prior": "profile31/train",
+  "priorFiles": {
+    "manifest": "a7415ae86cd8c606b940bb93bcf8861bc41d571205ed2e219a29b645cd707c6e",
+    "replies": "37ec51591359944c9c60eedc841e6cab6b4bc189972f65119477cfbbf285a841",
+    "syntax": "8c3def741e56a5d88904336bef1788202129b5823464e0ca600fe227a45d9acf",
+    "labels": "b53ed6649755df9ce7d6698010471b3f84e7cc844824cc8e271eee4030661b63"
+  },
+  "decisions": "fd255ae54758dd12449b34bdd94de317457882a463132b7f7b4dc047d13129ba",
+  "menu": "6a29e617de89f74e9c0b3a6149d2ce2a385fa46add9e22affe554a89ffe766e8",
+  "condition": "input4",
+  "files": {
+    "authored/01.json": "703dad92daac0664a04cf4fd5e8fd6a42e179bffc7a91c868cdcb1766aa60087",
+    "authored/02.json": "7f99a28014b49d09d57016b4450b6a12d50671358b3e837dcd709f9c6e9de883",
+    "authored/03.json": "a57a5e7d62223e9a5bed55b9d25f140d6441ff76e6c17a0e6486c6d631663a9c",
+    "authored/04.json": "04d01623b008ad9a50980cf7a03e870380190685ad46acf2b7c47439323b10d9",
+    "authored/05.json": "94894d08d0aa103fcced94306e31cba17b7a37d18bacd21c88f0fcbe7cce405a",
+    "authored/06.json": "c8ec5c54ff4c38a4d3bb445714590dd715f422ad78ad5dc054525ca0f7c77dd2",
+    "authored/07.json": "5b70c685eb2cfa8541cdda94380cb1bb06a6006f2f283a8819c3b7675a8967e6",
+    "authored/08.json": "0fda7b29ae9f118c4d0448d167bdbf0b2b222fdb3d1f24aff94288f01b7ab06c",
+    "authored/09.json": "d96f4f2c24c4f9d6240d892438d6e170394a591fdf5b23db9560389637452505",
+    "authored/10.json": "fb78271d58429d1e513bf5450e0fd8af8fc606e227fcdb992680a5c574fea723",
+    "authored/11.json": "519665700b15352e2aeeca499d9fb7e247f3132ab8026301090450c59798f368",
+    "authored/12.json": "5abbe1cf53aabec618f66d84c41aab2028ea2ce0e9fbdaae0f4abd5a4642b08a",
+    "authored/13.json": "ae01c25d021201a413de9c174fb0ca06dc9e2487f5c1407a97c2b9b1173f3c1b",
+    "authored/14.json": "47c85609649145b57d8cfc15e811a0dcaa3a9e55ff8b1d01fa86f222c0dd3fff",
+    "authored/15.json": "918c80e549d45e043f74beaad7e60fdcd54a0124f672eb46a14584c4f1ad0904",
+    "authored/16.json": "3acf89df41a829b53c071ff4415ac60e9b2db6a8071d053f9d965f51ad495032",
+    "attempts/01/01.json.gz": "6c92b8ed94a0b6c9f211d48981880f60e2379ec70249987932456f15d8bb5a44",
+    "attempts/01/02.json.gz": "4f669db4184ebe76f89b88750ae8aa8aada2fceee581e3d81e280a47da5aaec3",
+    "attempts/01/03.json.gz": "1db4b6cf53c786fc2f945c19c83b94144cad49270c9a8b726b9291b696872d43",
+    "attempts/01/04.json.gz": "fd6b18fa2b06c2d9d1782bddcd723e944e1b8751d07551d123828dd6bb59dd08",
+    "attempts/01/05.json.gz": "493403e17b4cb8c9ebe8a62949cbecdde1cb37409475b1c911914a0db2a027ae",
+    "attempts/01/06.json.gz": "7fa3632ca3e8fb098bdc78be73aa0f8db12f97f06f589bb610c29e2c276aa67b",
+    "attempts/02/07.json.gz": "a1ca9e2b3911b73ee8a23d0a44c54aa16dda354d5d63d2c1bdf5099e97d76e74",
+    "attempts/02/08.json.gz": "de6c8f16d84b6c2cb239acd3a64c1572acdf733e0f635c7adf2c8962283feb09",
+    "attempts/02/09.json.gz": "04e8d94cc4e25ca066f48746b6e8d41c83ac9c97deb1307b7694aa11609a1853",
+    "attempts/02/10.json.gz": "69f530f91973c619b8e9f2b632eb78fdc4c88ee386a7607791ff329fbcd493ec",
+    "attempts/02/11.json.gz": "d66b7fe92762576839c829075d8169ac8a76293fb3d0a281c4e0a2bc9da80f44",
+    "attempts/02/12.json.gz": "533b12cc3e2ac727488a7927e18fecf2373a521a307110208ce87aba66ea3234",
+    "attempts/02/13.json.gz": "6aed62ac9c7b19c2237f8a3a3b4f86343f3384e27d9d66c45ba4d4db0b8229be",
+    "attempts/02/14.json.gz": "be5bb9fa352147c32a2b8fa890b4cfbf848aa88fe72b6d58d45166a4efb100d2",
+    "attempts/02/15.json.gz": "5b775c34783c48fe82a8b6be3a1641d12a3f575d222756bcce7c99c799a235ef",
+    "attempts/02/16.json.gz": "03770f409708c2d2f3a9db26d0a497acf2d6d8b681b416b752cd4f448edf982c",
+    "records.jsonl.gz": "bda67111e0a87155c26028961213a0c34bc2eb2eaf3be9702f461b56d9578390"
+  },
+  "attempts": [
+    {
+      "file": "attempts/01/01.json.gz",
+      "id": "mixed35-extension-01",
+      "body": "1ca833b7acf1cd1200abb51318403e1ec92514e4a3744d3a7a7e25442523bab2",
+      "authored": "ce77181d8c042d5ffdd0ea340688c8d11d45d29375ca87341387baee21135759",
+      "accepted": true,
+      "turns": 4
+    },
+    {
+      "file": "attempts/01/02.json.gz",
+      "id": "mixed35-extension-02",
+      "body": "e240933b1e51dbc716f68773c5a22d47cabf14bc7f15a96a43acf3096a82149f",
+      "authored": "c5bc7f6abe66eb0672365b7d13631ecb4574d941c815e0c795fdd02afd5f1007",
+      "accepted": true,
+      "turns": 5
+    },
+    {
+      "file": "attempts/01/03.json.gz",
+      "id": "mixed35-extension-03",
+      "body": "e533fbf27300f2035a667a4dae053fbc58e99ecb40df25a5a0ce7c4257e730c7",
+      "authored": "7f7706ddad1e941aa73bb713d7c18f7b0737f2e0557719707e53f1fb1234933c",
+      "accepted": true,
+      "turns": 4
+    },
+    {
+      "file": "attempts/01/04.json.gz",
+      "id": "mixed35-extension-04",
+      "body": "87efeee88ff115b98cb7fb6f89c9c5776c9e283d6ddcb434d3d5d05cc30ac388",
+      "authored": "45621469cb4ad6660b319dbc3aaaea3abea6ca3a239c50734320d3735006a161",
+      "accepted": true,
+      "turns": 5
+    },
+    {
+      "file": "attempts/01/05.json.gz",
+      "id": "mixed35-extension-05",
+      "body": "0cf248c7d00695d3453c9e98ac941b206c45327c15ca6f74f61911ccc8a38b59",
+      "authored": "ff855d04fe9ef5b502a7c0ad6caa0d8d344e619457130185632e7b9c8bf741d5",
+      "accepted": true,
+      "turns": 3
+    },
+    {
+      "file": "attempts/01/06.json.gz",
+      "id": "mixed35-extension-06",
+      "body": "8c03e2717d8a3aa3675ce71ab58061990df2ee9150be915261707b94d580fa37",
+      "authored": "dfcbb406f498dbd84e99ee7f010eece25324b8ed74142e458fc2845d7a36b226",
+      "accepted": true,
+      "turns": 4
+    },
+    {
+      "file": "attempts/02/07.json.gz",
+      "id": "mixed35-extension-07",
+      "body": "a40d84e1e0839fd4841c3616f78569e886260bfaedcf8c7e840e2c895d134393",
+      "authored": "1abb91aaf545ec20a917ed3ee499846ac4c6bd43d83d4724731472eedcc04ee0",
+      "accepted": true,
+      "turns": 4
+    },
+    {
+      "file": "attempts/02/08.json.gz",
+      "id": "mixed35-extension-08",
+      "body": "bd3ef022fb029daf11e1131730c0f646c8fc66b12f745b64162ef92cf171ef67",
+      "authored": "d7a89c729d5a523e63336f691c43f8af1644dd6d5cd0ea4b4d6d301b71784b98",
+      "accepted": true,
+      "turns": 4
+    },
+    {
+      "file": "attempts/02/09.json.gz",
+      "id": "mixed35-extension-09",
+      "body": "172b6a747ab4b99dab86f4e25a8b6f17213447ea8389b86497c86c56121ec498",
+      "authored": "a86955a5c90b363655a4cd187a3f67f7098f1f23d78318eaa430d91173ba64a8",
+      "accepted": true,
+      "turns": 4
+    },
+    {
+      "file": "attempts/02/10.json.gz",
+      "id": "mixed35-extension-10",
+      "body": "66f341ef55b58faa5c9e86fe74d4e800d73fe53abb79566597c5239beb40a12d",
+      "authored": "52ddb37317d4b42523c361eff98ebbdf10adeb795194bafe820d665126d29eef",
+      "accepted": true,
+      "turns": 4
+    },
+    {
+      "file": "attempts/02/11.json.gz",
+      "id": "mixed35-extension-11",
+      "body": "3c6705ec350a77697c53410af083a40965939a7561a6f8be5192d53c570967d5",
+      "authored": "d323abc5551f5e257589917268694aba0a4b3019d140226bd82256fb7f4d9b67",
+      "accepted": true,
+      "turns": 3
+    },
+    {
+      "file": "attempts/02/12.json.gz",
+      "id": "mixed35-extension-12",
+      "body": "83a609f5297a26b3debb932fef98f9871d8fd4c6fb18a7a68c751d970269285e",
+      "authored": "89696883f68002e6041cdb03ab157c2a516fe507c9b532431ce717765d995937",
+      "accepted": true,
+      "turns": 5
+    },
+    {
+      "file": "attempts/02/13.json.gz",
+      "id": "mixed35-extension-13",
+      "body": "1294cfc98d9d73016e56242e651e8ba29a57fdc2cadf38f36137ce4094e45249",
+      "authored": "555d91aded24c0e1bb7fb6b2ad767e15168b7b8dc87a2e6aa169a570e7cd12b1",
+      "accepted": true,
+      "turns": 3
+    },
+    {
+      "file": "attempts/02/14.json.gz",
+      "id": "mixed35-extension-14",
+      "body": "4bcf43c2dffd995b8df1fecd961f15cde19204eb47d372667c96660d9f71a03f",
+      "authored": "344c77639f335a49be7190806b16905e576d17f144cbcd5d46588b36a4b28a52",
+      "accepted": true,
+      "turns": 3
+    },
+    {
+      "file": "attempts/02/15.json.gz",
+      "id": "mixed35-extension-15",
+      "body": "5fd843223986549b6550f1f6bb912f04beea24de341a44b2e7a55af017549ed5",
+      "authored": "72e53fa47d6fbb26509ee949f80e5565c133c514109663fb698bf9c27f9aeb30",
+      "accepted": true,
+      "turns": 3
+    },
+    {
+      "file": "attempts/02/16.json.gz",
+      "id": "mixed35-extension-16",
+      "body": "5f28c6fc91094cc2643677189853bc24349473df1372e3ca87764fcfc3a04f7c",
+      "authored": "cc15015364afb49bc64feaea9b72e050df438921c8da0d79c75f68d412919fce",
+      "accepted": true,
+      "turns": 3
+    }
+  ],
+  "reports": [
+    {
+      "id": "mixed35-extension-01",
+      "visitor": "p31-01",
+      "completed": true,
+      "turns": 4,
+      "mixed": 3,
+      "nodes": 5,
+      "arrows": 3,
+      "axes": 3,
+      "maxPosition": 319
+    },
+    {
+      "id": "mixed35-extension-02",
+      "visitor": "p31-02",
+      "completed": true,
+      "turns": 5,
+      "mixed": 2,
+      "nodes": 5,
+      "arrows": 4,
+      "axes": 3,
+      "maxPosition": 591
+    },
+    {
+      "id": "mixed35-extension-03",
+      "visitor": "p31-03",
+      "completed": true,
+      "turns": 4,
+      "mixed": 2,
+      "nodes": 3,
+      "arrows": 2,
+      "axes": 2,
+      "maxPosition": 367
+    },
+    {
+      "id": "mixed35-extension-04",
+      "visitor": "p31-04",
+      "completed": true,
+      "turns": 5,
+      "mixed": 2,
+      "nodes": 3,
+      "arrows": 3,
+      "axes": 4,
+      "maxPosition": 508
+    },
+    {
+      "id": "mixed35-extension-05",
+      "visitor": "p31-05",
+      "completed": true,
+      "turns": 3,
+      "mixed": 2,
+      "nodes": 3,
+      "arrows": 2,
+      "axes": 2,
+      "maxPosition": 345
+    },
+    {
+      "id": "mixed35-extension-06",
+      "visitor": "p31-06",
+      "completed": true,
+      "turns": 4,
+      "mixed": 2,
+      "nodes": 3,
+      "arrows": 2,
+      "axes": 3,
+      "maxPosition": 355
+    },
+    {
+      "id": "mixed35-extension-07",
+      "visitor": "p31-07",
+      "completed": true,
+      "turns": 4,
+      "mixed": 2,
+      "nodes": 3,
+      "arrows": 3,
+      "axes": 3,
+      "maxPosition": 451
+    },
+    {
+      "id": "mixed35-extension-08",
+      "visitor": "p31-08",
+      "completed": true,
+      "turns": 4,
+      "mixed": 2,
+      "nodes": 3,
+      "arrows": 2,
+      "axes": 3,
+      "maxPosition": 389
+    },
+    {
+      "id": "mixed35-extension-09",
+      "visitor": "p31-09",
+      "completed": true,
+      "turns": 4,
+      "mixed": 2,
+      "nodes": 4,
+      "arrows": 4,
+      "axes": 2,
+      "maxPosition": 314
+    },
+    {
+      "id": "mixed35-extension-10",
+      "visitor": "p31-10",
+      "completed": true,
+      "turns": 4,
+      "mixed": 2,
+      "nodes": 4,
+      "arrows": 2,
+      "axes": 2,
+      "maxPosition": 274
+    },
+    {
+      "id": "mixed35-extension-11",
+      "visitor": "p31-11",
+      "completed": true,
+      "turns": 3,
+      "mixed": 2,
+      "nodes": 5,
+      "arrows": 4,
+      "axes": 2,
+      "maxPosition": 408
+    },
+    {
+      "id": "mixed35-extension-12",
+      "visitor": "p31-12",
+      "completed": true,
+      "turns": 5,
+      "mixed": 3,
+      "nodes": 3,
+      "arrows": 2,
+      "axes": 4,
+      "maxPosition": 392
+    },
+    {
+      "id": "mixed35-extension-13",
+      "visitor": "p31-13",
+      "completed": true,
+      "turns": 3,
+      "mixed": 2,
+      "nodes": 4,
+      "arrows": 3,
+      "axes": 2,
+      "maxPosition": 294
+    },
+    {
+      "id": "mixed35-extension-14",
+      "visitor": "p31-14",
+      "completed": true,
+      "turns": 3,
+      "mixed": 2,
+      "nodes": 4,
+      "arrows": 3,
+      "axes": 2,
+      "maxPosition": 357
+    },
+    {
+      "id": "mixed35-extension-15",
+      "visitor": "p31-06",
+      "completed": true,
+      "turns": 3,
+      "mixed": 1,
+      "nodes": 3,
+      "arrows": 3,
+      "axes": 1,
+      "maxPosition": 218
+    },
+    {
+      "id": "mixed35-extension-16",
+      "visitor": "p31-08",
+      "completed": true,
+      "turns": 3,
+      "mixed": 1,
+      "nodes": 2,
+      "arrows": 1,
+      "axes": 1,
+      "maxPosition": 247
+    }
+  ],
+  "total": 61
+}

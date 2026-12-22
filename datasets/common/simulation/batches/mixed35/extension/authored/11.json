@@ -1,0 +1,65 @@
+{
+  "id": "mixed35-extension-11",
+  "visitor": "p31-11",
+  "split": "train",
+  "title": "An idea in the coffee queue",
+  "turns": [
+    {
+      "body": "Ask me something about myself and I'll tell you what I'm doing on this ridiculous train at six in the morning.",
+      "ask": "continue"
+    },
+    {
+      "index": 280,
+      "body": "Can you draw the route that took? A box called Clip to a box called Director to one called Conductor, with arrows. What else are you curious about?",
+      "edits": [
+        [
+          "add",
+          "Clip"
+        ],
+        [
+          "add",
+          "Director"
+        ],
+        [
+          "add",
+          "Conductor"
+        ],
+        [
+          "arrow",
+          "Clip",
+          "Director"
+        ],
+        [
+          "arrow",
+          "Director",
+          "Conductor"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 283,
+      "body": "Put a separate pair of boxes called Me and Neighbour on there and draw an arrow each way between us. That's the same idea on a smaller stage.",
+      "edits": [
+        [
+          "add",
+          "Me"
+        ],
+        [
+          "add",
+          "Neighbour"
+        ],
+        [
+          "arrow",
+          "Me",
+          "Neighbour"
+        ],
+        [
+          "arrow",
+          "Neighbour",
+          "Me"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "mixed35-extension-04",
+  "visitor": "p31-04",
+  "split": "train",
+  "title": "At either end of a crossing",
+  "turns": [
+    {
+      "body": "Would you ask me a few things between crossings? Just until they let the cars on.",
+      "ask": "continue"
+    },
+    {
+      "index": 103,
+      "ask": "switch"
+    },
+    {
+      "index": 107,
+      "body": "Show me a simple diagram of it. Put an arrow from a box called Pier to a box called Island and a second arrow going the other way. Carry on asking.",
+      "edits": [
+        [
+          "add",
+          "Pier"
+        ],
+        [
+          "add",
+          "Island"
+        ],
+        [
+          "arrow",
+          "Pier",
+          "Island"
+        ],
+        [
+          "arrow",
+          "Island",
+          "Pier"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 94,
+      "body": "One more question?",
+      "ask": "switch"
+    },
+    {
+      "index": 90,
+      "body": "Add Pub and connect it to Pier with an arrow pointing from Pier to Pub. Make Pub a star.",
+      "edits": [
+        [
+          "add",
+          "Pub"
+        ],
+        [
+          "arrow",
+          "Pier",
+          "Pub"
+        ],
+        [
+          "shape",
+          "Pub",
+          "star"
+        ]
+      ]
+    }
+  ]
+}

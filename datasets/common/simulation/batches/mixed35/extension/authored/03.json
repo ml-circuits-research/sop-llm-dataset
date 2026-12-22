@@ -1,0 +1,62 @@
+{
+  "id": "mixed35-extension-03",
+  "visitor": "p31-03",
+  "split": "train",
+  "title": "The sunflower trick",
+  "turns": [
+    {
+      "body": "my flatmate wants me to leave a note about looking after the bird. put a circle called Mango on the board for me?",
+      "edits": [
+        [
+          "add",
+          "Mango"
+        ],
+        [
+          "shape",
+          "Mango",
+          "circle"
+        ]
+      ]
+    },
+    {
+      "body": "can you ask me things? my head's a bit fried after shift, easier if someone asks",
+      "ask": "continue"
+    },
+    {
+      "index": 79,
+      "body": "i'll put her trick on it. add a little box called Seed and an arrow from Seed to Mango. what's next",
+      "edits": [
+        [
+          "add",
+          "Seed"
+        ],
+        [
+          "size",
+          "Seed",
+          "small"
+        ],
+        [
+          "arrow",
+          "Seed",
+          "Mango"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 63,
+      "body": "put a box labelled Quiet with an arrow to Mango as well. that's grandad's one actually, quiet first and see what happens",
+      "edits": [
+        [
+          "add",
+          "Quiet"
+        ],
+        [
+          "arrow",
+          "Quiet",
+          "Mango"
+        ]
+      ]
+    }
+  ]
+}

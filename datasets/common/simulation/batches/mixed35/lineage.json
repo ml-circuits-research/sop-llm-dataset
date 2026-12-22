@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "source": "mixed35",
+  "split": "train",
+  "fictional": true,
+  "policyDecisions": 0,
+  "author": "Codex agent",
+  "prior": "profile31/train",
+  "priorFiles": {
+    "manifest": "a7415ae86cd8c606b940bb93bcf8861bc41d571205ed2e219a29b645cd707c6e",
+    "replies": "37ec51591359944c9c60eedc841e6cab6b4bc189972f65119477cfbbf285a841",
+    "syntax": "8c3def741e56a5d88904336bef1788202129b5823464e0ca600fe227a45d9acf",
+    "labels": "b53ed6649755df9ce7d6698010471b3f84e7cc844824cc8e271eee4030661b63"
+  },
+  "decisions": "fd255ae54758dd12449b34bdd94de317457882a463132b7f7b4dc047d13129ba",
+  "menu": "6a29e617de89f74e9c0b3a6149d2ce2a385fa46add9e22affe554a89ffe766e8",
+  "condition": "input4",
+  "files": {
+    "authored/01.json": "57e9f0717c5228ea58ddf5adb02bd30b862ff8dcfcd08fdb62ed817db0c14c80",
+    "authored/02.json": "0fad76028933d15cbefe00925c15f1a86afa2967f76b35fdfcc1552e98ba9f60",
+    "authored/03.json": "93956823377ba8da717e14eda4aa2e512b4e1ab9cf95992da8357db27c828522",
+    "authored/04.json": "ea029c9d65bcbc9a563c0d1e9fe73830330ff6ea36bce6388760d4ad8494e4e5",
+    "authored/05.json": "f55d4a46e14f0c8e0287ddd39a49f5a74d8243564e0c325c04950d196b4905dd",
+    "authored/06.json": "dcb98f1dd473cddd6a1c16fdc1a4c69dd5eff130a99369b8238ca649071852bf",
+    "authored/07.json": "3968bbd096d297ddc37e7e489d9ffe2f977bcbc70b3d2b72a0ee1e8953afecee",
+    "authored/08.json": "f6a3ca64396953448e9cee5f336a809444f482a974e6a9531112c8d746f54eb5",
+    "authored/09.json": "0c9c275f0c4f5b2f7aef46e1cd1f4681540d149ae06eb945e930700b51c9c263",
+    "authored/10.json": "2b15eb0cae00227a6eec06cfdf6919a54686f781fa45247b7cb71f275402c219",
+    "authored/11.json": "714f206362aed6f92d711b5ba86cd96d991c0a596cbc223b3512750d9f368389",
+    "authored/12.json": "38ddfb249e8ae8219aa8c9d70dc7caea4b70d684bdde184bdbd35f8498d833cb",
+    "authored/13.json": "3b17f5de4e1c4ab8a8475dda6257274495c80471268fe5e94f62b69cd1909df7",
+    "authored/14.json": "fb94df9d2f5279cb9bb8808e94eb6ed628a9af78931e44261b525d5380d5c244",
+    "attempts/01/01.json.gz": "4a01471bbfd539e7933a85ac1a56ce8dec9ad9836e5230dae176db2a07d7ae18",
+    "attempts/01/02.json.gz": "8669d2f9508b6beea4a9e63946b36d0bbaf0615b87944675090150be97722280",
+    "attempts/01/03.json.gz": "6c27f2c855256d460e8e0b27b3a69c35cb2fbe0a36d692334d96e28ce253444f",
+    "attempts/01/04.json.gz": "56686acbb712c92907f828f430f14c50b9a61c9d679d04d435385764bda70653",
+    "attempts/02/03.json.gz": "ff9989c9cf0c18703ad9efc7103a21d23aedfff581b24c3fde1091e4c95b2328",
+    "attempts/02/05.json.gz": "2d603e3a1d6262ffb1e79ee15eeeda30e1fec072438fa2574c866c27e7d9614e",
+    "attempts/02/06.json.gz": "b2a90d509f747e7eb5f664acf809fb6ea212bc1b65467d24c0d101e835c63fa8",
+    "attempts/02/07.json.gz": "2ba9a6dd06b711ebfc6db7fa8c02dd129576e74e42f377c7cace2e540abcf95d",
+    "attempts/02/08.json.gz": "f0c8a795ab49c7fa431f09bdc8b000e990377e89e2f9425174700140d61d08a9",
+    "attempts/03/09.json.gz": "3fd056a10d3396f504e55adacff3f76b2c86883461faabe54c93fc472fface58",
+    "attempts/03/10.json.gz": "0e1e8661f9801496eb1a063e45d27d4f909e5055d60819a5f5b8ce770b5e8838",
+    "attempts/04/11.json.gz": "35e7220f6d81720cce9c936a5718e0acaa0e4cd483ef36bc45a92617981ff4da",
+    "attempts/04/12.json.gz": "b8326ffaf0d36c43c98aee5b864b71ecc49a3caef6ca4bf51706f67e5e24ac66",
+    "attempts/05/13.json.gz": "b570dcca19b118f76d2e93119cee5fe3b175f2b14a92d008af9e0931d3641635",
+    "attempts/05/14.json.gz": "6bf9897d6016f4fadebfb75e55cc2c2ddea6745cc81937113311d1b17a28d2bf",
+    "attempts/06/14.json.gz": "09367bcd9fbfbc049c5f33064c7e8d3f826fae92765197ff471562bd7bb31202",
+    "records.jsonl.gz": "c6eb5c351bacc31f7ee808ac622f83178122cc2bb85073594f486d7b08f0aad1"
+  },
+  "attempts": [
+    {
+      "file": "attempts/01/01.json.gz",
+      "id": "mixed35-01",
+      "body": "4b25301c2c7861cf7eb968ae4732f5c95d2ec1838bc85fab57ce4491cd361879",
+      "authored": "20a609fd96379d13921bd0c9c07812177cf0221469e85f18769c9e2b59e5bb85",
+      "accepted": true,
+      "turns": 14
+    },
+    {
+      "file": "attempts/01/02.json.gz",
+      "id": "mixed35-02",
+      "body": "3af1c738f4a752b49dae389edad33ea87edca5402b2bc995c0de3ca1972a1ff1",
+      "authored": "6d9a9ddf28723368b94fde34d15790a1021ad8f77194cc89475ee9815b84e025",
+      "accepted": true,
+      "turns": 15
+    },
+    {
+      "file": "attempts/01/03.json.gz",
+      "id": "mixed35-03",
+      "body": "78ffda5324476ca76833bce561420a1b129e176ddbb11316c2ee701572f775bf",
+      "authored": "72a12128d112559714ce33954aa22741fcdfd5035f3015e1d300b51566e9431d",
+      "accepted": false,
+      "turns": 9,
+      "rejection": {
+        "turn": 9,
+        "error": "Unreachable pointer tool.draw-set.value"
+      }
+    },
+    {
+      "file": "attempts/01/04.json.gz",
+      "id": "mixed35-04",
+      "body": "8261aebfa306b09341ed05018e57b251d5a980953cf04f1a47cc704896361242",
+      "authored": "22c3664ddc7aa21eee722445448889928e1fa08cd399f84aa30e77bf4e2451f7",
+      "accepted": true,
+      "turns": 14
+    },
+    {
+      "file": "attempts/02/03.json.gz",
+      "id": "mixed35-03",
+      "body": "3c206b9d4ec636addd441fe7bee8e37d0aa38ecfa5bda5a74ffa3ac26ad1cc39",
+      "authored": "e78a5fa41fb4c269fb1ba58d46608ac105823df4688370417cd2eeda5812a31a",
+      "accepted": true,
+      "turns": 15
+    },
+    {
+      "file": "attempts/02/05.json.gz",
+      "id": "mixed35-05",
+      "body": "33717628f75fe5dc2c76ddaa0c3488ca935c9675205fbe3479bab6f9c50c5cfa",
+      "authored": "92bec2079018f5bb374b2e791144572b546aa738ea4a04219028e99f9e96c66f",
+      "accepted": true,
+      "turns": 14
+    },
+    {
+      "file": "attempts/02/06.json.gz",
+      "id": "mixed35-06",
+      "body": "65aaa34d506dfb9e31331442209374645c7fa01989c616154292739131eb6dc8",
+      "authored": "faf94e53a11a98ed805d94aebfce1d946fda58b5ba148e8ff38ba795ef2737e0",
+      "accepted": true,
+      "turns": 14
+    },
+    {
+      "file": "attempts/02/07.json.gz",
+      "id": "mixed35-07",
+      "body": "cf282090d5ebf2d8fd3f03f34efdb10a1aeb0e99d8f81fc8bf133cb76480fdcf",
+      "authored": "4ebddfb1b285a24074fbef45c5dd745f5f86d4f9dd78c13608307118277e722a",
+      "accepted": true,
+      "turns": 15
+    },
+    {
+      "file": "attempts/02/08.json.gz",
+      "id": "mixed35-08",
+      "body": "0d264c771af45e0ba3cba1b8c85b6e77fa1c8b71b7d3f7d960fe3564726403b6",
+      "authored": "151b077075739ef8b3dc7151a49405adeee3adb4d561e2f3dd4f823011afb4ef",
+      "accepted": true,
+      "turns": 14
+    },
+    {
+      "file": "attempts/03/09.json.gz",
+      "id": "mixed35-09",
+      "body": "668bfbe3e4d964793b0ed8bde43ebcb09fb941937d84e309cb540013a5455688",
+      "authored": "ffc91b25fdc27ab88d048f8717a7c0894ed601e0ca57bf3209300c08d84ab684",
+      "accepted": true,
+      "turns": 19
+    },
+    {
+      "file": "attempts/03/10.json.gz",
+      "id": "mixed35-10",
+      "body": "b1f2cdd822c262ff0f7a0ddc9cfe43412c109a20a6521116b01e42c7e5854977",
+      "authored": "542669eedb54be20bf38f3e2eeb795e63b7efbf0f6c3ab8782b40b6e34c543c2",
+      "accepted": true,
+      "turns": 18
+    },
+    {
+      "file": "attempts/04/11.json.gz",
+      "id": "mixed35-11",
+      "body": "0a601fcccd54e97929a15648c2cac2b9c284d0f4614633ace64d76c2d1fea99d",
+      "authored": "8775614b9a5662bc2c970e284bc3236b731e94971f612ad23956f5ec487a0a7d",
+      "accepted": true,
+      "turns": 14
+    },
+    {
+      "file": "attempts/04/12.json.gz",
+      "id": "mixed35-12",
+      "body": "fa6cd121d68ba90caf7a8af9dc9b0d32ab2064d9e5c8eba8a558ca85209c58e7",
+      "authored": "8dc967659a205d2858746d011c6e54f7dbc9cf72a3d666295f8446a12dedc781",
+      "accepted": true,
+      "turns": 17
+    },
+    {
+      "file": "attempts/05/13.json.gz",
+      "id": "mixed35-13",
+      "body": "fb707d61a775d898e9fdd52e45aefa88dc902d83d168b23558c95bdc313b377c",
+      "authored": "21b6bb98421a2a6aa36fe740d118fa6e37ae6a4662c9fce23c5f2349ef9474f9",
+      "accepted": true,
+      "turns": 17
+    },
+    {
+      "file": "attempts/05/14.json.gz",
+      "id": "mixed35-14",
+      "body": "0197cecbe967767d84ef37b83cd871b4458aa7792424baeef912c1e636cbda4d",
+      "authored": "7537406f2fb630ff48420972e0d565fa0ad25286129684f74f18681ea475e1d8",
+      "accepted": false,
+      "turns": 18,
+      "rejection": {
+        "turn": 18,
+        "error": "Bench and Repairs would overlap."
+      }
+    },
+    {
+      "file": "attempts/06/14.json.gz",
+      "id": "mixed35-14",
+      "body": "dd9b109e01aec897e5a3f118a21e2ae8af1080d99db5e9cffde8b98467b69c3b",
+      "authored": "14df46fdb1f6733ff8a843978ddb02f92204d61ed0adf29b5cc637a165baaf49",
+      "accepted": true,
+      "turns": 20
+    }
+  ],
+  "reports": [
+    {
+      "id": "mixed35-01",
+      "visitor": "p31-01",
+      "completed": true,
+      "turns": 14,
+      "mixed": 4,
+      "nodes": 7,
+      "arrows": 7,
+      "axes": 5,
+      "maxPosition": 684
+    },
+    {
+      "id": "mixed35-02",
+      "visitor": "p31-02",
+      "completed": true,
+      "turns": 15,
+      "mixed": 3,
+      "nodes": 8,
+      "arrows": 9,
+      "axes": 5,
+      "maxPosition": 937
+    },
+    {
+      "id": "mixed35-03",
+      "visitor": "p31-03",
+      "completed": true,
+      "turns": 15,
+      "mixed": 4,
+      "nodes": 8,
+      "arrows": 7,
+      "axes": 4,
+      "maxPosition": 816
+    },
+    {
+      "id": "mixed35-04",
+      "visitor": "p31-04",
+      "completed": true,
+      "turns": 14,
+      "mixed": 4,
+      "nodes": 8,
+      "arrows": 8,
+      "axes": 6,
+      "maxPosition": 897
+    },
+    {
+      "id": "mixed35-05",
+      "visitor": "p31-05",
+      "completed": true,
+      "turns": 14,
+      "mixed": 4,
+      "nodes": 7,
+      "arrows": 9,
+      "axes": 5,
+      "maxPosition": 811
+    },
+    {
+      "id": "mixed35-06",
+      "visitor": "p31-06",
+      "completed": true,
+      "turns": 14,
+      "mixed": 3,
+      "nodes": 7,
+      "arrows": 8,
+      "axes": 5,
+      "maxPosition": 571
+    },
+    {
+      "id": "mixed35-07",
+      "visitor": "p31-07",
+      "completed": true,
+      "turns": 15,
+      "mixed": 4,
+      "nodes": 10,
+      "arrows": 9,
+      "axes": 6,
+      "maxPosition": 988
+    },
+    {
+      "id": "mixed35-08",
+      "visitor": "p31-08",
+      "completed": true,
+      "turns": 14,
+      "mixed": 4,
+      "nodes": 8,
+      "arrows": 10,
+      "axes": 5,
+      "maxPosition": 773
+    },
+    {
+      "id": "mixed35-09",
+      "visitor": "p31-09",
+      "completed": true,
+      "turns": 19,
+      "mixed": 6,
+      "nodes": 10,
+      "arrows": 13,
+      "axes": 6,
+      "maxPosition": 761
+    },
+    {
+      "id": "mixed35-10",
+      "visitor": "p31-10",
+      "completed": true,
+      "turns": 18,
+      "mixed": 4,
+      "nodes": 8,
+      "arrows": 9,
+      "axes": 6,
+      "maxPosition": 761
+    },
+    {
+      "id": "mixed35-11",
+      "visitor": "p31-11",
+      "completed": true,
+      "turns": 14,
+      "mixed": 5,
+      "nodes": 7,
+      "arrows": 9,
+      "axes": 7,
+      "maxPosition": 765
+    },
+    {
+      "id": "mixed35-12",
+      "visitor": "p31-12",
+      "completed": true,
+      "turns": 17,
+      "mixed": 5,
+      "nodes": 5,
+      "arrows": 6,
+      "axes": 7,
+      "maxPosition": 740
+    },
+    {
+      "id": "mixed35-13",
+      "visitor": "p31-13",
+      "completed": true,
+      "turns": 17,
+      "mixed": 6,
+      "nodes": 9,
+      "arrows": 10,
+      "axes": 7,
+      "maxPosition": 824
+    },
+    {
+      "id": "mixed35-14",
+      "visitor": "p31-14",
+      "completed": true,
+      "turns": 20,
+      "mixed": 6,
+      "nodes": 6,
+      "arrows": 9,
+      "axes": 8,
+      "maxPosition": 814
+    }
+  ],
+  "total": 220
+}

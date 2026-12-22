@@ -1,0 +1,189 @@
+{
+  "id": "mixed35-06",
+  "visitor": "p31-06",
+  "split": "train",
+  "title": "A pot has to survive the ride",
+  "turns": [
+    {
+      "body": "can you sketch how i get a mug to a buyer on my bike? three stops. Studio to Rack to Door, with arrows.",
+      "edits": [
+        [
+          "add",
+          "Studio"
+        ],
+        [
+          "add",
+          "Rack"
+        ],
+        [
+          "add",
+          "Door"
+        ],
+        [
+          "arrow",
+          "Studio",
+          "Rack"
+        ],
+        [
+          "arrow",
+          "Rack",
+          "Door"
+        ]
+      ]
+    },
+    {
+      "body": "make Rack brown. same as the crate i’ve got strapped to it.",
+      "edits": [
+        [
+          "colour",
+          "Rack",
+          "brown"
+        ]
+      ]
+    },
+    {
+      "index": 153,
+      "ask": "continue"
+    },
+    {
+      "index": 141,
+      "ask": "switch"
+    },
+    {
+      "index": 146,
+      "body": "that’s the bit i left off. if it cracks we need a return trip. draw a new box called Return with an arrow coming from Door and another going back to Studio.",
+      "edits": [
+        [
+          "add",
+          "Return"
+        ],
+        [
+          "arrow",
+          "Door",
+          "Return"
+        ],
+        [
+          "arrow",
+          "Return",
+          "Studio"
+        ]
+      ]
+    },
+    {
+      "body": "red for Return. make it a triangle too.",
+      "edits": [
+        [
+          "colour",
+          "Return",
+          "red"
+        ],
+        [
+          "shape",
+          "Return",
+          "triangle"
+        ]
+      ]
+    },
+    {
+      "body": "i need something before it goes on the bike. add Wrap, point Studio at Wrap and Wrap at Rack. keep the old straight line as well for stuff that can’t break. what else did you want to know?",
+      "edits": [
+        [
+          "add",
+          "Wrap"
+        ],
+        [
+          "arrow",
+          "Studio",
+          "Wrap"
+        ],
+        [
+          "arrow",
+          "Wrap",
+          "Rack"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 149,
+      "ask": "switch"
+    },
+    {
+      "index": 166,
+      "body": "can you make Studio a blue circle? the wheel there spins a lot better than the back one on the bike.",
+      "edits": [
+        [
+          "shape",
+          "Studio",
+          "circle"
+        ],
+        [
+          "colour",
+          "Studio",
+          "blue"
+        ]
+      ]
+    },
+    {
+      "body": "no actually call it Kiln. Studio covers a lot of stuff that never gets fired.",
+      "edits": [
+        [
+          "rename",
+          "Studio",
+          "Kiln"
+        ]
+      ]
+    },
+    {
+      "body": "put Wheel on there now and connect it to Kiln. and go back to asking me stuff if you like.",
+      "edits": [
+        [
+          "add",
+          "Wheel"
+        ],
+        [
+          "arrow",
+          "Wheel",
+          "Kiln"
+        ]
+      ],
+      "ask": "resume"
+    },
+    {
+      "body": "rather not do that one. got another?",
+      "ask": "switch",
+      "decline": true
+    },
+    {
+      "index": 156,
+      "body": "so add a box for Orders and point it at Wheel. i only start making the mugs when someone's asked for one.",
+      "edits": [
+        [
+          "add",
+          "Orders"
+        ],
+        [
+          "arrow",
+          "Orders",
+          "Wheel"
+        ]
+      ]
+    },
+    {
+      "body": "one last change. i am absolutely at the bottom of the scale for planning ahead, give me 1 there instead. make Orders green while you’re at it.",
+      "edits": [
+        [
+          "colour",
+          "Orders",
+          "green"
+        ]
+      ],
+      "correct": [
+        [
+          "order",
+          1
+        ]
+      ]
+    }
+  ]
+}

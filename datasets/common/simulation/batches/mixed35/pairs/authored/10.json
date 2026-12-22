@@ -1,0 +1,32 @@
+{
+  "parent": "mixed35-10",
+  "turn": 17,
+  "axis": "warmth",
+  "replies": [
+    252,
+    253,
+    254
+  ],
+  "lead": false,
+  "body": "one thing on the map, get a box for Lost and draw a line with the arrow going from Owner to Lost. thats for the pets page on the website",
+  "edits": [
+    [
+      "add",
+      "Lost"
+    ],
+    [
+      "arrow",
+      "Owner",
+      "Lost"
+    ]
+  ],
+  "decline": "im passing on that one ta, promised i wouldnt bring family stuff into the station",
+  "more": "got one thats not about relationships?",
+  "action": "switch",
+  "provisional": {
+    "value": 1,
+    "body": "im about a 1 out of five on warmth in an argument. save that question for me, rememebering one right now.",
+    "more": "i can do another question round the same sort of thing if you want",
+    "action": "continue"
+  }
+}

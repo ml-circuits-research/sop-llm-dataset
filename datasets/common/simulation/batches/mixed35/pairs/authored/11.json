@@ -1,0 +1,28 @@
+{
+  "parent": "mixed35-11",
+  "turn": 9,
+  "axis": "marketing",
+  "replies": [
+    295,
+    296,
+    297
+  ],
+  "lead": true,
+  "body": "Make that yellow Screen a hexagon please, a rectangle is too much like the actual display.",
+  "edits": [
+    [
+      "shape",
+      "Screen",
+      "hexagon"
+    ]
+  ],
+  "decline": "Not one I want to talk about. Skip please.",
+  "more": "Can we stick with these questions about getting work for a bit?",
+  "action": "continue",
+  "provisional": {
+    "value": 3,
+    "body": "Go with 3 out of five for marketing, seems fair. Leave that question up while we fix this and I'll try and remember.",
+    "more": "I might have time for a question that isn't about getting gigs.",
+    "action": "switch"
+  }
+}

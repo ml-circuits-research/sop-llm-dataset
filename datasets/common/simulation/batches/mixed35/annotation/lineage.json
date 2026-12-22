@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "split": "train",
+  "fictional": true,
+  "policyDecisions": 0,
+  "writer": "Codex agent",
+  "blind": {
+    "job": "gpu-ac13f979dd53",
+    "provider": "claude-code",
+    "model": "claude-opus-5-5",
+    "decisions": [
+      {
+        "id": "m35-62",
+        "key": 0,
+        "accepted": true,
+        "intended": "high",
+        "direction": "high"
+      },
+      {
+        "id": "m35-81",
+        "key": 1,
+        "accepted": true,
+        "intended": "low",
+        "direction": "low"
+      },
+      {
+        "id": "m35-27",
+        "key": 2,
+        "accepted": true,
+        "intended": "unknown",
+        "direction": "unknown"
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "file": "attempts/02/votes.json.gz",
+      "rejected": []
+    }
+  ],
+  "files": {
+    "cases.json": "da4048a5c17b220268c490f63e25c5f96c0b782abbe40a6bc9fcec2c2b623964",
+    "intent.json": "c0fb39a421c035ad87608cfbfd35fd56a051c543fb99487b82b8216ac18643d3",
+    "authored/01.json": "0f832821bda5aa258ab8020ca32d2d80c254d79170a4a035a75889f3a9cc2f13",
+    "subscription/inputs.jsonl": "2c7108009ee95d0a5f8febe7462f3d7da1a7022c0b4ea64e5f2980a9a96991b4",
+    "subscription/part-0.jsonl": "de91e222af9aa550c15951ff0dbf45898ba7f37b64ff99a3be8a9a5edf6e8eb9",
+    "attempts/01/01.json.gz": "030d65cf17a196ec4146d8681a8082987ee74b96dadcce6b9259d30ba36eb14a",
+    "attempts/02/01.json.gz": "030d65cf17a196ec4146d8681a8082987ee74b96dadcce6b9259d30ba36eb14a",
+    "attempts/02/votes.json.gz": "db5f2baf1d39f4b97f4fbebdfeb2f6cabfa2510b9f3874291c3cc06b325ccb57",
+    "records.jsonl.gz": "6cfae28611682e3ac973f94b692d2b01496c7be16edbe5e15dae0aee93072b27"
+  },
+  "total": 5
+}

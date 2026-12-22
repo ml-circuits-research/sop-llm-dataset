@@ -1,0 +1,205 @@
+{
+  "id": "mixed35-04",
+  "visitor": "p31-04",
+  "split": "train",
+  "title": "A second life for the spruce",
+  "turns": [
+    {
+      "index": 97,
+      "ask": "continue"
+    },
+    {
+      "index": 91,
+      "body": "On the ferry I work shoulder to shoulder with six other people. My bench at home is the one place that belongs to me. Put a box named Bench in the middle of a fresh diagram and give it a brown finish.",
+      "edits": [
+        [
+          "add",
+          "Bench"
+        ],
+        [
+          "colour",
+          "Bench",
+          "brown"
+        ]
+      ]
+    },
+    {
+      "body": "Actually leave the position wherever it falls. Let’s have two ways into Bench. One from a new box called Salvage and another from a box called Repairs.",
+      "edits": [
+        [
+          "add",
+          "Salvage"
+        ],
+        [
+          "add",
+          "Repairs"
+        ],
+        [
+          "arrow",
+          "Salvage",
+          "Bench"
+        ],
+        [
+          "arrow",
+          "Repairs",
+          "Bench"
+        ]
+      ]
+    },
+    {
+      "body": "Turn Salvage into a green hexagon. I can give you a good example if you’d like to keep asking questions.",
+      "edits": [
+        [
+          "shape",
+          "Salvage",
+          "hexagon"
+        ],
+        [
+          "colour",
+          "Salvage",
+          "green"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 84,
+      "body": "Before Salvage draw Barn, with an arrow running out of it into Salvage. That’s where this particular piece of wood started.",
+      "edits": [
+        [
+          "add",
+          "Barn"
+        ],
+        [
+          "arrow",
+          "Barn",
+          "Salvage"
+        ]
+      ]
+    },
+    {
+      "body": "Would you name that first box Rafters instead? Better to picture the actual beams. Go ahead with the next question.",
+      "edits": [
+        [
+          "rename",
+          "Barn",
+          "Rafters"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 88,
+      "ask": "switch"
+    },
+    {
+      "index": 106,
+      "body": "Which gives us a third input. Add Tools and point it at Bench, and for the sake of accuracy put Blade upstream of Tools, pointing into it.",
+      "edits": [
+        [
+          "add",
+          "Tools"
+        ],
+        [
+          "arrow",
+          "Tools",
+          "Bench"
+        ],
+        [
+          "add",
+          "Blade"
+        ],
+        [
+          "arrow",
+          "Blade",
+          "Tools"
+        ]
+      ]
+    },
+    {
+      "body": "Make Blade small. Half of it is still in the handle of the saw.",
+      "edits": [
+        [
+          "size",
+          "Blade",
+          "small"
+        ]
+      ]
+    },
+    {
+      "body": "There’s no instrument at the far end yet. I’d like an arrow out of Bench to a new node called Violin, and one back the other way for all the times I’ve taken it apart again.",
+      "edits": [
+        [
+          "add",
+          "Violin"
+        ],
+        [
+          "arrow",
+          "Bench",
+          "Violin"
+        ],
+        [
+          "arrow",
+          "Violin",
+          "Bench"
+        ]
+      ]
+    },
+    {
+      "body": "That loop looks about right. Enlarge Violin and colour it gold. And you can steer us away from the workshop with your next question.",
+      "edits": [
+        [
+          "size",
+          "Violin",
+          "large"
+        ],
+        [
+          "colour",
+          "Violin",
+          "gold"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 104,
+      "ask": "switch"
+    },
+    {
+      "index": 93,
+      "body": "That’s why the drawing shouldn’t end in the workshop. Give Violin an outgoing arrow to a box named Player and make Player a circle.",
+      "edits": [
+        [
+          "add",
+          "Player"
+        ],
+        [
+          "arrow",
+          "Violin",
+          "Player"
+        ],
+        [
+          "shape",
+          "Player",
+          "circle"
+        ]
+      ]
+    },
+    {
+      "body": "I’d change my earlier answer about wanting company. If we're talking about time off after a long week, I’m a definite 1 out of five. Put that in place of your earlier estimate. And turn Player blue, the same colour as our ferry.",
+      "edits": [
+        [
+          "colour",
+          "Player",
+          "blue"
+        ]
+      ],
+      "correct": [
+        [
+          "social",
+          1
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "mixed35-02",
+  "turn": 10,
+  "axis": "fairness",
+  "replies": [
+    50,
+    51,
+    52
+  ],
+  "lead": false,
+  "body": "On the drawing, could you add a box named Lobby between us and the audience? I mean an arrow from Lobby to Balcony. I can see the worn carpet from here.",
+  "edits": [
+    [
+      "add",
+      "Lobby"
+    ],
+    [
+      "arrow",
+      "Lobby",
+      "Balcony"
+    ]
+  ],
+  "decline": "That sort of thing can cost someone their job. I'd rather pass on that question.",
+  "more": "What else were you going to ask me about what matters to me?",
+  "action": "continue",
+  "provisional": {
+    "value": 3,
+    "body": "I'm a 3 on fairness if we're scoring it out of five today. Leave that particular question with me a moment, will you?",
+    "more": "I could do with a complete change of subject, if you've another question going.",
+    "action": "switch"
+  }
+}

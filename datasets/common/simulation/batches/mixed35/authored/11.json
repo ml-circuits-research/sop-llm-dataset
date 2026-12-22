@@ -1,0 +1,207 @@
+{
+  "id": "mixed35-11",
+  "visitor": "p31-11",
+  "split": "train",
+  "title": "The back row has to read it",
+  "turns": [
+    {
+      "index": 305,
+      "ask": "continue"
+    },
+    {
+      "index": 281,
+      "body": "Could you show how a line gets up there while we chat? Start a diagram with Score pointing to Text and give Text a document shape.",
+      "edits": [
+        [
+          "add",
+          "Score"
+        ],
+        [
+          "add",
+          "Text"
+        ],
+        [
+          "arrow",
+          "Score",
+          "Text"
+        ],
+        [
+          "shape",
+          "Text",
+          "document"
+        ]
+      ]
+    },
+    {
+      "body": "Hmm no, Text is the file I get from them. Rename it Libretto and make it smaller.",
+      "edits": [
+        [
+          "rename",
+          "Text",
+          "Libretto"
+        ],
+        [
+          "size",
+          "Libretto",
+          "small"
+        ]
+      ]
+    },
+    {
+      "body": "Then I get hold of it. Add a box called Cuts, put arrows into it from both Score and Libretto. Another question?",
+      "edits": [
+        [
+          "add",
+          "Cuts"
+        ],
+        [
+          "arrow",
+          "Score",
+          "Cuts"
+        ],
+        [
+          "arrow",
+          "Libretto",
+          "Cuts"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 284,
+      "body": "Add Proof after Cuts with an arrow. The person doing that used to be me, but anyway, about the other thing.",
+      "edits": [
+        [
+          "add",
+          "Proof"
+        ],
+        [
+          "arrow",
+          "Cuts",
+          "Proof"
+        ]
+      ],
+      "lead": true
+    },
+    {
+      "body": "Put another arrow back from Proof to Cuts. That can go on all afternoon for one joke. Go on with the questions, I've got ages yet.",
+      "edits": [
+        [
+          "arrow",
+          "Proof",
+          "Cuts"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 286,
+      "ask": "switch"
+    },
+    {
+      "body": "Hang on I can show you where this went wrong. Add a box called Booth after Proof, arrow between them, then another arrow from Booth to a new one called Screen.",
+      "edits": [
+        [
+          "add",
+          "Booth"
+        ],
+        [
+          "arrow",
+          "Proof",
+          "Booth"
+        ],
+        [
+          "add",
+          "Screen"
+        ],
+        [
+          "arrow",
+          "Booth",
+          "Screen"
+        ]
+      ]
+    },
+    {
+      "index": 290,
+      "body": "Make Screen bigger please, like it is from the stalls, and yellow. What else were you going to ask?",
+      "edits": [
+        [
+          "size",
+          "Screen",
+          "large"
+        ],
+        [
+          "colour",
+          "Screen",
+          "yellow"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 295,
+      "ask": "switch"
+    },
+    {
+      "index": 298,
+      "body": "The most painful job by a mile is Cuts, can you make it a red diamond?",
+      "edits": [
+        [
+          "shape",
+          "Cuts",
+          "diamond"
+        ],
+        [
+          "colour",
+          "Cuts",
+          "red"
+        ]
+      ]
+    },
+    {
+      "body": "I think you're giving me too much credit on the publicity front. That reel was the only time in years. Put me down as a 2 out of five for marketing. One more before my stop?",
+      "ask": "switch",
+      "correct": [
+        [
+          "marketing",
+          2
+        ]
+      ]
+    },
+    {
+      "index": 302,
+      "body": "So now stick a node called Clock beside the others and draw arrows Score to Clock and Clock to Booth. That little clock is saving my life on the long nights.",
+      "edits": [
+        [
+          "add",
+          "Clock"
+        ],
+        [
+          "arrow",
+          "Score",
+          "Clock"
+        ],
+        [
+          "arrow",
+          "Clock",
+          "Booth"
+        ]
+      ]
+    },
+    {
+      "body": "It's my stop. Make Clock a circle and turn it blue. Let's leave the interview there, thanks.",
+      "edits": [
+        [
+          "shape",
+          "Clock",
+          "circle"
+        ],
+        [
+          "colour",
+          "Clock",
+          "blue"
+        ]
+      ]
+    }
+  ]
+}

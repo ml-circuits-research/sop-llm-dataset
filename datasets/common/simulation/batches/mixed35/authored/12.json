@@ -1,0 +1,196 @@
+{
+  "id": "mixed35-12",
+  "visitor": "p31-12",
+  "split": "train",
+  "title": "Which car is going past the quarry?",
+  "turns": [
+    {
+      "body": "Got a pen? Well, a diagram. I drive a bus and folk seem to think I run the climbing club lifts too. Draw two boxes, Depot and Wall.",
+      "edits": [
+        [
+          "add",
+          "Depot"
+        ],
+        [
+          "add",
+          "Wall"
+        ]
+      ]
+    },
+    {
+      "body": "Do us a blue circle for Depot, that's the pickup, and a green circle for Wall.",
+      "edits": [
+        [
+          "shape",
+          "Depot",
+          "circle"
+        ],
+        [
+          "colour",
+          "Depot",
+          "blue"
+        ],
+        [
+          "shape",
+          "Wall",
+          "circle"
+        ],
+        [
+          "colour",
+          "Wall",
+          "green"
+        ]
+      ]
+    },
+    {
+      "index": 333,
+      "ask": "continue"
+    },
+    {
+      "index": 308,
+      "body": "Draw in the new lay-by stop as a box called Bridge please. Put arrows both Depot to Bridge and Bridge to Wall.",
+      "edits": [
+        [
+          "add",
+          "Bridge"
+        ],
+        [
+          "arrow",
+          "Depot",
+          "Bridge"
+        ],
+        [
+          "arrow",
+          "Bridge",
+          "Wall"
+        ]
+      ]
+    },
+    {
+      "body": "Put in a direct arrow to Wall from Depot as well. A couple of drivers don't fancy that right turn off the bypass. Fire away, what's next?",
+      "edits": [
+        [
+          "arrow",
+          "Depot",
+          "Wall"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 312,
+      "ask": "switch"
+    },
+    {
+      "index": 314,
+      "body": "Add a little box called Cord on its own, I need a reminder to take it out of the locker tonight.",
+      "edits": [
+        [
+          "add",
+          "Cord"
+        ],
+        [
+          "size",
+          "Cord",
+          "small"
+        ]
+      ]
+    },
+    {
+      "body": "I make it sound like I don't lead anything. Take that bit out of my profile for now, I do run the lifts, sort of. Carry on asking though.",
+      "ask": "switch",
+      "correct": [
+        [
+          "lead",
+          null
+        ]
+      ]
+    },
+    {
+      "index": 318,
+      "ask": "resume"
+    },
+    {
+      "body": "Nah leave that one, something else please",
+      "ask": "switch",
+      "decline": true
+    },
+    {
+      "index": 320,
+      "body": "Can I get an arrow back from Wall to Depot? Forgot the return, classic lol.",
+      "edits": [
+        [
+          "arrow",
+          "Wall",
+          "Depot"
+        ]
+      ]
+    },
+    {
+      "body": "Actually the bus lot know it as Base. Change Depot to Base. Back to me for a minute?",
+      "edits": [
+        [
+          "rename",
+          "Depot",
+          "Base"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 324,
+      "body": "One more question if you like.",
+      "ask": "switch"
+    },
+    {
+      "index": 327,
+      "body": "Turn Bridge into a diamond. That's where we decide whether to swerve the wall entirely if it's dry.",
+      "edits": [
+        [
+          "shape",
+          "Bridge",
+          "diamond"
+        ]
+      ]
+    },
+    {
+      "body": "Go on then ask me another while I remember what they call the place.",
+      "ask": "switch"
+    },
+    {
+      "index": 330,
+      "body": "New node Quarry please, arrow from Bridge to Quarry. Colour it green as well.",
+      "edits": [
+        [
+          "add",
+          "Quarry"
+        ],
+        [
+          "arrow",
+          "Bridge",
+          "Quarry"
+        ],
+        [
+          "colour",
+          "Quarry",
+          "green"
+        ]
+      ]
+    },
+    {
+      "body": "Last wee thing, add a return arrow from Quarry to Base and make Base larger so the stragglers know where we meet. Enough about me for today!",
+      "edits": [
+        [
+          "arrow",
+          "Quarry",
+          "Base"
+        ],
+        [
+          "size",
+          "Base",
+          "large"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mixed35-extension-15",
+  "visitor": "p31-06",
+  "split": "train",
+  "title": "One stop on the ride home",
+  "turns": [
+    {
+      "body": "drawing my little bike route. can you make two boxes called Shop and Flat and ask me something while you're at it?",
+      "edits": [
+        [
+          "add",
+          "Shop"
+        ],
+        [
+          "add",
+          "Flat"
+        ]
+      ],
+      "ask": "continue"
+    },
+    {
+      "index": 144,
+      "body": "stick a box called Hardware in there, arrows Shop to Hardware and Hardware to Flat. the guy lives downstairs from me",
+      "edits": [
+        [
+          "add",
+          "Hardware"
+        ],
+        [
+          "arrow",
+          "Shop",
+          "Hardware"
+        ],
+        [
+          "arrow",
+          "Hardware",
+          "Flat"
+        ]
+      ]
+    },
+    {
+      "body": "and a straight arrow Shop to Flat for most days. just leave it at that please",
+      "edits": [
+        [
+          "arrow",
+          "Shop",
+          "Flat"
+        ]
+      ]
+    }
+  ]
+}

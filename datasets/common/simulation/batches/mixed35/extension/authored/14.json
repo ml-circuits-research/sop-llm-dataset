@@ -1,0 +1,71 @@
+{
+  "id": "mixed35-extension-14",
+  "visitor": "p31-14",
+  "split": "train",
+  "title": "A watchmaker I never met",
+  "turns": [
+    {
+      "body": "got five mins, ask me something about myself? im on the till so might take me a sec",
+      "ask": "continue"
+    },
+    {
+      "index": 376,
+      "body": "draw a tiny circle called Screw pointing to a box called Repairs. keep going with the questions",
+      "edits": [
+        [
+          "add",
+          "Screw"
+        ],
+        [
+          "shape",
+          "Screw",
+          "circle"
+        ],
+        [
+          "size",
+          "Screw",
+          "small"
+        ],
+        [
+          "add",
+          "Repairs"
+        ],
+        [
+          "arrow",
+          "Screw",
+          "Repairs"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 368,
+      "body": "add a box called Uncle with an arrow to a new one named Stock then an arrow from Stock into Repairs. make Uncle a star actually, hes been one",
+      "edits": [
+        [
+          "add",
+          "Uncle"
+        ],
+        [
+          "add",
+          "Stock"
+        ],
+        [
+          "arrow",
+          "Uncle",
+          "Stock"
+        ],
+        [
+          "arrow",
+          "Stock",
+          "Repairs"
+        ],
+        [
+          "shape",
+          "Uncle",
+          "star"
+        ]
+      ]
+    }
+  ]
+}

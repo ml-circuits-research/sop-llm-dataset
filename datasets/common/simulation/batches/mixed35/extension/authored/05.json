@@ -1,0 +1,64 @@
+{
+  "id": "mixed35-extension-05",
+  "visitor": "p31-05",
+  "split": "train",
+  "title": "Fifteen minutes of quiet",
+  "turns": [
+    {
+      "body": "Can you put Coffee in a blue circle, then ask me about myself? There's a reason it's first on the list.",
+      "edits": [
+        [
+          "add",
+          "Coffee"
+        ],
+        [
+          "shape",
+          "Coffee",
+          "circle"
+        ],
+        [
+          "colour",
+          "Coffee",
+          "blue"
+        ]
+      ],
+      "ask": "continue"
+    },
+    {
+      "index": 115,
+      "body": "Would you point an arrow from Coffee to a new box called Stage and ask me another?",
+      "edits": [
+        [
+          "add",
+          "Stage"
+        ],
+        [
+          "arrow",
+          "Coffee",
+          "Stage"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 131,
+      "body": "Add a box marked Fog with a line pointing from Fog into Stage please. Make it purple, my favourite lighting cue.",
+      "edits": [
+        [
+          "add",
+          "Fog"
+        ],
+        [
+          "arrow",
+          "Fog",
+          "Stage"
+        ],
+        [
+          "colour",
+          "Fog",
+          "purple"
+        ]
+      ]
+    }
+  ]
+}

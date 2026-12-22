@@ -1,0 +1,468 @@
+{
+  "version": 1,
+  "split": "train",
+  "fictional": true,
+  "policyDecisions": 0,
+  "author": "Codex agent",
+  "parentRecords": "aa88e6558fac70052b307c896e3252ed78e5e84936078c5e100d99d28214625a",
+  "files": {
+    "attempts/01/01.json.gz": "c82ee7b09f2285841be2fc1ea651085a2fe342c7ebecaf9b78b399c12c707f14",
+    "attempts/01/02.json.gz": "2e1d51f70745e68689f8fa2b0d8437fa3e404f4af6a5b2bfe5dbf8b743593873",
+    "attempts/01/03.json.gz": "d04849ee114c1c9cefd80d00ecc15e80b42c11d7e624707ed53321a6290043a6",
+    "attempts/01/04.json.gz": "85f360a1cd295598cf83e756839fc0c1d524fca20a9666cb2653549f9e4c59ed",
+    "attempts/02/05.json.gz": "b3a6a34a8f250ee77ec8b1b57c019437ad9fe1452c7f273c1010c707dad61616",
+    "attempts/02/06.json.gz": "9177ce260e6b6519f6a95b70db8ccce2244a24bb895d4baf0f6d32f1254e2f54",
+    "attempts/02/07.json.gz": "f0304e3edcf564794a09951c42aa7565d8dedeba2c81742433f8006ea872671a",
+    "attempts/02/08.json.gz": "492b8c0b5598028145ab4f4f465af18244cc96da22a99d1d7746299904cf559d",
+    "attempts/03/09.json.gz": "8cebf32cdcdb0892e6a10a778fef7b334a75d34d5f3832464e39cc09c5e06b38",
+    "attempts/03/10.json.gz": "4d3149f197776fb8487742cb9aa0320f9f771e1081fa81c0e7fe9813a32a782b",
+    "attempts/03/11.json.gz": "bdd332ae8710b06468e07f548a28fdd137c53c197afecac82afc69e7794bf8a1",
+    "attempts/04/12.json.gz": "71d476352f45328be65edb87d2f60077b3669faa126938d38699c0e615aa3370",
+    "attempts/04/13.json.gz": "658e28388e3c471f73889e02dca0e733b37066ccb227ea62e2bd453a4566dfb5",
+    "attempts/04/14.json.gz": "ef82b5c26a585c2c67df8a8154d702a91556af6e9d9fe27e710d10b878a603b6",
+    "attempts/05/01.json.gz": "1cfa3a80a82e6ebadd86c259ca67b949e8295ca5f0b4edd958f224cbb5532a6d",
+    "authored/01.json": "eabf1c3cb02e6142a86c7813c957b20fe3ca2483f54827bbb8b653041b81efe0",
+    "authored/02.json": "37e3d2c7f41af46af25af317f9ed5e50ef90f6cba3272b213042f9116805f8e5",
+    "authored/03.json": "11bc5f08f15ce829d6f45b316cb8480ee7138c3f68d2475a7de69498f2174576",
+    "authored/04.json": "fec7b772a309e740d27727cf291f25bbf0df4960f3973cdb70671d5e46eb2b03",
+    "authored/05.json": "213581b29508822b2fc652e76fb87b32cb5ddf9e12b5f44ff690a97323e77ac2",
+    "authored/06.json": "ed8d4e072d0fae83c040dd2243fa5932bf267c32123e40aeb29d6a7dd82def32",
+    "authored/07.json": "563423080b14f8cd99edcf9e2559f4fd1d63a5bc2731079c1103624521d7b951",
+    "authored/08.json": "e5a93892e4921bf1555bc9e669a89a9c9f0fdaf3c7d86a565c6a876e5c08571b",
+    "authored/09.json": "63188e2dbb2152a4c3a227c38dec3933a1c4999197e98528b85d75edd6c888c6",
+    "authored/10.json": "80ab681776480494d99a7c862499c08df3f2839ba46f064668588d6483dcbec9",
+    "authored/11.json": "6544d0546628b2b16013cae0087daf3e970eb172b5f8042280af8448ae320c22",
+    "authored/12.json": "00a1863dfa4bac52d49fa479b45eea9135ab99f99c8c7ee7cf0281eda6f2b368",
+    "authored/13.json": "6b8038601898de8dcca3fc84ec5a8d638f4bcd229a7f660f46633e3b9912a9d2",
+    "authored/14.json": "1ddacc39dab8a65d6cb96272d305b84c84d9d4c430a8af77167508e6e13ade23",
+    "records.jsonl.gz": "9dd6f408bf5327585d29b721ad1956890e763aaf813ef5930337d86c6bb14166"
+  },
+  "attempts": [
+    {
+      "file": "attempts/01/01.json.gz",
+      "body": "ada66a2ddbc4b44c604e24759832190753dfa3d612e8958f18aa0fdd1d12b2e7",
+      "accepted": false,
+      "parent": "mixed35-01",
+      "turn": 12,
+      "preserved": [
+        "mixed35-01-high-ask",
+        "mixed35-01-low-ask",
+        "mixed35-01-unknown-ask"
+      ],
+      "rejected": [
+        {
+          "id": "mixed35-01-drawing",
+          "turn": 0,
+          "error": "Bridge and Pines would overlap."
+        },
+        {
+          "id": "mixed35-01-high",
+          "turn": 0,
+          "error": "Bridge and Pines would overlap."
+        },
+        {
+          "id": "mixed35-01-low",
+          "turn": 0,
+          "error": "Bridge and Pines would overlap."
+        },
+        {
+          "id": "mixed35-01-unknown",
+          "turn": 0,
+          "error": "Bridge and Pines would overlap."
+        },
+        {
+          "id": "mixed35-01-decline",
+          "turn": 0,
+          "error": "Bridge and Pines would overlap."
+        },
+        {
+          "id": "mixed35-01-delayed",
+          "turn": 0,
+          "error": "Bridge and Pines would overlap."
+        }
+      ]
+    },
+    {
+      "file": "attempts/01/02.json.gz",
+      "body": "8590b45b67727e10c440cd51503650e42fb89e31d6eb3b9da0d7b2bbe9939429",
+      "accepted": true,
+      "parent": "mixed35-02",
+      "turn": 10,
+      "preserved": [
+        "mixed35-02-drawing",
+        "mixed35-02-high",
+        "mixed35-02-high-ask",
+        "mixed35-02-low",
+        "mixed35-02-low-ask",
+        "mixed35-02-unknown",
+        "mixed35-02-unknown-ask",
+        "mixed35-02-decline",
+        "mixed35-02-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/01/03.json.gz",
+      "body": "1502b5f2cbcc5b1e96adb055fe37cba3339dda60147ab7feef9b5263fd71c083",
+      "accepted": true,
+      "parent": "mixed35-03",
+      "turn": 11,
+      "preserved": [
+        "mixed35-03-drawing",
+        "mixed35-03-high",
+        "mixed35-03-high-ask",
+        "mixed35-03-low",
+        "mixed35-03-low-ask",
+        "mixed35-03-unknown",
+        "mixed35-03-unknown-ask",
+        "mixed35-03-decline",
+        "mixed35-03-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/01/04.json.gz",
+      "body": "6c5487c97d84b5e0460713f4996649e2f08967baf66237f5724f87a16265779f",
+      "accepted": true,
+      "parent": "mixed35-04",
+      "turn": 6,
+      "preserved": [
+        "mixed35-04-drawing",
+        "mixed35-04-high",
+        "mixed35-04-high-ask",
+        "mixed35-04-low",
+        "mixed35-04-low-ask",
+        "mixed35-04-unknown",
+        "mixed35-04-unknown-ask",
+        "mixed35-04-decline",
+        "mixed35-04-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/02/05.json.gz",
+      "body": "acef8dd3fa59ab7919b7d685412ca881aaf7a6c6678e5ab36fa22186f30a46cc",
+      "accepted": true,
+      "parent": "mixed35-05",
+      "turn": 4,
+      "preserved": [
+        "mixed35-05-drawing",
+        "mixed35-05-high",
+        "mixed35-05-high-ask",
+        "mixed35-05-low",
+        "mixed35-05-low-ask",
+        "mixed35-05-unknown",
+        "mixed35-05-unknown-ask",
+        "mixed35-05-decline",
+        "mixed35-05-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/02/06.json.gz",
+      "body": "6377da3cfa359f54da8bae928d0a53977ab69be0c693c4c0b814163818b97938",
+      "accepted": true,
+      "parent": "mixed35-06",
+      "turn": 7,
+      "preserved": [
+        "mixed35-06-drawing",
+        "mixed35-06-high",
+        "mixed35-06-high-ask",
+        "mixed35-06-low",
+        "mixed35-06-low-ask",
+        "mixed35-06-unknown",
+        "mixed35-06-unknown-ask",
+        "mixed35-06-decline",
+        "mixed35-06-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/02/07.json.gz",
+      "body": "61ba176868901551ea58524d39b821aba68c17d42e654e4701c9379343da8d88",
+      "accepted": true,
+      "parent": "mixed35-07",
+      "turn": 8,
+      "preserved": [
+        "mixed35-07-drawing",
+        "mixed35-07-high",
+        "mixed35-07-high-ask",
+        "mixed35-07-low",
+        "mixed35-07-low-ask",
+        "mixed35-07-unknown",
+        "mixed35-07-unknown-ask",
+        "mixed35-07-decline",
+        "mixed35-07-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/02/08.json.gz",
+      "body": "fee97361f042756e8c36a7c2569ae1b09dfdafbf975e003584f201dd2c417cd7",
+      "accepted": true,
+      "parent": "mixed35-08",
+      "turn": 13,
+      "preserved": [
+        "mixed35-08-drawing",
+        "mixed35-08-high",
+        "mixed35-08-high-ask",
+        "mixed35-08-low",
+        "mixed35-08-low-ask",
+        "mixed35-08-unknown",
+        "mixed35-08-unknown-ask",
+        "mixed35-08-decline",
+        "mixed35-08-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/03/09.json.gz",
+      "body": "9fc31ebdba91f6cd9bfc222b2b15d2be1d56b06b7a5dddc45b934cf073c85b2e",
+      "accepted": true,
+      "parent": "mixed35-09",
+      "turn": 10,
+      "preserved": [
+        "mixed35-09-drawing",
+        "mixed35-09-high",
+        "mixed35-09-high-ask",
+        "mixed35-09-low",
+        "mixed35-09-low-ask",
+        "mixed35-09-unknown",
+        "mixed35-09-unknown-ask",
+        "mixed35-09-decline",
+        "mixed35-09-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/03/10.json.gz",
+      "body": "0ed94934afada6e779b2a831f4e21a133018396d3648688964b010215773e052",
+      "accepted": true,
+      "parent": "mixed35-10",
+      "turn": 17,
+      "preserved": [
+        "mixed35-10-drawing",
+        "mixed35-10-high",
+        "mixed35-10-high-ask",
+        "mixed35-10-low",
+        "mixed35-10-low-ask",
+        "mixed35-10-unknown",
+        "mixed35-10-unknown-ask",
+        "mixed35-10-decline",
+        "mixed35-10-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/03/11.json.gz",
+      "body": "ddc24e30b766727662be95f77a9a6c0f0c7e387faf31a6df7b1f93d925ccc86c",
+      "accepted": true,
+      "parent": "mixed35-11",
+      "turn": 9,
+      "preserved": [
+        "mixed35-11-drawing",
+        "mixed35-11-high",
+        "mixed35-11-high-ask",
+        "mixed35-11-low",
+        "mixed35-11-low-ask",
+        "mixed35-11-unknown",
+        "mixed35-11-unknown-ask",
+        "mixed35-11-decline",
+        "mixed35-11-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/04/12.json.gz",
+      "body": "5c7ed38d210719009c2ecc39f58ac1c376793911114450f66600141e67562df5",
+      "accepted": true,
+      "parent": "mixed35-12",
+      "turn": 13,
+      "preserved": [
+        "mixed35-12-drawing",
+        "mixed35-12-high",
+        "mixed35-12-high-ask",
+        "mixed35-12-low",
+        "mixed35-12-low-ask",
+        "mixed35-12-unknown",
+        "mixed35-12-unknown-ask",
+        "mixed35-12-decline",
+        "mixed35-12-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/04/13.json.gz",
+      "body": "3ca38e9b0018a6a8342c25d9c506a2838a6655eb473a01b0a7942458dfe9ada5",
+      "accepted": true,
+      "parent": "mixed35-13",
+      "turn": 14,
+      "preserved": [
+        "mixed35-13-drawing",
+        "mixed35-13-high",
+        "mixed35-13-high-ask",
+        "mixed35-13-low",
+        "mixed35-13-low-ask",
+        "mixed35-13-unknown",
+        "mixed35-13-unknown-ask",
+        "mixed35-13-decline",
+        "mixed35-13-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/04/14.json.gz",
+      "body": "57ffcc2718ceeec1828a99968922beaad183141336e835cb78e5cc89967c11d1",
+      "accepted": true,
+      "parent": "mixed35-14",
+      "turn": 15,
+      "preserved": [
+        "mixed35-14-drawing",
+        "mixed35-14-high",
+        "mixed35-14-high-ask",
+        "mixed35-14-low",
+        "mixed35-14-low-ask",
+        "mixed35-14-unknown",
+        "mixed35-14-unknown-ask",
+        "mixed35-14-decline",
+        "mixed35-14-delayed"
+      ],
+      "rejected": []
+    },
+    {
+      "file": "attempts/05/01.json.gz",
+      "body": "b5931519b0536d14f1e289f2f948e54d4031ee5c2e854230b54e1004ae1836d7",
+      "accepted": true,
+      "parent": "mixed35-01",
+      "turn": 12,
+      "preserved": [
+        "mixed35-01-drawing",
+        "mixed35-01-high",
+        "mixed35-01-high-ask",
+        "mixed35-01-low",
+        "mixed35-01-low-ask",
+        "mixed35-01-unknown",
+        "mixed35-01-unknown-ask",
+        "mixed35-01-decline",
+        "mixed35-01-delayed"
+      ],
+      "rejected": []
+    }
+  ],
+  "reports": [
+    {
+      "parent": "mixed35-01",
+      "fork": 12,
+      "axis": "execute",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "3dc95269ea29f1533e53e2a4b0d7a5824e3fd8ace9d109824fb336be6d5baa24"
+    },
+    {
+      "parent": "mixed35-02",
+      "fork": 10,
+      "axis": "fairness",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "dc8f7b61ff87029419cd613af98113a6e2fe846f06422aa5b3426bec2a00efec"
+    },
+    {
+      "parent": "mixed35-03",
+      "fork": 11,
+      "axis": "initiative",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "29caa0b355365c21f8fc748209da893186495167776e4f2d5573c2f66cc033e1"
+    },
+    {
+      "parent": "mixed35-04",
+      "fork": 6,
+      "axis": "experiment",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "98d31391b1f6975ca3ca7dba9e105a42ba9d524b6ce5a448239aca4a705895ca"
+    },
+    {
+      "parent": "mixed35-05",
+      "fork": 4,
+      "axis": "operations",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "1f6f9870dbe6c5483ba564a33e47b136b5246c0e391e3e9da4b30dee225f8914"
+    },
+    {
+      "parent": "mixed35-06",
+      "fork": 7,
+      "axis": "persist",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "067a4b7e002735e183448e921bf09d190dff1b335cb9a9bd480510a8c3282ea0"
+    },
+    {
+      "parent": "mixed35-07",
+      "fork": 8,
+      "axis": "craft",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "808a72731d84cd9546b87c7b9a7913b6ef2b540e8df7c8dc925c531fc26838c8"
+    },
+    {
+      "parent": "mixed35-08",
+      "fork": 13,
+      "axis": "execute",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "c46b207c88c994a31b5c0245eeaec20656c02fb22412918741df9ab3d448557d"
+    },
+    {
+      "parent": "mixed35-09",
+      "fork": 10,
+      "axis": "achievement",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "b1f00c9457b6a480336c730868771c1b7628ca1a2c65b77d567db697c2c3c529"
+    },
+    {
+      "parent": "mixed35-10",
+      "fork": 17,
+      "axis": "warmth",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "263319bf225bf3bef925f667e341214ba995315ffcb52790442fbf65e75cdad3"
+    },
+    {
+      "parent": "mixed35-11",
+      "fork": 9,
+      "axis": "marketing",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "13c65a6f29f0d3d35716eed1451fb18dc9714ab4e273399478e2f3744e30e375"
+    },
+    {
+      "parent": "mixed35-12",
+      "fork": 13,
+      "axis": "persist",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "7274eede0d50ee3106fe36d70a02528eb062752c6ee807ab9903f291f93c66ca"
+    },
+    {
+      "parent": "mixed35-13",
+      "fork": 14,
+      "axis": "retention",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "bdc8953aea65b768fa4bf63b54df91138a9c64450db1c8ab9692bb378a04f1fa"
+    },
+    {
+      "parent": "mixed35-14",
+      "fork": 15,
+      "axis": "creative",
+      "branches": 9,
+      "turns": 10,
+      "sharedPrefix": "7ec0d3111452c7e4960e28143f10072f7d48c074f0eff2a572a80c1699052d13"
+    }
+  ],
+  "branches": 126,
+  "total": 140
+}

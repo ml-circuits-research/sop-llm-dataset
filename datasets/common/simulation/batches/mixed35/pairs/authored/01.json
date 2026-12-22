@@ -1,0 +1,38 @@
+{
+  "parent": "mixed35-01",
+  "turn": 12,
+  "axis": "execute",
+  "replies": [
+    25,
+    26,
+    27
+  ],
+  "lead": true,
+  "body": "Shrink Pines first, then make it a green triangle. It’s a dangerous turn and I want a little marker for it.",
+  "edits": [
+    [
+      "size",
+      "Pines",
+      "small"
+    ],
+    [
+      "shape",
+      "Pines",
+      "triangle"
+    ],
+    [
+      "colour",
+      "Pines",
+      "green"
+    ]
+  ],
+  "decline": "I don't fancy talking about projects after all, skip that one.",
+  "more": "If there’s a quick one on the same subject, go on then.",
+  "action": "continue",
+  "provisional": {
+    "value": 5,
+    "body": "Give me 5 out of five for finishing a job. Give me a moment on the story though, I want to keep that question for after the map.",
+    "more": "Right, I’ve a minute more for something about life outside work.",
+    "action": "switch"
+  }
+}

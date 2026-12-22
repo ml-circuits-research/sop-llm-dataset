@@ -1,0 +1,213 @@
+{
+  "id": "mixed35-02",
+  "visitor": "p31-02",
+  "split": "train",
+  "title": "What the cinema keeps",
+  "turns": [
+    {
+      "index": 41,
+      "ask": "continue"
+    },
+    {
+      "index": 34,
+      "ask": "switch"
+    },
+    {
+      "index": 38,
+      "body": "I wonder if we can put the place on paper without losing that. Draw three boxes for Booth, Horns and Screen. Run arrows from Booth to both of the others. The picture and the sound travel separately, you see.",
+      "edits": [
+        [
+          "add",
+          "Booth"
+        ],
+        [
+          "add",
+          "Horns"
+        ],
+        [
+          "add",
+          "Screen"
+        ],
+        [
+          "arrow",
+          "Booth",
+          "Horns"
+        ],
+        [
+          "arrow",
+          "Booth",
+          "Screen"
+        ]
+      ]
+    },
+    {
+      "body": "That’s better. Now give the old Horns a gold colour, and make Screen a touch bigger.",
+      "edits": [
+        [
+          "colour",
+          "Horns",
+          "gold"
+        ],
+        [
+          "size",
+          "Screen",
+          "large"
+        ]
+      ]
+    },
+    {
+      "body": "I’ve left the best seat in the house out of it. Put Balcony in, with arrows coming into it from both Screen and Horns.",
+      "edits": [
+        [
+          "add",
+          "Balcony"
+        ],
+        [
+          "arrow",
+          "Screen",
+          "Balcony"
+        ],
+        [
+          "arrow",
+          "Horns",
+          "Balcony"
+        ]
+      ]
+    },
+    {
+      "body": "Would you turn Balcony into a purple ellipse? That was the colour of those funny old seat covers, or near enough. And go on with the interview, I can talk and look at this at the same time.",
+      "edits": [
+        [
+          "shape",
+          "Balcony",
+          "ellipse"
+        ],
+        [
+          "colour",
+          "Balcony",
+          "purple"
+        ]
+      ],
+      "ask": "resume"
+    },
+    {
+      "body": "Maybe another time. There are a couple of other people tied up in that one and I don’t know how they’d feel about me telling it. Could we change the subject?",
+      "ask": "switch",
+      "decline": true
+    },
+    {
+      "index": 44,
+      "body": "Let’s show what the place looks like on a night like that. Add a second starting point, Stage, and point it straight to Balcony. Those evenings bypass the projection booth altogether.",
+      "edits": [
+        [
+          "add",
+          "Stage"
+        ],
+        [
+          "arrow",
+          "Stage",
+          "Balcony"
+        ]
+      ]
+    },
+    {
+      "body": "Oh, and add Mill. An arrow from Mill into Stage would be a nice little credit to the place the set came from.",
+      "edits": [
+        [
+          "add",
+          "Mill"
+        ],
+        [
+          "arrow",
+          "Mill",
+          "Stage"
+        ]
+      ]
+    },
+    {
+      "body": "Make Stage a red star. Is there something else you wanted to ask?",
+      "edits": [
+        [
+          "shape",
+          "Stage",
+          "star"
+        ],
+        [
+          "colour",
+          "Stage",
+          "red"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 50,
+      "ask": "switch"
+    },
+    {
+      "index": 54,
+      "body": "So between the picture and the sound I’ve forgotten the one thing that keeps us open. Please draw Tickets with an arrow to Balcony. Then another one from Tickets to our new box called Repairs. That’s where the spare pound is supposed to go.",
+      "edits": [
+        [
+          "add",
+          "Tickets"
+        ],
+        [
+          "add",
+          "Repairs"
+        ],
+        [
+          "arrow",
+          "Tickets",
+          "Balcony"
+        ],
+        [
+          "arrow",
+          "Tickets",
+          "Repairs"
+        ]
+      ]
+    },
+    {
+      "body": "Call that last one Maintenance instead. Repairs makes me think of the night the roof leaked into row D.",
+      "edits": [
+        [
+          "rename",
+          "Repairs",
+          "Maintenance"
+        ]
+      ]
+    },
+    {
+      "body": "Use green for Maintenance and put an arrow back from there to Booth. We still need a lamp for the spare projector.",
+      "edits": [
+        [
+          "colour",
+          "Maintenance",
+          "green"
+        ],
+        [
+          "arrow",
+          "Maintenance",
+          "Booth"
+        ]
+      ]
+    },
+    {
+      "body": "One correction to my answers. I said I wasn’t much good at getting people behind an idea. We did just get half the street to turn up with paintbrushes, so I’d change that to a 3 out of five. While you’re there, make the Tickets box a diamond.",
+      "edits": [
+        [
+          "shape",
+          "Tickets",
+          "diamond"
+        ]
+      ],
+      "correct": [
+        [
+          "enterprise",
+          3
+        ]
+      ]
+    }
+  ]
+}

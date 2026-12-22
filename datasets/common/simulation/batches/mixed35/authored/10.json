@@ -1,0 +1,230 @@
+{
+  "id": "mixed35-10",
+  "visitor": "p31-10",
+  "split": "train",
+  "title": "From a caller to the owner of a missing dog",
+  "turns": [
+    {
+      "body": "got a pen? our radio station needs a map for the weekend volunteers. show a new box Caller with an arrow to Desk and then Desk to Air. that’s the bit where we read something out.",
+      "edits": [
+        [
+          "add",
+          "Caller"
+        ],
+        [
+          "add",
+          "Desk"
+        ],
+        [
+          "add",
+          "Air"
+        ],
+        [
+          "arrow",
+          "Caller",
+          "Desk"
+        ],
+        [
+          "arrow",
+          "Desk",
+          "Air"
+        ]
+      ]
+    },
+    {
+      "body": "Desk wants to be a diamond. we do turn people down sometimes believe it or not",
+      "edits": [
+        [
+          "shape",
+          "Desk",
+          "diamond"
+        ]
+      ]
+    },
+    {
+      "body": "make the diamond orange cheers",
+      "edits": [
+        [
+          "colour",
+          "Desk",
+          "orange"
+        ]
+      ]
+    },
+    {
+      "index": 277,
+      "ask": "continue"
+    },
+    {
+      "index": 273,
+      "body": "if someone sees the dog we want them ringing in again. add a box Listeners after Air with a line out to it, then a line from Listeners back to Desk.",
+      "edits": [
+        [
+          "add",
+          "Listeners"
+        ],
+        [
+          "arrow",
+          "Air",
+          "Listeners"
+        ],
+        [
+          "arrow",
+          "Listeners",
+          "Desk"
+        ]
+      ]
+    },
+    {
+      "body": "make Air red. little reminder the mic's live. ask away if you like",
+      "edits": [
+        [
+          "colour",
+          "Air",
+          "red"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 257,
+      "ask": "switch"
+    },
+    {
+      "index": 271,
+      "body": "can you stick Marie on the drawing? whenever the line goes dead Desk gets on to her. draw it that way round. and stick a star on Marie, i mean make that her shape.",
+      "edits": [
+        [
+          "add",
+          "Marie"
+        ],
+        [
+          "arrow",
+          "Desk",
+          "Marie"
+        ],
+        [
+          "shape",
+          "Marie",
+          "star"
+        ]
+      ]
+    },
+    {
+      "body": "she'll want it pink. go on then another question",
+      "edits": [
+        [
+          "colour",
+          "Marie",
+          "pink"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 264,
+      "ask": "switch"
+    },
+    {
+      "body": "hold that thought. we need a box called Van. add it and link Van to Desk, i come straight in after a job.",
+      "edits": [
+        [
+          "add",
+          "Van"
+        ],
+        [
+          "arrow",
+          "Van",
+          "Desk"
+        ]
+      ]
+    },
+    {
+      "index": 262,
+      "body": "could you give Van a bigger box? takes up half the street anyway.",
+      "edits": [
+        [
+          "size",
+          "Van",
+          "large"
+        ]
+      ]
+    },
+    {
+      "body": "there’s a thank you call to make once a dog turns up. from Desk draw an arrow to a new box Owner, then from Owner back to Caller. ask me another while i get the kettle on.",
+      "edits": [
+        [
+          "add",
+          "Owner"
+        ],
+        [
+          "arrow",
+          "Desk",
+          "Owner"
+        ],
+        [
+          "arrow",
+          "Owner",
+          "Caller"
+        ]
+      ],
+      "ask": "resume"
+    },
+    {
+      "body": "i’d sooner leave that alone. just make Owner green for the happy ending.",
+      "edits": [
+        [
+          "colour",
+          "Owner",
+          "green"
+        ]
+      ],
+      "decline": true
+    },
+    {
+      "body": "rename Caller to Neighbour. sounds a bit kinder.",
+      "edits": [
+        [
+          "rename",
+          "Caller",
+          "Neighbour"
+        ]
+      ]
+    },
+    {
+      "body": "give Neighbour a circle. right i’m back, anything you want to ask about something else?",
+      "edits": [
+        [
+          "shape",
+          "Neighbour",
+          "circle"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 259,
+      "ask": "switch"
+    },
+    {
+      "index": 253,
+      "body": "right, bell's gone. can you do one last thing? put a big box called Callout on the map, arrow going from Callout to Van. then i’m off.",
+      "edits": [
+        [
+          "add",
+          "Callout"
+        ],
+        [
+          "size",
+          "Callout",
+          "large"
+        ],
+        [
+          "arrow",
+          "Callout",
+          "Van"
+        ]
+      ]
+    }
+  ]
+}

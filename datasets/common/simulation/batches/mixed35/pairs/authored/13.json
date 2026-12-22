@@ -1,0 +1,33 @@
+{
+  "parent": "mixed35-13",
+  "turn": 14,
+  "axis": "retention",
+  "replies": [
+    357,
+    358,
+    359
+  ],
+  "lead": true,
+  "body": "before i forget, turn Photos into a document and give it a purple border, i mean colour the Photos node purple.",
+  "edits": [
+    [
+      "shape",
+      "Photos",
+      "document"
+    ],
+    [
+      "colour",
+      "Photos",
+      "purple"
+    ]
+  ],
+  "decline": "i'd rather not answer that actually, too many people involved",
+  "more": "you can squeeze another one in if we change the subject!",
+  "action": "switch",
+  "provisional": {
+    "value": 4,
+    "body": "put a 4 out of five down for keeping adopters happy. can you hold my place on that question? i've got to think who was last.",
+    "more": "let's go back to the business questions for a bit",
+    "action": "resume"
+  }
+}

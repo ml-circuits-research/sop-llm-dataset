@@ -1,0 +1,74 @@
+{
+  "id": "mixed35-extension-01",
+  "visitor": "p31-01",
+  "split": "train",
+  "title": "Two afternoons in town",
+  "turns": [
+    {
+      "body": "Can we have a chat while I work out my weekend? Put Saturday and Sunday on the page as two separate boxes and ask me a question to get me started.",
+      "edits": [
+        [
+          "add",
+          "Saturday"
+        ],
+        [
+          "add",
+          "Sunday"
+        ]
+      ],
+      "ask": "continue"
+    },
+    {
+      "index": 1,
+      "body": "Put down Studio with an arrow from Saturday into it. Go on, ask me something else.",
+      "edits": [
+        [
+          "add",
+          "Studio"
+        ],
+        [
+          "arrow",
+          "Saturday",
+          "Studio"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 20,
+      "body": "That’s where Sunday goes. Add a circle called Race with an arrow coming over from Sunday. What else would you like to know?",
+      "edits": [
+        [
+          "add",
+          "Race"
+        ],
+        [
+          "shape",
+          "Race",
+          "circle"
+        ],
+        [
+          "arrow",
+          "Sunday",
+          "Race"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 10,
+      "body": "Put her on the drawing as well, I promised her a mug. Add a box called Pat and connect Studio to Pat.",
+      "edits": [
+        [
+          "add",
+          "Pat"
+        ],
+        [
+          "arrow",
+          "Studio",
+          "Pat"
+        ]
+      ]
+    }
+  ]
+}

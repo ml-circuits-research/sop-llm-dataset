@@ -1,0 +1,33 @@
+{
+  "parent": "mixed35-07",
+  "turn": 8,
+  "axis": "craft",
+  "replies": [
+    187,
+    188,
+    189
+  ],
+  "lead": false,
+  "body": "On that menu drawing, can we turn Egg into an ellipse and add an arrow from Egg into Crew? They've finally agreed to have it soft boiled.",
+  "edits": [
+    [
+      "shape",
+      "Egg",
+      "ellipse"
+    ],
+    [
+      "arrow",
+      "Egg",
+      "Crew"
+    ]
+  ],
+  "decline": "Let's leave that one out, I'd be giving away the family secrets.",
+  "more": "Got one more about the work side? I'm on a roll here.",
+  "action": "continue",
+  "provisional": {
+    "value": 4,
+    "body": "I'm a 4 out of five on the hands-on skill side. Can I leave the question open while I think of a good example?",
+    "more": "Go on then, ask me about something a little further from the galley.",
+    "action": "switch"
+  }
+}

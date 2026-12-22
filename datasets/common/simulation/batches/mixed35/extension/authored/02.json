@@ -1,0 +1,79 @@
+{
+  "id": "mixed35-extension-02",
+  "visitor": "p31-02",
+  "split": "train",
+  "title": "Where the money went",
+  "turns": [
+    {
+      "body": "I'm waiting on a call from the committee. Could you interview me a bit while I wait?",
+      "ask": "continue"
+    },
+    {
+      "index": 29,
+      "body": "Mind putting a diagram together for the committee? Start with a box for Bracing pointing at one named Booth. I'm happy to keep talking.",
+      "edits": [
+        [
+          "add",
+          "Bracing"
+        ],
+        [
+          "add",
+          "Booth"
+        ],
+        [
+          "arrow",
+          "Bracing",
+          "Booth"
+        ]
+      ],
+      "ask": "switch"
+    },
+    {
+      "index": 53,
+      "ask": "switch"
+    },
+    {
+      "index": 47,
+      "body": "That reminds me, add two boxes for Lease and Mail with an arrow from each to a new box named File. It's the other half of my report.",
+      "edits": [
+        [
+          "add",
+          "Lease"
+        ],
+        [
+          "add",
+          "Mail"
+        ],
+        [
+          "add",
+          "File"
+        ],
+        [
+          "arrow",
+          "Lease",
+          "File"
+        ],
+        [
+          "arrow",
+          "Mail",
+          "File"
+        ]
+      ]
+    },
+    {
+      "body": "Make File a document and point Booth at File too. That should cover us on all the work the landlord needed to see.",
+      "edits": [
+        [
+          "shape",
+          "File",
+          "document"
+        ],
+        [
+          "arrow",
+          "Booth",
+          "File"
+        ]
+      ]
+    }
+  ]
+}
