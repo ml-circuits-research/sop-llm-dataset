@@ -1,0 +1,45 @@
+{
+  "campaign": "sources38",
+  "plans": "9758ea1cd9639e3723ac645b4dd9429d4e5abc6437d97e2395c063f5739b14be",
+  "jobs": "bff8d446ff24e0c25d8000a84fb61140e63fb525a94d2da808dcbef2246f6ec7",
+  "parts": [
+    {
+      "part": 0,
+      "sha256": "ba02c809e49bf4ca75530f8ea91511cb8cdfaeef9638b1cd8569b3c39b9110c1",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 1,
+      "sha256": "9ee9d8f66fda85046e8c2a2f7326de653af8792b4f06cf7266876e1cce462144",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 2,
+      "sha256": "5fbc3735f668dbb86703e309327d7121c27934999c7f007dfc58666d9701d2dc",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 3,
+      "sha256": "28d6c93f4bd0383065559a4664b5b338ad39756441a21ad5b95a7ea13e73025d",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 4,
+      "sha256": "9d13963eda1ac22853b15b94aa7cab06dc2a8db7b7bf172f82e162a1cda02f4a",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 5,
+      "sha256": "c766229bd63cf49ac90c9a542e67ebf6d1cf4cf3fbd87c6ebe38754b481be895",
+      "transport": "original",
+      "missing": []
+    }
+  ],
+  "total": 120,
+  "unavailable": 0
+}

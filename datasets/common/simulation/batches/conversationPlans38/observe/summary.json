@@ -1,0 +1,3277 @@
+{
+  "kind": "observe",
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "inputs": "723d5f5daa7a2bc02de12dc3d2832832d69b2ecacc7100eb57cd67a662c2d8d2",
+  "archive": "4270527d1f7ce457f28dea6fabe0b44806a84e24cdb2da07ad0734c08f82830e",
+  "total": {
+    "id": "all",
+    "n": 2160,
+    "admitted": 1989,
+    "committed": 1989,
+    "withUnreachablePointer": 0,
+    "silentCommits": 0,
+    "shapes": 1989,
+    "texts": 1989,
+    "failures": {
+      "binding Expected one current score span, found 0": 9,
+      "source Missing authored visitor message": 147,
+      "soplang-nlu Cannot read committed reply \"A colleague started copying the way I name my files, apparently, which I only found out by accident. Anyone who works wit": 1,
+      "soplang-nlu Cannot read committed reply \"After a long week I skipped my cousin's party and hiked alone instead. My social energy is a 1, so I usually send a gift ": 1,
+      "soplang-nlu Cannot read committed reply \"When two friends in my book club fell out over which title to pick, I mostly told each of them straight what I thought ra": 1,
+      "soplang-nlu Cannot read committed reply \"so yeah, the garden project at the community centre, someone else pitched it and handed me a list, and I just did my bit ": 1,
+      "soplang-nlu Cannot read committed reply \"ok so we were halfway through the launch week and honestly the shipping part felt good but so did the messy early sketche": 1,
+      "soplang-nlu Cannot read committed reply \"Hanoi. I'd braced for chaos and found it oddly calm at six in the morning, people doing tai chi by the lake before the sc": 1,
+      "soplang-nlu Cannot read committed reply \"Friends ask me to help them move, assemble furniture, that sort of thing, and I nearly always show up. Helping would rate": 1,
+      "soplang-nlu Cannot read committed reply \"so the client calls, furious the brochures came out the wrong blue, and I just apologised and reprinted half the run. Han": 1,
+      "soplang-nlu Cannot read committed reply \"I remember a hill climb on a borrowed bike last spring, lungs burning, and honestly loving it for about ten minutes. But ": 1,
+      "soplang-nlu Cannot read committed reply \"When I picked a flat, I thought mostly about price. When I thought about taking a job abroad, all I could think about was": 1,
+      "soplang-nlu Cannot read committed reply \"At a community meeting I got a few people keen on a tool library, but that was rare. Normally I'm the one quietly sorting": 1,
+      "soplang-nlu Cannot read committed reply \"Honestly, last month a coworker got passed over and I stayed quiet because the person promoted had simply outperformed he": 1,
+      "soplang-nlu Cannot read committed reply \"At a camping trip this summer, the tents were half up and everyone was arguing, so I split us into pairs and gave each a ": 1,
+      "soplang-nlu Cannot read committed reply \"I've run the Saturday repair table at our library for six years, fixing lamps and toasters for strangers, and the small s": 1,
+      "soplang-nlu Cannot read committed reply \"In a meeting last month a junior colleague's idea got credited to her manager, and I said out loud whose idea it was. Any": 1
+    }
+  },
+  "empty": [],
+  "rows": [
+    {
+      "id": "observe.lead.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.lead.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.lead.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.lead.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"At a camping trip this summer, the tents were half up and everyone was arguing, so I split us into pairs and gave each a ": 1
+      }
+    },
+    {
+      "id": "observe.lead.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.team.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.team.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.team.3",
+      "n": 8,
+      "admitted": 5,
+      "committed": 5,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 5,
+      "texts": 5,
+      "failures": {
+        "source Missing authored visitor message": 3
+      }
+    },
+    {
+      "id": "observe.team.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.team.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.craft.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "binding Expected one current score span, found 0": 1
+      }
+    },
+    {
+      "id": "observe.craft.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.craft.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.craft.4",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.craft.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.execute.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.execute.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.execute.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"ok so we were halfway through the launch week and honestly the shipping part felt good but so did the messy early sketche": 1
+      }
+    },
+    {
+      "id": "observe.execute.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.execute.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.mentor.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.mentor.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"A colleague started copying the way I name my files, apparently, which I only found out by accident. Anyone who works wit": 1
+      }
+    },
+    {
+      "id": "observe.mentor.3",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "binding Expected one current score span, found 0": 1,
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.mentor.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.mentor.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.adaptive.1",
+      "n": 8,
+      "admitted": 5,
+      "committed": 5,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 5,
+      "texts": 5,
+      "failures": {
+        "source Missing authored visitor message": 3
+      }
+    },
+    {
+      "id": "observe.adaptive.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.adaptive.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.adaptive.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.adaptive.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.mediate.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.mediate.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"When two friends in my book club fell out over which title to pick, I mostly told each of them straight what I thought ra": 1
+      }
+    },
+    {
+      "id": "observe.mediate.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.mediate.4",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.mediate.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.social.1",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"After a long week I skipped my cousin's party and hiked alone instead. My social energy is a 1, so I usually send a gift ": 1,
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.social.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.social.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.social.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.social.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.warmth.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.warmth.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.warmth.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.warmth.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.warmth.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.order.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.order.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.order.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "binding Expected one current score span, found 0": 1
+      }
+    },
+    {
+      "id": "observe.order.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.order.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.steady.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.steady.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.steady.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.steady.4",
+      "n": 8,
+      "admitted": 5,
+      "committed": 5,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 5,
+      "texts": 5,
+      "failures": {
+        "source Missing authored visitor message": 3
+      }
+    },
+    {
+      "id": "observe.steady.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.open.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.open.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.open.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.open.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.open.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.practical.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.practical.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.practical.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.practical.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.practical.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.inquiry.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.inquiry.2",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.inquiry.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.inquiry.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.inquiry.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.creative.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.creative.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.creative.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.creative.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.creative.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.helping.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.helping.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.helping.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.helping.4",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"Friends ask me to help them move, assemble furniture, that sort of thing, and I nearly always show up. Helping would rate": 1,
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.helping.5",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.enterprise.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.enterprise.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"At a community meeting I got a few people keen on a tool library, but that was rare. Normally I'm the one quietly sorting": 1
+      }
+    },
+    {
+      "id": "observe.enterprise.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.enterprise.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.enterprise.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.systems.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.systems.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.systems.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.systems.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.systems.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.movement.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.movement.2",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 1,
+        "soplang-nlu Cannot read committed reply \"I remember a hill climb on a borrowed bike last spring, lungs burning, and honestly loving it for about ten minutes. But ": 1
+      }
+    },
+    {
+      "id": "observe.movement.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.movement.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.movement.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.nature.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.nature.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.nature.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.nature.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.nature.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.travel.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.travel.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.travel.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.travel.4",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.travel.5",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"Hanoi. I'd braced for chaos and found it oddly calm at six in the morning, people doing tai chi by the lake before the sc": 1,
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.initiative.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"so yeah, the garden project at the community centre, someone else pitched it and handed me a list, and I just did my bit ": 1
+      }
+    },
+    {
+      "id": "observe.initiative.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.initiative.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.initiative.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.initiative.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "binding Expected one current score span, found 0": 1
+      }
+    },
+    {
+      "id": "observe.risk.1",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.risk.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.risk.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.risk.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.risk.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.experiment.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.experiment.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.experiment.3",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.experiment.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.experiment.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.opportunity.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.opportunity.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.opportunity.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.opportunity.4",
+      "n": 8,
+      "admitted": 5,
+      "committed": 5,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 5,
+      "texts": 5,
+      "failures": {
+        "source Missing authored visitor message": 3
+      }
+    },
+    {
+      "id": "observe.opportunity.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.persist.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.persist.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.persist.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.persist.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.persist.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.resource.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.resource.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.resource.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.resource.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.resource.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.sales.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.sales.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.sales.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.sales.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.sales.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.money.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.money.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.money.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.money.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.money.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.people.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.people.2",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.people.3",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.people.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.people.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.product.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.product.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.product.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.product.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.product.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.operations.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.operations.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.operations.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.operations.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.operations.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.marketing.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.marketing.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.marketing.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.marketing.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.marketing.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.retention.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.retention.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.retention.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"so the client calls, furious the brochures came out the wrong blue, and I just apologised and reprinted half the run. Han": 1
+      }
+    },
+    {
+      "id": "observe.retention.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.retention.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.autonomy.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "binding Expected one current score span, found 0": 1
+      }
+    },
+    {
+      "id": "observe.autonomy.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.autonomy.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.autonomy.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.autonomy.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.care.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.care.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.care.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.care.4",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"When I picked a flat, I thought mostly about price. When I thought about taking a job abroad, all I could think about was": 1,
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.care.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.fairness.1",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 1,
+        "soplang-nlu Cannot read committed reply \"Honestly, last month a coworker got passed over and I stayed quiet because the person promoted had simply outperformed he": 1
+      }
+    },
+    {
+      "id": "observe.fairness.2",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.fairness.3",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.fairness.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"In a meeting last month a junior colleague's idea got credited to her manager, and I said out loud whose idea it was. Any": 1
+      }
+    },
+    {
+      "id": "observe.fairness.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.security.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.security.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.security.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.security.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.security.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.achievement.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.achievement.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.achievement.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.achievement.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.achievement.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.purpose.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.purpose.2",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.purpose.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.purpose.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.purpose.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"I've run the Saturday repair table at our library for six years, fixing lamps and toasters for strangers, and the small s": 1
+      }
+    },
+    {
+      "id": "observe.agency.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.agency.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.agency.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.agency.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.agency.5",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.trust.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.trust.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.trust.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.trust.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.trust.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.optimism.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.optimism.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.optimism.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.optimism.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.optimism.5",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.perspective.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.perspective.2",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.perspective.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.perspective.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.perspective.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.community.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.community.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.community.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.community.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.community.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.horizon.1",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.horizon.2",
+      "n": 8,
+      "admitted": 4,
+      "committed": 4,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 4,
+      "texts": 4,
+      "failures": {
+        "source Missing authored visitor message": 4
+      }
+    },
+    {
+      "id": "observe.horizon.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.horizon.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.horizon.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.reading.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.reading.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.reading.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.reading.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.reading.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.arts.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.arts.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.arts.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.arts.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.arts.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.science.1",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.science.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.science.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.science.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.science.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.humanities.1",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.humanities.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.humanities.3",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.humanities.4",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.humanities.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "binding Expected one current score span, found 0": 1
+      }
+    },
+    {
+      "id": "observe.learning.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.learning.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.learning.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.learning.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.learning.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.languages.1",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 1,
+        "binding Expected one current score span, found 0": 1
+      }
+    },
+    {
+      "id": "observe.languages.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.languages.3",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.languages.4",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "binding Expected one current score span, found 0": 1,
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.languages.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "binding Expected one current score span, found 0": 1
+      }
+    },
+    {
+      "id": "observe.media.1",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.media.2",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.media.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.media.4",
+      "n": 8,
+      "admitted": 5,
+      "committed": 5,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 5,
+      "texts": 5,
+      "failures": {
+        "source Missing authored visitor message": 3
+      }
+    },
+    {
+      "id": "observe.media.5",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.reasoning.1",
+      "n": 8,
+      "admitted": 6,
+      "committed": 6,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 6,
+      "texts": 6,
+      "failures": {
+        "source Missing authored visitor message": 2
+      }
+    },
+    {
+      "id": "observe.reasoning.2",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.reasoning.3",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    },
+    {
+      "id": "observe.reasoning.4",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "observe.reasoning.5",
+      "n": 8,
+      "admitted": 7,
+      "committed": 7,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 7,
+      "failures": {
+        "source Missing authored visitor message": 1
+      }
+    }
+  ]
+}

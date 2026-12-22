@@ -1,0 +1,156 @@
+{
+  "kind": "knowledge",
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "inputs": "592409ab69b2f6b2b3c8e16f115b3895f5d9128f4d7c55aa1b5b5d4f8aac35d0",
+  "archive": "bdefc28fcb80d0e1e5916ecf631da67f8dd9b883782303a9921a85c73b9d689a",
+  "total": {
+    "id": "all",
+    "n": 120,
+    "admitted": 118,
+    "committed": 118,
+    "withUnreachablePointer": 0,
+    "silentCommits": 0,
+    "shapes": 114,
+    "texts": 118,
+    "failures": {
+      "step No evidence for that field and direction": 2
+    }
+  },
+  "empty": [],
+  "rows": [
+    {
+      "id": "knowledge.basics.kb.next.out",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.general.kb.legs.value",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.general.kb.eats.out",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.general.kb.eats.in",
+      "n": 10,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {
+        "step No evidence for that field and direction": 2
+      }
+    },
+    {
+      "id": "knowledge.general.kb.habitat.in",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.general.kb.habitat.value",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.general.kb.sound.value",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 9,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.general.kb.baby.value",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.places.kb.population.value",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.places.kb.capital.out",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.places.kb.capital.in",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 10,
+      "failures": {}
+    },
+    {
+      "id": "knowledge.places.kb.country.out",
+      "n": 10,
+      "admitted": 10,
+      "committed": 10,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 10,
+      "texts": 10,
+      "failures": {}
+    }
+  ]
+}

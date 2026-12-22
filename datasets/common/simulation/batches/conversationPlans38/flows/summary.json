@@ -1,0 +1,141 @@
+{
+  "kind": "plans",
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "inputs": "0f7e5369eb5b8b4146bba6d71707122da535e32dac2adb9a0bce66e3ed704c23",
+  "archive": "adef827e9bbb503aadaaf14b82bbdc6510a28623a8751193e72caec72896c6f4",
+  "total": {
+    "id": "all",
+    "n": 120,
+    "admitted": 120,
+    "committed": 120,
+    "withUnreachablePointer": 0,
+    "silentCommits": 0,
+    "shapes": 117,
+    "texts": 120,
+    "failures": {}
+  },
+  "empty": [],
+  "rows": [
+    {
+      "id": "open",
+      "n": 48,
+      "admitted": 48,
+      "committed": 48,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 48,
+      "texts": 48,
+      "failures": {}
+    },
+    {
+      "id": "mixed.to",
+      "n": 4,
+      "admitted": 4,
+      "committed": 4,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 4,
+      "texts": 4,
+      "failures": {}
+    },
+    {
+      "id": "mixed.from",
+      "n": 4,
+      "admitted": 4,
+      "committed": 4,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 4,
+      "texts": 4,
+      "failures": {}
+    },
+    {
+      "id": "clarify.which",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "clarify.target",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "clarify.name",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "clarify.data",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "clarify.link.to",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "clarify.link.from",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 7,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "clarify.cancel",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    },
+    {
+      "id": "clarify.pair",
+      "n": 8,
+      "admitted": 8,
+      "committed": 8,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 8,
+      "texts": 8,
+      "failures": {}
+    }
+  ]
+}
