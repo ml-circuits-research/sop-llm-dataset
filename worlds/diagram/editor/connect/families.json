@@ -1,0 +1,7 @@
+{
+  "tool": {
+    "purpose": "Give one drawing operation two explicit references to the current input and atomically create the directed edge after both endpoints resolve.",
+    "alternatives": "draw-arrow requires two bound node handles. draw-find returns an observation that still requires a later decision. Both stay in the menu for object-based edits and clarification.",
+    "owners": ["drawing"]
+  }
+}
