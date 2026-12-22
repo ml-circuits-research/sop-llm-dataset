@@ -1,0 +1,52 @@
+{
+  "split": "train",
+  "order": [
+    "infer",
+    "neutral",
+    "refusal"
+  ],
+  "sourceRoot": "datasets/common/simulation/batches",
+  "sources": {
+    "infer": {
+      "path": "conversationPlans38/infer/records.jsonl.gz",
+      "sha256": "da8640b1208223a792f475a7f829f033c431a0e38bbfc5b21d2c8268cf9c2dfd",
+      "admitted": 2118,
+      "axes": 54
+    },
+    "neutral": {
+      "path": "conversationPlans38/neutral/records.jsonl.gz",
+      "sha256": "bece450b983a84ba50429ed33e546a47f6fa809b457df2826c1020b37b997b51",
+      "admitted": 1720,
+      "axes": 54
+    },
+    "refusal": {
+      "path": "conversationPlans38/refusal/records.jsonl.gz",
+      "sha256": "356fcafcc3f9f6498ea395f87b256100d80d8a26ab8909ba30b729c5e93d6f41",
+      "admitted": 432,
+      "axes": 54
+    },
+    "returns": {
+      "path": "conversationPlans38/returns/records.jsonl.gz",
+      "sha256": "e80f56f006fd0ff4e284347d4b07b449f2b565851d2f137f873e0818f7dbe798",
+      "admitted": 429,
+      "axes": 54
+    }
+  },
+  "seed": 731,
+  "donorTurn": 3,
+  "visitorTurns": [
+    0,
+    1
+  ],
+  "supervisedTurns": [
+    2
+  ],
+  "assignments": 4270,
+  "distinctDrawings": 429,
+  "distinctDrawingReplies": 282,
+  "donorFrequency": {
+    "9": 20,
+    "10": 409
+  },
+  "assignmentsSha256": "b4c398bac94c0745aa03132db0be2fac5176050080eaceb91e93f66dca98a24d"
+}
