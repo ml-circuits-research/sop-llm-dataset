@@ -28,6 +28,8 @@
 @draw.outcome.revision core.slot of=draw.outcome key=revision kind=ref to=draw.revision required=true present=true
 @draw.outcome.status core.slot of=draw.outcome key=status enum=changed enum=found enum=missing enum=ambiguous enum=conflict enum=valid enum=invalid required=true present=true
 @draw.outcome.object core.slot of=draw.outcome key=object kind=ref to=draw.object many=true
+# A lookup can give one space-separated list of matching attributes per object, in object order.
+@draw.outcome.basis core.slot of=draw.outcome key=basis kind=string many=true
 @draw.outcome.problem core.slot of=draw.outcome key=problem kind=ref to=draw.issue
 @draw.outcome.issue core.slot of=draw.outcome key=issue kind=string many=true
 
