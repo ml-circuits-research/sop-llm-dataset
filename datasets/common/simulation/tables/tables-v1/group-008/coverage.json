@@ -1,0 +1,148 @@
+{
+  "batch": "group-008",
+  "split": "train",
+  "policyDecisions": false,
+  "answers": 432,
+  "failed": [],
+  "recovered": [
+    {
+      "visitor": "table-002",
+      "missingHints": [
+        "lead",
+        "team",
+        "execute",
+        "warmth",
+        "initiative",
+        "experiment",
+        "sales",
+        "people",
+        "marketing",
+        "care",
+        "fairness",
+        "agency",
+        "perspective"
+      ]
+    }
+  ],
+  "reader": "3310b72d34daadd14fa9f4dc6c38006c5b00b9418e73202d8cd44f0a07766a3a",
+  "lengths": {
+    "high": {
+      "total": 104,
+      "words": 4789,
+      "short": 26,
+      "medium": 52,
+      "long": 26,
+      "matched": 104
+    },
+    "low": {
+      "total": 104,
+      "words": 4687,
+      "short": 25,
+      "medium": 53,
+      "long": 26,
+      "matched": 103
+    },
+    "unspecified": {
+      "total": 224,
+      "words": 9967,
+      "short": 54,
+      "medium": 112,
+      "long": 58,
+      "matched": 224
+    }
+  },
+  "assigned": {
+    "matched": 179,
+    "missed": 19,
+    "opposite": 9,
+    "readError": 1
+  },
+  "unassigned": {
+    "unexpected": 133,
+    "noDirection": 91
+  },
+  "secondary": {
+    "matched": 202,
+    "unexpected": 321,
+    "opposite": 94
+  },
+  "byLength": {
+    "medium": {
+      "matched": 94,
+      "unexpected": 61,
+      "noDirection": 51,
+      "opposite": 7,
+      "missed": 3,
+      "readError": 1
+    },
+    "long": {
+      "unexpected": 46,
+      "matched": 48,
+      "noDirection": 12,
+      "opposite": 2,
+      "missed": 2
+    },
+    "short": {
+      "missed": 14,
+      "matched": 37,
+      "unexpected": 26,
+      "noDirection": 28
+    }
+  },
+  "byVisitor": {
+    "table-001": {
+      "matched": 22,
+      "unexpected": 11,
+      "noDirection": 15,
+      "missed": 5,
+      "opposite": 1
+    },
+    "table-004": {
+      "matched": 22,
+      "unexpected": 22,
+      "noDirection": 8,
+      "missed": 2
+    },
+    "table-002": {
+      "unexpected": 17,
+      "matched": 27,
+      "noDirection": 9,
+      "missed": 1
+    },
+    "table-006": {
+      "unexpected": 15,
+      "noDirection": 11,
+      "matched": 26,
+      "missed": 2
+    },
+    "table-008": {
+      "matched": 22,
+      "unexpected": 17,
+      "noDirection": 13,
+      "opposite": 1,
+      "missed": 1
+    },
+    "table-007": {
+      "unexpected": 16,
+      "matched": 18,
+      "noDirection": 14,
+      "opposite": 3,
+      "missed": 3
+    },
+    "table-005": {
+      "missed": 2,
+      "unexpected": 16,
+      "noDirection": 10,
+      "matched": 23,
+      "opposite": 2,
+      "readError": 1
+    },
+    "table-003": {
+      "matched": 19,
+      "unexpected": 19,
+      "noDirection": 11,
+      "opposite": 2,
+      "missed": 3
+    }
+  }
+}
