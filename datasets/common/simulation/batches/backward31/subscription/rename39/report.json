@@ -1,0 +1,272 @@
+{
+  "witnesses": "ef17c1537bdd7144e9dd24f15b9e91413b7925af1819331cef7ed595dc77737d",
+  "counts": {
+    "all": {
+      "requests": 800,
+      "read": 700,
+      "whole": 659,
+      "everyPartOnly": 41,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 659
+    },
+    "words/3": {
+      "requests": 100,
+      "read": 94,
+      "whole": 85,
+      "everyPartOnly": 9,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 85
+    },
+    "quoted/true": {
+      "requests": 400,
+      "read": 354,
+      "whole": 329,
+      "everyPartOnly": 25,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 329
+    },
+    "reference/name": {
+      "requests": 160,
+      "read": 136,
+      "whole": 121,
+      "everyPartOnly": 15,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 121
+    },
+    "size/4": {
+      "requests": 160,
+      "read": 137,
+      "whole": 124,
+      "everyPartOnly": 13,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 124
+    },
+    "phrase/3/true": {
+      "requests": 52,
+      "read": 50,
+      "whole": 47,
+      "everyPartOnly": 3,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 47
+    },
+    "theme/travel": {
+      "requests": 200,
+      "read": 178,
+      "whole": 168,
+      "everyPartOnly": 10,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 168
+    },
+    "words/2": {
+      "requests": 600,
+      "read": 517,
+      "whole": 490,
+      "everyPartOnly": 27,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 490
+    },
+    "quoted/false": {
+      "requests": 400,
+      "read": 346,
+      "whole": 330,
+      "everyPartOnly": 16,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 330
+    },
+    "phrase/2/false": {
+      "requests": 304,
+      "read": 261,
+      "whole": 253,
+      "everyPartOnly": 8,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 253
+    },
+    "phrase/2/true": {
+      "requests": 296,
+      "read": 256,
+      "whole": 237,
+      "everyPartOnly": 19,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 237
+    },
+    "words/4": {
+      "requests": 100,
+      "read": 89,
+      "whole": 84,
+      "everyPartOnly": 5,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 84
+    },
+    "phrase/4/true": {
+      "requests": 52,
+      "read": 48,
+      "whole": 45,
+      "everyPartOnly": 3,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 45
+    },
+    "theme/design": {
+      "requests": 200,
+      "read": 168,
+      "whole": 158,
+      "everyPartOnly": 10,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 158
+    },
+    "phrase/3/false": {
+      "requests": 48,
+      "read": 44,
+      "whole": 38,
+      "everyPartOnly": 6,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 38
+    },
+    "phrase/4/false": {
+      "requests": 48,
+      "read": 41,
+      "whole": 39,
+      "everyPartOnly": 2,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 39
+    },
+    "theme/operations": {
+      "requests": 200,
+      "read": 180,
+      "whole": 171,
+      "everyPartOnly": 9,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 171
+    },
+    "theme/research": {
+      "requests": 200,
+      "read": 174,
+      "whole": 162,
+      "everyPartOnly": 12,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 162
+    },
+    "reference/long-name": {
+      "requests": 160,
+      "read": 140,
+      "whole": 132,
+      "everyPartOnly": 8,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 132
+    },
+    "reference/colour": {
+      "requests": 160,
+      "read": 139,
+      "whole": 131,
+      "everyPartOnly": 8,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 131
+    },
+    "reference/shape": {
+      "requests": 160,
+      "read": 143,
+      "whole": 137,
+      "everyPartOnly": 6,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 137
+    },
+    "reference/position": {
+      "requests": 160,
+      "read": 142,
+      "whole": 138,
+      "everyPartOnly": 4,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 138
+    },
+    "size/5": {
+      "requests": 160,
+      "read": 145,
+      "whole": 139,
+      "everyPartOnly": 6,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 139
+    },
+    "size/6": {
+      "requests": 160,
+      "read": 143,
+      "whole": 135,
+      "everyPartOnly": 8,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 135
+    },
+    "size/8": {
+      "requests": 160,
+      "read": 140,
+      "whole": 133,
+      "everyPartOnly": 7,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 133
+    },
+    "size/10": {
+      "requests": 160,
+      "read": 135,
+      "whole": 128,
+      "everyPartOnly": 7,
+      "somePartOnly": 0,
+      "noCandidate": 0,
+      "accepted": 128
+    }
+  },
+  "sources": {
+    "syntax.nominal": 659
+  },
+  "errors": {
+    "Unreachable pointer tool.draw-rename.name": 41,
+    "draft or reading": 100
+  },
+  "exposure": {
+    "texts": 659,
+    "repeated": 5
+  },
+  "admissions": {
+    "3": 1,
+    "4": 4,
+    "5": 11,
+    "6": 24,
+    "7": 39,
+    "8": 21
+  },
+  "diversity": {
+    "3": 1,
+    "4": 4,
+    "5": 14,
+    "6": 28,
+    "7": 37,
+    "8": 16
+  },
+  "hashes": {
+    "groups.jsonl": "86b28e5856c884703770cfb5fd867af9b9f959b976d7c2b242bd34fb5726be0d",
+    "accepted.jsonl": "320d53dce8d2c1abbf86903c26bc4dbb3dc62214251a3aba6d452feb0fe45f24",
+    "failed.jsonl": "ce7f4c5f0bd43c5e5e1cf2a45d217de450072096fe0b80232dc462f867bc2dab",
+    "replay.jsonl": "1a40f2e1379e80b2dc5440868a272965c73fff239badf0e768f09701295e8277"
+  }
+}
