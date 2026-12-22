@@ -1,0 +1,22 @@
+{
+  "campaign": "multishort38",
+  "plans": "18893868523310d91e4d1e0c6534af10544c431796bf4292620de7b69f98b1ba",
+  "jobs": "4ec3c52402bf03c4abb37842f47c46ba89971c1e643604532709bffd62a76295",
+  "parts": [
+    {
+      "part": 0,
+      "sha256": "a8e1df5762d9b893ce0416ebd1a1debece67a45798fcc74dacf008a00d5f876b",
+      "transport": "one complete JSON line with all assigned keys",
+      "missing": [],
+      "error": "Unexpected non-whitespace character after JSON at position 184 (line 3 column 1)"
+    },
+    {
+      "part": 1,
+      "sha256": "b7ba7d8576f10ee5710178ec3169b7e04e86360eadd1fc54e228b40c2860a8fa",
+      "transport": "original",
+      "missing": []
+    }
+  ],
+  "total": 20,
+  "unavailable": 0
+}

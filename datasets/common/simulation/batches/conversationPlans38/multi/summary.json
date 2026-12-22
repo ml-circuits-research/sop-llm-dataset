@@ -1,0 +1,86 @@
+{
+  "kind": "multi",
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "inputs": "af575290956d4b9a396ea026da36eae82894066574ba6dfc7434e28b3164106e",
+  "archive": "9ffbbf30fe24ea7493c60bf8a888aff5359c4fa0b846515fb58f69dc1009336a",
+  "total": {
+    "id": "all",
+    "n": 1971,
+    "admitted": 1826,
+    "committed": 1826,
+    "withUnreachablePointer": 0,
+    "silentCommits": 0,
+    "shapes": 1826,
+    "texts": 1826,
+    "failures": {
+      "source Missing authored visitor message": 126,
+      "soplang-nlu Cannot read committed reply \"Being decent at everything office. Spreadsheets, plants, printers, lunch orders. Never interviewed anyone though, last ti": 1,
+      "soplang-nlu Cannot read committed reply \"Mostly English, but Welsh for homesickness, hiraeth. Never travelled much, I stay round here. Fixed the van alone, but th": 1,
+      "soplang-nlu Cannot read committed reply \"At the charity fundraiser I kept thinking of a Stoic line about controlling only your own effort, which mattered because ": 1,
+      "soplang-nlu Cannot read committed reply \"Honestly, ten years out. I signed up for the museum rota to see if I'd like curating long term, trying a shift before com": 1,
+      "soplang-nlu Cannot read committed reply \"When I decided to test whether I could do a hundred burpees a day for a month in my living room, timing each set and draw": 1,
+      "soplang-nlu Cannot read committed reply \"Hmm, there's a word at home for that tired-happy feeling after visiting family, but I only really speak English, so I can": 1,
+      "soplang-nlu Cannot read committed reply \"Visiting my aunt, I kept thinking about the old Stoic habit of writing down each evening what you finished that day, whic": 1,
+      "soplang-nlu Cannot read committed reply \"My cousin once said I'm the friend you call when you need something done without supervision. They ask me to proofread ap": 1,
+      "soplang-nlu Cannot read committed reply \"Well, the garage sale, I guess, though my sister half suggested it. Once I'd decided, I labelled every box, priced everyt": 1,
+      "soplang-nlu Cannot read committed reply \"Whenever I hear that Nina Simone record my first client played on loop while we stumbled through a meeting where I fought": 1,
+      "soplang-nlu Cannot read committed reply \"Honestly? The car park behind the reservoir where I taught my nephew to drive. I'd rather be home with a puzzle most days": 1,
+      "soplang-nlu Cannot read committed reply \"While trialling a meal delivery service I wondered why certain packaging stays cold, which led me to papers on insulation": 1,
+      "soplang-nlu Cannot read committed reply \"I saw a chart showing why our video calls lag between Lisbon and Toronto, packet routing and all that, and went deep into": 1,
+      "soplang-nlu Cannot read committed reply \"My aunt once said, 'Nobody complains, they just stop eating it.' After a family barbecue my sauce was untouched, so I ask": 1,
+      "soplang-nlu Cannot read committed reply \"A couple of mates, not a crowd. After my first awkward client, two friends were bickering over dinner and I ended up gent": 1,
+      "soplang-nlu Cannot read committed reply \"A short interview with a letterpress printer, and also a radio play I half-prefer. She'd lost her lease and just rebuilt ": 1,
+      "soplang-nlu Cannot read committed reply \"Hm, last month, when Sam got blamed for the app idea our friend group fought over. Partly she'd earned credit, partly it ": 1,
+      "soplang-nlu Cannot read committed reply \"While helping my friend haul boxes we had a documentary about two feuding fishermen playing in the background, and I kept": 1,
+      "soplang-nlu Cannot read committed reply \"While we were cutting our film I kept rewatching an interview with a sound engineer who'd launched his own gear and expla": 1
+    }
+  },
+  "empty": [],
+  "rows": [
+    {
+      "id": "multi.pair",
+      "n": 1431,
+      "admitted": 1325,
+      "committed": 1325,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 1325,
+      "texts": 1325,
+      "failures": {
+        "source Missing authored visitor message": 92,
+        "soplang-nlu Cannot read committed reply \"Being decent at everything office. Spreadsheets, plants, printers, lunch orders. Never interviewed anyone though, last ti": 1,
+        "soplang-nlu Cannot read committed reply \"At the charity fundraiser I kept thinking of a Stoic line about controlling only your own effort, which mattered because ": 1,
+        "soplang-nlu Cannot read committed reply \"When I decided to test whether I could do a hundred burpees a day for a month in my living room, timing each set and draw": 1,
+        "soplang-nlu Cannot read committed reply \"Hmm, there's a word at home for that tired-happy feeling after visiting family, but I only really speak English, so I can": 1,
+        "soplang-nlu Cannot read committed reply \"Visiting my aunt, I kept thinking about the old Stoic habit of writing down each evening what you finished that day, whic": 1,
+        "soplang-nlu Cannot read committed reply \"My cousin once said I'm the friend you call when you need something done without supervision. They ask me to proofread ap": 1,
+        "soplang-nlu Cannot read committed reply \"Well, the garage sale, I guess, though my sister half suggested it. Once I'd decided, I labelled every box, priced everyt": 1,
+        "soplang-nlu Cannot read committed reply \"Whenever I hear that Nina Simone record my first client played on loop while we stumbled through a meeting where I fought": 1,
+        "soplang-nlu Cannot read committed reply \"Honestly? The car park behind the reservoir where I taught my nephew to drive. I'd rather be home with a puzzle most days": 1,
+        "soplang-nlu Cannot read committed reply \"While trialling a meal delivery service I wondered why certain packaging stays cold, which led me to papers on insulation": 1,
+        "soplang-nlu Cannot read committed reply \"A couple of mates, not a crowd. After my first awkward client, two friends were bickering over dinner and I ended up gent": 1,
+        "soplang-nlu Cannot read committed reply \"Hm, last month, when Sam got blamed for the app idea our friend group fought over. Partly she'd earned credit, partly it ": 1,
+        "soplang-nlu Cannot read committed reply \"While helping my friend haul boxes we had a documentary about two feuding fishermen playing in the background, and I kept": 1,
+        "soplang-nlu Cannot read committed reply \"While we were cutting our film I kept rewatching an interview with a sound engineer who'd launched his own gear and expla": 1
+      }
+    },
+    {
+      "id": "multi.triple",
+      "n": 540,
+      "admitted": 501,
+      "committed": 501,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 501,
+      "texts": 501,
+      "failures": {
+        "source Missing authored visitor message": 34,
+        "soplang-nlu Cannot read committed reply \"Mostly English, but Welsh for homesickness, hiraeth. Never travelled much, I stay round here. Fixed the van alone, but th": 1,
+        "soplang-nlu Cannot read committed reply \"Honestly, ten years out. I signed up for the museum rota to see if I'd like curating long term, trying a shift before com": 1,
+        "soplang-nlu Cannot read committed reply \"I saw a chart showing why our video calls lag between Lisbon and Toronto, packet routing and all that, and went deep into": 1,
+        "soplang-nlu Cannot read committed reply \"My aunt once said, 'Nobody complains, they just stop eating it.' After a family barbecue my sauce was untouched, so I ask": 1,
+        "soplang-nlu Cannot read committed reply \"A short interview with a letterpress printer, and also a radio play I half-prefer. She'd lost her lease and just rebuilt ": 1
+      }
+    }
+  ]
+}

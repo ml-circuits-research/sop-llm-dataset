@@ -1,0 +1,75 @@
+{
+  "campaign": "multifill38",
+  "plans": "384f5b143b81f6d657a1078ce85d4d53733709bc4d8f3ba64ea8a8ea6a0efdba",
+  "jobs": "b505e96f61720cc6c84900275b7bae246fbcbeb3339c91e4095c42b38e15cd3d",
+  "parts": [
+    {
+      "part": 0,
+      "sha256": "55d8ee3bfa0053feb86fe885a3b8820bd44404dd8cb10ae6569521f82dfcc597",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 1,
+      "sha256": "3ca61fbc0e9a49ce2ab5568b9ed45adaab3f055fd99cdf048c21c1d5a1663b6f",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 2,
+      "sha256": "bf8e55972a5d345673ef11b2db2dbe48cccfe3f114d28f50f809ee8b16d91344",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 3,
+      "sha256": "7bd70c06ecd8ff9b585f05db3fcfefca3fc4f551f7a779adf64943a8e46bb775",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 4,
+      "sha256": "3b54431df41ac9fd7da49cae8bafacfdf362deff27ccad6967786b814d8d12c6",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 5,
+      "sha256": "1025773a88a6718685146763528962c3395d825fac120764b328b6cccc287329",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 6,
+      "sha256": "6235f4099340d316c51bc292fc31b905192d9971534bfbbbabb19df93743d747",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 7,
+      "sha256": "a0d5b54e05d5d1f667c8a61ecc7b2a6774f3c555bec6ef769f3a0177849a1a96",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 8,
+      "sha256": "3af8bd4b9e6d8f8aa5756fc5039e3cf510fb1649d00cc1972e9e9fb67621a6ac",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 9,
+      "sha256": "75181e4c46763827370345c5cad07cf776e4cd65a4837c1f5e4d0b06da28c847",
+      "transport": "original",
+      "missing": []
+    },
+    {
+      "part": 10,
+      "sha256": "4f64f6e1a4c40ed02960d7ef1321309248e54e62a6b7a5a774dc8f34165f4422",
+      "transport": "original",
+      "missing": []
+    }
+  ],
+  "total": 126,
+  "unavailable": 0
+}
