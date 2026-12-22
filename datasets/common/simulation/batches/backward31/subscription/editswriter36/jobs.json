@@ -1,0 +1,149 @@
+[
+  {
+    "task": "editsreader36-0",
+    "pworker": "gpu-9e9143ebb464",
+    "role": "author",
+    "exit": 0,
+    "log": "9c0283cff7c2a6830e75ccadeffeb631330c057f6e2278ff49ca5495bdb8f3a5"
+  },
+  {
+    "task": "editsreader36-1",
+    "pworker": "gpu-19b1d9730451",
+    "role": "author",
+    "exit": 0,
+    "log": "d500c7685e5301df59d82596022fb36ecff01c1b380e25d494331b982cefaafc"
+  },
+  {
+    "task": "editsreader36-2",
+    "pworker": "gpu-8a7da18d1c6d",
+    "role": "author",
+    "exit": 0,
+    "log": "0a7ec00cc89784d6de5bead5f5cf3120ba00fbbfcb2b315686f79fa7e23bc74c"
+  },
+  {
+    "task": "editsreader36-3",
+    "pworker": "gpu-b1ba3a6c2cde",
+    "role": "author",
+    "exit": 0,
+    "log": "79234092e58b6c963d6efb79b9f5bdb6add0883941e1263c5155f3656b7c6339"
+  },
+  {
+    "task": "editsreader37-0",
+    "pworker": "gpu-f39352e0de02",
+    "role": "author",
+    "exit": 0,
+    "log": "26ed5f4a27bf5279c1f78421d3b19099f30a5bc1cf893f589dbbfabf241de456"
+  },
+  {
+    "task": "editsreader37-1",
+    "pworker": "gpu-bb1a05a7dd84",
+    "role": "author",
+    "exit": 0,
+    "log": "4969b473bdb745031cb139741b9785e005f09c92e376b799c6a5d08a55532f93"
+  },
+  {
+    "task": "editsreader37-2",
+    "pworker": "gpu-141064359748",
+    "role": "author",
+    "exit": 0,
+    "log": "2ff3041bf76ba90f3da17fed2080206a91b569c8d8c736d68b66c408bffdb8e5"
+  },
+  {
+    "task": "editsreader37-3",
+    "pworker": "gpu-3770cf868ceb",
+    "role": "author",
+    "exit": 0,
+    "log": "d1b8914fc758fb3e820fcb9273e54480dda6f81eaf5d1d4ca7e290e53d6ab0c3"
+  },
+  {
+    "task": "editswriter36-0",
+    "pworker": "gpu-94a147105846",
+    "role": "author",
+    "exit": 0,
+    "log": "2b9c1106960169ab8188d7cb1ffc55ab2615afe6e3e4256eae50658769da6e31"
+  },
+  {
+    "task": "editswriter36-1",
+    "pworker": "gpu-ef0a47884055",
+    "role": "author",
+    "exit": 0,
+    "log": "0f3bbb15ea4ca646001ace2f0645c8c26625073764ce5c664defd923921b194e"
+  },
+  {
+    "task": "editswriter36-2",
+    "pworker": "gpu-28abb6dd6c0f",
+    "role": "author",
+    "exit": 0,
+    "log": "df03767cec51c9a78742787d2f829a6a985cb1f80a4d81e5811ecd71acd543a2"
+  },
+  {
+    "task": "editswriter36-3",
+    "pworker": "gpu-37f91391f942",
+    "role": "author",
+    "exit": 0,
+    "log": "2afc6f723368b54d34ff5f99039de31bf5a91577cf7b2911dcb60c0704a315d6"
+  },
+  {
+    "task": "editswriter37-0",
+    "pworker": "gpu-4cfdaa1107d9",
+    "role": "author",
+    "exit": 0,
+    "log": "3e4a7510a1badd1c9d67953265fd0fe72b976c567248c57b06d03e8abe835f48"
+  },
+  {
+    "task": "editswriter37-1",
+    "pworker": "gpu-aa379cb8d6e9",
+    "role": "author",
+    "exit": 0,
+    "log": "4fc95506f2b5810f966a3b461296c11c5505f96e3e57e82e1e3350c37b49a8ee"
+  },
+  {
+    "task": "editswriter37-2",
+    "pworker": "gpu-44c66eba1a2c",
+    "role": "author",
+    "exit": 0,
+    "log": "3f8b333b4a759604a4d61c4334894a6fd1daa01ce85d5ec41bcb9c73ba4b0c0b"
+  },
+  {
+    "task": "editswriter37-3",
+    "pworker": "gpu-7d34edc8a038",
+    "role": "author",
+    "exit": 0,
+    "log": "da723d7603c96c93528abb0a33586243495694a49266d5e5d567cf157a3f52d9"
+  },
+  {
+    "task": "verify-36-check",
+    "pworker": "gpu-b6152aa15070",
+    "role": "job",
+    "exit": 0,
+    "log": "ac2b1b6ef2a671208955ba39533203bb701a4ec941a6a8d69c524fe6e73a4130"
+  },
+  {
+    "task": "verify-36",
+    "pworker": "gpu-a37368c6b07b",
+    "role": "job",
+    "exit": 0,
+    "log": "ac2b1b6ef2a671208955ba39533203bb701a4ec941a6a8d69c524fe6e73a4130"
+  },
+  {
+    "task": "verify-37-check",
+    "pworker": "gpu-20631bf0faf0",
+    "role": "job",
+    "exit": 0,
+    "log": "489b46077234dfacddafc9d20fc2ac0c779d06a8d321b754e946d661bb03d1e9"
+  },
+  {
+    "task": "verify-37",
+    "pworker": "gpu-b5f505f92dfc",
+    "role": "job",
+    "exit": 0,
+    "log": "489b46077234dfacddafc9d20fc2ac0c779d06a8d321b754e946d661bb03d1e9"
+  },
+  {
+    "task": "shapeaudit",
+    "pworker": "gpu-aa38bbf61e1f",
+    "role": "job",
+    "exit": 0,
+    "log": "9c63d6f5f7a4ad1766d32315689f645f603a7a3b6a0d70cf1ac5d5b88bbf94f0"
+  }
+]
