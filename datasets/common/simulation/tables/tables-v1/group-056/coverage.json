@@ -1,0 +1,244 @@
+{
+  "batch": "group-056",
+  "split": "train",
+  "policyDecisions": false,
+  "answers": 1080,
+  "failed": [],
+  "recovered": [
+    {
+      "visitor": "table-048",
+      "missingHints": [
+        "craft",
+        "warmth",
+        "creative",
+        "systems",
+        "experiment",
+        "resource",
+        "people",
+        "marketing",
+        "care",
+        "trust",
+        "community",
+        "arts",
+        "learning"
+      ]
+    },
+    {
+      "visitor": "table-053",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "order",
+          "extra": "order"
+        }
+      ]
+    },
+    {
+      "visitor": "table-055",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "reading",
+          "extra": "reading"
+        }
+      ]
+    }
+  ],
+  "reader": "40445f84cfacd2dac0a08a09701cf61bc5b31084791fbda514873828586aba88",
+  "lengths": {
+    "low": {
+      "total": 252,
+      "words": 11698,
+      "short": 57,
+      "medium": 132,
+      "long": 63,
+      "matched": 246
+    },
+    "unspecified": {
+      "total": 576,
+      "words": 25487,
+      "short": 143,
+      "medium": 293,
+      "long": 140,
+      "matched": 571
+    },
+    "high": {
+      "total": 252,
+      "words": 11852,
+      "short": 59,
+      "medium": 130,
+      "long": 63,
+      "matched": 248
+    }
+  },
+  "assigned": {
+    "missed": 32,
+    "matched": 456,
+    "opposite": 16
+  },
+  "unassigned": {
+    "noDirection": 454,
+    "unexpected": 122
+  },
+  "secondary": {
+    "matched": 494,
+    "unexpected": 629,
+    "opposite": 192
+  },
+  "byLength": {
+    "medium": {
+      "missed": 12,
+      "matched": 243,
+      "noDirection": 232,
+      "unexpected": 61,
+      "opposite": 7
+    },
+    "long": {
+      "matched": 116,
+      "noDirection": 102,
+      "unexpected": 38,
+      "opposite": 5,
+      "missed": 5
+    },
+    "short": {
+      "opposite": 4,
+      "matched": 97,
+      "noDirection": 120,
+      "unexpected": 23,
+      "missed": 15
+    }
+  },
+  "byVisitor": {
+    "table-043": {
+      "missed": 1,
+      "unexpected": 4,
+      "matched": 26,
+      "noDirection": 22,
+      "opposite": 1
+    },
+    "table-040": {
+      "matched": 23,
+      "unexpected": 7,
+      "noDirection": 23,
+      "missed": 1
+    },
+    "table-049": {
+      "matched": 22,
+      "noDirection": 24,
+      "opposite": 1,
+      "missed": 1,
+      "unexpected": 6
+    },
+    "table-052": {
+      "noDirection": 25,
+      "opposite": 1,
+      "unexpected": 5,
+      "matched": 22,
+      "missed": 1
+    },
+    "table-044": {
+      "matched": 27,
+      "unexpected": 11,
+      "noDirection": 15,
+      "opposite": 1
+    },
+    "table-053": {
+      "opposite": 2,
+      "matched": 19,
+      "noDirection": 22,
+      "unexpected": 8,
+      "missed": 3
+    },
+    "table-055": {
+      "matched": 25,
+      "noDirection": 23,
+      "unexpected": 3,
+      "missed": 3
+    },
+    "table-039": {
+      "noDirection": 21,
+      "matched": 24,
+      "unexpected": 9
+    },
+    "table-045": {
+      "noDirection": 23,
+      "matched": 21,
+      "unexpected": 7,
+      "opposite": 2,
+      "missed": 1
+    },
+    "table-050": {
+      "noDirection": 24,
+      "matched": 20,
+      "unexpected": 6,
+      "missed": 3,
+      "opposite": 1
+    },
+    "table-037": {
+      "matched": 25,
+      "noDirection": 21,
+      "unexpected": 5,
+      "missed": 2,
+      "opposite": 1
+    },
+    "table-047": {
+      "noDirection": 25,
+      "matched": 21,
+      "missed": 2,
+      "unexpected": 5,
+      "opposite": 1
+    },
+    "table-056": {
+      "matched": 25,
+      "opposite": 1,
+      "noDirection": 22,
+      "unexpected": 4,
+      "missed": 2
+    },
+    "table-038": {
+      "matched": 27,
+      "missed": 1,
+      "noDirection": 21,
+      "unexpected": 5
+    },
+    "table-046": {
+      "unexpected": 7,
+      "noDirection": 23,
+      "matched": 22,
+      "missed": 2
+    },
+    "table-048": {
+      "noDirection": 23,
+      "matched": 20,
+      "unexpected": 7,
+      "missed": 3,
+      "opposite": 1
+    },
+    "table-054": {
+      "unexpected": 6,
+      "noDirection": 24,
+      "matched": 22,
+      "opposite": 1,
+      "missed": 1
+    },
+    "table-041": {
+      "noDirection": 25,
+      "matched": 21,
+      "unexpected": 5,
+      "missed": 2,
+      "opposite": 1
+    },
+    "table-042": {
+      "noDirection": 24,
+      "matched": 21,
+      "unexpected": 6,
+      "missed": 3
+    },
+    "table-051": {
+      "noDirection": 24,
+      "matched": 23,
+      "opposite": 1,
+      "unexpected": 6
+    }
+  }
+}

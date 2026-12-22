@@ -1,0 +1,4930 @@
+{
+  "batch": "group-056",
+  "split": "train",
+  "policyDecisions": false,
+  "mode": "verified",
+  "reader": "job-c520a74f49e3",
+  "confirmation": "job-2c8b3827a2ec",
+  "inputs": "897b1c82ad2c9fdb01da3dac8956da96a34d4b2f4cad735c24d378728b5464c1",
+  "orderedAnswers": "7d9ad8e3ad8b451a39a1ae0774b91381d37c03c86e800c026b48bc359a675f01",
+  "lengths": {
+    "low": {
+      "total": 252,
+      "words": 11698,
+      "short": 57,
+      "medium": 132,
+      "long": 63,
+      "matched": 246
+    },
+    "unspecified": {
+      "total": 576,
+      "words": 25487,
+      "short": 143,
+      "medium": 293,
+      "long": 140,
+      "matched": 571
+    },
+    "high": {
+      "total": 252,
+      "words": 11852,
+      "short": 59,
+      "medium": 130,
+      "long": 63,
+      "matched": 248
+    }
+  },
+  "labels": {
+    "replies": 1080,
+    "complete": 576,
+    "incomplete": 504,
+    "empty": 299,
+    "solProposals": 1909,
+    "confirmed": 1358,
+    "dropped": 30,
+    "correctedStrength": 74,
+    "directions": {
+      "1": 22,
+      "2": 317,
+      "4": 961,
+      "5": 58
+    },
+    "primary": {
+      "unexpressedPrimary": 32,
+      "sheetAndSOL": 456,
+      "bothAbstain": 422,
+      "oppositeToSheet": 16,
+      "opusOnly": 23,
+      "solOnly": 70,
+      "bothReaders": 48,
+      "visitorConflict": 12,
+      "opposite": 1
+    },
+    "secondary": {
+      "sheetAndSOL": 494,
+      "solOnly": 227,
+      "bothReaders": 360,
+      "oppositeToSheet": 192,
+      "visitorConflict": 40,
+      "opposite": 2
+    },
+    "byReasonBeforeConflicts": {
+      "unexpressedPrimary": 32,
+      "sheetAndSOL": 950,
+      "solOnly": 310,
+      "bothAbstain": 429,
+      "bothReaders": 438,
+      "oppositeToSheet": 208,
+      "opusOnly": 25,
+      "opposite": 3
+    },
+    "sheet": {
+      "opusOnly": 21,
+      "agree": 912,
+      "solOnly": 233,
+      "opposite": 13,
+      "bothAbstain": 11
+    },
+    "outside": {
+      "solOnly": 310,
+      "bothAbstain": 429,
+      "agree": 438,
+      "opusOnly": 25,
+      "opposite": 3
+    },
+    "comparisons": {
+      "primarySheet": {
+        "claims": 504,
+        "sol": {
+          "abstained": 32,
+          "direction": 472
+        },
+        "opus": {
+          "direction": 473,
+          "abstained": 31
+        },
+        "solVsSheet": {
+          "agree": 456,
+          "opposite": 16
+        },
+        "opusVsSheet": {
+          "agree": 470,
+          "opposite": 3
+        },
+        "pair": {
+          "opusOnly": 21,
+          "agree": 441,
+          "solOnly": 20,
+          "opposite": 11,
+          "bothAbstain": 11
+        },
+        "retained": 456
+      },
+      "secondarySheet": {
+        "claims": 686,
+        "sol": {
+          "direction": 686
+        },
+        "opus": {
+          "direction": 473,
+          "abstained": 213
+        },
+        "solVsSheet": {
+          "agree": 494,
+          "opposite": 192
+        },
+        "opusVsSheet": {
+          "agree": 375,
+          "opposite": 98
+        },
+        "pair": {
+          "agree": 471,
+          "solOnly": 213,
+          "opposite": 2
+        },
+        "retained": 494
+      },
+      "secondaryOutside": {
+        "claims": 629,
+        "sol": {
+          "direction": 629
+        },
+        "opus": {
+          "abstained": 239,
+          "direction": 390
+        },
+        "solVsSheet": {},
+        "opusVsSheet": {},
+        "pair": {
+          "solOnly": 239,
+          "agree": 388,
+          "opposite": 2
+        },
+        "retained": 360
+      },
+      "primaryOutside": {
+        "claims": 576,
+        "sol": {
+          "abstained": 454,
+          "direction": 122
+        },
+        "opus": {
+          "abstained": 500,
+          "direction": 76
+        },
+        "solVsSheet": {},
+        "opusVsSheet": {},
+        "pair": {
+          "bothAbstain": 429,
+          "opusOnly": 25,
+          "solOnly": 71,
+          "agree": 50,
+          "opposite": 1
+        },
+        "retained": 48
+      }
+    },
+    "unproposedHints": 210,
+    "execution": {
+      "direct": 530,
+      "inferred": 810,
+      "invalidCitations": 4,
+      "ratings": 1340,
+      "complete": 575,
+      "failedSyntax": 11
+    }
+  },
+  "byLength": {
+    "medium": {
+      "replies": 555,
+      "complete": 298,
+      "incomplete": 257,
+      "empty": 154,
+      "solProposals": 973,
+      "confirmed": 694,
+      "dropped": 19,
+      "correctedStrength": 45,
+      "directions": {
+        "1": 9,
+        "2": 168,
+        "4": 494,
+        "5": 23
+      },
+      "primary": {
+        "unexpressedPrimary": 12,
+        "sheetAndSOL": 243,
+        "opusOnly": 14,
+        "bothAbstain": 213,
+        "solOnly": 36,
+        "visitorConflict": 7,
+        "bothReaders": 23,
+        "oppositeToSheet": 7
+      },
+      "secondary": {
+        "sheetAndSOL": 230,
+        "solOnly": 104,
+        "bothReaders": 198,
+        "oppositeToSheet": 108,
+        "visitorConflict": 22
+      },
+      "byReasonBeforeConflicts": {
+        "unexpressedPrimary": 12,
+        "sheetAndSOL": 473,
+        "solOnly": 145,
+        "bothReaders": 240,
+        "opusOnly": 15,
+        "bothAbstain": 217,
+        "oppositeToSheet": 115
+      },
+      "sheet": {
+        "opusOnly": 11,
+        "agree": 455,
+        "solOnly": 126,
+        "opposite": 7,
+        "bothAbstain": 1
+      },
+      "outside": {
+        "solOnly": 145,
+        "agree": 240,
+        "opusOnly": 15,
+        "bothAbstain": 217
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 262,
+          "sol": {
+            "abstained": 12,
+            "direction": 250
+          },
+          "opus": {
+            "direction": 255,
+            "abstained": 7
+          },
+          "solVsSheet": {
+            "agree": 243,
+            "opposite": 7
+          },
+          "opusVsSheet": {
+            "agree": 252,
+            "opposite": 3
+          },
+          "pair": {
+            "opusOnly": 11,
+            "agree": 237,
+            "opposite": 7,
+            "solOnly": 6,
+            "bothAbstain": 1
+          },
+          "retained": 243
+        },
+        "secondarySheet": {
+          "claims": 338,
+          "sol": {
+            "direction": 338
+          },
+          "opus": {
+            "direction": 218,
+            "abstained": 120
+          },
+          "solVsSheet": {
+            "agree": 230,
+            "opposite": 108
+          },
+          "opusVsSheet": {
+            "agree": 173,
+            "opposite": 45
+          },
+          "pair": {
+            "agree": 218,
+            "solOnly": 120
+          },
+          "retained": 230
+        },
+        "secondaryOutside": {
+          "claims": 324,
+          "sol": {
+            "direction": 324
+          },
+          "opus": {
+            "abstained": 108,
+            "direction": 216
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 108,
+            "agree": 216
+          },
+          "retained": 198
+        },
+        "primaryOutside": {
+          "claims": 293,
+          "sol": {
+            "abstained": 232,
+            "direction": 61
+          },
+          "opus": {
+            "direction": 39,
+            "abstained": 254
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "opusOnly": 15,
+            "bothAbstain": 217,
+            "solOnly": 37,
+            "agree": 24
+          },
+          "retained": 23
+        }
+      },
+      "unproposedHints": 101,
+      "execution": {
+        "direct": 269,
+        "inferred": 418,
+        "invalidCitations": 2,
+        "ratings": 687,
+        "complete": 298,
+        "failedSyntax": 4
+      }
+    },
+    "long": {
+      "replies": 266,
+      "complete": 96,
+      "incomplete": 170,
+      "empty": 47,
+      "solProposals": 715,
+      "confirmed": 496,
+      "dropped": 9,
+      "correctedStrength": 26,
+      "directions": {
+        "1": 12,
+        "2": 95,
+        "4": 357,
+        "5": 32
+      },
+      "primary": {
+        "sheetAndSOL": 116,
+        "bothAbstain": 98,
+        "bothReaders": 13,
+        "oppositeToSheet": 5,
+        "solOnly": 23,
+        "opusOnly": 4,
+        "unexpressedPrimary": 5,
+        "opposite": 1,
+        "visitorConflict": 1
+      },
+      "secondary": {
+        "solOnly": 102,
+        "sheetAndSOL": 235,
+        "oppositeToSheet": 72,
+        "bothReaders": 132,
+        "opposite": 2,
+        "visitorConflict": 13
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 351,
+        "bothAbstain": 98,
+        "solOnly": 130,
+        "bothReaders": 154,
+        "oppositeToSheet": 77,
+        "opposite": 3,
+        "opusOnly": 4,
+        "unexpressedPrimary": 5
+      },
+      "sheet": {
+        "agree": 334,
+        "solOnly": 89,
+        "opposite": 5,
+        "opusOnly": 4,
+        "bothAbstain": 1
+      },
+      "outside": {
+        "bothAbstain": 98,
+        "solOnly": 130,
+        "agree": 154,
+        "opposite": 3,
+        "opusOnly": 4
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 126,
+          "sol": {
+            "direction": 121,
+            "abstained": 5
+          },
+          "opus": {
+            "direction": 118,
+            "abstained": 8
+          },
+          "solVsSheet": {
+            "agree": 116,
+            "opposite": 5
+          },
+          "opusVsSheet": {
+            "agree": 118
+          },
+          "pair": {
+            "agree": 111,
+            "solOnly": 7,
+            "opposite": 3,
+            "opusOnly": 4,
+            "bothAbstain": 1
+          },
+          "retained": 116
+        },
+        "primaryOutside": {
+          "claims": 140,
+          "sol": {
+            "abstained": 102,
+            "direction": 38
+          },
+          "opus": {
+            "abstained": 121,
+            "direction": 19
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 98,
+            "agree": 14,
+            "solOnly": 23,
+            "opusOnly": 4,
+            "opposite": 1
+          },
+          "retained": 13
+        },
+        "secondaryOutside": {
+          "claims": 249,
+          "sol": {
+            "direction": 249
+          },
+          "opus": {
+            "abstained": 107,
+            "direction": 142
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 107,
+            "agree": 140,
+            "opposite": 2
+          },
+          "retained": 132
+        },
+        "secondarySheet": {
+          "claims": 307,
+          "sol": {
+            "direction": 307
+          },
+          "opus": {
+            "direction": 225,
+            "abstained": 82
+          },
+          "solVsSheet": {
+            "agree": 235,
+            "opposite": 72
+          },
+          "opusVsSheet": {
+            "agree": 180,
+            "opposite": 45
+          },
+          "pair": {
+            "agree": 223,
+            "solOnly": 82,
+            "opposite": 2
+          },
+          "retained": 235
+        }
+      },
+      "unproposedHints": 97,
+      "execution": {
+        "direct": 194,
+        "inferred": 291,
+        "invalidCitations": 1,
+        "ratings": 485,
+        "complete": 96,
+        "failedSyntax": 6
+      }
+    },
+    "short": {
+      "replies": 259,
+      "complete": 182,
+      "incomplete": 77,
+      "empty": 98,
+      "solProposals": 221,
+      "confirmed": 168,
+      "dropped": 2,
+      "correctedStrength": 3,
+      "directions": {
+        "1": 1,
+        "2": 54,
+        "4": 110,
+        "5": 3
+      },
+      "primary": {
+        "oppositeToSheet": 4,
+        "sheetAndSOL": 97,
+        "bothAbstain": 111,
+        "solOnly": 11,
+        "bothReaders": 12,
+        "unexpressedPrimary": 15,
+        "opusOnly": 5,
+        "visitorConflict": 4
+      },
+      "secondary": {
+        "bothReaders": 30,
+        "oppositeToSheet": 12,
+        "solOnly": 21,
+        "sheetAndSOL": 29,
+        "visitorConflict": 5
+      },
+      "byReasonBeforeConflicts": {
+        "oppositeToSheet": 16,
+        "sheetAndSOL": 126,
+        "bothAbstain": 114,
+        "solOnly": 35,
+        "bothReaders": 44,
+        "unexpressedPrimary": 15,
+        "opusOnly": 6
+      },
+      "sheet": {
+        "solOnly": 18,
+        "agree": 123,
+        "bothAbstain": 9,
+        "opposite": 1,
+        "opusOnly": 6
+      },
+      "outside": {
+        "bothAbstain": 114,
+        "solOnly": 35,
+        "agree": 44,
+        "opusOnly": 6
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 116,
+          "sol": {
+            "direction": 101,
+            "abstained": 15
+          },
+          "opus": {
+            "abstained": 16,
+            "direction": 100
+          },
+          "solVsSheet": {
+            "opposite": 4,
+            "agree": 97
+          },
+          "opusVsSheet": {
+            "agree": 100
+          },
+          "pair": {
+            "solOnly": 7,
+            "agree": 93,
+            "bothAbstain": 9,
+            "opposite": 1,
+            "opusOnly": 6
+          },
+          "retained": 97
+        },
+        "primaryOutside": {
+          "claims": 143,
+          "sol": {
+            "abstained": 120,
+            "direction": 23
+          },
+          "opus": {
+            "abstained": 125,
+            "direction": 18
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 114,
+            "solOnly": 11,
+            "agree": 12,
+            "opusOnly": 6
+          },
+          "retained": 12
+        },
+        "secondaryOutside": {
+          "claims": 56,
+          "sol": {
+            "direction": 56
+          },
+          "opus": {
+            "direction": 32,
+            "abstained": 24
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 32,
+            "solOnly": 24
+          },
+          "retained": 30
+        },
+        "secondarySheet": {
+          "claims": 41,
+          "sol": {
+            "direction": 41
+          },
+          "opus": {
+            "abstained": 11,
+            "direction": 30
+          },
+          "solVsSheet": {
+            "opposite": 12,
+            "agree": 29
+          },
+          "opusVsSheet": {
+            "agree": 22,
+            "opposite": 8
+          },
+          "pair": {
+            "solOnly": 11,
+            "agree": 30
+          },
+          "retained": 29
+        }
+      },
+      "unproposedHints": 12,
+      "execution": {
+        "direct": 67,
+        "inferred": 101,
+        "invalidCitations": 1,
+        "ratings": 168,
+        "complete": 181,
+        "failedSyntax": 1
+      }
+    }
+  },
+  "byVisitor": {
+    "table-043": {
+      "replies": 54,
+      "complete": 32,
+      "incomplete": 22,
+      "empty": 17,
+      "solProposals": 91,
+      "confirmed": 66,
+      "dropped": 0,
+      "correctedStrength": 1,
+      "directions": {
+        "1": 1,
+        "2": 23,
+        "4": 39,
+        "5": 3
+      },
+      "primary": {
+        "unexpressedPrimary": 1,
+        "solOnly": 3,
+        "sheetAndSOL": 26,
+        "bothAbstain": 21,
+        "oppositeToSheet": 1,
+        "opusOnly": 1,
+        "bothReaders": 1
+      },
+      "secondary": {
+        "sheetAndSOL": 22,
+        "solOnly": 14,
+        "oppositeToSheet": 6,
+        "bothReaders": 17,
+        "opposite": 1
+      },
+      "byReasonBeforeConflicts": {
+        "unexpressedPrimary": 1,
+        "solOnly": 17,
+        "sheetAndSOL": 48,
+        "bothAbstain": 21,
+        "oppositeToSheet": 7,
+        "bothReaders": 18,
+        "opposite": 1,
+        "opusOnly": 1
+      },
+      "sheet": {
+        "opusOnly": 1,
+        "agree": 42,
+        "solOnly": 12,
+        "opposite": 1
+      },
+      "outside": {
+        "solOnly": 17,
+        "bothAbstain": 21,
+        "agree": 18,
+        "opposite": 1,
+        "opusOnly": 1
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 28,
+          "sol": {
+            "abstained": 1,
+            "direction": 27
+          },
+          "opus": {
+            "direction": 27,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 26,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 27
+          },
+          "pair": {
+            "opusOnly": 1,
+            "agree": 26,
+            "solOnly": 1
+          },
+          "retained": 26
+        },
+        "primaryOutside": {
+          "claims": 26,
+          "sol": {
+            "direction": 4,
+            "abstained": 22
+          },
+          "opus": {
+            "abstained": 24,
+            "direction": 2
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 3,
+            "bothAbstain": 21,
+            "opusOnly": 1,
+            "agree": 1
+          },
+          "retained": 1
+        },
+        "secondarySheet": {
+          "claims": 28,
+          "sol": {
+            "direction": 28
+          },
+          "opus": {
+            "direction": 17,
+            "abstained": 11
+          },
+          "solVsSheet": {
+            "agree": 22,
+            "opposite": 6
+          },
+          "opusVsSheet": {
+            "agree": 15,
+            "opposite": 2
+          },
+          "pair": {
+            "agree": 16,
+            "opposite": 1,
+            "solOnly": 11
+          },
+          "retained": 22
+        },
+        "secondaryOutside": {
+          "claims": 32,
+          "sol": {
+            "direction": 32
+          },
+          "opus": {
+            "abstained": 14,
+            "direction": 18
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 14,
+            "agree": 17,
+            "opposite": 1
+          },
+          "retained": 17
+        }
+      },
+      "unproposedHints": 21,
+      "execution": {
+        "direct": 34,
+        "inferred": 32,
+        "invalidCitations": 0,
+        "ratings": 66,
+        "complete": 32,
+        "failedSyntax": 0
+      }
+    },
+    "table-040": {
+      "replies": 54,
+      "complete": 33,
+      "incomplete": 21,
+      "empty": 14,
+      "solProposals": 89,
+      "confirmed": 72,
+      "dropped": 0,
+      "correctedStrength": 3,
+      "directions": {
+        "1": 1,
+        "2": 17,
+        "4": 51,
+        "5": 3
+      },
+      "primary": {
+        "sheetAndSOL": 23,
+        "bothReaders": 4,
+        "bothAbstain": 21,
+        "solOnly": 3,
+        "unexpressedPrimary": 1,
+        "opusOnly": 2
+      },
+      "secondary": {
+        "sheetAndSOL": 26,
+        "solOnly": 12,
+        "bothReaders": 19,
+        "oppositeToSheet": 1,
+        "opposite": 1
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 49,
+        "solOnly": 15,
+        "bothReaders": 23,
+        "bothAbstain": 21,
+        "oppositeToSheet": 1,
+        "unexpressedPrimary": 1,
+        "opusOnly": 2,
+        "opposite": 1
+      },
+      "sheet": {
+        "agree": 43,
+        "solOnly": 7,
+        "opusOnly": 1
+      },
+      "outside": {
+        "solOnly": 15,
+        "agree": 23,
+        "bothAbstain": 21,
+        "opusOnly": 2,
+        "opposite": 1
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "opus": {
+            "direction": 24
+          },
+          "solVsSheet": {
+            "agree": 23
+          },
+          "opusVsSheet": {
+            "agree": 24
+          },
+          "pair": {
+            "agree": 23,
+            "opusOnly": 1
+          },
+          "retained": 23
+        },
+        "secondarySheet": {
+          "claims": 27,
+          "sol": {
+            "direction": 27
+          },
+          "opus": {
+            "direction": 20,
+            "abstained": 7
+          },
+          "solVsSheet": {
+            "agree": 26,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 20
+          },
+          "pair": {
+            "agree": 20,
+            "solOnly": 7
+          },
+          "retained": 26
+        },
+        "secondaryOutside": {
+          "claims": 32,
+          "sol": {
+            "direction": 32
+          },
+          "opus": {
+            "abstained": 12,
+            "direction": 20
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 12,
+            "agree": 19,
+            "opposite": 1
+          },
+          "retained": 19
+        },
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "direction": 7,
+            "abstained": 23
+          },
+          "opus": {
+            "direction": 6,
+            "abstained": 24
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 4,
+            "bothAbstain": 21,
+            "solOnly": 3,
+            "opusOnly": 2
+          },
+          "retained": 4
+        }
+      },
+      "unproposedHints": 18,
+      "execution": {
+        "direct": 26,
+        "inferred": 46,
+        "invalidCitations": 1,
+        "ratings": 72,
+        "complete": 33,
+        "failedSyntax": 0
+      }
+    },
+    "table-049": {
+      "replies": 54,
+      "complete": 31,
+      "incomplete": 23,
+      "empty": 18,
+      "solProposals": 81,
+      "confirmed": 60,
+      "dropped": 0,
+      "correctedStrength": 5,
+      "directions": {
+        "1": 2,
+        "2": 15,
+        "4": 39,
+        "5": 4
+      },
+      "primary": {
+        "sheetAndSOL": 22,
+        "bothAbstain": 22,
+        "oppositeToSheet": 1,
+        "unexpressedPrimary": 1,
+        "solOnly": 4,
+        "bothReaders": 2,
+        "opusOnly": 2
+      },
+      "secondary": {
+        "solOnly": 11,
+        "bothReaders": 23,
+        "sheetAndSOL": 13,
+        "oppositeToSheet": 5
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 35,
+        "bothAbstain": 22,
+        "oppositeToSheet": 6,
+        "solOnly": 15,
+        "bothReaders": 25,
+        "unexpressedPrimary": 1,
+        "opusOnly": 2
+      },
+      "sheet": {
+        "agree": 35,
+        "opposite": 1,
+        "bothAbstain": 1,
+        "solOnly": 5
+      },
+      "outside": {
+        "bothAbstain": 22,
+        "solOnly": 15,
+        "agree": 25,
+        "opusOnly": 2
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "opus": {
+            "direction": 21,
+            "abstained": 3
+          },
+          "solVsSheet": {
+            "agree": 22,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 21
+          },
+          "pair": {
+            "agree": 20,
+            "opposite": 1,
+            "bothAbstain": 1,
+            "solOnly": 2
+          },
+          "retained": 22
+        },
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 24,
+            "direction": 6
+          },
+          "opus": {
+            "abstained": 26,
+            "direction": 4
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 22,
+            "solOnly": 4,
+            "agree": 2,
+            "opusOnly": 2
+          },
+          "retained": 2
+        },
+        "secondaryOutside": {
+          "claims": 34,
+          "sol": {
+            "direction": 34
+          },
+          "opus": {
+            "abstained": 11,
+            "direction": 23
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 11,
+            "agree": 23
+          },
+          "retained": 23
+        },
+        "secondarySheet": {
+          "claims": 18,
+          "sol": {
+            "direction": 18
+          },
+          "opus": {
+            "direction": 15,
+            "abstained": 3
+          },
+          "solVsSheet": {
+            "agree": 13,
+            "opposite": 5
+          },
+          "opusVsSheet": {
+            "agree": 11,
+            "opposite": 4
+          },
+          "pair": {
+            "agree": 15,
+            "solOnly": 3
+          },
+          "retained": 13
+        }
+      },
+      "unproposedHints": 13,
+      "execution": {
+        "direct": 25,
+        "inferred": 35,
+        "invalidCitations": 0,
+        "ratings": 60,
+        "complete": 31,
+        "failedSyntax": 0
+      }
+    },
+    "table-052": {
+      "replies": 54,
+      "complete": 26,
+      "incomplete": 28,
+      "empty": 15,
+      "solProposals": 101,
+      "confirmed": 69,
+      "dropped": 0,
+      "correctedStrength": 1,
+      "directions": {
+        "1": 3,
+        "2": 15,
+        "4": 48,
+        "5": 3
+      },
+      "primary": {
+        "bothAbstain": 25,
+        "oppositeToSheet": 1,
+        "bothReaders": 2,
+        "sheetAndSOL": 22,
+        "solOnly": 3,
+        "unexpressedPrimary": 1
+      },
+      "secondary": {
+        "solOnly": 13,
+        "oppositeToSheet": 15,
+        "bothReaders": 17,
+        "sheetAndSOL": 28
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 25,
+        "solOnly": 16,
+        "oppositeToSheet": 16,
+        "bothReaders": 19,
+        "sheetAndSOL": 50,
+        "unexpressedPrimary": 1
+      },
+      "sheet": {
+        "solOnly": 20,
+        "agree": 46,
+        "bothAbstain": 1
+      },
+      "outside": {
+        "bothAbstain": 25,
+        "solOnly": 16,
+        "agree": 19
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 25,
+            "direction": 5
+          },
+          "opus": {
+            "abstained": 28,
+            "direction": 2
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 25,
+            "agree": 2,
+            "solOnly": 3
+          },
+          "retained": 2
+        },
+        "secondaryOutside": {
+          "claims": 30,
+          "sol": {
+            "direction": 30
+          },
+          "opus": {
+            "abstained": 13,
+            "direction": 17
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 13,
+            "agree": 17
+          },
+          "retained": 17
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "opus": {
+            "abstained": 4,
+            "direction": 20
+          },
+          "solVsSheet": {
+            "opposite": 1,
+            "agree": 22
+          },
+          "opusVsSheet": {
+            "agree": 20
+          },
+          "pair": {
+            "solOnly": 3,
+            "agree": 20,
+            "bothAbstain": 1
+          },
+          "retained": 22
+        },
+        "secondarySheet": {
+          "claims": 43,
+          "sol": {
+            "direction": 43
+          },
+          "opus": {
+            "direction": 26,
+            "abstained": 17
+          },
+          "solVsSheet": {
+            "opposite": 15,
+            "agree": 28
+          },
+          "opusVsSheet": {
+            "opposite": 7,
+            "agree": 19
+          },
+          "pair": {
+            "agree": 26,
+            "solOnly": 17
+          },
+          "retained": 28
+        }
+      },
+      "unproposedHints": 19,
+      "execution": {
+        "direct": 30,
+        "inferred": 39,
+        "invalidCitations": 0,
+        "ratings": 69,
+        "complete": 26,
+        "failedSyntax": 0
+      }
+    },
+    "table-044": {
+      "replies": 54,
+      "complete": 25,
+      "incomplete": 29,
+      "empty": 11,
+      "solProposals": 123,
+      "confirmed": 80,
+      "dropped": 2,
+      "correctedStrength": 5,
+      "directions": {
+        "2": 17,
+        "4": 61,
+        "5": 2
+      },
+      "primary": {
+        "sheetAndSOL": 27,
+        "bothReaders": 5,
+        "bothAbstain": 14,
+        "solOnly": 6,
+        "visitorConflict": 1,
+        "oppositeToSheet": 1
+      },
+      "secondary": {
+        "bothReaders": 30,
+        "sheetAndSOL": 18,
+        "oppositeToSheet": 23,
+        "solOnly": 9,
+        "visitorConflict": 4
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 45,
+        "bothReaders": 37,
+        "oppositeToSheet": 24,
+        "bothAbstain": 15,
+        "solOnly": 17
+      },
+      "sheet": {
+        "agree": 53,
+        "solOnly": 15,
+        "opposite": 1
+      },
+      "outside": {
+        "agree": 37,
+        "bothAbstain": 15,
+        "solOnly": 17
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 28,
+          "sol": {
+            "direction": 28
+          },
+          "opus": {
+            "direction": 28
+          },
+          "solVsSheet": {
+            "agree": 27,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 28
+          },
+          "pair": {
+            "agree": 27,
+            "opposite": 1
+          },
+          "retained": 27
+        },
+        "secondaryOutside": {
+          "claims": 43,
+          "sol": {
+            "direction": 43
+          },
+          "opus": {
+            "direction": 32,
+            "abstained": 11
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 32,
+            "solOnly": 11
+          },
+          "retained": 30
+        },
+        "secondarySheet": {
+          "claims": 41,
+          "sol": {
+            "direction": 41
+          },
+          "opus": {
+            "direction": 26,
+            "abstained": 15
+          },
+          "solVsSheet": {
+            "agree": 18,
+            "opposite": 23
+          },
+          "opusVsSheet": {
+            "agree": 13,
+            "opposite": 13
+          },
+          "pair": {
+            "agree": 26,
+            "solOnly": 15
+          },
+          "retained": 18
+        },
+        "primaryOutside": {
+          "claims": 26,
+          "sol": {
+            "direction": 11,
+            "abstained": 15
+          },
+          "opus": {
+            "direction": 5,
+            "abstained": 21
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 5,
+            "bothAbstain": 15,
+            "solOnly": 6
+          },
+          "retained": 5
+        }
+      },
+      "unproposedHints": 14,
+      "execution": {
+        "direct": 31,
+        "inferred": 47,
+        "invalidCitations": 0,
+        "ratings": 78,
+        "complete": 25,
+        "failedSyntax": 1
+      }
+    },
+    "table-053": {
+      "replies": 54,
+      "complete": 21,
+      "incomplete": 33,
+      "empty": 10,
+      "solProposals": 105,
+      "confirmed": 70,
+      "dropped": 0,
+      "correctedStrength": 3,
+      "directions": {
+        "1": 1,
+        "2": 14,
+        "4": 51,
+        "5": 4
+      },
+      "primary": {
+        "oppositeToSheet": 2,
+        "sheetAndSOL": 19,
+        "bothAbstain": 20,
+        "solOnly": 5,
+        "unexpressedPrimary": 3,
+        "opusOnly": 2,
+        "bothReaders": 3
+      },
+      "secondary": {
+        "bothReaders": 18,
+        "sheetAndSOL": 30,
+        "solOnly": 18,
+        "oppositeToSheet": 10
+      },
+      "byReasonBeforeConflicts": {
+        "oppositeToSheet": 12,
+        "sheetAndSOL": 49,
+        "bothReaders": 21,
+        "solOnly": 23,
+        "bothAbstain": 20,
+        "unexpressedPrimary": 3,
+        "opusOnly": 2
+      },
+      "sheet": {
+        "solOnly": 13,
+        "agree": 46,
+        "opusOnly": 1,
+        "bothAbstain": 2,
+        "opposite": 2
+      },
+      "outside": {
+        "agree": 21,
+        "solOnly": 23,
+        "bothAbstain": 20,
+        "opusOnly": 2
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 21,
+            "abstained": 3
+          },
+          "opus": {
+            "abstained": 4,
+            "direction": 20
+          },
+          "solVsSheet": {
+            "opposite": 2,
+            "agree": 19
+          },
+          "opusVsSheet": {
+            "agree": 20
+          },
+          "pair": {
+            "solOnly": 2,
+            "agree": 18,
+            "opusOnly": 1,
+            "bothAbstain": 2,
+            "opposite": 1
+          },
+          "retained": 19
+        },
+        "secondaryOutside": {
+          "claims": 36,
+          "sol": {
+            "direction": 36
+          },
+          "opus": {
+            "direction": 18,
+            "abstained": 18
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 18,
+            "solOnly": 18
+          },
+          "retained": 18
+        },
+        "secondarySheet": {
+          "claims": 40,
+          "sol": {
+            "direction": 40
+          },
+          "opus": {
+            "direction": 29,
+            "abstained": 11
+          },
+          "solVsSheet": {
+            "agree": 30,
+            "opposite": 10
+          },
+          "opusVsSheet": {
+            "agree": 25,
+            "opposite": 4
+          },
+          "pair": {
+            "agree": 28,
+            "solOnly": 11,
+            "opposite": 1
+          },
+          "retained": 30
+        },
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 22,
+            "direction": 8
+          },
+          "opus": {
+            "abstained": 25,
+            "direction": 5
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 20,
+            "solOnly": 5,
+            "opusOnly": 2,
+            "agree": 3
+          },
+          "retained": 3
+        }
+      },
+      "unproposedHints": 8,
+      "execution": {
+        "direct": 23,
+        "inferred": 47,
+        "invalidCitations": 1,
+        "ratings": 70,
+        "complete": 21,
+        "failedSyntax": 0
+      }
+    },
+    "table-055": {
+      "replies": 54,
+      "complete": 26,
+      "incomplete": 28,
+      "empty": 14,
+      "solProposals": 105,
+      "confirmed": 74,
+      "dropped": 2,
+      "correctedStrength": 7,
+      "directions": {
+        "1": 1,
+        "2": 15,
+        "4": 54,
+        "5": 4
+      },
+      "primary": {
+        "sheetAndSOL": 25,
+        "bothAbstain": 23,
+        "visitorConflict": 1,
+        "bothReaders": 2,
+        "unexpressedPrimary": 3
+      },
+      "secondary": {
+        "sheetAndSOL": 24,
+        "bothReaders": 23,
+        "oppositeToSheet": 7,
+        "solOnly": 18,
+        "visitorConflict": 5
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 49,
+        "bothReaders": 27,
+        "oppositeToSheet": 7,
+        "bothAbstain": 23,
+        "solOnly": 22,
+        "unexpressedPrimary": 3
+      },
+      "sheet": {
+        "agree": 49,
+        "solOnly": 7,
+        "bothAbstain": 1,
+        "opusOnly": 2
+      },
+      "outside": {
+        "agree": 27,
+        "bothAbstain": 23,
+        "solOnly": 22
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 28,
+          "sol": {
+            "direction": 25,
+            "abstained": 3
+          },
+          "opus": {
+            "direction": 26,
+            "abstained": 2
+          },
+          "solVsSheet": {
+            "agree": 25
+          },
+          "opusVsSheet": {
+            "agree": 26
+          },
+          "pair": {
+            "agree": 24,
+            "bothAbstain": 1,
+            "solOnly": 1,
+            "opusOnly": 2
+          },
+          "retained": 25
+        },
+        "secondarySheet": {
+          "claims": 31,
+          "sol": {
+            "direction": 31
+          },
+          "opus": {
+            "direction": 25,
+            "abstained": 6
+          },
+          "solVsSheet": {
+            "agree": 24,
+            "opposite": 7
+          },
+          "opusVsSheet": {
+            "agree": 20,
+            "opposite": 5
+          },
+          "pair": {
+            "agree": 25,
+            "solOnly": 6
+          },
+          "retained": 24
+        },
+        "secondaryOutside": {
+          "claims": 46,
+          "sol": {
+            "direction": 46
+          },
+          "opus": {
+            "direction": 25,
+            "abstained": 21
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 25,
+            "solOnly": 21
+          },
+          "retained": 23
+        },
+        "primaryOutside": {
+          "claims": 26,
+          "sol": {
+            "abstained": 23,
+            "direction": 3
+          },
+          "opus": {
+            "abstained": 24,
+            "direction": 2
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 23,
+            "solOnly": 1,
+            "agree": 2
+          },
+          "retained": 2
+        }
+      },
+      "unproposedHints": 17,
+      "execution": {
+        "direct": 26,
+        "inferred": 48,
+        "invalidCitations": 0,
+        "ratings": 74,
+        "complete": 26,
+        "failedSyntax": 0
+      }
+    },
+    "table-039": {
+      "replies": 54,
+      "complete": 31,
+      "incomplete": 23,
+      "empty": 16,
+      "solProposals": 97,
+      "confirmed": 66,
+      "dropped": 0,
+      "correctedStrength": 1,
+      "directions": {
+        "1": 1,
+        "2": 16,
+        "4": 48,
+        "5": 1
+      },
+      "primary": {
+        "bothAbstain": 20,
+        "sheetAndSOL": 24,
+        "solOnly": 7,
+        "opusOnly": 1,
+        "bothReaders": 2
+      },
+      "secondary": {
+        "solOnly": 16,
+        "sheetAndSOL": 21,
+        "bothReaders": 19,
+        "oppositeToSheet": 8
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 20,
+        "sheetAndSOL": 45,
+        "solOnly": 23,
+        "bothReaders": 21,
+        "oppositeToSheet": 8,
+        "opusOnly": 1
+      },
+      "sheet": {
+        "agree": 44,
+        "solOnly": 9
+      },
+      "outside": {
+        "bothAbstain": 20,
+        "solOnly": 23,
+        "agree": 21,
+        "opusOnly": 1
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 21,
+            "direction": 9
+          },
+          "opus": {
+            "abstained": 27,
+            "direction": 3
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 20,
+            "solOnly": 7,
+            "opusOnly": 1,
+            "agree": 2
+          },
+          "retained": 2
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 24
+          },
+          "opus": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 24
+          },
+          "opusVsSheet": {
+            "agree": 23
+          },
+          "pair": {
+            "agree": 23,
+            "solOnly": 1
+          },
+          "retained": 24
+        },
+        "secondaryOutside": {
+          "claims": 35,
+          "sol": {
+            "direction": 35
+          },
+          "opus": {
+            "abstained": 16,
+            "direction": 19
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 16,
+            "agree": 19
+          },
+          "retained": 19
+        },
+        "secondarySheet": {
+          "claims": 29,
+          "sol": {
+            "direction": 29
+          },
+          "opus": {
+            "abstained": 8,
+            "direction": 21
+          },
+          "solVsSheet": {
+            "agree": 21,
+            "opposite": 8
+          },
+          "opusVsSheet": {
+            "agree": 18,
+            "opposite": 3
+          },
+          "pair": {
+            "solOnly": 8,
+            "agree": 21
+          },
+          "retained": 21
+        }
+      },
+      "unproposedHints": 7,
+      "execution": {
+        "direct": 23,
+        "inferred": 43,
+        "invalidCitations": 0,
+        "ratings": 66,
+        "complete": 31,
+        "failedSyntax": 0
+      }
+    },
+    "table-045": {
+      "replies": 54,
+      "complete": 29,
+      "incomplete": 25,
+      "empty": 15,
+      "solProposals": 95,
+      "confirmed": 71,
+      "dropped": 0,
+      "correctedStrength": 1,
+      "directions": {
+        "1": 1,
+        "2": 16,
+        "4": 50,
+        "5": 4
+      },
+      "primary": {
+        "opusOnly": 2,
+        "bothAbstain": 21,
+        "sheetAndSOL": 21,
+        "solOnly": 4,
+        "bothReaders": 3,
+        "oppositeToSheet": 2,
+        "unexpressedPrimary": 1
+      },
+      "secondary": {
+        "sheetAndSOL": 30,
+        "oppositeToSheet": 7,
+        "bothReaders": 17,
+        "solOnly": 11
+      },
+      "byReasonBeforeConflicts": {
+        "opusOnly": 2,
+        "bothAbstain": 21,
+        "sheetAndSOL": 51,
+        "solOnly": 15,
+        "oppositeToSheet": 9,
+        "bothReaders": 20,
+        "unexpressedPrimary": 1
+      },
+      "sheet": {
+        "opposite": 2,
+        "agree": 48,
+        "solOnly": 10,
+        "bothAbstain": 1
+      },
+      "outside": {
+        "opusOnly": 2,
+        "bothAbstain": 21,
+        "solOnly": 15,
+        "agree": 20
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 23,
+            "direction": 7
+          },
+          "opus": {
+            "direction": 5,
+            "abstained": 25
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "opusOnly": 2,
+            "bothAbstain": 21,
+            "solOnly": 4,
+            "agree": 3
+          },
+          "retained": 3
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "opus": {
+            "direction": 20,
+            "abstained": 4
+          },
+          "solVsSheet": {
+            "agree": 21,
+            "opposite": 2
+          },
+          "opusVsSheet": {
+            "opposite": 1,
+            "agree": 19
+          },
+          "pair": {
+            "opposite": 2,
+            "agree": 18,
+            "solOnly": 3,
+            "bothAbstain": 1
+          },
+          "retained": 21
+        },
+        "secondarySheet": {
+          "claims": 37,
+          "sol": {
+            "direction": 37
+          },
+          "opus": {
+            "direction": 30,
+            "abstained": 7
+          },
+          "solVsSheet": {
+            "agree": 30,
+            "opposite": 7
+          },
+          "opusVsSheet": {
+            "agree": 25,
+            "opposite": 5
+          },
+          "pair": {
+            "agree": 30,
+            "solOnly": 7
+          },
+          "retained": 30
+        },
+        "secondaryOutside": {
+          "claims": 28,
+          "sol": {
+            "direction": 28
+          },
+          "opus": {
+            "direction": 17,
+            "abstained": 11
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 17,
+            "solOnly": 11
+          },
+          "retained": 17
+        }
+      },
+      "unproposedHints": 9,
+      "execution": {
+        "direct": 28,
+        "inferred": 43,
+        "invalidCitations": 0,
+        "ratings": 71,
+        "complete": 29,
+        "failedSyntax": 0
+      }
+    },
+    "table-050": {
+      "replies": 54,
+      "complete": 27,
+      "incomplete": 27,
+      "empty": 17,
+      "solProposals": 84,
+      "confirmed": 55,
+      "dropped": 11,
+      "correctedStrength": 5,
+      "directions": {
+        "2": 13,
+        "4": 37,
+        "5": 5
+      },
+      "primary": {
+        "bothAbstain": 20,
+        "visitorConflict": 4,
+        "sheetAndSOL": 20,
+        "solOnly": 2,
+        "unexpressedPrimary": 3,
+        "bothReaders": 3,
+        "opusOnly": 1,
+        "oppositeToSheet": 1
+      },
+      "secondary": {
+        "sheetAndSOL": 17,
+        "solOnly": 7,
+        "visitorConflict": 13,
+        "bothReaders": 15,
+        "oppositeToSheet": 5
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 22,
+        "opusOnly": 2,
+        "sheetAndSOL": 37,
+        "bothReaders": 29,
+        "solOnly": 12,
+        "oppositeToSheet": 6,
+        "unexpressedPrimary": 3
+      },
+      "sheet": {
+        "agree": 33,
+        "solOnly": 9,
+        "opusOnly": 3,
+        "opposite": 1
+      },
+      "outside": {
+        "bothAbstain": 22,
+        "opusOnly": 2,
+        "agree": 29,
+        "solOnly": 12
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 24,
+            "direction": 6
+          },
+          "opus": {
+            "abstained": 24,
+            "direction": 6
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 22,
+            "opusOnly": 2,
+            "agree": 4,
+            "solOnly": 2
+          },
+          "retained": 3
+        },
+        "secondarySheet": {
+          "claims": 22,
+          "sol": {
+            "direction": 22
+          },
+          "opus": {
+            "direction": 14,
+            "abstained": 8
+          },
+          "solVsSheet": {
+            "agree": 17,
+            "opposite": 5
+          },
+          "opusVsSheet": {
+            "agree": 13,
+            "opposite": 1
+          },
+          "pair": {
+            "agree": 14,
+            "solOnly": 8
+          },
+          "retained": 17
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 21,
+            "abstained": 3
+          },
+          "opus": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 20,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 23
+          },
+          "pair": {
+            "agree": 19,
+            "solOnly": 1,
+            "opusOnly": 3,
+            "opposite": 1
+          },
+          "retained": 20
+        },
+        "secondaryOutside": {
+          "claims": 35,
+          "sol": {
+            "direction": 35
+          },
+          "opus": {
+            "abstained": 10,
+            "direction": 25
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 10,
+            "agree": 25
+          },
+          "retained": 15
+        }
+      },
+      "unproposedHints": 9,
+      "execution": {
+        "direct": 27,
+        "inferred": 28,
+        "invalidCitations": 0,
+        "ratings": 55,
+        "complete": 27,
+        "failedSyntax": 0
+      }
+    },
+    "table-037": {
+      "replies": 54,
+      "complete": 32,
+      "incomplete": 22,
+      "empty": 18,
+      "solProposals": 94,
+      "confirmed": 71,
+      "dropped": 0,
+      "correctedStrength": 3,
+      "directions": {
+        "1": 2,
+        "2": 15,
+        "4": 50,
+        "5": 4
+      },
+      "primary": {
+        "sheetAndSOL": 25,
+        "bothAbstain": 21,
+        "solOnly": 4,
+        "bothReaders": 1,
+        "unexpressedPrimary": 2,
+        "oppositeToSheet": 1
+      },
+      "secondary": {
+        "sheetAndSOL": 25,
+        "solOnly": 13,
+        "oppositeToSheet": 5,
+        "bothReaders": 20
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 50,
+        "bothAbstain": 21,
+        "solOnly": 17,
+        "oppositeToSheet": 6,
+        "bothReaders": 21,
+        "unexpressedPrimary": 2
+      },
+      "sheet": {
+        "agree": 47,
+        "solOnly": 9,
+        "bothAbstain": 1,
+        "opusOnly": 1
+      },
+      "outside": {
+        "bothAbstain": 21,
+        "solOnly": 17,
+        "agree": 21
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 28,
+          "sol": {
+            "direction": 26,
+            "abstained": 2
+          },
+          "opus": {
+            "direction": 26,
+            "abstained": 2
+          },
+          "solVsSheet": {
+            "agree": 25,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 25,
+            "opposite": 1
+          },
+          "pair": {
+            "agree": 25,
+            "solOnly": 1,
+            "bothAbstain": 1,
+            "opusOnly": 1
+          },
+          "retained": 25
+        },
+        "primaryOutside": {
+          "claims": 26,
+          "sol": {
+            "abstained": 21,
+            "direction": 5
+          },
+          "opus": {
+            "abstained": 25,
+            "direction": 1
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 21,
+            "solOnly": 4,
+            "agree": 1
+          },
+          "retained": 1
+        },
+        "secondarySheet": {
+          "claims": 30,
+          "sol": {
+            "direction": 30
+          },
+          "opus": {
+            "abstained": 8,
+            "direction": 22
+          },
+          "solVsSheet": {
+            "agree": 25,
+            "opposite": 5
+          },
+          "opusVsSheet": {
+            "agree": 20,
+            "opposite": 2
+          },
+          "pair": {
+            "solOnly": 8,
+            "agree": 22
+          },
+          "retained": 25
+        },
+        "secondaryOutside": {
+          "claims": 33,
+          "sol": {
+            "direction": 33
+          },
+          "opus": {
+            "abstained": 13,
+            "direction": 20
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 13,
+            "agree": 20
+          },
+          "retained": 20
+        }
+      },
+      "unproposedHints": 10,
+      "execution": {
+        "direct": 25,
+        "inferred": 46,
+        "invalidCitations": 0,
+        "ratings": 71,
+        "complete": 32,
+        "failedSyntax": 0
+      }
+    },
+    "table-047": {
+      "replies": 54,
+      "complete": 31,
+      "incomplete": 23,
+      "empty": 17,
+      "solProposals": 91,
+      "confirmed": 64,
+      "dropped": 3,
+      "correctedStrength": 3,
+      "directions": {
+        "1": 1,
+        "2": 11,
+        "4": 51,
+        "5": 1
+      },
+      "primary": {
+        "bothAbstain": 24,
+        "sheetAndSOL": 21,
+        "unexpressedPrimary": 2,
+        "solOnly": 4,
+        "oppositeToSheet": 1,
+        "bothReaders": 1,
+        "visitorConflict": 1
+      },
+      "secondary": {
+        "sheetAndSOL": 21,
+        "solOnly": 10,
+        "visitorConflict": 3,
+        "bothReaders": 21,
+        "oppositeToSheet": 9
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 25,
+        "sheetAndSOL": 42,
+        "solOnly": 14,
+        "bothReaders": 25,
+        "oppositeToSheet": 10,
+        "unexpressedPrimary": 2
+      },
+      "sheet": {
+        "agree": 39,
+        "solOnly": 12,
+        "opusOnly": 2,
+        "opposite": 1
+      },
+      "outside": {
+        "bothAbstain": 25,
+        "solOnly": 14,
+        "agree": 25
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 25,
+            "direction": 5
+          },
+          "opus": {
+            "abstained": 29,
+            "direction": 1
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 25,
+            "solOnly": 4,
+            "agree": 1
+          },
+          "retained": 1
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 22,
+            "abstained": 2
+          },
+          "opus": {
+            "direction": 24
+          },
+          "solVsSheet": {
+            "agree": 21,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 24
+          },
+          "pair": {
+            "agree": 21,
+            "opusOnly": 2,
+            "opposite": 1
+          },
+          "retained": 21
+        },
+        "secondarySheet": {
+          "claims": 30,
+          "sol": {
+            "direction": 30
+          },
+          "opus": {
+            "direction": 18,
+            "abstained": 12
+          },
+          "solVsSheet": {
+            "agree": 21,
+            "opposite": 9
+          },
+          "opusVsSheet": {
+            "agree": 13,
+            "opposite": 5
+          },
+          "pair": {
+            "agree": 18,
+            "solOnly": 12
+          },
+          "retained": 21
+        },
+        "secondaryOutside": {
+          "claims": 34,
+          "sol": {
+            "direction": 34
+          },
+          "opus": {
+            "abstained": 10,
+            "direction": 24
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 10,
+            "agree": 24
+          },
+          "retained": 21
+        }
+      },
+      "unproposedHints": 5,
+      "execution": {
+        "direct": 21,
+        "inferred": 41,
+        "invalidCitations": 0,
+        "ratings": 62,
+        "complete": 31,
+        "failedSyntax": 1
+      }
+    },
+    "table-056": {
+      "replies": 54,
+      "complete": 27,
+      "incomplete": 27,
+      "empty": 13,
+      "solProposals": 95,
+      "confirmed": 65,
+      "dropped": 2,
+      "correctedStrength": 6,
+      "directions": {
+        "2": 17,
+        "4": 47,
+        "5": 1
+      },
+      "primary": {
+        "sheetAndSOL": 25,
+        "oppositeToSheet": 1,
+        "visitorConflict": 1,
+        "bothAbstain": 18,
+        "bothReaders": 1,
+        "unexpressedPrimary": 2,
+        "solOnly": 3,
+        "opusOnly": 3
+      },
+      "secondary": {
+        "solOnly": 11,
+        "bothReaders": 16,
+        "sheetAndSOL": 23,
+        "oppositeToSheet": 13,
+        "visitorConflict": 2
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 48,
+        "solOnly": 14,
+        "bothReaders": 19,
+        "oppositeToSheet": 14,
+        "bothAbstain": 19,
+        "unexpressedPrimary": 2,
+        "opusOnly": 3
+      },
+      "sheet": {
+        "agree": 51,
+        "opposite": 1,
+        "solOnly": 10,
+        "opusOnly": 1,
+        "bothAbstain": 1
+      },
+      "outside": {
+        "solOnly": 14,
+        "agree": 19,
+        "bothAbstain": 19,
+        "opusOnly": 3
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 28,
+          "sol": {
+            "direction": 26,
+            "abstained": 2
+          },
+          "opus": {
+            "direction": 27,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 25,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 27
+          },
+          "pair": {
+            "agree": 25,
+            "opposite": 1,
+            "opusOnly": 1,
+            "bothAbstain": 1
+          },
+          "retained": 25
+        },
+        "secondaryOutside": {
+          "claims": 29,
+          "sol": {
+            "direction": 29
+          },
+          "opus": {
+            "abstained": 11,
+            "direction": 18
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 11,
+            "agree": 18
+          },
+          "retained": 16
+        },
+        "secondarySheet": {
+          "claims": 36,
+          "sol": {
+            "direction": 36
+          },
+          "opus": {
+            "direction": 26,
+            "abstained": 10
+          },
+          "solVsSheet": {
+            "agree": 23,
+            "opposite": 13
+          },
+          "opusVsSheet": {
+            "agree": 19,
+            "opposite": 7
+          },
+          "pair": {
+            "agree": 26,
+            "solOnly": 10
+          },
+          "retained": 23
+        },
+        "primaryOutside": {
+          "claims": 26,
+          "sol": {
+            "abstained": 22,
+            "direction": 4
+          },
+          "opus": {
+            "abstained": 22,
+            "direction": 4
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 19,
+            "agree": 1,
+            "solOnly": 3,
+            "opusOnly": 3
+          },
+          "retained": 1
+        }
+      },
+      "unproposedHints": 9,
+      "execution": {
+        "direct": 28,
+        "inferred": 36,
+        "invalidCitations": 0,
+        "ratings": 64,
+        "complete": 26,
+        "failedSyntax": 2
+      }
+    },
+    "table-038": {
+      "replies": 54,
+      "complete": 32,
+      "incomplete": 22,
+      "empty": 13,
+      "solProposals": 88,
+      "confirmed": 71,
+      "dropped": 0,
+      "correctedStrength": 8,
+      "directions": {
+        "1": 1,
+        "2": 20,
+        "4": 44,
+        "5": 6
+      },
+      "primary": {
+        "sheetAndSOL": 27,
+        "unexpressedPrimary": 1,
+        "opusOnly": 1,
+        "bothAbstain": 20,
+        "bothReaders": 3,
+        "solOnly": 2
+      },
+      "secondary": {
+        "sheetAndSOL": 27,
+        "oppositeToSheet": 3,
+        "bothReaders": 14,
+        "solOnly": 12
+      },
+      "byReasonBeforeConflicts": {
+        "sheetAndSOL": 54,
+        "unexpressedPrimary": 1,
+        "oppositeToSheet": 3,
+        "opusOnly": 1,
+        "bothReaders": 17,
+        "solOnly": 14,
+        "bothAbstain": 20
+      },
+      "sheet": {
+        "agree": 47,
+        "bothAbstain": 1,
+        "solOnly": 10
+      },
+      "outside": {
+        "opusOnly": 1,
+        "agree": 17,
+        "solOnly": 14,
+        "bothAbstain": 20
+      },
+      "comparisons": {
+        "primarySheet": {
+          "claims": 28,
+          "sol": {
+            "direction": 27,
+            "abstained": 1
+          },
+          "opus": {
+            "direction": 27,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 27
+          },
+          "opusVsSheet": {
+            "agree": 27
+          },
+          "pair": {
+            "agree": 27,
+            "bothAbstain": 1
+          },
+          "retained": 27
+        },
+        "secondarySheet": {
+          "claims": 30,
+          "sol": {
+            "direction": 30
+          },
+          "opus": {
+            "direction": 20,
+            "abstained": 10
+          },
+          "solVsSheet": {
+            "agree": 27,
+            "opposite": 3
+          },
+          "opusVsSheet": {
+            "agree": 18,
+            "opposite": 2
+          },
+          "pair": {
+            "agree": 20,
+            "solOnly": 10
+          },
+          "retained": 27
+        },
+        "primaryOutside": {
+          "claims": 26,
+          "sol": {
+            "abstained": 21,
+            "direction": 5
+          },
+          "opus": {
+            "direction": 4,
+            "abstained": 22
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "opusOnly": 1,
+            "bothAbstain": 20,
+            "agree": 3,
+            "solOnly": 2
+          },
+          "retained": 3
+        },
+        "secondaryOutside": {
+          "claims": 26,
+          "sol": {
+            "direction": 26
+          },
+          "opus": {
+            "direction": 14,
+            "abstained": 12
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 14,
+            "solOnly": 12
+          },
+          "retained": 14
+        }
+      },
+      "unproposedHints": 6,
+      "execution": {
+        "direct": 28,
+        "inferred": 43,
+        "invalidCitations": 0,
+        "ratings": 71,
+        "complete": 32,
+        "failedSyntax": 0
+      }
+    },
+    "table-046": {
+      "replies": 54,
+      "complete": 27,
+      "incomplete": 27,
+      "empty": 14,
+      "solProposals": 95,
+      "confirmed": 64,
+      "dropped": 4,
+      "correctedStrength": 2,
+      "directions": {
+        "1": 2,
+        "2": 17,
+        "4": 45
+      },
+      "primary": {
+        "solOnly": 3,
+        "bothAbstain": 22,
+        "sheetAndSOL": 22,
+        "bothReaders": 4,
+        "unexpressedPrimary": 2,
+        "visitorConflict": 1
+      },
+      "secondary": {
+        "bothReaders": 11,
+        "sheetAndSOL": 27,
+        "oppositeToSheet": 13,
+        "solOnly": 10,
+        "visitorConflict": 5
+      },
+      "byReasonBeforeConflicts": {
+        "solOnly": 14,
+        "bothReaders": 19,
+        "bothAbstain": 23,
+        "sheetAndSOL": 49,
+        "unexpressedPrimary": 2,
+        "oppositeToSheet": 13
+      },
+      "sheet": {
+        "agree": 43,
+        "solOnly": 19,
+        "opusOnly": 1,
+        "bothAbstain": 1
+      },
+      "outside": {
+        "solOnly": 14,
+        "agree": 19,
+        "bothAbstain": 23
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "direction": 7,
+            "abstained": 23
+          },
+          "opus": {
+            "abstained": 26,
+            "direction": 4
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 3,
+            "bothAbstain": 23,
+            "agree": 4
+          },
+          "retained": 4
+        },
+        "secondaryOutside": {
+          "claims": 26,
+          "sol": {
+            "direction": 26
+          },
+          "opus": {
+            "direction": 15,
+            "abstained": 11
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 15,
+            "solOnly": 11
+          },
+          "retained": 11
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 22,
+            "abstained": 2
+          },
+          "opus": {
+            "direction": 22,
+            "abstained": 2
+          },
+          "solVsSheet": {
+            "agree": 22
+          },
+          "opusVsSheet": {
+            "agree": 22
+          },
+          "pair": {
+            "agree": 21,
+            "opusOnly": 1,
+            "solOnly": 1,
+            "bothAbstain": 1
+          },
+          "retained": 22
+        },
+        "secondarySheet": {
+          "claims": 40,
+          "sol": {
+            "direction": 40
+          },
+          "opus": {
+            "direction": 22,
+            "abstained": 18
+          },
+          "solVsSheet": {
+            "agree": 27,
+            "opposite": 13
+          },
+          "opusVsSheet": {
+            "agree": 17,
+            "opposite": 5
+          },
+          "pair": {
+            "agree": 22,
+            "solOnly": 18
+          },
+          "retained": 27
+        }
+      },
+      "unproposedHints": 5,
+      "execution": {
+        "direct": 19,
+        "inferred": 41,
+        "invalidCitations": 0,
+        "ratings": 60,
+        "complete": 27,
+        "failedSyntax": 2
+      }
+    },
+    "table-048": {
+      "replies": 54,
+      "complete": 29,
+      "incomplete": 25,
+      "empty": 19,
+      "solProposals": 87,
+      "confirmed": 60,
+      "dropped": 2,
+      "correctedStrength": 4,
+      "directions": {
+        "1": 1,
+        "2": 12,
+        "4": 45,
+        "5": 2
+      },
+      "primary": {
+        "bothAbstain": 21,
+        "sheetAndSOL": 20,
+        "solOnly": 5,
+        "bothReaders": 2,
+        "unexpressedPrimary": 3,
+        "oppositeToSheet": 1,
+        "opusOnly": 1,
+        "visitorConflict": 1
+      },
+      "secondary": {
+        "bothReaders": 21,
+        "solOnly": 8,
+        "oppositeToSheet": 11,
+        "sheetAndSOL": 17,
+        "visitorConflict": 2
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 21,
+        "sheetAndSOL": 37,
+        "bothReaders": 25,
+        "solOnly": 13,
+        "oppositeToSheet": 12,
+        "unexpressedPrimary": 3,
+        "opusOnly": 2
+      },
+      "sheet": {
+        "agree": 38,
+        "solOnly": 11,
+        "opusOnly": 3
+      },
+      "outside": {
+        "bothAbstain": 21,
+        "agree": 25,
+        "solOnly": 13,
+        "opusOnly": 2
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 23,
+            "direction": 7
+          },
+          "opus": {
+            "abstained": 26,
+            "direction": 4
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 21,
+            "solOnly": 5,
+            "agree": 2,
+            "opusOnly": 2
+          },
+          "retained": 2
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 21,
+            "abstained": 3
+          },
+          "opus": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 20,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 23
+          },
+          "pair": {
+            "agree": 20,
+            "opusOnly": 3,
+            "solOnly": 1
+          },
+          "retained": 20
+        },
+        "secondaryOutside": {
+          "claims": 31,
+          "sol": {
+            "direction": 31
+          },
+          "opus": {
+            "direction": 23,
+            "abstained": 8
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 23,
+            "solOnly": 8
+          },
+          "retained": 21
+        },
+        "secondarySheet": {
+          "claims": 28,
+          "sol": {
+            "direction": 28
+          },
+          "opus": {
+            "abstained": 10,
+            "direction": 18
+          },
+          "solVsSheet": {
+            "opposite": 11,
+            "agree": 17
+          },
+          "opusVsSheet": {
+            "agree": 14,
+            "opposite": 4
+          },
+          "pair": {
+            "solOnly": 10,
+            "agree": 18
+          },
+          "retained": 17
+        }
+      },
+      "unproposedHints": 6,
+      "execution": {
+        "direct": 28,
+        "inferred": 28,
+        "invalidCitations": 1,
+        "ratings": 56,
+        "complete": 29,
+        "failedSyntax": 2
+      }
+    },
+    "table-054": {
+      "replies": 54,
+      "complete": 32,
+      "incomplete": 22,
+      "empty": 16,
+      "solProposals": 89,
+      "confirmed": 62,
+      "dropped": 0,
+      "correctedStrength": 2,
+      "directions": {
+        "1": 3,
+        "2": 13,
+        "4": 44,
+        "5": 2
+      },
+      "primary": {
+        "bothReaders": 3,
+        "bothAbstain": 21,
+        "sheetAndSOL": 22,
+        "opusOnly": 3,
+        "solOnly": 3,
+        "oppositeToSheet": 1,
+        "unexpressedPrimary": 1
+      },
+      "secondary": {
+        "sheetAndSOL": 29,
+        "solOnly": 8,
+        "oppositeToSheet": 15,
+        "bothReaders": 8
+      },
+      "byReasonBeforeConflicts": {
+        "bothReaders": 11,
+        "sheetAndSOL": 51,
+        "bothAbstain": 21,
+        "opusOnly": 3,
+        "solOnly": 11,
+        "oppositeToSheet": 16,
+        "unexpressedPrimary": 1
+      },
+      "sheet": {
+        "agree": 53,
+        "solOnly": 14,
+        "opusOnly": 1
+      },
+      "outside": {
+        "agree": 11,
+        "bothAbstain": 21,
+        "opusOnly": 3,
+        "solOnly": 11
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "direction": 6,
+            "abstained": 24
+          },
+          "opus": {
+            "direction": 6,
+            "abstained": 24
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 3,
+            "bothAbstain": 21,
+            "opusOnly": 3,
+            "solOnly": 3
+          },
+          "retained": 3
+        },
+        "secondarySheet": {
+          "claims": 44,
+          "sol": {
+            "direction": 44
+          },
+          "opus": {
+            "direction": 31,
+            "abstained": 13
+          },
+          "solVsSheet": {
+            "agree": 29,
+            "opposite": 15
+          },
+          "opusVsSheet": {
+            "agree": 22,
+            "opposite": 9
+          },
+          "pair": {
+            "agree": 31,
+            "solOnly": 13
+          },
+          "retained": 29
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "opus": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 22,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 23
+          },
+          "pair": {
+            "agree": 22,
+            "solOnly": 1,
+            "opusOnly": 1
+          },
+          "retained": 22
+        },
+        "secondaryOutside": {
+          "claims": 16,
+          "sol": {
+            "direction": 16
+          },
+          "opus": {
+            "abstained": 8,
+            "direction": 8
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "solOnly": 8,
+            "agree": 8
+          },
+          "retained": 8
+        }
+      },
+      "unproposedHints": 15,
+      "execution": {
+        "direct": 31,
+        "inferred": 29,
+        "invalidCitations": 0,
+        "ratings": 60,
+        "complete": 32,
+        "failedSyntax": 1
+      }
+    },
+    "table-041": {
+      "replies": 54,
+      "complete": 28,
+      "incomplete": 26,
+      "empty": 14,
+      "solProposals": 97,
+      "confirmed": 66,
+      "dropped": 0,
+      "correctedStrength": 6,
+      "directions": {
+        "1": 1,
+        "2": 14,
+        "4": 45,
+        "5": 6
+      },
+      "primary": {
+        "bothAbstain": 25,
+        "sheetAndSOL": 21,
+        "solOnly": 4,
+        "unexpressedPrimary": 2,
+        "oppositeToSheet": 1,
+        "bothReaders": 1
+      },
+      "secondary": {
+        "sheetAndSOL": 34,
+        "bothReaders": 10,
+        "oppositeToSheet": 19,
+        "solOnly": 7
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 25,
+        "sheetAndSOL": 55,
+        "bothReaders": 11,
+        "oppositeToSheet": 20,
+        "solOnly": 11,
+        "unexpressedPrimary": 2
+      },
+      "sheet": {
+        "agree": 58,
+        "solOnly": 16,
+        "opusOnly": 2,
+        "opposite": 1
+      },
+      "outside": {
+        "bothAbstain": 25,
+        "agree": 11,
+        "solOnly": 11
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 25,
+            "direction": 5
+          },
+          "opus": {
+            "abstained": 29,
+            "direction": 1
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 25,
+            "solOnly": 4,
+            "agree": 1
+          },
+          "retained": 1
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 22,
+            "abstained": 2
+          },
+          "opus": {
+            "direction": 24
+          },
+          "solVsSheet": {
+            "agree": 21,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 24
+          },
+          "pair": {
+            "agree": 21,
+            "opusOnly": 2,
+            "opposite": 1
+          },
+          "retained": 21
+        },
+        "secondarySheet": {
+          "claims": 53,
+          "sol": {
+            "direction": 53
+          },
+          "opus": {
+            "direction": 37,
+            "abstained": 16
+          },
+          "solVsSheet": {
+            "agree": 34,
+            "opposite": 19
+          },
+          "opusVsSheet": {
+            "agree": 26,
+            "opposite": 11
+          },
+          "pair": {
+            "agree": 37,
+            "solOnly": 16
+          },
+          "retained": 34
+        },
+        "secondaryOutside": {
+          "claims": 17,
+          "sol": {
+            "direction": 17
+          },
+          "opus": {
+            "direction": 10,
+            "abstained": 7
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 10,
+            "solOnly": 7
+          },
+          "retained": 10
+        }
+      },
+      "unproposedHints": 4,
+      "execution": {
+        "direct": 28,
+        "inferred": 38,
+        "invalidCitations": 0,
+        "ratings": 66,
+        "complete": 28,
+        "failedSyntax": 0
+      }
+    },
+    "table-042": {
+      "replies": 54,
+      "complete": 27,
+      "incomplete": 27,
+      "empty": 15,
+      "solProposals": 92,
+      "confirmed": 66,
+      "dropped": 0,
+      "correctedStrength": 2,
+      "directions": {
+        "2": 16,
+        "4": 50
+      },
+      "primary": {
+        "bothAbstain": 21,
+        "sheetAndSOL": 21,
+        "opusOnly": 3,
+        "solOnly": 4,
+        "bothReaders": 2,
+        "unexpressedPrimary": 3
+      },
+      "secondary": {
+        "oppositeToSheet": 8,
+        "sheetAndSOL": 30,
+        "bothReaders": 13,
+        "solOnly": 14
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 21,
+        "sheetAndSOL": 51,
+        "oppositeToSheet": 8,
+        "bothReaders": 15,
+        "opusOnly": 3,
+        "solOnly": 18,
+        "unexpressedPrimary": 3
+      },
+      "sheet": {
+        "agree": 49,
+        "solOnly": 9,
+        "bothAbstain": 1,
+        "opusOnly": 2,
+        "opposite": 1
+      },
+      "outside": {
+        "bothAbstain": 21,
+        "agree": 15,
+        "opusOnly": 3,
+        "solOnly": 18
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 24,
+            "direction": 6
+          },
+          "opus": {
+            "abstained": 25,
+            "direction": 5
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 21,
+            "opusOnly": 3,
+            "solOnly": 4,
+            "agree": 2
+          },
+          "retained": 2
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 21,
+            "abstained": 3
+          },
+          "opus": {
+            "direction": 22,
+            "abstained": 2
+          },
+          "solVsSheet": {
+            "agree": 21
+          },
+          "opusVsSheet": {
+            "agree": 21,
+            "opposite": 1
+          },
+          "pair": {
+            "agree": 19,
+            "bothAbstain": 1,
+            "opusOnly": 2,
+            "solOnly": 1,
+            "opposite": 1
+          },
+          "retained": 21
+        },
+        "secondarySheet": {
+          "claims": 38,
+          "sol": {
+            "direction": 38
+          },
+          "opus": {
+            "direction": 30,
+            "abstained": 8
+          },
+          "solVsSheet": {
+            "opposite": 8,
+            "agree": 30
+          },
+          "opusVsSheet": {
+            "opposite": 6,
+            "agree": 24
+          },
+          "pair": {
+            "agree": 30,
+            "solOnly": 8
+          },
+          "retained": 30
+        },
+        "secondaryOutside": {
+          "claims": 27,
+          "sol": {
+            "direction": 27
+          },
+          "opus": {
+            "direction": 13,
+            "abstained": 14
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 13,
+            "solOnly": 14
+          },
+          "retained": 13
+        }
+      },
+      "unproposedHints": 8,
+      "execution": {
+        "direct": 20,
+        "inferred": 43,
+        "invalidCitations": 0,
+        "ratings": 63,
+        "complete": 27,
+        "failedSyntax": 2
+      }
+    },
+    "table-051": {
+      "replies": 54,
+      "complete": 30,
+      "incomplete": 24,
+      "empty": 13,
+      "solProposals": 110,
+      "confirmed": 86,
+      "dropped": 4,
+      "correctedStrength": 6,
+      "directions": {
+        "2": 21,
+        "4": 62,
+        "5": 3
+      },
+      "primary": {
+        "bothAbstain": 22,
+        "sheetAndSOL": 23,
+        "oppositeToSheet": 1,
+        "bothReaders": 3,
+        "opposite": 1,
+        "visitorConflict": 2,
+        "opusOnly": 1,
+        "solOnly": 1
+      },
+      "secondary": {
+        "bothReaders": 28,
+        "sheetAndSOL": 32,
+        "solOnly": 5,
+        "oppositeToSheet": 9,
+        "visitorConflict": 6
+      },
+      "byReasonBeforeConflicts": {
+        "bothAbstain": 23,
+        "sheetAndSOL": 55,
+        "bothReaders": 35,
+        "solOnly": 9,
+        "oppositeToSheet": 10,
+        "opposite": 1,
+        "opusOnly": 1
+      },
+      "sheet": {
+        "agree": 48,
+        "solOnly": 16,
+        "opposite": 1
+      },
+      "outside": {
+        "bothAbstain": 23,
+        "agree": 35,
+        "solOnly": 9,
+        "opposite": 1,
+        "opusOnly": 1
+      },
+      "comparisons": {
+        "primaryOutside": {
+          "claims": 30,
+          "sol": {
+            "abstained": 24,
+            "direction": 6
+          },
+          "opus": {
+            "abstained": 24,
+            "direction": 6
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "bothAbstain": 23,
+            "agree": 4,
+            "opposite": 1,
+            "opusOnly": 1,
+            "solOnly": 1
+          },
+          "retained": 3
+        },
+        "primarySheet": {
+          "claims": 24,
+          "sol": {
+            "direction": 24
+          },
+          "opus": {
+            "direction": 23,
+            "abstained": 1
+          },
+          "solVsSheet": {
+            "agree": 23,
+            "opposite": 1
+          },
+          "opusVsSheet": {
+            "agree": 23
+          },
+          "pair": {
+            "agree": 22,
+            "opposite": 1,
+            "solOnly": 1
+          },
+          "retained": 23
+        },
+        "secondaryOutside": {
+          "claims": 39,
+          "sol": {
+            "direction": 39
+          },
+          "opus": {
+            "direction": 31,
+            "abstained": 8
+          },
+          "solVsSheet": {},
+          "opusVsSheet": {},
+          "pair": {
+            "agree": 31,
+            "solOnly": 8
+          },
+          "retained": 28
+        },
+        "secondarySheet": {
+          "claims": 41,
+          "sol": {
+            "direction": 41
+          },
+          "opus": {
+            "direction": 26,
+            "abstained": 15
+          },
+          "solVsSheet": {
+            "agree": 32,
+            "opposite": 9
+          },
+          "opusVsSheet": {
+            "agree": 23,
+            "opposite": 3
+          },
+          "pair": {
+            "agree": 26,
+            "solOnly": 15
+          },
+          "retained": 32
+        }
+      },
+      "unproposedHints": 7,
+      "execution": {
+        "direct": 29,
+        "inferred": 57,
+        "invalidCitations": 1,
+        "ratings": 86,
+        "complete": 30,
+        "failedSyntax": 0
+      }
+    }
+  },
+  "recovered": [
+    {
+      "visitor": "table-048",
+      "missingHints": [
+        "craft",
+        "warmth",
+        "creative",
+        "systems",
+        "experiment",
+        "resource",
+        "people",
+        "marketing",
+        "care",
+        "trust",
+        "community",
+        "arts",
+        "learning"
+      ]
+    },
+    {
+      "visitor": "table-053",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "order",
+          "extra": "order"
+        }
+      ]
+    },
+    {
+      "visitor": "table-055",
+      "missingHints": [],
+      "ignored": [
+        {
+          "id": "reading",
+          "extra": "reading"
+        }
+      ]
+    }
+  ],
+  "writers": {
+    "roster": "46d56076307dee36feb6984dd84e0dc43ba8e9da25e3ecb4daaad657c5de5e6d",
+    "authors": {
+      "parts-05": {
+        "job-06c5d0e5196c.author.jsonl": "219f9273e4bb89e30659a88e883cb87555def70f0464d5f93d549608185f3b8c",
+        "parts.json": "a401784e6b1dbc4ea2acdb7d924c12cb6b70e3d713a8e59e0e82796ecd3c8263",
+        "table-037-0.json": "285f35e553d0869498a20139da3b469a591322bfff657b579b3559d69278c142",
+        "table-037-1.json": "f705064be94b188ff652fdda0ae4413a02ae49bca2f8b870ab271266f0c613c0",
+        "table-037-2.json": "b8208f9b6be0bfb98b7dde699e0022942b417fc20975d07c6ea8db79878194f0",
+        "table-038-0.json": "7fa6dcaf414e23a66d1ad487865edac6caeffece2387753225e7f4e1aac11115",
+        "table-038-1.json": "a01d7cf8c2a7914c3041545ebdf56646e9abca23943339ffd2df8ab10dc97cac",
+        "table-038-2.json": "04c31395ee7f7dfed23968bdc0d139dc77363bb68a9beedb3fa414b87761b003",
+        "table-039-0.json": "81a36408cd9a14870f3cc4a6213d2334d7a2a9bf5ff3d0b58797cd52459249be",
+        "table-039-1.json": "0af354829aefd2b1d508c9b9b0633650f29796c1e5254a360c3c541721ea6d1e",
+        "table-039-2.json": "7f00d735fcac8971d1bc21006d124244e9759dc496008d9114004fc1d419e133",
+        "table-040-0.json": "a13ea943d45b9899cb8e62b53526b7816c56d31938531f1846705ba77ad588fe",
+        "table-040-1.json": "bb184e158f08f6c7fd6aa66d5ec35455a7b38d88e71ad9b943a5603089289b05",
+        "table-040-2.json": "c610c6e1589486c9e7fc5a1c34578ddf743f198e7c9c41a214236a608c602d93",
+        "table-041-0.json": "684f6df2bcd1c45fc89edad6385a81ca1dc2a9b93628198722501032bdb282a0",
+        "table-041-1.json": "8dbed56cd4e558a1b461ff985e33632fde15e817da65d34dbbe309eed13d2584",
+        "table-041-2.json": "efdc87f52f50106e8431cc744ad36cf24a28348204a20efd881e15950432d307",
+        "table-042-0.json": "7f09d405e15958eefcc5777410a5168ae36e7cc84500926481bc020c1ae8f2df",
+        "table-042-1.json": "2dc44b9cb6eb7a5ff15f77a53be773f6230ec69ced48217b75f55dbe51c8d7f7",
+        "table-042-2.json": "2041b21e87accdbf9b1e735eb4972b5a5eb2b2e675abbc16373f1f3973245ba3",
+        "table-043-0.json": "fa6fc351f34ed544cb8977c34779658fd71c9e23b041a917046b6c76b0d00533",
+        "table-043-1.json": "2d3bc616820407a6c426c6c114517efc0eb9baf61b132625a06aeaac4ad60105",
+        "table-043-2.json": "c54347a5941122de8cfa3f3389baca30351b824b446222dfb9e7f85633bd5f11",
+        "table-044-0.json": "5952928c40086ed24bfd1fa1f44acea1ecf6f25833a9a3d225ee7988c90e5bde",
+        "table-044-1.json": "9da9ea74f981b6f146608bb903da196d1f77b655b647c50eeef930d91c3e0660",
+        "table-044-2.json": "2e68cfbf0f15cae82bebc9d578a158e07f8344ceb31cbd9cca4ab6d6df8be32f",
+        "table-045-0.json": "40b2dcae9e00e827cab87efcd132994e0e3a683d3b38243f5c51bdd5253cf9b5",
+        "table-045-1.json": "3de5498a9e532e7b7c6f7f53ce295e04480caee54428730b0ca2b88260264388",
+        "table-045-2.json": "68076a11754ba68ec51125878d62f5bd0c109473089c91b3fddc0881ce151cb7",
+        "table-046-0.json": "41435fcdc3bf53adf79787a373c43b275076faafb049e83e8c71040c0380ddc0",
+        "table-046-1.json": "1ec8efac63a4337a910aff530db4b3df910be8e2b39723aecc6ffb11c6ecc1fd",
+        "table-046-2.json": "b0602fcea4a18d4e2c2fc9fc13946472ba1948a3cb38b92480ba63d9f5b3a8c4",
+        "table-047-0.json": "83f56e17474f3a446a11a96490d5873d8f0dbae0aef54f487f68dd655135e215",
+        "table-047-1.json": "28a3fc64eb4f8ff03c6e63883a3b988216bb87b110f1a017e705055371fffd11",
+        "table-047-2.json": "505e7aba890eac34872f1bae3f45a273833832be026c913aeee46fd6d8852914",
+        "table-048-0.json": "93d09bd15f6a87abbe7a478c9079dac83a9f7f163cca7363a9186800a7ed5370",
+        "table-048-1.json": "1ddfe71f8e7e76001b54e469d9b55e2093beb815178e4729b1fe8f832ae04d2b",
+        "table-048-2.json": "2955d8023ed0fb02cad7dbb3b1c478b9bcc2a789e4b86d80120e49c68b454b0f",
+        "table-049-0.json": "3367293a0ad891e6726f50a279d1e59e8d215827a3fc5f7b9aabce12fdcd554b",
+        "table-049-1.json": "2006eda42e9d495844e3ac544898b90ba48f73f587c56b9ab7bd0ffa08356ee3",
+        "table-049-2.json": "e7ea5e066342e5933cb72b92e60b5afb49f3f0b8fd9d81c51fd438fe331ea906",
+        "table-050-0.json": "86fdc36f632c340e2cec01483c72a408decca4786f6739c4050c812bfcf554a1",
+        "table-050-1.json": "6797c035c1be1098f5dc410accdecf679b87d0a27d3777e5dc30bdbf3e3cc711",
+        "table-050-2.json": "2ec50dd7da6cad7db4ab0ad00426ce2c1525b25c0cddf432eb384c5bebd78804",
+        "table-051-0.json": "a6faf35e9d5e91a24439b67ed053561f6b7893238e75975f34dabf2e3f97ee26",
+        "table-051-1.json": "e5d0720e053271672234a83d9f7f9a01668553fb8903fb65327a52057083a6c1",
+        "table-051-2.json": "5b6857ff17924099cf1fa69d79dd8416eca328505702c79adc0cca441e31fd75",
+        "table-052-0.json": "d81858f104a89f3727d8ce3aadce16569e1dfd8c8dca254b1382d9bf71b2858a",
+        "table-052-1.json": "c0e8dc5a56b0fd8bea26a82a81e96be489dbeca2ef9d1f4093431eaf1487e2dd",
+        "table-052-2.json": "3c646c6301a6a90cbdab401cad0e9470bb4cdad837f0f102ad0c8dcd921ed06d",
+        "table-053-0.json": "5f69b4b8578f43f2d3945283df8fcf40de9cafddd99b18a65dbaca25c75eab47",
+        "table-053-1.json": "c01734b72660766033dfc6431e52d906f8ff10d73be783255c38195755775314",
+        "table-053-2.json": "106bcd4cdb43a60d74c973b0d14483c8ca0dfab027ccb02d0fce5fa73e51c23f",
+        "table-054-0.json": "b27a071a1b9ac1783cae42c630bddb4be7c8e6c5531d9cc8dc8caf055b9eb9ab",
+        "table-054-1.json": "dd69aa91835fb4492cd18eabb1da0066bb588bfba3c5b13c407aab3899c1a8ce",
+        "table-054-2.json": "75c0e0dd90bddae7bb5be20367adafaeb7770407e6f2ccea70f35f8e08d69e9c",
+        "table-055-0.json": "c095bb8db1b9fcc2c430366072d0010b7e6bfd2d9b224a1775aa149e54efa6d4",
+        "table-055-1.json": "fa9a45132a4d977011bddb3038f197fe5acd3acbff14427f1ac2c6bc283ad23c",
+        "table-055-2.json": "f82800956478050931b1f4289fc058b599cb04b690f3c9182468637896fae81f",
+        "table-056-0.json": "78d6166f51483c90a89788e2bd120e46fd0cd0b0d70201c02bb20258ac8972b4",
+        "table-056-1.json": "af6646a7050b2dcab745890422be9e9adcfa6c0feb6f2b03b6be8b2eaa8ff403",
+        "table-056-2.json": "e130be06682bcaf522a315c6c936dc1eef6498e570af3ae65fad09cc4f1c23c4",
+        "writer.json": "70e9d8bfc4b58991795bab50e6384282a0b58ef440a8e7fca2e35a8e64514f74"
+      },
+      "parts-05b": {
+        "job-4dd71ba6d19f.author.jsonl": "9695985bc3368c419de5d069d24f80aaf217ff4eb551348731c824d95b03f459",
+        "parts.json": "77e905640a209d8cebcdab5e69f2997fe7d73aef5380ba98a98e92dbc4304c5c",
+        "table-042-0.json": "f369eac9586bf266ee943528c0fe076628c517edeaa33ba9b637fc9169c5ed79",
+        "table-046-0.json": "6160fa636cc37fa2c1060e06451513bf3806f8c80e8f27e2f8e788604c1d7c32",
+        "writer.json": "f4e62d86b34e019be0a5aa0595c276fa7b0c6cd4dfe6eed154b24d0b0f47e9e2"
+      }
+    }
+  },
+  "failedLabels": 0,
+  "confirmationBlocks": [
+    {
+      "start": 0,
+      "size": 8,
+      "request": "6aa1fad8d1562813b9c7027528419f6fd7ac92104bef1c753dad99c24e0b70d3",
+      "status": "read",
+      "rawHash": "61102a9c4cdb5963d234bb7a28496b41be939895170e4f26a97e82fbc7808112",
+      "resultHash": "33620306efa0479bb840660676f9e32974383bdcc79dedf3c05841ee861da6bb"
+    },
+    {
+      "start": 8,
+      "size": 8,
+      "request": "c9cfdc04a6880a59129e8a11de931105dd89d98ef0a9875116df48692b4a99a4",
+      "status": "read",
+      "rawHash": "c0d977c751f2aca6cf17d6acb5c65de307f277b59c44b7868fef2790031ea9aa",
+      "resultHash": "450592c1627511347f9cb88892c80816e32c97deb1635ff95c4992d1815c63bc"
+    },
+    {
+      "start": 16,
+      "size": 8,
+      "request": "7d712caca0421fb85f13979a612bc6ef0c35d029aa3915a434e8cb282247014c",
+      "status": "read",
+      "rawHash": "04e01e923c8149f1ad362f3d9915f15930af3be490e7050116d8fd6014dd1374",
+      "resultHash": "5820f419044bd03487efc8bfb7cbd8bca94c569509979f302c5c6e6d461e7764"
+    },
+    {
+      "start": 24,
+      "size": 8,
+      "request": "93f4a06340063ba2d63073bf98024d5589c74e815f041bb2bfa8c435c0e735ec",
+      "status": "read",
+      "rawHash": "6750dd71f8f746e964bd2615fedd7cdd61435d7a210e9fce48f90c1ef3422b1f",
+      "resultHash": "f0ed7df72024a74b8a7d1d2c17183f6b8cc3ffb0fc782628430a7f3e96e0b11d"
+    },
+    {
+      "start": 32,
+      "size": 8,
+      "request": "bdb78d2cd6b966534305b8f30fafcb40d7225a7fcc7f1d75d4cf47d7bc93a990",
+      "status": "read",
+      "rawHash": "09bf16dbfddb5fe1c10612dedaddfbaa3933359e0c0275f3f981700683196575",
+      "resultHash": "82345d2d0a6428728c1818d8d927d9d1705880d9e11a9f9e7811511c0351af91"
+    },
+    {
+      "start": 40,
+      "size": 8,
+      "request": "117bb0d5c5d5b34bec1ffba0606e29fe6d67433e220f29406a0b028e697d9bdc",
+      "status": "read",
+      "rawHash": "59c0841d5ba7f3aad0792af9dd553e65b0006e3207549cc65b631610c758951f",
+      "resultHash": "fc71f2518f17c103376ea0bf7501c6c03b385cfa6d8ed496874b0d6c9f5133c4"
+    },
+    {
+      "start": 48,
+      "size": 8,
+      "request": "61329c54c21d98206d5dec9f9216d9296e8906f66134d5d395a8fe56fd1f7d99",
+      "status": "read",
+      "rawHash": "8b64be36d8337c06320dc4048cd53e7d93b96f053b5b6dd6ab4f7969aa9959e6",
+      "resultHash": "5f6d15982dad9b79d6fdd7f4e3c792507ee971c8796cd546380e0fcfda821521"
+    },
+    {
+      "start": 56,
+      "size": 8,
+      "request": "3bb9bb2c56d1102606c760f466785488ca572cb56c64ada2b58b4afebccb0846",
+      "status": "read",
+      "rawHash": "93b15b33782e894e7a17af650bc6806e5cee16e2e078d2f3d94343dd5aa6e38d",
+      "resultHash": "e53fa4f31b79671704809a9df474d8d559e01d8f05101f32bfae41e586f236d8"
+    },
+    {
+      "start": 64,
+      "size": 8,
+      "request": "230c20203c6056f695fe7b4df4519a518415c2a9e3fdcd00ca8f56dac782853b",
+      "status": "read",
+      "rawHash": "a39fde58136b4f0e804680b0d12e3e768c6803b6f83db7d4bbdfcd49e942e08c",
+      "resultHash": "5e09e3c272ff10aa0999384c62c2141bacf51604aed3b5079a7a8513eac1b480"
+    },
+    {
+      "start": 72,
+      "size": 8,
+      "request": "a8e9059773cd2847c2d5aa414a456b28a690d83d3b894f625e5fabb8d1d1fda3",
+      "status": "read",
+      "rawHash": "61d52ed4afa3578a675c5e5abd27728227dbefb162472ea803d13da6d1c9f957",
+      "resultHash": "d17affcec136dfd7b67bf5d53bcdfc900c2789c31848114deb59779c1e04069c"
+    },
+    {
+      "start": 80,
+      "size": 8,
+      "request": "8a8dcb891f04744a99eea00ed1d1c895588a87f9a9d4d059996c842f29f96fb2",
+      "status": "read",
+      "rawHash": "6428ebf8619a8a7737db9945e4d90cec0f8a0916695d5b777407f185e5831e2f",
+      "resultHash": "2469ced432ad86bb86718db916bb299295c43ddb517a2749342c732bd3cff3f2"
+    },
+    {
+      "start": 88,
+      "size": 8,
+      "request": "161351c2031f6c6da408038a02a71942c091a145cd5566852a643e568bfbc087",
+      "status": "read",
+      "rawHash": "8230de9a8eb977fd38f7ccbef62496f707eeb83f00c5ce78c78705107c3fc631",
+      "resultHash": "a1f15bb320a8178bcf0b7b2c9afc8106d14b14c8299db89192d14bd63d06e977"
+    },
+    {
+      "start": 96,
+      "size": 8,
+      "request": "00ba0289a11a195e325f1300772b22032fe8d48bd051743d9ada63c802c63262",
+      "status": "read",
+      "rawHash": "f887a37bf9526e453f117f75a7d6c2a1d0224fdbc33b31436dae7198f6e54956",
+      "resultHash": "2fbe217ed6ebf422409fe239a84bcbc553f22d89ca554ec078aba54270482dbf"
+    },
+    {
+      "start": 104,
+      "size": 8,
+      "request": "a19fa7dd1e9445fced51966f14a46f1f296f66ec4e9ea0f2648187fe9b04cd90",
+      "status": "read",
+      "rawHash": "8bdc29f29d727e632609b8d720ddce4a8eeaafb33b051ebd39ea94b049c7f00a",
+      "resultHash": "f3e964394ce0c27b173060f31017b6435047137acfc31cdfe4fe44a1bafee747"
+    },
+    {
+      "start": 112,
+      "size": 8,
+      "request": "29272cde548791b3028beb138fd9b220460d0a6247b52f7c636bc82fc04ac6c3",
+      "status": "read",
+      "rawHash": "fe6403242cb8a753af59a124664b95b3b1fadfcad3e33124553b7cb54ac741ec",
+      "resultHash": "4bab1cd023d3096cdee1ca78da4456366d6313645e6d9857ed5622077265f0de"
+    },
+    {
+      "start": 120,
+      "size": 8,
+      "request": "703988ac90fe1b6502254aa7af9df491ec6539ad4082dc22ccdc5bdd6e759fad",
+      "status": "read",
+      "rawHash": "a8add17444aff7054cff54af773ca2d5f804c460cc7dd0e06b7cb21c517dddc3",
+      "resultHash": "6bc0f6428d018fb74fd5fe73f67f63fe2f0dc4fa6e840b6c7ff4c6575bdb5059"
+    },
+    {
+      "start": 128,
+      "size": 8,
+      "request": "4f5f0c44680939144dd873642a7109332f762e4ecf2634c9174f6e91b79d7f5d",
+      "status": "read",
+      "rawHash": "bdf44f0ddcc5d955e9cafe7fd1c6b8643ccca4e9de4ece7745ad88cacea50d19",
+      "resultHash": "cade5f961fe52423cb64906d4d729a7e6df6b7c17d0e27aa9058e0d0e8c5d6c6"
+    },
+    {
+      "start": 136,
+      "size": 8,
+      "request": "e3c9d732c8879de979693ea66b05160bcffc4721f601320f78bcf1a0e05f1359",
+      "status": "read",
+      "rawHash": "0f8533b49f888a5eac1ac8a09f25f3d7a539cc5f48617fe5bf0924446422abe4",
+      "resultHash": "cef733c774845af588813ebf6d21eee158678de09ae4223d732e652e37bff60b"
+    },
+    {
+      "start": 144,
+      "size": 8,
+      "request": "8e706d0ddd1fd6af65a58d20826bdd30cf788f54f1a124d7736b69775b06637a",
+      "status": "read",
+      "rawHash": "0efda1861fdcba008876b76a0b858e903ffa52d492facc49f052e5ef43c51adc",
+      "resultHash": "b069b9542be57d56cc3949ed33566b06bbe0a6ba0f986c2054f7a51233e94d8e"
+    },
+    {
+      "start": 152,
+      "size": 8,
+      "request": "6b353dbbfe3b29d8d16bc2d9c981d1be48a20b2578a87aeab86aec6e09a510ac",
+      "status": "read",
+      "rawHash": "df771b8895040c138f773b72df885bbf0de45d357b452ca4b8987ddeea039f6b",
+      "resultHash": "3bfa9ffb76d340d5d554388d83c7f4baf3e05c5ee5c9bdd3ef82e4f387f4e1ec"
+    },
+    {
+      "start": 160,
+      "size": 8,
+      "request": "93892bd8203d222c7d8ce5cd065eb9373553a1551c60eaaa9cd8f5d50dfabf6d",
+      "status": "read",
+      "rawHash": "883274798d175fcbedef86a320a1151c72b88ae08e5deb05ab7a989863e35425",
+      "resultHash": "f4e8f935f0c64366c51fbb1f584f4d489e17b843cf2de746d61282f54ad75c73"
+    },
+    {
+      "start": 168,
+      "size": 8,
+      "request": "b71bb32133519566e666ca467e6cc701508d3ff6e8801cd4828f619ac6e68253",
+      "status": "read",
+      "rawHash": "c3694a56f6d172d1730a3f3d79200e664dff7070dfc3cecd207be91af39bd952",
+      "resultHash": "fe08db64da27dc35a13e866593a76d8269d1a7bce769ae71557f26013e7a7312"
+    },
+    {
+      "start": 176,
+      "size": 8,
+      "request": "9b31539c88e3d58b5a4bbd97afc7470b22640aa38a6d4de6352c01ff2cbfd95e",
+      "status": "read",
+      "rawHash": "6b690751edabdba95e870789ce8336e79945f24f31249962c8f6097a6b267ccc",
+      "resultHash": "c520b84f842e66698a69e07afa39e22273ef08560cda814d2e864dd6e405f26d"
+    },
+    {
+      "start": 184,
+      "size": 8,
+      "request": "f30fea697b386a77926e8312feb6474a2c1fca676a5a9a933e77529555b9e09d",
+      "status": "read",
+      "rawHash": "7244c8da0a2f3e98699d5664576676a67e18947700a4542096186662259c3fb0",
+      "resultHash": "dbe5df7500def09d9c2464979e567b8c2a756787905a27a1955f27b4b42ae1bd"
+    },
+    {
+      "start": 192,
+      "size": 8,
+      "request": "e9432f68b0ae23019a7f527090931137fbeae2642a258e4bb0d96baa88ec0b14",
+      "status": "read",
+      "rawHash": "5ceaccef1dcf27d6b2f8ccd861004db9ecac3f93d46f103639f52b2110371277",
+      "resultHash": "ac8602d570391d50f0452ef760a9b2c7d97877d3016df3172cf8bace4c6f7a3c"
+    },
+    {
+      "start": 200,
+      "size": 8,
+      "request": "801287b8bd25398672a154b8b5a065b5b86f62f5a02a3d0536095f27af16cce2",
+      "status": "read",
+      "rawHash": "66e8311c1211a55d80d7a48d923ed429532a699c09bcb663f1075490fa3f6cfb",
+      "resultHash": "89f269769dd995f30361200e4a08cda0b7649480e1677e3e99b8f765725291b7"
+    },
+    {
+      "start": 208,
+      "size": 8,
+      "request": "9f4d178f5772bc3d6a7b0dae6a45b57d38188693ac0f491a271a09369e4fc5d9",
+      "status": "read",
+      "rawHash": "e9091085f811c718495a5dec2eb6e51e178d9f62acd6057fcadafd3488e6f6ef",
+      "resultHash": "9fd7e1d8a2c86e1c61c03ba8c9135146f983b68e32722abadb69f2ea31a46b50"
+    },
+    {
+      "start": 216,
+      "size": 8,
+      "request": "c4efdc7fb3a12151499f5e98061158662c849b758366da05c0684da7c2768a89",
+      "status": "read",
+      "rawHash": "beeb3ef8cc6b0714ee0c99e7a500aa6b4ed40e8b930304a9791145ac0db258b7",
+      "resultHash": "659b9fca963388929b28571a8dff7805ead8dff1386428df09522527af0185d3"
+    },
+    {
+      "start": 224,
+      "size": 8,
+      "request": "6c06f6dd10d4c55d96bc8051571f36408051431e02595158e92f49a0b37e1acf",
+      "status": "read",
+      "rawHash": "7a1a85ed0e5d0e7040c509311fdda82e3c5914360380030ab0592392c7a61783",
+      "resultHash": "94b6ff91b8658066477382fc31b182fcf2832091494a3b3103254338e3e2486d"
+    },
+    {
+      "start": 232,
+      "size": 8,
+      "request": "58c8693d783ace35091732e9b7b186450ed346a33ee39fa078c1a3a0aa0dc8b8",
+      "status": "read",
+      "rawHash": "ef77d94112bdaef58ad68f6a10c4bc0263a2e7d13c45ac5ad654f6a7b7a233fd",
+      "resultHash": "823f7659afec7a3add06e5dd4032da8b38c1a538cd759a61df1bedbeff775eac"
+    },
+    {
+      "start": 240,
+      "size": 8,
+      "request": "732cba42bf8144f8316fb23db366271c549572f23b9c0cd9d465d4463cc017ea",
+      "status": "read",
+      "rawHash": "143a4d9cd554d27cd028c63634dac13dc88a096a2f62a0d10c1b7d3a3a7ed86d",
+      "resultHash": "693eb5424b27e8e0a3db8b0e5bf451b615f8c9956f8994ce134b09c7d3aa0485"
+    },
+    {
+      "start": 248,
+      "size": 8,
+      "request": "3515a1d0fce42b479f92cd9a99ce7af458c99a3fd8dfb339a4cbf092f4695e90",
+      "status": "read",
+      "rawHash": "9a484d200984921f872791f5daf1044726d69a9b28013ef781afe2f51099ce70",
+      "resultHash": "a2c4aff9c3ee084ae68f7f1a07f7d50f440adeba98334a37665274c90965cf0b"
+    },
+    {
+      "start": 256,
+      "size": 8,
+      "request": "a8a27c8b1bcf93c74bdbb2c4218f2c451ed5e5d96233b9e87775e742030e7988",
+      "status": "read",
+      "rawHash": "1031132bf637f13e025969898cf3d28aa7a7fd83c85f70e2d3d3f240eb106384",
+      "resultHash": "ee274967b388a09f1eb91e23aad3ed35e589a295ee415beda479af50b9121ccb"
+    },
+    {
+      "start": 264,
+      "size": 8,
+      "request": "7fbe78b045f98a3548985bd01a458df2b5735b1949b583f4341f8404cfd893d5",
+      "status": "read",
+      "rawHash": "3bfcac556d073937e0c7f6f9e5f4d773e980df9329f43855ee39bda49cdce970",
+      "resultHash": "d32cdefd116fd362dbfc7ee2436ae032d517e42c4891df072584a3ef29b43fca"
+    },
+    {
+      "start": 272,
+      "size": 8,
+      "request": "79a37385b410317b254db7ffc6cbf482f814f849acd2491bbfaecc8fdb176a1a",
+      "status": "read",
+      "rawHash": "2866acbace6fb394cfa38dac8b34bb9051c56db10ef01bb6c7ce181df3dc1187",
+      "resultHash": "34a39cad1a6755d07558c48bb18956609da3efc5d6daf0971955ef0bdad3b174"
+    },
+    {
+      "start": 280,
+      "size": 8,
+      "request": "0c3d94e522632b83a3db06fe60ff32594c805c64c6e65f3199eee4b5887e87ae",
+      "status": "read",
+      "rawHash": "83a513d65527ad22c79fb50d81c7ac05dd7afc2ea3d4d3cc81debf3124a6fd42",
+      "resultHash": "e7eec3800d35a207f191aa1ec8eb2f84c310d89397c7aee3ca2202a245dfaaa4"
+    },
+    {
+      "start": 288,
+      "size": 8,
+      "request": "f1878884e1f04e53a8bfc35dbc484031950eca0a24df385d198100f1be644506",
+      "status": "read",
+      "rawHash": "7d913bba51862e2855e62ee236130ebc7b3b1ce1364bef286fbc3467ca820ad0",
+      "resultHash": "7f003069bfe18d482092f74fca46956bd0503d3aae21fb689ccebe46a8261e3c"
+    },
+    {
+      "start": 296,
+      "size": 8,
+      "request": "38be73444becc869eec879477eee3902e26ad7c403bd1114637d88778fbca191",
+      "status": "read",
+      "rawHash": "6139801d8d8a55ccd43ff6ce1bdcb5c15fb0ed3c3829ec3b1451462f91364848",
+      "resultHash": "31b8b12c1680ad829cc4db8f94f80ee9fd4a3d62fe93f5c94b0538f641597331"
+    },
+    {
+      "start": 304,
+      "size": 8,
+      "request": "1e69915be06af2a12a3e4f26ed7aad90a0f14ac9e90eee6d74d86b2b745e7ebd",
+      "status": "read",
+      "rawHash": "c8fae47fed2aceb0c253a9e1290ed1f0b3a08a10bbfded6d5f1a327543d372e8",
+      "resultHash": "f22f9a4882a6ff422b6f64471a26fb7b8476a8026b3af4e6a8ac906eaa9931ae"
+    },
+    {
+      "start": 312,
+      "size": 8,
+      "request": "13d37680ec7a702f37dabcc2dffd8b7b99cb6c7866f18332056004fd664db210",
+      "status": "read",
+      "rawHash": "65c768ce6ce235e6e4222b8ccdaeae9e8551fdb45144c7d7e95ef1df68fd481c",
+      "resultHash": "8e9c6c1a121388525106baedc33289fa1d0896fdb1875db48ee56889933b7d7f"
+    },
+    {
+      "start": 320,
+      "size": 8,
+      "request": "0537645316c8a832212437b404b570060bfbe89c183b8efd81f203164eabf16a",
+      "status": "read",
+      "rawHash": "9049afb48b01f84e33c4cdf8799975360062b1db9b3a0f0374fbb27cd9c54156",
+      "resultHash": "d78a5bbf92c734f2b889d83c5380893dc4c2631ac6caad286a0ca5fdb19f0398"
+    },
+    {
+      "start": 328,
+      "size": 8,
+      "request": "d56421baa2df9d7a6949e9a42faa8c492eaa7d46545aa2c5e466a1ab15d3d405",
+      "status": "read",
+      "rawHash": "85fb3f7b4bed21f16f5aefa75eb201f7bafc679ec12a9ece3e088d182feaefc6",
+      "resultHash": "73c9df16bd5d32af73e3935e8fba4e1b0a11b568f4b77f430f8398ed010a5108"
+    },
+    {
+      "start": 336,
+      "size": 8,
+      "request": "2dfdba629b3636e4f999be83d93549211f89d3b43f6fe50250980c412c053c34",
+      "status": "read",
+      "rawHash": "79448fe5e839f2684e9348318beb21ee25bfb26b3aa6aba82acf9290507723f6",
+      "resultHash": "52cdbee85f94164c3b7384711580a3164ff6c68098f724e738c066cfe97319b9"
+    },
+    {
+      "start": 344,
+      "size": 8,
+      "request": "f599e4d4389e300407b81c7b4ff8cfde8c6e1869ee22d33605b987b05678aa30",
+      "status": "read",
+      "rawHash": "3dc8e558a2f9cc39e43d9ed9244a8c53216cad99b663bf215c738c9b71f44c59",
+      "resultHash": "7d9c7396300642b4f361cdf1b690efdc56c91bf66d01888bb693c29265a9ef94"
+    },
+    {
+      "start": 352,
+      "size": 8,
+      "request": "88c8d9b5d05e265b2ab99cfa014aa6773cdaa3d181c8fcd995230d219016f61d",
+      "status": "read",
+      "rawHash": "09b23b9bb92c5efe2e2166f045372c44204e941704edfbcce32c588ef5e81554",
+      "resultHash": "e9a2b10bddb5139b29f9695d06159aea517f113e88fcd27afb10f4d402e7aebe"
+    },
+    {
+      "start": 360,
+      "size": 8,
+      "request": "94f808679cfce1d740f0a543eb9fda7a1b1f529f75e8c730fc87d1b3fa527a94",
+      "status": "read",
+      "rawHash": "04326648e9b87595ae64a706369ee31dce6e9d7f39009eb38b85b594ae359b12",
+      "resultHash": "4555d2f59545372193622379a945984a5f2404085b0edac4fd25f8128af13810"
+    },
+    {
+      "start": 368,
+      "size": 8,
+      "request": "dd807e0e1b8fb4474891bf8fe0723858a5409f8afbe82da6ff737588118ecb4c",
+      "status": "read",
+      "rawHash": "fe83ddad28195be0705e2118cf77d18577f3df0751c0c16eae78ba4ce5092eac",
+      "resultHash": "6566a1ba5b3fd8643090c745c6d9a712582cb52912d26ba69b6dfaeae7022d6c"
+    },
+    {
+      "start": 376,
+      "size": 8,
+      "request": "5e1dcde8f0d4ea283fc7a80c21367d17274fa0e13b4986ef180db3b043fe6bde",
+      "status": "read",
+      "rawHash": "c405de8044c2be020f48a09a32ce8cc9a5287102fb6816f15b38bfd831e41cf5",
+      "resultHash": "ff771d91f8e3157f271da2e25c401015c49931445bb5c5729dafaff2b2e92782"
+    },
+    {
+      "start": 384,
+      "size": 8,
+      "request": "803e76c4625de3bb277aab28d55eb1b48aa96279e91aee78a541084bf8c6fd89",
+      "status": "read",
+      "rawHash": "89aa7b223f12034393caef04c126db913d1290ead84d2240b16ebf7e214c7478",
+      "resultHash": "b08a5c40fe42cf5ecc90f12635d7c2242094de3d2d50bcd003c014c67b168fd5"
+    },
+    {
+      "start": 392,
+      "size": 8,
+      "request": "7f9b8d3d3078c5620f35b1acff47e501d6612941debcf9269a7e2a4915084e0a",
+      "status": "read",
+      "rawHash": "29b8d8e75e3049d374e18f6160bb847362eedb6742850f0f090bfdceb60aa9c3",
+      "resultHash": "7c943792c0e7c1e878c980038d5d4e676e2bdae5d02420c91b218860ff952ed9"
+    },
+    {
+      "start": 400,
+      "size": 8,
+      "request": "8ed1b7c94c4c763101620959b6fac1c4f08d4d84a81f05e16eb1c8f3cb2145e7",
+      "status": "read",
+      "rawHash": "58a91f04dc739120ee13887d365e30518f59f6bdce8c733603645cf8482e05fd",
+      "resultHash": "22579515549235483c0b3c3e9ae33175a907034a428f890e0ae8f46c0f0cd5d1"
+    },
+    {
+      "start": 408,
+      "size": 8,
+      "request": "21ca516fa843704e3a15b62bf6ea68c0ac28cd41e0e5ac5aae920b12d1f84d5d",
+      "status": "read",
+      "rawHash": "9ffb3b584087aba63498e87d71f1dfd5b4e75efdd613ac6ec439b2b77983b838",
+      "resultHash": "e1e0841e7fc23fcde51f51e575717f8dff0a64e07b3fdc4e29c138ffceacd6e2"
+    },
+    {
+      "start": 416,
+      "size": 8,
+      "request": "f934d24f1e68b2db79c36bdf380efd7de36b2d5828ecf06191ac1daf8d2b7124",
+      "status": "read",
+      "rawHash": "bbd5e11ecd01b29579d8bc684a285a2f7fb3e7070cf9c8fafd5ca700f6fdfbf8",
+      "resultHash": "d26dcd5a2e9d899abc2a6d9ca930ba4a9042b4b81c79122f91f1c64f8c1f9eba"
+    },
+    {
+      "start": 424,
+      "size": 8,
+      "request": "78e99f6cd778d89f3a787df4a63ecaafe2120eff64702296581480a898183572",
+      "status": "read",
+      "rawHash": "c105b6c726ef13175af84dbd5d4e0954930087447a65b89329e6162f297f58da",
+      "resultHash": "cef38b3c3c78edea563a8dc5a77eb3d179188ff6a6f9f1a6aa753c65cfd7f397"
+    },
+    {
+      "start": 432,
+      "size": 8,
+      "request": "7fbae7278a28f706918f6082876ad3b1cc08e7355b0cda804ebf06b6b3a14027",
+      "status": "read",
+      "rawHash": "447c6e9c7de8e01a2f5fbd4f663fe0e95301046e9f77a9d810a6ced379658ce2",
+      "resultHash": "91beaf09491c5454820c894ddcab6c961da0adcec25ab0187f10c375dc415a35"
+    },
+    {
+      "start": 440,
+      "size": 8,
+      "request": "66998e35d26663626c376bf7fde403c00a18963e1465850671368c2fef8decaf",
+      "status": "read",
+      "rawHash": "00d6b32b73a17c9936532fbdffc8e5413c1ec95023b7bce870ac2c73885c85e9",
+      "resultHash": "6cc1dfde6d4e07cfadb46894cac345870889ec30ac8443fc7735ba906ff1a9a9"
+    },
+    {
+      "start": 448,
+      "size": 8,
+      "request": "bde2c9e5aa63bf9ad21e7bd8555f42da5e6360f160c197ffd69433472c2600e6",
+      "status": "read",
+      "rawHash": "bd658dc3bd982e6ee40e598c844e66d0e47215c9527a0ce9354a75d8f301ebb8",
+      "resultHash": "e8df7b73ab25e289bf1093e5fc9b721637033a4b587f7d25487da6d607a43842"
+    },
+    {
+      "start": 456,
+      "size": 8,
+      "request": "bfe1e817d7e33042a53eb1007c2f8dfbdc534d13e3a069588501a17b1497c49f",
+      "status": "read",
+      "rawHash": "7ca044d2b47bd97d0ce3d96182b702b5dec2001df67c563741cd2240a72d7715",
+      "resultHash": "94993ba9e2167a1dd10998963dd4d8af5c540940bcd9baa700743d99b1b9977c"
+    },
+    {
+      "start": 464,
+      "size": 8,
+      "request": "41b0e024862909d7a6d4d10484a97552ca4911c1259b9ada1994cef6b62c0007",
+      "status": "read",
+      "rawHash": "d91f79e192a059ae9a33b6c7672a0339e3447b6e2842795fe02ea0227af788dc",
+      "resultHash": "174433d3b14664c742d7d48ac1ec5fbf5edc9cf4428b7d000e864f3858a1df16"
+    },
+    {
+      "start": 472,
+      "size": 8,
+      "request": "53ce7ca9d8a7bc3b43b168e1f6979b00d5f775329b460eb165f20635d1983f04",
+      "status": "read",
+      "rawHash": "507fa27cc1678a84c0f2ffb3cbe2cb9186c8a5ac873849b73e02dd902d0e411a",
+      "resultHash": "1d33d81d39125d4bbaeb30122e14f7a21d082bf8add221edc18ea2133ab9dc71"
+    },
+    {
+      "start": 480,
+      "size": 8,
+      "request": "209b6259a8810a840fac9da5c2f544c8ed8e09988bfd582a0a4e751f5461ad6c",
+      "status": "read",
+      "rawHash": "2157cbabd7bcc1e76b152a5a3314b822e17cb9ef1d18eb4cd302c6f42ac1165b",
+      "resultHash": "3381c422316073ddf0274718a3ebc880109c289431021fab7a61c4285371337e"
+    },
+    {
+      "start": 488,
+      "size": 8,
+      "request": "9ca71e476f466bebb58bcb0a8d9074e8a1119187f06ab2bec63eaa6a7f1eb2c2",
+      "status": "read",
+      "rawHash": "24c3b639b689961fd2d43aa2e70ca456b66624a19a6c2abd1be93b201ea10679",
+      "resultHash": "f688b68fcef326e5106b4b6062ba5faeccaca95104007e6ee75f618885cebbe0"
+    },
+    {
+      "start": 496,
+      "size": 8,
+      "request": "6c879f13434519eb30c7f6785c75ec86790f907489e8ffd26585ed303b88aa31",
+      "status": "read",
+      "rawHash": "ff2a0a5405436d156b1055685cdf627638f25f0cb1d25a368fb44ba5a6545cbd",
+      "resultHash": "5222bd169d7106aacbc3551193518c0878f82758f1f7ce6de7bb92801cc86467"
+    },
+    {
+      "start": 504,
+      "size": 8,
+      "request": "0c2940d5e0106c8273571a72a511093ed88104c68335b7bc6ede892501045769",
+      "status": "read",
+      "rawHash": "68ade6611baf33dea125befa02c2c7a47ddbdd38cf12cd1620167600d3f8c644",
+      "resultHash": "f1790bcf9c7288d040fbb8cc400369be06275b3de635e5fb5841d24f974a4e61"
+    },
+    {
+      "start": 512,
+      "size": 8,
+      "request": "7dd544b6703ec8bf06356f697c7cc4acd2719f8bd9e70d4e5f9954b075c0b848",
+      "status": "read",
+      "rawHash": "edbed059ad8b6db4aaf810c033c9f740d99fd101c9fda23ede6905f6c3463190",
+      "resultHash": "5305ba123e988a3491ce330047688ba5ed11f65657ed1d220f4c7830e4bd8105"
+    },
+    {
+      "start": 520,
+      "size": 8,
+      "request": "19ff131a94b7a5cefb87f471b1cce1c5470453fd87027475396098ad3fcd550e",
+      "status": "read",
+      "rawHash": "7ba9c662a61ebce6b2e7db4cf8947d79777c8c44a69fd49ff5bc1f4bc32423be",
+      "resultHash": "a66e13e3f8023249b7261cb499577d5bd4eb40545804d720c88e9671e4af7de2"
+    },
+    {
+      "start": 528,
+      "size": 8,
+      "request": "77842f70e8870ce5f8947c00bd7a64a28cf78f6dd178e87464ce348f1b60ee31",
+      "status": "read",
+      "rawHash": "24cd168410db57c02e3888ae2263e572a87adf49285d147c143130d664e0d4a0",
+      "resultHash": "30f133672e57aee5ea1f24330338c718f3954d5e22c14dbe56a49dd3f768e7bd"
+    },
+    {
+      "start": 536,
+      "size": 8,
+      "request": "0804f2a1ef9628f03949babb53ca6198320d00a06999465bee46f8bffd361333",
+      "status": "read",
+      "rawHash": "d78cd35e2c5a409a5acbd13a2ddd55a48e99fdc93a765fa22f7b46a86231a58b",
+      "resultHash": "d13ae75270afdbc2d269455a6beadcb43580a127c149bf2f2c2047690b10e42e"
+    },
+    {
+      "start": 544,
+      "size": 8,
+      "request": "ba13ed00681e486a8adc167575575200fce0c21ce4e7566ea9473f88bd072722",
+      "status": "read",
+      "rawHash": "23789609eabfcfafa3a9c67349699130e3edcd55dacdbf948d74786f4c30c28a",
+      "resultHash": "cb3e55a4d474344f2efeda8caaf4a02bd260056059d69e73d8608324457c7da1"
+    },
+    {
+      "start": 552,
+      "size": 8,
+      "request": "03c307bd490646672a7f7590e05d4a8d29d1612417a18bcc05b5b7a0101add00",
+      "status": "read",
+      "rawHash": "0a26d00dd31a2e24c869bc1758c9185f4ec4c4690edff76498f7962bd3b52736",
+      "resultHash": "f87ebce6c75d0c3501adf22c68296243c14a05ce6cae1cf8de611a02d01d4951"
+    },
+    {
+      "start": 560,
+      "size": 8,
+      "request": "454cec0ce73b310143e9f9caf56ef92f1f10fd7bcf4f60075eb5aa9ec931c67a",
+      "status": "read",
+      "rawHash": "0ea6fbbd86c9355fdcb6442473ddf97ed7195479d459f46268be72618d7f1118",
+      "resultHash": "c4aadde1a09aa37deff120bdd7cd3660663b7ee564225e800dc618cfceda1faa"
+    },
+    {
+      "start": 568,
+      "size": 8,
+      "request": "6c1cb2e26be3aee3fe45a1bb706ca4f9915a648c2ea95a9a0049b988dfc64852",
+      "status": "read",
+      "rawHash": "578072673683dad404ba0c841a1bed34c1d4867940c10c7f7704b92725124448",
+      "resultHash": "97f02e46888cc00318fed7d17a98c2174ffa5132c264606bba0808609934cbdf"
+    },
+    {
+      "start": 576,
+      "size": 8,
+      "request": "f8e040a52ac5142e9fa781503afb5b55ed9512b972983ae2c797674715be996b",
+      "status": "read",
+      "rawHash": "3b50f14067fd831ef70e499ff17bf7ca63cff9b6dfe956603cd5ee88ea3d9675",
+      "resultHash": "937be09730986f0d93a04bf7c38bd56e03efc1a5860be088d0fdf1265c56fd8c"
+    },
+    {
+      "start": 584,
+      "size": 8,
+      "request": "52727dd60ad42d210f6691ad05bb29b632989a0292a660b44f59cc0488ff22a2",
+      "status": "read",
+      "rawHash": "26d2305db06e7007f24b1fbd4481b8f0d0598197a3b7ffabb5289637a9a13162",
+      "resultHash": "35f0e12063ed65c3c938559b3416177eab27bb0c14e105d0fcf97de890354b0c"
+    },
+    {
+      "start": 592,
+      "size": 8,
+      "request": "d8b2d7b5d7cb1ac5b95f4793ca0679ecddeae3d3f714a4642002283a4407d6cf",
+      "status": "read",
+      "rawHash": "bbb86528cc244df7b09dcb3fb4708d24b53d8d767617995fb7b75ec14f27b4b4",
+      "resultHash": "43c596018ea3418ddac85f55cea53cd976b1f58ab77aeea7f566e210b6a404c8"
+    },
+    {
+      "start": 600,
+      "size": 8,
+      "request": "a094b0a757d1741321f8cb3331e6b34fbe49e8635554602784556ce934f47ff8",
+      "status": "read",
+      "rawHash": "45ff067065dac06f2321a546553823257dbc61d4573bd3be9e25e3ea39349a6e",
+      "resultHash": "ad42ba7fd79fee229933a01c36455a17c45e95f7da4a085c74cf71f2db3a6532"
+    },
+    {
+      "start": 608,
+      "size": 8,
+      "request": "b4d2100420e84a36340b82bdf643a875cb44bb682931c1fbbb0c872c299616dd",
+      "status": "read",
+      "rawHash": "fd63c2e391e7a47097b6adb7e2c409e267f160f4120fb8394f893b75fb29c0aa",
+      "resultHash": "dc4d9f9b388c57663dd636d90fecb091257d81ff654ac1dcf7a6b344fea21754"
+    },
+    {
+      "start": 616,
+      "size": 8,
+      "request": "5b67de928ca8655ef5084037e8e521ddf7602d8d56d9fe7e61865a2ff44c7c3d",
+      "status": "read",
+      "rawHash": "cdd2d5e287f664f64a356a3b5dc651b671571f5ec0ec314336d8ad996b4a144a",
+      "resultHash": "634990c8c96a4a3b99b114a4c4f60d08b733ff3a0928ec758f3496783ec5e921"
+    },
+    {
+      "start": 624,
+      "size": 8,
+      "request": "be30acd05591a0f8d8bffb8263b40b8e282c454347ac418baeedeaa0dc5d3eba",
+      "status": "read",
+      "rawHash": "891a87c056fe1c2225ca109eca66c17b847dde769964d5d9f9ca85d6ca33af9c",
+      "resultHash": "4ecd6ad5395d39ed3d0d4c84b7d9f5fbaeda8efb0d031d34ddb315f5e5b7abc2"
+    },
+    {
+      "start": 632,
+      "size": 8,
+      "request": "70f09f556d397ca6e31060372ceda083abc426bd325274d19760bf05b976d9dd",
+      "status": "read",
+      "rawHash": "aa6f7a9eebea60c74b6b7d7a079f653bc65adcd8b55984898f3672ae9b9a29b7",
+      "resultHash": "23425c0cd2d96cbacac6ad655b7808799524678ad639c1ad72730831db0ea760"
+    },
+    {
+      "start": 640,
+      "size": 8,
+      "request": "c76a5effe6297d2614ecbb72baa6772443ae0330797796fbead3e952c6fd644c",
+      "status": "read",
+      "rawHash": "b7d4e624e4bc27f6ebaeac20f22c905992e950ede387e5918a61f9ac093b4f76",
+      "resultHash": "eb02d450d0101108e7aa4feb89d7bf186c90cf29325e8a9ec5982a8f15b21635"
+    },
+    {
+      "start": 648,
+      "size": 8,
+      "request": "8569b1eebf42891eecd0c78d85042c7bb2e1cb4e45c361a468f6ddc16d825bc6",
+      "status": "read",
+      "rawHash": "fc165a9965692c65a5e97f77d166fad042f3701f7393e981fbd3588706c2c3d1",
+      "resultHash": "05bef370ea311e6d1a2df852ac54b64a819f8bea807ea6deb2b33765ffdf1f46"
+    },
+    {
+      "start": 656,
+      "size": 8,
+      "request": "ba2d84de1562e7822a7205fb280a796a7a48457f224e210c79531fd1e5180b9e",
+      "status": "read",
+      "rawHash": "0a1b87bc1d1cae2bd4b1bbe7a144fc89d521a302baef8bb1f667a858f47e798a",
+      "resultHash": "65aa6cabbcc633114f69a30061baab25901178dffabd39cc265747c8b45426ca"
+    },
+    {
+      "start": 664,
+      "size": 8,
+      "request": "dec534b5f044ce9fe903466f64783a10749263788dacffed4b20989734e39d04",
+      "status": "read",
+      "rawHash": "afa95d70231b550ef89d41e1efddf61446c912ca88619a7efb3509653787da77",
+      "resultHash": "dacacc1ec26d46fe44625247929a2ee4d2ecd251fc9fec68a9c4e3b2f47c6c9a"
+    },
+    {
+      "start": 672,
+      "size": 8,
+      "request": "b6072f72db97b16ee174755d98afa8ab956501c697a8d71b9774c59867704cca",
+      "status": "read",
+      "rawHash": "79050c4ecd5981dfd9500c764a2c537c272c96ea3679e797b8be1a1b86851f6b",
+      "resultHash": "03bad77b2a9aae4d8a94e8299da827e4b338dd0e87595e614c6bd8ae5cb06bd8"
+    },
+    {
+      "start": 680,
+      "size": 8,
+      "request": "e7026b2fd8796295db6ff89ffceb15c05b698a8ec9487e0115eb66558c1937ea",
+      "status": "read",
+      "rawHash": "092620eeeca5bd8a3a35680569b84ed6c77e7460dbfab83c496c35768ab3a4a8",
+      "resultHash": "73c081a8c2e0f47af48ed4d05019e02b335e4095f50ffe22f0a44de3c9e5efd4"
+    },
+    {
+      "start": 688,
+      "size": 8,
+      "request": "39b7117f574412cdb37c9c6bd867ed34c220d7d8ea8cb304bad231781a087ba4",
+      "status": "read",
+      "rawHash": "b2c2d6b4fcfeeb1bbce28b452cf46782addfb8533b66be9d9cf0e12eeef15ec6",
+      "resultHash": "92cd7aeeddaa56811b7b74a4161e4aabde57c9bdf819247a4aba7fc363f05717"
+    },
+    {
+      "start": 696,
+      "size": 8,
+      "request": "961781a57a636eb98fdd32a1880e9b64b123bc96c9a74ac1093e238ada9ec9c6",
+      "status": "read",
+      "rawHash": "10fa0522e094cf4bcbc2ec8c4de2f103d995c04efcd26d0367b684481c592fbd",
+      "resultHash": "f41ae200c40638b61b58280c910581c1859c52451b3332577470ec16bae7d2fe"
+    },
+    {
+      "start": 704,
+      "size": 8,
+      "request": "d4299f9febdaf0a2c6b0d0d8c6ed0c2b3c37a3b0d1c3e783403e55c5a2c5dcae",
+      "status": "read",
+      "rawHash": "d409f1530c997882dc67147bfda645cdfd8af6887764d8e1941bf29c04127ca2",
+      "resultHash": "5d17429a53920718868ac8c9f657224ae32b6e06cf1fd3d1343652a91c58c511"
+    },
+    {
+      "start": 712,
+      "size": 8,
+      "request": "a2a5f67f32567181020191ea7aaf69ccfe7c7bdbadd32e31d80bf09c4c040bf6",
+      "status": "read",
+      "rawHash": "b2ba1888b9ac98270081a85e8a4f36de44a969acd5b1202f35e7296892704b5b",
+      "resultHash": "cd1b63cb56e7bc5429b6ff87ea4dc035824ab844d52d5eda888e8fbe9c5dc3e7"
+    },
+    {
+      "start": 720,
+      "size": 8,
+      "request": "e726686c5a1bd695e8063c85bea934aeb4fad2dd71e56c4c04b5265f6995224f",
+      "status": "read",
+      "rawHash": "6dc2c245c3a2436bc50abacf608572b69c18fde82669c7b49de0f6dd0e5c8d78",
+      "resultHash": "5ac91ed20159e1a7f1a896ce6f75a70cbf2a4f3ca105b27dcf06fb3fcbc6ff8d"
+    },
+    {
+      "start": 728,
+      "size": 8,
+      "request": "3861207201ee97eb5773d27322ecae7a0d8b57a9413c0252f7763d8645354e9f",
+      "status": "read",
+      "rawHash": "0bc6bb4c052f0cccead8a4cea8f383b3f54ba4938f3ed5a094fa43b2d4a9c3a1",
+      "resultHash": "5d7d394df14da25c6988806ba8e5abc32d4fb4a6abcf9abc0598a50ab7f3ed30"
+    },
+    {
+      "start": 736,
+      "size": 8,
+      "request": "224ce693691648ae69731a78ca77c9141469d5a7e65b3c4bbd715ffa8271a3e3",
+      "status": "read",
+      "rawHash": "682299d14570b633abff3cf479575720b7beb6306c5f29dd04d5c3e20456dfe6",
+      "resultHash": "9afb96dfbe2f52e503aa8346d4dd2570a99159d10288aaf940523a591ebc736c"
+    },
+    {
+      "start": 744,
+      "size": 8,
+      "request": "eeeab4d56286494df416253b59987ad92cead1696b79b5f650ece63d6db5b1ba",
+      "status": "read",
+      "rawHash": "57bbd0161951378413a48c2b6301f670fea0633f998a0384cee039da42e3964b",
+      "resultHash": "dff79aaaf77054a7503db21ead7b6712d075fe654e444780c1bef2b1463a6797"
+    },
+    {
+      "start": 752,
+      "size": 8,
+      "request": "4f1b2a0d8cb29065b7bb188e0145e11ee96cbea6dab6009f81af880bc9dbb7e1",
+      "status": "read",
+      "rawHash": "5628a6f8a6ce83c955311e0c30a188dec57d673ba70bbf61f1934644c1abf9bf",
+      "resultHash": "2b074acf498fa093573103f7e7bde519b014d97c53c0a8cfb1a1bc72be08d009"
+    },
+    {
+      "start": 760,
+      "size": 8,
+      "request": "f9e7a3f9cb90bd2454ed2ec609569ff5231ea23b99b4ebc26b4e206bb1015f4b",
+      "status": "read",
+      "rawHash": "03b0281ed684cbd220a31b8f00a5bb25389027984d25ebdddfaa88f6f60298da",
+      "resultHash": "5eef8137153146eea149bd5889c27dd57643fb8a3bd42ab99b09d62bdc91e243"
+    },
+    {
+      "start": 768,
+      "size": 8,
+      "request": "dfa32f49c02e38d08982973e35ce17d0268b5dbc76f2363fcf7501f417b4537c",
+      "status": "read",
+      "rawHash": "d8b5451f40513e836dc8305e4f718da8df5af767fdaa814119af6d3b7c1184fd",
+      "resultHash": "1347728f9aebac0bd53ab9b22d3a53cd1faa47e8d3cdc6c3dd1edb928abf4921"
+    },
+    {
+      "start": 776,
+      "size": 8,
+      "request": "578c734de3b67a335f7cd0bb240dafc4e2d7498ff1772c8a6490ee6b8c5e7b87",
+      "status": "read",
+      "rawHash": "56022b5cc0a61f1ee025ca8597df5383897cba4ba87e38d788aa281fbd8a4c5e",
+      "resultHash": "97f3c44af050cda61fa58150ab2cbaa4e4253f25c31a4481a2f3faa93f093c7e"
+    },
+    {
+      "start": 784,
+      "size": 8,
+      "request": "62039d1a617899eb5a683e4351c562ef6c6afbceaf888ee66fcdec065cbd7de0",
+      "status": "read",
+      "rawHash": "53b07fc7d7c2fed14618b23395bc436015f64566ffa7f11e8231e4669f947c39",
+      "resultHash": "eb620279dde31e38b9e5585d87031925dac767d383eaf74d2aa8a21180fe7f02"
+    },
+    {
+      "start": 792,
+      "size": 8,
+      "request": "c46c85c112685c4273cf18227ac07dc994ef84ec7ef592ea1da091e355b59aba",
+      "status": "read",
+      "rawHash": "2a811ac41088c499669d9508e1c4afecf2b42831805fd5e982d9934c0e7014db",
+      "resultHash": "ec650c4b7414378ee4897f46ac455110deee5672ccf9f5e673681908fe282bd1"
+    },
+    {
+      "start": 800,
+      "size": 8,
+      "request": "eb92a928a39919c95d6564390a125d8ab69a27d8b6de8090c070fe0e71198575",
+      "status": "read",
+      "rawHash": "7fd2bfc6925eb0c4ccadcaf336a7830aa26d94640212981106feb085d6c0389c",
+      "resultHash": "225013b9fc8737987a6711b5c0848a4004cc225293c86bb4520472421f33467f"
+    },
+    {
+      "start": 808,
+      "size": 8,
+      "request": "96ced83eab6e50786f492d9dc08e4fc04cda9260df2ddec8ef5cdf2a6fe44829",
+      "status": "read",
+      "rawHash": "d47ae553eb3278f43946108ba4a2799d66a9de59d5ee0f3db487ab86d73b88e8",
+      "resultHash": "21815e77ce73513b59591c25d367512f9079d79fc6760fb5587a84683388bb39"
+    },
+    {
+      "start": 816,
+      "size": 8,
+      "request": "2a8df019da2908c4d54e767a5f5c419f6de2fb01095442c1865ee100c5806ffd",
+      "status": "read",
+      "rawHash": "ad4b70c35ecbc14ee61a7f20da1ce4dc94f1a15fa4390b9d74b1ce8b8059664a",
+      "resultHash": "37329a3af7e83742ffeb3e57da971c00950fa341b3cc32bc0b9c879cf76cb9bd"
+    },
+    {
+      "start": 824,
+      "size": 8,
+      "request": "8d3b12aecfdc27a7cf0ad3bdc17661d8691de926a693643298743fa2ae32efe2",
+      "status": "read",
+      "rawHash": "16f7bfc71fa0bc03584012ee5ccfac2acce7fdfeed8f81b88fae83a992cf745f",
+      "resultHash": "5cc663e14f2fab456ab407aff7e9cc41714f590ca7727df2dd9b7f22cc5e5f8f"
+    },
+    {
+      "start": 832,
+      "size": 8,
+      "request": "59126840f3d31428e455d3099440d59d834a706e8f64fba6b5c553ae041ffb9e",
+      "status": "read",
+      "rawHash": "5796b0ce018c4bbea3ef6be0f10b6e76b6af3b3f72c4efb27b7c1ff26ccf615f",
+      "resultHash": "62e8ceadea5acf7f890ead5f3cea5320ecb3e66fabde7e872e14db59b6b3faed"
+    },
+    {
+      "start": 840,
+      "size": 8,
+      "request": "2d98c8c50a4edb99f65772c532625fb72063d83097fa9219104a933cba617652",
+      "status": "read",
+      "rawHash": "98451ac833f97653405f85078304ea520a6274354cf815e0781c4af7d75fbb5f",
+      "resultHash": "edce2503d64cc0c1fc7454fda63b885328dc5c81f406a7c8a50dc03a3272cf49"
+    },
+    {
+      "start": 848,
+      "size": 8,
+      "request": "74b928985ffc85f8fa70c1c0b526f4f20484fe327256bc11bcea9c946ed49147",
+      "status": "read",
+      "rawHash": "acd4d8207ea9bfdb8118b88fa6c3e4faf78a10f4ec88c77bff45bf31e31b6607",
+      "resultHash": "51996f06d2dec82abf743a5aaff443dcfe228a132127797e5a515e7a8aa9f8b4"
+    },
+    {
+      "start": 856,
+      "size": 8,
+      "request": "a5b2f48eb4272b02a995df61a32621855f1e52c219750f186a29a75fd14a4ecd",
+      "status": "read",
+      "rawHash": "f1c130dc86e0aa45cbdfa98d6bc7dea13818ca4c5d5b9b4c8a3d93d2cc811c58",
+      "resultHash": "826b64a46907eb5518de8405ae57e4d0ba3b0cc4b392db1887ce7665c6ba26c9"
+    },
+    {
+      "start": 864,
+      "size": 8,
+      "request": "de14c50090d93a089cabb06517a06c62cb27f5d7a70a9aca703e90452e33771b",
+      "status": "read",
+      "rawHash": "b352bf0bbb0b6517ca8496102e9db981d4b1e3b90dbc557f6ce5429a267f5f70",
+      "resultHash": "268fca6cc1d43dc029c3f8b193d90eb03ed969b9f00978cf8a748b2c3c340a1b"
+    },
+    {
+      "start": 872,
+      "size": 8,
+      "request": "4d2e5544f65ec6d9c27add1931e22de65cff1c37117eef3cb7d5b3728e4184cd",
+      "status": "read",
+      "rawHash": "ee100cc8c32419022da839b2ee5ec436af1f4553229f58252c4e4f3552e9be5f",
+      "resultHash": "3956142a82f5fb02d86c62f868a57a38228f8b5e4d0d236f57589825a53e6e58"
+    },
+    {
+      "start": 880,
+      "size": 8,
+      "request": "926b3f07ca6439208e787be60ed301a3756aed0599aba9e38a4911e92880de91",
+      "status": "read",
+      "rawHash": "e75337465a7dc0196dc0b3ea54d7631e3006114068602af1e492cbcd0365846f",
+      "resultHash": "c6d5b50435e27d2abef5a6bf789771301a1c147ea89e3423a9c5a0b4710ed888"
+    },
+    {
+      "start": 888,
+      "size": 8,
+      "request": "2ba16ec6f58e427f3af16a33ccc4a9e7e20bffadd0245d1a71f6c93e5aaedd44",
+      "status": "read",
+      "rawHash": "7c5d7b4e7f465385808b1438a2ad626340bbc2e4a3e58f43490f0de1c0424a97",
+      "resultHash": "30af6c191575572fdcd142568e1e43e2fc51489dc14606f6ebaf3f9ccd45f09c"
+    },
+    {
+      "start": 896,
+      "size": 8,
+      "request": "e9f7df97156dfb7f17f4b26dbace396c771b97ce98d7bb2dbf029f2559c57f1d",
+      "status": "read",
+      "rawHash": "7f6d1d811085b9fd5f787d96022db4213078453fb6ea1616b8e0d717f698cfff",
+      "resultHash": "4cd0e0e7aa2f525436509ee56d0818a2456e2d03b3c3fbcdcb80f77689490dfa"
+    },
+    {
+      "start": 904,
+      "size": 8,
+      "request": "c8c2f6d9adffddb51d95f9abb7ca53d43c56d4818fb7b3fd8e7d41b269bd8dfd",
+      "status": "read",
+      "rawHash": "cafc27f51091e5b591bf6d52530c2b04d2bf0414c5ee7e325f102e94b1208d5e",
+      "resultHash": "d2a39f066934aff0cd801b0834160e724ad374ee1ebe60da5c700f430686cd2a"
+    },
+    {
+      "start": 912,
+      "size": 8,
+      "request": "3366a7b413f9de63664b918524dd47095c6497326cafe61275470509701863fa",
+      "status": "read",
+      "rawHash": "0ce04d42ad04a6d4d07921b06906d3c71e5394963143524aa74cdc027ad93e3d",
+      "resultHash": "b029bf89601c4ad1fd728a3beccbbd20c029b31cd1f452d718a7b81356c589cc"
+    },
+    {
+      "start": 920,
+      "size": 8,
+      "request": "7aec5e2fe96cfd23adc6ae482ad6760e645a2d22aa0dc180933a922af150834b",
+      "status": "read",
+      "rawHash": "aa880d32cae2575ade9eacd539a1f57b5104ce97d740482afb32f7033d637e0d",
+      "resultHash": "acdac97f736f0adb9ffc4a113cc1085ce68d70c6008f1bbb78fd251703bb551a"
+    },
+    {
+      "start": 928,
+      "size": 8,
+      "request": "0d1dbe99481b2afad1b23eaadbef3e5c1d13307b8133280eb403efba674dd56a",
+      "status": "read",
+      "rawHash": "a40097509825be703f5077faaab4d1f43140b9fa676223ad3112b8d792a01446",
+      "resultHash": "43b5fcc688d45cfdec01abf89a4af070f8b692a86572592d629cfced76f026af"
+    },
+    {
+      "start": 936,
+      "size": 8,
+      "request": "6348991875606d75c6cd31c2274ffb6a02d66f1edfd8d8c4e172b4a2e3007003",
+      "status": "read",
+      "rawHash": "65d697a1a4b9f4ad06cc97c3c1df25f4d4688ee064da2a6dd174de3fbb7f6352",
+      "resultHash": "3d1199b5939586f1fbedeeb81532b2a342acf44a27afe2656e60af4ac6854e7b"
+    },
+    {
+      "start": 944,
+      "size": 8,
+      "request": "21c42dae2991a7a7450d879b19758a29d172c9155658072100e12cd1cc2d392a",
+      "status": "read",
+      "rawHash": "db5e3c530d46e0da905477aa80fdf85e46c87e4ccb1cbc5ec98d6e7094df7b79",
+      "resultHash": "41a430fd1713db47e5c596c1e98949408feb730ed3429294c4d2e18474abcc66"
+    },
+    {
+      "start": 952,
+      "size": 8,
+      "request": "2cf74593bf6d1e5aeda2735ee7cec9b5fed9cd9648dd5cc018cde465f60c3540",
+      "status": "read",
+      "rawHash": "6382efd286bd1afb8c1604f14fa508581c4064f373dd7e40ec19132e1fc4849a",
+      "resultHash": "90c828f955b9b91e2c13c76122f0969b3378ebec0778444e6688d18822bbd879"
+    },
+    {
+      "start": 960,
+      "size": 8,
+      "request": "5a3ee9bd63c5a593adc041a780bae60c18fbbb20bfb8fad7d5249d2b1840a9a2",
+      "status": "read",
+      "rawHash": "87beee8f4a71275c3eb024894214c5f9e03c124d163cee264ed7b4cfc7c8f96a",
+      "resultHash": "34935148cf537d08c28ff2f466ab0ecc38dbaaef217b3ca2909807fe4a87b8a4"
+    },
+    {
+      "start": 968,
+      "size": 8,
+      "request": "ab473a34c64cd9cd9e92ddb0077cabc1013a5d6208dc03647c1beb3e1064ef10",
+      "status": "read",
+      "rawHash": "1eace6c77a2481ff192decd70c838ad7cd3c0b3294399c95d7e96eaac34fb026",
+      "resultHash": "ae5849f66b009b5737325556fc2c0716664ca0369e55f8465fc075051b662e55"
+    },
+    {
+      "start": 976,
+      "size": 8,
+      "request": "610d63091b4902fd614723bba87791b1c076d2cfab639e69f076ae5e36b2b55c",
+      "status": "read",
+      "rawHash": "442ad4610537cc71f9e16f5f9af8963487d1efca9afeea6a7a1a8ec12027411e",
+      "resultHash": "5f6a648cbb957f5c49f5f5d07b82ee3aa351e9a1a1f7a0c81d5595f444878210"
+    },
+    {
+      "start": 984,
+      "size": 8,
+      "request": "4b1d9d86d56d73e09d613d7288a99c25462893b8944673f0e123865055e5dd3f",
+      "status": "read",
+      "rawHash": "7dd3c11d083ba0f77c12310daaa6d12d602084a56f9e6f0609aa43702ac32205",
+      "resultHash": "14a0c27269dce469efef5fd7a6f204309dd8b910f44d0659b108f4acdc6dfcb2"
+    },
+    {
+      "start": 992,
+      "size": 8,
+      "request": "747b3eed467928692f8b24d51e998a511750ee784dd9ae32f83ad61f8428ac86",
+      "status": "read",
+      "rawHash": "dbdcc4e8626adbf0ec0623c3f8c774c0f6c09ccb363ac4f14e2f0ad1a501f028",
+      "resultHash": "43bba1237df1438bc7465f55d084e2fc9d8fc867a1a60c6df5ceb5f005495ad0"
+    },
+    {
+      "start": 1000,
+      "size": 8,
+      "request": "4a9e1bb23dc866df2f2b9f58dd6980b2a0f1313c495267342871e67fe50ac0d9",
+      "status": "read",
+      "rawHash": "55608d042ac06995703ccbf26ea0b989d4f4bc8b0cfd3be3264b2c924213b303",
+      "resultHash": "dd6f9df7c7d694a809224e8e23177c05bb7895c1765bb0f605046ca42045a41c"
+    },
+    {
+      "start": 1008,
+      "size": 8,
+      "request": "2e79f272bfc600e06a7de557ebfa21ef50c417885b8f744323e308c41df12ca9",
+      "status": "read",
+      "rawHash": "cf7c70e32e9768c38f84856fbc81352686f0644e298e732ae871fa2129e4bc64",
+      "resultHash": "6e27d7d85a082d82d2b0e773a85891da9dfcb51f9141dd36ba220f463d2d0250"
+    },
+    {
+      "start": 1016,
+      "size": 8,
+      "request": "f6aed96bfff55e747d9b779f61b6d03eedfd0a58b3b410f818ff04bc1865678a",
+      "status": "read",
+      "rawHash": "75c99cbc5a88cecf679d7154e1e983032b9da1c77e8f4fa07e7e36d1de6d88bb",
+      "resultHash": "b7328d1270e6cb64943f9a710aea0b491dff8692958e1ce172fd58e21ae38be6"
+    },
+    {
+      "start": 1024,
+      "size": 8,
+      "request": "7e5e61f5a0bf20ba98ec189d3dd684efdd488313bdbca5013c9a36255f0ae4fd",
+      "status": "read",
+      "rawHash": "9845899499242511f226e1157151a2e56587f9f685f5eeab1a2193853a7ed7e4",
+      "resultHash": "9d9c7e4ba74a3ddeac1c4d2a3abccd886c9392f890c9eab59b0810eb1de8ba96"
+    },
+    {
+      "start": 1032,
+      "size": 8,
+      "request": "7f8c1924c144460a7c2551eaa140cf304061c263f861d91eeb458744ec4e291d",
+      "status": "read",
+      "rawHash": "fdaabd8490b70f5263716ab76489607ff269891233f64ade448f9acc4cf9570a",
+      "resultHash": "fc1313f25155da978a2895d508aefb5247af814120d788a980e0add6cde8c131"
+    },
+    {
+      "start": 1040,
+      "size": 8,
+      "request": "99dc3c040ea18f1891f6c78c62ea9e871d909b8a3ee0c123aa4892ed060e88de",
+      "status": "read",
+      "rawHash": "25a17134e2da51850dcb7def1f990b16201464e278a803df04a0d3d4c8617cbe",
+      "resultHash": "f14a9434e061f852fecc44f85887cfab5650bc65422168099e6857650a476375"
+    },
+    {
+      "start": 1048,
+      "size": 8,
+      "request": "3519d306c46d4d572a3a107ee41f0858aca643ec34a3c121d14a234d8bf2869c",
+      "status": "read",
+      "rawHash": "b3910aa0aea58480d36db387e5655f1a528ca8e06ba58a17fef2bbdd6ead3331",
+      "resultHash": "ab7df66cb504f5237f743b33a4cfc68db11107911f82885d915f4688f8fc9395"
+    },
+    {
+      "start": 1056,
+      "size": 8,
+      "request": "705ab7c52dcd70d98c6e8482df4c3b422c15e542b882cf28f283b2ffd697dd57",
+      "status": "read",
+      "rawHash": "92a93286be069e464b253462adcbe2706a5d90d939a240a718a8ee88364b17b9",
+      "resultHash": "be88d96ca32467e0f69f30ca9aaab2c0c83a6b0d8bb2e75a2ee7a6c1ddc5eade"
+    },
+    {
+      "start": 1064,
+      "size": 8,
+      "request": "cc3201aacbe1f7856f1a15d9f37eca1de1f65ab12d9b22eddad0b2283da82fef",
+      "status": "read",
+      "rawHash": "a27b95805f20e233fecd117f31d032181700191519f11b8f4d5714b5afe5f6d6",
+      "resultHash": "6401fec8ae8a87f9770f83a7150360a0e195d38caf1a0698bfc731f0f20d3f38"
+    },
+    {
+      "start": 1072,
+      "size": 8,
+      "request": "2bea55b7b332266623c012d80d337949fe9083fea94df96dfd5e06d44f8e1f72",
+      "status": "read",
+      "rawHash": "063b2a06e7ce821f6db018bad25437311481dae27b7d6adff4b7026dbc8b301d",
+      "resultHash": "961f433a5af0199aef2f674617a1ff9853de7eacdffc6f433a4ff7d2713049b9"
+    }
+  ],
+  "failedConfirmations": 0,
+  "missingConfirmations": 0,
+  "addedDimensions": 242,
+  "conflicts": [
+    {
+      "visitor": "table-044",
+      "axis": "persist",
+      "low": [
+        804
+      ],
+      "high": [
+        584
+      ]
+    },
+    {
+      "visitor": "table-046",
+      "axis": "agency",
+      "low": [
+        474
+      ],
+      "high": [
+        674,
+        974,
+        1014
+      ]
+    },
+    {
+      "visitor": "table-047",
+      "axis": "warmth",
+      "low": [
+        151
+      ],
+      "high": [
+        251,
+        351
+      ]
+    },
+    {
+      "visitor": "table-048",
+      "axis": "warmth",
+      "low": [
+        815
+      ],
+      "high": [
+        175
+      ]
+    },
+    {
+      "visitor": "table-050",
+      "axis": "lead",
+      "low": [
+        1009
+      ],
+      "high": [
+        589,
+        869
+      ]
+    },
+    {
+      "visitor": "table-050",
+      "axis": "execute",
+      "low": [
+        649
+      ],
+      "high": [
+        349,
+        589,
+        669
+      ]
+    },
+    {
+      "visitor": "table-050",
+      "axis": "persist",
+      "low": [
+        949
+      ],
+      "high": [
+        669
+      ]
+    },
+    {
+      "visitor": "table-050",
+      "axis": "perspective",
+      "low": [
+        89
+      ],
+      "high": [
+        349
+      ]
+    },
+    {
+      "visitor": "table-051",
+      "axis": "execute",
+      "low": [
+        1019
+      ],
+      "high": [
+        819
+      ]
+    },
+    {
+      "visitor": "table-051",
+      "axis": "resource",
+      "low": [
+        359
+      ],
+      "high": [
+        319
+      ]
+    },
+    {
+      "visitor": "table-055",
+      "axis": "order",
+      "low": [
+        506
+      ],
+      "high": [
+        146
+      ]
+    },
+    {
+      "visitor": "table-056",
+      "axis": "adaptive",
+      "low": [
+        972
+      ],
+      "high": [
+        812
+      ]
+    }
+  ],
+  "affectedReplies": 49,
+  "syntaxFailures": 11,
+  "complete": 575,
+  "proposals": 1340,
+  "invalidCitations": 4,
+  "raw": {
+    "selection.json": "9e13bd4e873d63865f370e0e4bd5bf2385892a6730a68c9c00e957ff077405a0",
+    "blind/rate.job.json": "f9588d44c7c393fa1a7f2dcf0fbdbc51a140ba14f8383ce263390708e779fbd2",
+    "blind/rate.json": "fa7069e867ad99279411e5c817e757ed85c27caa48d5304d4878d62884159892",
+    "anonymous-order.json": "d810e8aaef518486ab5f59f255871a3cdc7ba440ee81ace5cb96084e3eae290d",
+    "blind/scores.jsonl": "40445f84cfacd2dac0a08a09701cf61bc5b31084791fbda514873828586aba88",
+    "blind/job-c520a74f49e3.jsonl": "dc36dbd3041d1050a675ad2b552274a2c4d2de279c4e25c75e5884d619a356f7",
+    "confirmation/registration.json": "4e6b4700c92e78927b445265818c6839ec96a31a30ecd981c101a0cada25aa62",
+    "confirmation/results.jsonl": "2f0d1f643b4112750629a427548953fac44782978426cc915cdfc8ba6a55064d",
+    "confirmation/job-2c8b3827a2ec.reader.jsonl": "b24626fe7cd879213063fae0f4c45d556ab1c2e554b53646977a69ec33f730bb",
+    "syntax-0-of-4.jsonl": "b0f91e37bbb23159dfae55bb6541020d5a26e8ffbbffbf960ebe5eebfb3f1d00",
+    "syntax-1-of-4.jsonl": "bdc83a75bef29a41c99f7fb7f841dc6510950c726e8ae6b1a56e448f0630fdee",
+    "syntax-2-of-4.jsonl": "1d0ae24ae8bccd21f75f2daa6217379af2a1959021a8cc68f86c0ca9681911b5",
+    "syntax-3-of-4.jsonl": "6a31cb4ed8cc4f86611306d9f653a007c8751d5fa28886274eb8c65edb0134d2"
+  },
+  "sha256": "11ee36196da82ae348b96150ed7ea45e1e0193ba0f84012ee7990559b8bcdb82",
+  "evidence": "07c182ec72071ceac34d8dc1e286b504d802d433bf5293aa6fa1c08c64ef3102",
+  "references": "219d5977fc871dc3b432c7558eabc35904552b0182ac88d9253e8a690cc90a7a"
+}
