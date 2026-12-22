@@ -1,0 +1,617 @@
+{
+  "source": {
+    "manifest": "0091f720b4e0d66dfee8dce8b1d5e104941adf163de3b75b49dc51b072754673",
+    "files": {
+      "plans.jsonl.gz": "59cee36d823bf684b1c8a01fee1a25fae33fcc27a5a3d236653c8b55bc5a1fe0",
+      "tasks.jsonl": "1bff3ff89bdd016d8508669b09dca99d422c0238973f13851d35364e608e7cd1",
+      "attempts.jsonl.gz": "f67a5551a9193439d418fabe80604dd37ecea7b00a5e9bc84db50b6b4a3457ec",
+      "choices.jsonl.gz": "30bd669f881216f164f3fc2bee3e610804ab3da9fc0dde2c8e7dfe9d97b8016d",
+      "coverage.tsv": "2438a067adb462371e2e52b3e3d257530432e8696d614140357b0ef13d23290f",
+      "allocation.json": "f1667f63792693bb9f47836cb0dd2425d295fdf10ccc6cd6093fd9e56df44f2b"
+    },
+    "options": {
+      "pairs": "auto",
+      "seed": "96",
+      "cycles": 1
+    },
+    "dryAssignment": {
+      "assignments.jsonl": "46df21b563422d6417f92a8b7e42fc587d883a2cd43d1fc3b843cd4ad4e2dc5f",
+      "order.jsonl": "f9bccc2cb897342cb942257dda3b58dea252338e8994ca9b7ee80fa6c0d578f5"
+    }
+  },
+  "locks": {
+    "schedules": {
+      "blend86": "919eae928db8458a9fb69a3babed7e6396d143c3b5c7f9bc1136b65fa2b05a46",
+      "order74": "deb26762fbb8d66c347a1ee55dce38dfef3a7fc18e1e5579d3ced4a9cedba302",
+      "trunk59": "4eda96fe4becfdde5355478c41ee7e61f132cf5a8d7b20289c38aa8a08d407d7",
+      "relabel54": "ef3eede3473c4bfc50a8072e3f588c6a718f7919963a60326c9f1ec7822730c2",
+      "compose71": "c7785bbecbe8ed87e67a1319a0266542585368af2ba8a55a3c0f819f5bfa2e43",
+      "align66": "69dcb1071691d7534b992340c558c6f131eb5263fd76514bd3189a91f8bb6ed3"
+    },
+    "find39": "f85c1142116f31e1071b2c9a7ae5f540ebadae1fce9b22e444e4e6d9a5cc17ba",
+    "packs": {
+      "mass38/factsPlans38": "2a6951d9f553b78963438f6853cfab2994d331dd5bc27e96536f78a4383da7d2",
+      "mass38/pairs39-revision": "1baae246f56fb5fe4bf9fdc9a44892b6ca182ea2244e43e46bdeb0842a687071",
+      "mass38/lookup41-plans-0-1-opus-0": "1296050e1acaa9a1ddac823d9da1a48d3eae1d16262b129b103cb12099703ef2",
+      "mass38/lookup41-plans-0-1-opus-1": "ec72bed299515f349eb59accfd2323ac08a2cf35f62310a0298fe085fd3f5319",
+      "mass38/lookup41-plans-0-1-opus-2": "160f5f73a906a9f70ddec9be06d91b42e41342cd2d6c9ec211beee9679a40121",
+      "mass38/lookup41-compound-0-1-opus-0": "f286206ce53c040868f23ea4dcd87a6bcc341cc352b9c247c31f833fdd97a876",
+      "mass38/lookup41-compound-0-1-opus-1": "be72e04a6a715023fc2e5b3a4315acacf29543f0a1991c07d9a6097cc741b8bf",
+      "mass38/lookup41-compound-0-1-opus-2": "ed396de1b77ad93aa9c5678957246d7cd6dd42137e9616258bef642f82a569c8",
+      "mass38/lookup41-relative-0-1-opus-0": "1cec0fc3c9927f7011d3acf3795ca78f3813f9f649a4c0e456c99f0a04edaa3b",
+      "mass38/lookup41-relative-0-1-opus-1": "4cec561fdc1f79713da6020e1c39e28cad91df2b719c41e36ad419f5cb07e985",
+      "mass38/lookup41-relative-0-1-opus-2": "167e7b48ba911562bf8341c9388f001b073967f8748a5769b6a6323a781eb082",
+      "mass38/lookup41-controls-0-0": "06fd876949c83578377d1c32ac663bd2a9ff01dcdef479120a5cf5906195f49a",
+      "mass38/lookup41-controls-0-1": "742a39bb0084d0176f348dcdbe43c2f6c9325aa33ac8bbfa12e51f9c2f85d8b5",
+      "mass38/lookup41-controls-0-2": "04d6e591d730ce614597ff0921993149f283b6bfa6bbd5e3df589f562d4b16c9",
+      "mass38/lookup41-neighbours-0-1-2-3-4-0": "0b67d4c80db3baf841306da690c8d97e780fdc5ec18cd5622b0bb8e315c980f1",
+      "mass38/lookup41-neighbours-0-1-2-3-4-1": "5574afd4c9f2f3b72444d9791be4cbd157b6f11edd0dfc6d73fd46c29cb5fd0e",
+      "mass38/lookup41-neighbours-0-1-2-3-4-2": "f05c208f63f8ab99a62936a49f8f41101321ea9953474569d882ea64647f6271",
+      "mass38/lookup41-plans45-opus-0": "1f8ca92fbfb657759a69ee005a4f0b43ac3afec55c627f69e98fcf63c041584b",
+      "mass38/lookup41-plans45-opus-1": "6758f3641da6dc6f51e67296b8ee506f9bf2eb419179c81a184cca5cabce7b9d",
+      "mass38/lookup41-plans45-opus-2": "697d210954b7007b02cc2128ba24aff0d7eddddbb0cf6b4d3a1091bc90027190",
+      "mass38/lookup41-compound45-opus-0": "63193def59e8cd938b3bfbda454d2e89c4ff922c97be9270d90be4854eb4a51a",
+      "mass38/lookup41-compound45-opus-1": "28419e18420de10f0bbc1633f84541cea625a6ac2227a42e41abec82aed20fd9",
+      "mass38/lookup41-compound45-opus-2": "47c92cf8c4388a45c99cb9da00ea5e59f00f498871cab68078c79069346d0f7d",
+      "mass38/lookup41-relative45-opus-0": "522d86d2906b5fadfd150f9b7486717ba09072b0e2dda8487f9f695e214a8441",
+      "mass38/lookup41-relative45-opus-1": "d1dcfb86a7ec6003b849174db47fda05d8a36629abcf6c1a64c8ee9acc7557fd",
+      "mass38/lookup41-relative45-opus-2": "2b1a45b945c007c3a77ead1d3112f7580576c14ae40963c4e2618f57a8b2e870",
+      "mass38/lookup41-controls45-opus-0": "06d76d89bb72769ffe8857946bb0d7f38152ada08be579646f48d9a5683eb7db",
+      "mass38/lookup41-controls45-opus-1": "ed0f0cad09863277847229a302b44a2da58dfec1654e2f8a4b79e80fa4a30519",
+      "mass38/lookup41-controls45-opus-2": "5e60d8af9f84e0f8b4d868dbd9e99ad63287bd49e17b083797d8833a0f2a0848",
+      "mass38/lookup41-neighbours45-opus-0": "4fff098ec0467058fa26173d36f1fe4f1e2925b36884b5c9a984f27cff916532",
+      "mass38/lookup41-neighbours45-opus-1": "4b2488b67f0e67de4cf956f6ee71f401e64632d62cdfd72f268ec1b34f19f87a",
+      "mass38/lookup41-neighbours45-opus-2": "40de58a5a7efef46a74c45fba79be3f7be2e1f475ad45ffd09c1eec4dc63e95d",
+      "mass38/lookup41-neighbours45-agent45-0": "16f12cb0197413de950fa31b948914dcd1043c33f68fd5bac6e73e62c1e5834d",
+      "trunk59/repacked/lookup41-plans-0-1-opus-0": "52d784988b888280e1e1618b41830fca99ac1e1bc060d24d86318bbc8dfe6f4d",
+      "trunk59/repacked/lookup41-plans-0-1-opus-1": "d14ff75dba08bf9d2ae345cac1c7337a37c7866f6f3a9c99421141510a8d287a",
+      "trunk59/repacked/lookup41-plans-0-1-opus-2": "b4c2b931e18b90eb86125d84b39e7fa14e8b9cde680e334060c993d71e83d47d",
+      "trunk59/repacked/lookup41-compound-0-1-opus-0": "127ce3cbfe6d9929322f4d7027ad8d375f8deb16528585594c528e09ffac402e",
+      "trunk59/repacked/lookup41-compound-0-1-opus-1": "4de7284bf8e71822231305a2d604990bd66a4ea06cdd7eebc32e2e7ffc6fd21e",
+      "trunk59/repacked/lookup41-compound-0-1-opus-2": "285b27e6ceab41967381c9c9cdfd3d9de7a17346ee3c4ddeff244b7bfe771acd",
+      "trunk59/repacked/lookup41-relative-0-1-opus-0": "2795456d45e3d4bd41a05a8b16dcd2db8c9ea3b29de68493525b8048acaac1a5",
+      "trunk59/repacked/lookup41-relative-0-1-opus-1": "53ed1770b8eafe48e6e93e945b82aa72353e5745dd79cf891608dcc5b0b4d4df",
+      "trunk59/repacked/lookup41-relative-0-1-opus-2": "903ee4630a6ea44f90ff6ba1aa275583b42401ad6476ff94b4ac933fdc7ea339",
+      "trunk59/repacked/lookup41-controls-0-0": "6601df340de1afdbff9251039614ed870048698d175e3eeb158b4d749a7d3ace",
+      "trunk59/repacked/lookup41-controls-0-1": "be0109d2ff36e1589bc7dc6bdb1901fa45c039f7f6b2e8c67a89b1d0da985c10",
+      "trunk59/repacked/lookup41-controls-0-2": "43f60dd8d37f507bb86efb0b9bfad36cb34264149da917f55bfcc41e04b80dd4",
+      "trunk59/repacked/lookup41-neighbours-0-1-2-3-4-0": "a687e4a4ac2a0451ebab5124fa5f98e30abb1fffeb27df9debf3b3a92605a326",
+      "trunk59/repacked/lookup41-neighbours-0-1-2-3-4-1": "9875a11dc868da122b721091e621a3f0400706a2b24518fd2731959404108246",
+      "trunk59/repacked/lookup41-neighbours-0-1-2-3-4-2": "e92555c571ba775c1044cffa4b55df89e68ebc584e9a4ae0eda86d9cf4da68d0",
+      "trunk59/repacked/lookup41-plans45-opus-0": "46d816d2a1737da25f58f440db7905d85ab7a029670fd70a9a08173d60e4bb9a",
+      "trunk59/repacked/lookup41-plans45-opus-1": "825e83b2244e7f660bca900f70208284cafa71d2011a44db192e36c6d1e30e16",
+      "trunk59/repacked/lookup41-plans45-opus-2": "17bf64fc531d89158f2417ae02739c14e8e018191235e12c0e4630b2db9a8117",
+      "trunk59/repacked/lookup41-compound45-opus-0": "cff25c0c65992ea2d4f7bd3627a13a7916d3b473a42fada5a0041f7d24b7f50c",
+      "trunk59/repacked/lookup41-compound45-opus-1": "f650b5a662ac9e37f84a625d244ddccf4f41cc641f5e5ef07af32558fce7bf1b",
+      "trunk59/repacked/lookup41-compound45-opus-2": "be0231dcc0d563db9e4aa9673fccf99ba57c016a9f2f2404e7f28cb8861a0d25",
+      "trunk59/repacked/lookup41-relative45-opus-0": "428de340b28bd29b79b912af34259fff81ae7ec49c739d875c6bb2c9a0806d3a",
+      "trunk59/repacked/lookup41-relative45-opus-1": "b7f49b3903d84cba93d7d66a40fdc1b02eb1815844059a7b903fda337dc808d2",
+      "trunk59/repacked/lookup41-relative45-opus-2": "0846bb1ff13e4c13816b2bf3cff49eae56856832695e68d4f4213b5a1d6c7942",
+      "trunk59/repacked/lookup41-controls45-opus-0": "2782b7b1d4df7d580a2735a38a717d2617db5af906ed514007bda9a86b1a94c7",
+      "trunk59/repacked/lookup41-controls45-opus-1": "567e9db302053f156b1717259efed3ebb3a37cecb7941ddbc1942dc1b0c0e4ee",
+      "trunk59/repacked/lookup41-controls45-opus-2": "94c691c2258dc7ee232f07462e5b6f777f7cf0359106417e1a347a47ea4b3f52",
+      "trunk59/repacked/lookup41-neighbours45-opus-0": "f30b7d5b24ea5e3a02feb26cca1152c05c976c7158d4ee606ba47548c4179722",
+      "trunk59/repacked/lookup41-neighbours45-opus-1": "47be7a8178b4d03981121423375afb703a98aa493821e4c37fccba0f4e04d226",
+      "trunk59/repacked/lookup41-neighbours45-opus-2": "de531904c53983d42b2ec6af99aa22df269c90958fcbd340addb931bbfaf2330",
+      "trunk59/repacked/lookup41-neighbours45-agent45-0": "be01b458e9712d87a1eeae3396bc1859b3fda4c702ea71537dcb90465b5418bb",
+      "mass38/composition60-opus": "20d0265ffee1f310b9d01b9cc3cbcd8a15b8de4d2b3767603ad60b0760a70319",
+      "mass38/composition60-sol": "5136f2d70a8c58f3c5b3cb37620b535af1e924c3d233235b4ecdbc7eddbb7dfa",
+      "mass38/composition60-sonnet": "5f90f27c57ce1ebd4ef3783ca9dafe4db70b08ce7e21f992c02aa06d11085b97",
+      "mass38/composition60-haiku": "e4355e96831fb80e5a05e9d2f6a94dae4635b1cbd9997ac0de17d22b6700d501",
+      "mass38/composition60-terra": "16fffba7537bb2435d2ac86601cc79966e240e0915ab1cff6474e2f5f1731241",
+      "mass38/composition60-luna": "f23fd7e4a42a4a0c6d7e6a12aa8c8f05518a8382ae9e02bb55623edc3c1de628",
+      "mass38/order74-refresh-lookup41-plans-0-1-opus-0": "b86b2e94264e040793ea25e419d5cf80b028b2af0601aa1ae97031ade29f3ebd",
+      "mass38/order74-refresh-lookup41-plans-0-1-opus-1": "998cc2b64ea15b9e5d6e104d00939bef1fd86760a5372310212779330476f9e1",
+      "mass38/order74-refresh-lookup41-plans-0-1-opus-2": "3ae770970cb2b7f243762c2cad3dbbe2c0cde8c4b059d2d158a49dcf65f46980",
+      "mass38/order74-refresh-lookup41-compound-0-1-opus-0": "b2185db5da2566d7f9aacd59b34543d64dae1c39620cb11d5cc0de0bb7aaeab5",
+      "mass38/order74-refresh-lookup41-compound-0-1-opus-1": "0362bbb599eca49f28ed99c0c9ad65ee6132c6d954038ca4aab5820c842b9ec3",
+      "mass38/order74-refresh-lookup41-compound-0-1-opus-2": "d5d8941ed8bbc024703edef9292ed869fa613ea009cc4186c7d43eedf184ee2b",
+      "mass38/order74-refresh-lookup41-relative-0-1-opus-0": "95e54d6775cdadac77e0dcd0d042b7886c5b7e2806545f3e60642f7f4f7ddc17",
+      "mass38/order74-refresh-lookup41-relative-0-1-opus-1": "4ccc3b401c0a717e82ec105ddefbeb78769c7b6803ea2ef1948c618070faa846",
+      "mass38/order74-refresh-lookup41-relative-0-1-opus-2": "25f62a807324795b8f6d534eae6720edeb1a400685a5011b9d56b662523f427a",
+      "mass38/order74-refresh-lookup41-controls-0-0": "549eae4895a2f2490aa1f457992e52abc68e3e561bfbf420e9e26d965b900c6b",
+      "mass38/order74-refresh-lookup41-controls-0-1": "0f65c8bed56afd7ad035959cf899a1f222b09a7c8a6387d365b14a48517b5a52",
+      "mass38/order74-refresh-lookup41-controls-0-2": "1624e5bb8f313c059408d45f03346a01302267dbfcf613f93efd89f8b36da71c",
+      "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-0": "608802a1b5d93cbe1b19664cad86bd9253fdbc54a54a3973be8dca20b581e43a",
+      "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-1": "aed3ad16dae27e69b2b65e539745f571c9176bfd2a34206a5480c6569ba7ca9c",
+      "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-2": "bf45050a71b7f7456ad2fc3c93ce380b736cd9a45f3511ebee917d542745cffa",
+      "mass38/order74-refresh-lookup41-plans45-opus-0": "e79a19e928e4cbeadb3247304ee84fd425fd822f6f3e1efa053fcaa62dcff67c",
+      "mass38/order74-refresh-lookup41-plans45-opus-1": "5eeddeb58314d0187022af6aa0c4ea6e38fefd31602490a43b60ad4f69ea3058",
+      "mass38/order74-refresh-lookup41-plans45-opus-2": "0b80fcd9256663cc2fe5609504149d25abf86f9d0b60b08542d586e5d0ae2968",
+      "mass38/order74-refresh-lookup41-compound45-opus-0": "ac2e9dca9fe2005da799a95905d16349db07626c5d73c62775db7471fb2759ea",
+      "mass38/order74-refresh-lookup41-compound45-opus-1": "4de5821a454fa960ac4793a6553920955f20d90ea74cc237c2fce9f8810d6768",
+      "mass38/order74-refresh-lookup41-compound45-opus-2": "d2f61b4c3b193750fd62e1e8a3b78a1d9c03d3dc00f02e456ac0715158579268",
+      "mass38/order74-refresh-lookup41-relative45-opus-0": "d6746d8842715e34bb2264a58dc715b448bd38e6e945fb45125ada6e7cdf45f4",
+      "mass38/order74-refresh-lookup41-relative45-opus-1": "82620970471786d9f64d82e5bad016bf83d4743e18d340fa4e422de3313f5f2b",
+      "mass38/order74-refresh-lookup41-relative45-opus-2": "419be958284c33a75ab800e6fab62497fffcc20d2a869e815aefae1327f79b16",
+      "mass38/order74-refresh-lookup41-controls45-opus-0": "089c28ae17bfc7b739e729d8a57fc181bb8e61636e1e21431f3f967f0d4a9acb",
+      "mass38/order74-refresh-lookup41-controls45-opus-1": "3ac4e5009a16f54a76b1b15c85af657f37b1716cb21508b3be203ee798966190",
+      "mass38/order74-refresh-lookup41-controls45-opus-2": "111d267c6e61642fc85cecf23b8b33464f3bce8496b2669eaf3b454f6d14fa6c",
+      "mass38/order74-refresh-lookup41-neighbours45-opus-0": "1ddcf614c868e183f58adb959efe589713f33bd645aa41f9c2f69c064e004950",
+      "mass38/order74-refresh-lookup41-neighbours45-opus-1": "b9375007e1344a697c69370fe5be981e1a45bdad1fee80b1a6219b48c22aadac",
+      "mass38/order74-refresh-lookup41-neighbours45-opus-2": "dc799d49c1dba8b899360ea9a681a564b2904de918621d29f620141187c5e623",
+      "mass38/order74-refresh-lookup41-neighbours45-agent45-0": "49f5417b4652ab1edd68e10977d821f96e3f273cc79b66a33d79a7058a962902",
+      "mass38/order74-refresh-composition60-opus": "20537b719d9c9eba0d70015055f7e0aa0d00255cc7ef3a06ef44744428c33255",
+      "mass38/order74-refresh-composition60-sol": "07c0a8ac934877b9cf3effb811ae9115a91cf9df94a936bb558f976cdd203037",
+      "mass38/order74-refresh-composition60-sonnet": "19f046441d005e976abce0d8aa2d28dde64c92ec3bc07a93ae57027048d62955",
+      "mass38/order74-refresh-composition60-haiku": "9891186108be72145e32b1e5ea0a0820a8d0f5a8f9d04172acba590973a1192b",
+      "mass38/order74-refresh-composition60-terra": "9ccd1bd441fa6e58dc6c6d9897b226f89f3275fd5475c54c6c61471cd5e13f04",
+      "mass38/order74-refresh-composition60-luna": "e56b09188ee41d71cb4bf4d39b622483b93b39d2616e75b4da119a40abbf78a6",
+      "mass38/order74-A-opus": "f7d0cd9028d64276a76b2cc120a132695079b40bfe0b5ca49858d03440519f4a",
+      "mass38/order74-A-sol": "0ef5e08d092f61fcd4669a6ed899ffa10d42977be0126995d1386acec29c13b9",
+      "mass38/order74-A-sonnet": "66781d45f42258e0861f36cc9d9b52f000dd608d5248d3b671070fb145084ac2",
+      "mass38/order74-A-haiku": "ead74af34955fa26a11e8d7da347ec0dc820fa3347c1dd2bd70e1502abeebfbe",
+      "mass38/order74-A-terra": "bed7ab034735d1fd3c1e368c0163b8db8ef52eb3a545c4453e385621d7b6e1e4",
+      "mass38/order74-A-luna": "2e976b6479a45ebea325c60c758937ec36b67cc664802b50f1dc4e3461a9a11a",
+      "mass38/order74-B-contrast-0": "f703b24105d29875aeb051cb11d182e5f93a7c24a52ab0d16f60a2d0b372db72",
+      "mass38/order74-B-contrast-1": "a8da3228a4864a1df24e64d4c709c412f9efc7659853c33acfaf830c11342b9f",
+      "mass38/order74-B-contrast-2": "206b8d3c4528bc9db7708757da9d6398833d2ffd33a9c84ac4c9548af838b691",
+      "mass38/order74-B-contrast-3": "506272e0112f1408a8fc543c779e263be694fc2d3dbb6b490c5360ab52691a06",
+      "mass38/order74-B-contrast-4": "2da7c8816c0c6e2461e015dcb79ffe180419bb17581e2eff1d5509b1a797d24c",
+      "mass38/order74-B-contrast-5": "9814587523ae976deb7687e77a3790c374af7b56b211dd5a215d63c3d6c248fe",
+      "mass38/order74-C-contrast": "363a99a65dfe7fc96a40695b34bf1cc8e7daa5ee1a23b78449cf1d1dbd032548",
+      "mass38/order74-D-contrast": "9de298e3bf223e866d848c853a4fb68aa144c3465c95efc90ec85bacd3de927a",
+      "mass38/order74-E-contrast": "30dd948dededae0ac0d53fa96a295fc51e2095fbd5666f45a7cc6952c0d34800",
+      "mass38/order74-F-contrast": "b0fe577ef0a3f0168e4f468276ebc3ab72110d37ec755a3a2e5107c4feb339cc",
+      "mass38/order74-G-contrast": "a68e813aeb5518a5d57f9e4426b699ae761e597bcfa4f6f1b6581bd7ba7454b6",
+      "mass38/order74-H-contrast": "4cd08cc23582bc0872cd9eb97a4f3f8f2a74f41968e73f8b3e106f7ac2c11d6a",
+      "mass38/order74-I-contrast": "7723bf4183f7ad38226651a7d9350360b314c857076c3cc2c2ff582ea48a76dd",
+      "mass38/order74-J-contrast": "5a2694f630359d3c257a3828546fa927c9fe86c8678bcc2c41f299ddb0fdb623",
+      "mass38/connections86-0": "adbdc31e56e88d8bcedcaf15a98b5948c8a57311a42c1bec4f057dd9a2d543c8",
+      "mass38/connections86-1": "718a3270b728f5da6d09b58c489f261f083a6af6e9d51a8d6761441b0269282c",
+      "mass38/connections86-2": "7a84220727c2be5c5f2d6c0a762f6168b4bb2bb74036cc7bc0239a214d10ce9c",
+      "mass38/blend86-connections86-3": "f9e94e33136985afc9b510b7553418ddcf385e728b922f80a97ed67b357fab64",
+      "mass38/connections86-4": "128cbbb2e03f906496f9ae88e0fb8adea84e39d7c9dde16b8564a313c2e9990c",
+      "mass38/connections86-5": "b8d558a5824c8a64e79b93e97ab5b9c3decf676f9d229e594a9b2fa03524a111",
+      "mass38/renames86-0": "f920e20155e7eebded8fe82e27e039f7a465b187bf39aef40f240d0dc9f3e323",
+      "mass38/renames86-1": "b0dd6512c8315439c97982273e46a1a9177db70cb91e9a0f9290dda675c3b2fa",
+      "mass38/renames86-2": "6c8ff71a3e68f460fc9adfcd654c5a83ab25a410f2ca2dc1edbf5e1c8baffc4e",
+      "mass38/blend86-renames86-3": "cde09030dbe4fe590017466facf829f4bafde9a27cfcd0482009d5866c2e0f7e",
+      "mass38/renames86-4": "2f056969016ec77a3886c3a7335299e949656e25f597aa641cae510bd643c79b",
+      "mass38/renames86-5": "cb79ccb49ad27de4360b69420a4ecd08730554bbd9901050c834dcc49f7da901",
+      "mass38/twins88-0": "ceeda0be0d6d72ca336d22949327311739cbf6d81421a0e99cc8fc523176639a",
+      "mass38/blend86-twins88-1": "446931699b2b2f90a1052b443ad8450179a1aa59bcbc655276de500c50ba0255",
+      "mass38/twins88-2": "3e3e397a483c73a23d2788ee960f49f6a041ec9c97405294be5c26b89716a71f",
+      "mass38/interleave88-0": "259b6b6e904c45490ba582f8a18fd52093a5db3bf2f22af33f3c4af1529dc75a",
+      "mass38/blend86-interleave88-1": "293127392382b4081498b90a6b62d709a99b5480694d57330a82275df3143871",
+      "mass38/interleave88-2": "e966c8e80d0c66836a24660fce43335873c5750f3d010a2093721c3470f71c3f",
+      "mass38/interleave88-3": "b104f462848a81f7f6353f2be9fa152e4a0593f9c46950fd1bafe8361e7a7b87",
+      "mass38/interleave88-4": "ca47b87e8f82d7875bf8c6c0ade2d50252b342d763685d0abea3da1dc38342db",
+      "mass38/interleave88-5": "d88788284d63c834d12ee05afdf9fb7771fb30d14f5956d0aba58f25b7176728"
+    },
+    "withoutPackLock": [
+      "bound54/exchanges-v1",
+      "bound54/mass38-drawFill39",
+      "bound54/mass38-drawPlans38",
+      "bound54/mass38-pairs39-00",
+      "bound54/mass38-pairs39-01",
+      "bound54/mass38-pairs39-02",
+      "bound54/mass38-pairs39-03",
+      "bound54/mass38-pairs39-04",
+      "bound54/mass38-pairs39-05",
+      "bound54/mass38-pairs39-06",
+      "bound54/mass38-pairs39-07",
+      "bound54/stories35-scene",
+      "conversationPlans38/infer",
+      "conversationPlans38/knowledge",
+      "conversationPlans38/multi",
+      "conversationPlans38/multiFill",
+      "conversationPlans38/multiShort",
+      "conversationPlans38/neutral",
+      "conversationPlans38/observeFast",
+      "conversationPlans38/refusal",
+      "conversationPlans38/returns",
+      "conversationPlans38/supplement",
+      "interrupted39",
+      "live50/entry",
+      "live50/infer",
+      "live50/neutral",
+      "live50/refusal",
+      "openings86/paired/trunk59-a-changed-0",
+      "openings86/paired/trunk59-a-changed-1",
+      "openings86/paired/trunk59-a-changed-2",
+      "openings86/paired/trunk59-a-changed-3",
+      "openings86/paired/trunk59-s1-live50-entry",
+      "relabel54/conversationPlans38-flows",
+      "relabel54/mass38-drawSchema39",
+      "relabel54/mass38-name39-balanced",
+      "relabel54/mass38-name39-fresh",
+      "relabel54/mass38-rename39",
+      "trunk59/a/changed-0",
+      "trunk59/a/changed-1",
+      "trunk59/a/changed-2",
+      "trunk59/a/changed-3",
+      "trunk59/b/changed-0",
+      "trunk59/s1/bound54-exchanges-v1",
+      "trunk59/s1/bound54-mass38-drawFill39",
+      "trunk59/s1/bound54-mass38-drawPlans38",
+      "trunk59/s1/bound54-mass38-pairs39-00",
+      "trunk59/s1/bound54-mass38-pairs39-01",
+      "trunk59/s1/bound54-mass38-pairs39-02",
+      "trunk59/s1/bound54-mass38-pairs39-03",
+      "trunk59/s1/bound54-mass38-pairs39-04",
+      "trunk59/s1/bound54-mass38-pairs39-05",
+      "trunk59/s1/bound54-mass38-pairs39-06",
+      "trunk59/s1/bound54-mass38-pairs39-07",
+      "trunk59/s1/bound54-stories35-scene",
+      "trunk59/s1/conversationPlans38-knowledge",
+      "trunk59/s1/conversationPlans38-returns",
+      "trunk59/s1/live50-entry",
+      "trunk59/s1/mass38-factsPlans38",
+      "trunk59/s1/mass38-lookup41-controls45-opus-0",
+      "trunk59/s1/mass38-lookup41-controls45-opus-2",
+      "trunk59/s1/relabel54-conversationPlans38-flows",
+      "trunk59/s1/relabel54-mass38-name39-balanced",
+      "trunk59/s1/relabel54-mass38-name39-fresh"
+    ],
+    "excludedParents": [
+      "connections86-places-167",
+      "find39-147828a284449f8e",
+      "find39-2b73e3e9a0043b79",
+      "find39-2d2e54cdc1c67d2c",
+      "find39-30d2b4cef33878b6",
+      "find39-3b6b358f1280a249",
+      "find39-3f456a4d90af5c0c",
+      "find39-426508b20f5301c2",
+      "find39-4a8bf1f6f2b60b56",
+      "find39-52b18064a84d9f12",
+      "find39-664101096652344c",
+      "find39-6a489735fb450708",
+      "find39-6a7c1419bf004472",
+      "find39-8f3299882d3aaad1",
+      "find39-9299991f0b3b0210",
+      "find39-977d2e09cd168185",
+      "find39-a3d210d81efe069d",
+      "find39-a45ea1ac4479065e",
+      "find39-be59ff4ebbe72d40",
+      "find39-c25e6500a02466ba",
+      "find39-c3698af750ce4970",
+      "find39-cea466ecf626ffa5",
+      "find39-dfb35ca676fc6128",
+      "find39-ef782a5dabde0bb6",
+      "find39-f4de9ac77ec80197",
+      "find39-f919edb3617c095c"
+    ]
+  },
+  "held": [
+    {
+      "index": 146,
+      "cell": "size/named/pronoun/-/linked/concise",
+      "family": "connections86-places-167",
+      "pair": "pairs96-dd83fa50204acd8d4cc2",
+      "sourceRows": [
+        292,
+        293
+      ],
+      "taskHash": "0d564c67a08e875ae2e7d3f5fac3b6cc80c9dfb4d7fa5b7222fbc5fd108cf98e",
+      "planHashes": [
+        "0028d9d7cbea983f93be53ce7fc3c9854301cf33ac09ca7ed9d6d963b05f3ba5",
+        "144b9f01a07b30fe673deee594a6d28d2f6c1fa4c5f2a99d0c4024b12f75b565"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-301077f42d297a322c7b",
+        "family": "connections86-creative-87",
+        "ids": [
+          "contrasts96-301077f42d297a322c7b-edit",
+          "contrasts96-301077f42d297a322c7b-remark"
+        ],
+        "keys": [
+          "854b20b380864f3bf0ab64190c9eafad10630ee37c781f42e5ca55040defba34",
+          "94a382eccb820b0479f27d82df3b70136395c935dfcb24de9fcf46e2f0eb69a8"
+        ]
+      }
+    },
+    {
+      "index": 446,
+      "cell": "rename/multiple/right/-/linked/also",
+      "family": "connections86-places-167",
+      "pair": "pairs96-87ee12bd4103cd5345ab",
+      "sourceRows": [
+        892,
+        893
+      ],
+      "taskHash": "42a5b58e5b840d22004d5e604add495341ea4b58e974b7ddc4388e63528dfb10",
+      "planHashes": [
+        "66fa34b6819e30c6d4d01354843aff78e71dc2b6cd2387dfe6ab60e49bed5977",
+        "1235fea07e0644eb11284ca19164264f97c31ed4de3e711c8765ce65b86c87d8"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-294344fa5669b5e25d62",
+        "family": "connections86-work-289",
+        "ids": [
+          "contrasts96-294344fa5669b5e25d62-edit",
+          "contrasts96-294344fa5669b5e25d62-remark"
+        ],
+        "keys": [
+          "6f202d8239e3599364de8d8b9c02d67d44ac282228ae33e2f222134a0bc30ccc",
+          "a86229b222a8e3c3bc5088e796f8f3f62b0282540e932524c77c1b8195f2c680"
+        ]
+      }
+    },
+    {
+      "index": 746,
+      "cell": "arrow/directed/colour/left/linked/question",
+      "family": "connections86-places-167",
+      "pair": "pairs96-f6d45ea7deda78fe2b01",
+      "sourceRows": [
+        1492,
+        1493
+      ],
+      "taskHash": "1f1e71b8a746e18406ddd0e77b38636e77a9636fb94a69dddf49ee2645c6804c",
+      "planHashes": [
+        "58eb77491bdf4c8cbe0c428599ed213eba159b206faab00c7f58e6d29d55db8e",
+        "33600d0fb74aaa2942eb08d56224281dafd6ff727054753f8629c27b26dfc04d"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-8d009377cee6aeaa10d1",
+        "family": "connections86-work-261",
+        "ids": [
+          "contrasts96-8d009377cee6aeaa10d1-edit",
+          "contrasts96-8d009377cee6aeaa10d1-remark"
+        ],
+        "keys": [
+          "3c700220a927599076441ee8dcbb4460a2c01ebc51fb7ae33281fd4f871e37a1",
+          "bc42d8c90cc0818792c84e34771bcd6f36e4f293a20676ccafc58a95dd7081c9"
+        ]
+      }
+    },
+    {
+      "index": 1046,
+      "cell": "arrow/directed/shape/pronoun/crowded/and",
+      "family": "connections86-places-167",
+      "pair": "pairs96-1648ce581a1680be8d3e",
+      "sourceRows": [
+        2092,
+        2093
+      ],
+      "taskHash": "40cb2448412a2f6bf2392baae134b56d8565a01f279ba3caae2f5669ed304dfd",
+      "planHashes": [
+        "ffb44e0326660f447e86596d3c321fd52419eee54486a7e841a2788fcf3ef50e",
+        "a84a52da696f8773301f2b4715b6341614e43c9fbcb87710151e592f381d0656"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-8aa2364c4ac73ffde937",
+        "family": "connections86-work-267",
+        "ids": [
+          "contrasts96-8aa2364c4ac73ffde937-edit",
+          "contrasts96-8aa2364c4ac73ffde937-remark"
+        ],
+        "keys": [
+          "03d894dd1efccdc0f384e150f7ccd303b0316c1fd07d53b34e6c62d0ba488035",
+          "eacc353b33769948291eaf06a66dc89598da9fb7088018ad6f915ca8f10cba41"
+        ]
+      }
+    },
+    {
+      "index": 1346,
+      "cell": "arrow/directed/colour/colour/plain/and",
+      "family": "connections86-places-167",
+      "pair": "pairs96-81a6308294e7f61df5f4",
+      "sourceRows": [
+        2692,
+        2693
+      ],
+      "taskHash": "fdfa3e7a72c933517673291b51f28ef458f28cccef6baed086e60bbd23483062",
+      "planHashes": [
+        "a55b730d81811fb863c5e17489ec0eb58b38a229ef86713640bc5a5b99480213",
+        "4625b4354e03c7ad7c88dccd25ae753bed3b245fd9fa484b8343224fe07acf76"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-ba968bec2c2bfe5f77b6",
+        "family": "connections86-work-223",
+        "ids": [
+          "contrasts96-ba968bec2c2bfe5f77b6-edit",
+          "contrasts96-ba968bec2c2bfe5f77b6-remark"
+        ],
+        "keys": [
+          "6c487cf5c99feb8cd4939f93ed09827ce937ec2ad478740aa8a540371f8f545e",
+          "867dd351bbf4d957d04cce15d6086e1041326d2cd562e91b071a614e207d45ef"
+        ]
+      }
+    },
+    {
+      "index": 1646,
+      "cell": "colour/outline/colour/-/plain/and",
+      "family": "connections86-places-167",
+      "pair": "pairs96-12991da13946d26e70c2",
+      "sourceRows": [
+        3292,
+        3293
+      ],
+      "taskHash": "1585f45052c312b12f527fbfb9aaea10616b766f9912aafb62d399c7cbf45a18",
+      "planHashes": [
+        "cb309610b7574ea0bdb6e5a5ea292f63acd42c99d9c89206b40d5be85d585c74",
+        "fbd78e1aabbc37816e5c1a13462b2fbe9fd0650874bc319ac2ebc7bdf74246a1"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-1dc8d398bab988349fe4",
+        "family": "connections86-creative-25",
+        "ids": [
+          "contrasts96-1dc8d398bab988349fe4-edit",
+          "contrasts96-1dc8d398bab988349fe4-remark"
+        ],
+        "keys": [
+          "ea85899702e42192cd286749b302fa64c4d6968ddf9d89f96d309c0107c85839",
+          "c65886e0169da87cb4bc641d7234d95eb9c15f36dbdc118fb758ecdbf4fd0e41"
+        ]
+      }
+    },
+    {
+      "index": 1946,
+      "cell": "rename/multiple/pronoun/-/linked/and",
+      "family": "connections86-places-167",
+      "pair": "pairs96-e7d72ccf0b7b4f925a67",
+      "sourceRows": [
+        3892,
+        3893
+      ],
+      "taskHash": "7060749ad9c83454ab00b8f786c6ee5b25f28cb083c29031ebe777b72a27a7c9",
+      "planHashes": [
+        "93a677150721dab9216fb5fd58c6f01ce4ee9ab1e49ee4f844aad91e30e3ed5a",
+        "7aa8933dd35fbc048b91a0e637fb40f8a70e6df0e56d07970b04c53817fc9114"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-b35f54f4e6e89f3641e5",
+        "family": "connections86-places-166",
+        "ids": [
+          "contrasts96-b35f54f4e6e89f3641e5-edit",
+          "contrasts96-b35f54f4e6e89f3641e5-remark"
+        ],
+        "keys": [
+          "b8f4978285a455a596dd56f85736ef3f2414c934595670bdd41013156918528d",
+          "6766a50e46d3e3c6a74a13b14c77d339b859f1003bef13d0384f7343df1dbce8"
+        ]
+      }
+    },
+    {
+      "index": 2246,
+      "cell": "arrow/directed/size/colour/plain/also",
+      "family": "connections86-places-167",
+      "pair": "pairs96-5df668a48aa785c41d64",
+      "sourceRows": [
+        4492,
+        4493
+      ],
+      "taskHash": "88df1ee293c0eb037f5dd9b16f91d1bbbb634629f1d6fd3d39e80460b2dde2a4",
+      "planHashes": [
+        "bbe913fec92cc3b40a718be01766470d58da2369cf0a9f7b169f34cdab42da7d",
+        "aa0b3a1e41beedcebf5f4458d5a543a8e0e25251574233457eaa73aed54b2e88"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-09308efc8d9e44d88fe5",
+        "family": "connections86-work-282",
+        "ids": [
+          "contrasts96-09308efc8d9e44d88fe5-edit",
+          "contrasts96-09308efc8d9e44d88fe5-remark"
+        ],
+        "keys": [
+          "0b4ac7b2e873a1a39bc726b750bdede85d7b32d5ede7aee3f7aefb272c1e5bb1",
+          "93e2080e9ce92cc178bd6714cb7213179495b202079003b7ad4fc946afd96e58"
+        ]
+      }
+    },
+    {
+      "index": 2546,
+      "cell": "rename/code/right/-/crowded/ellipsis",
+      "family": "connections86-places-167",
+      "pair": "pairs96-9d958cf6e4c4cefaf18d",
+      "sourceRows": [
+        5092,
+        5093
+      ],
+      "taskHash": "7571b64b50ebc4bcb87dd3f1d2658fd7953fcd2a9bdd02166a4c5342bf2c7994",
+      "planHashes": [
+        "a2c6c1013e3039dd2b1ac47cbedc588f1cbcad586d3b3fea1ca1d6084004cd92",
+        "e8c2a84fe52c63d39b32ecf67f00f125f317146eb2dce3d245b407a2ca379877"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-a6e40a686ecd13040b88",
+        "family": "connections86-work-270",
+        "ids": [
+          "contrasts96-a6e40a686ecd13040b88-edit",
+          "contrasts96-a6e40a686ecd13040b88-remark"
+        ],
+        "keys": [
+          "2e9e1d10195a162ceacef2b5d0f67fde1a5eb7e12dc69ec06ef23f2da42e5c28",
+          "612acec083e54cdf1be0de4f304c54d6c1b4a62aeda33d0dbcbbfeadbe4f7e6d"
+        ]
+      }
+    },
+    {
+      "index": 2846,
+      "cell": "arrow/directed/name/right/crowded/also",
+      "family": "connections86-places-167",
+      "pair": "pairs96-9ca3b0f80f85cdfb6fb3",
+      "sourceRows": [
+        5692,
+        5693
+      ],
+      "taskHash": "be6e56ed88e78e6dc477855effba8ba1e5e1fc7477a398d160031b29c3ef3ac7",
+      "planHashes": [
+        "ad8d7af00fac9a2e9903a9631cd3e3970b964e8e39a66f7394e9b9561dd1d41b",
+        "3cc17842d4e7ca570d876f9f6e8db8fe077f11d533951d4aceea771dee6b9ad1"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-22b84acb2d5e0497e9f0",
+        "family": "connections86-work-242",
+        "ids": [
+          "contrasts96-22b84acb2d5e0497e9f0-edit",
+          "contrasts96-22b84acb2d5e0497e9f0-remark"
+        ],
+        "keys": [
+          "b84f897361c60d62cf0bfb19546e82f6af3d21dc3433917042311dd841791b30",
+          "57342fdeb5f24123d242b9b5a56fd3d5acd95fcdc5a6c4b2af08c3ab605d0e87"
+        ]
+      }
+    },
+    {
+      "index": 3146,
+      "cell": "rename/hyphen/shape/-/plain/concise",
+      "family": "connections86-places-167",
+      "pair": "pairs96-8cdaa8496dca6e127109",
+      "sourceRows": [
+        6292,
+        6293
+      ],
+      "taskHash": "54f34368695e789e170d42781f375388afd44db75239ddf30640282c63d06c5b",
+      "planHashes": [
+        "fa7930be4975babee3d9601e84d5074b2f66f6cd2a8715cfdafa2d3fd4007ce3",
+        "78a40a23cb338dad83c32d386dc70d8eb04687184864135adb0db26be9e50bd2"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-a47e60753c1f0e1f6d70",
+        "family": "connections86-creative-97",
+        "ids": [
+          "contrasts96-a47e60753c1f0e1f6d70-edit",
+          "contrasts96-a47e60753c1f0e1f6d70-remark"
+        ],
+        "keys": [
+          "9fd8be0e027976896d371ab5b865c64d6e28c1a4e3725ccac7a0a5eb16cdd190",
+          "7ebfe6aff486cbf7d8f7649a909d9431e7411c32f27f6aad84b5092562130011"
+        ]
+      }
+    },
+    {
+      "index": 3446,
+      "cell": "rename/single/size/-/linked/and",
+      "family": "connections86-places-167",
+      "pair": "pairs96-4a5cc9626c22486fc4c3",
+      "sourceRows": [
+        6892,
+        6893
+      ],
+      "taskHash": "80ec8a5e156a26b31ee0a324de0b50974d930fa527bd1399e3386642c6d4845e",
+      "planHashes": [
+        "383030c4b11bd12cf6e6038ea8c9d1ec00515fe132fe67dfc44f1356cee0cc76",
+        "3553bcb85c81a2f9af76930f81cf6911e2bc949f075587bfb67aa477e250c21a"
+      ],
+      "reason": "inherited development family",
+      "replacement": {
+        "pair": "contrasts96-db68769e501b646d7476",
+        "family": "connections86-creative-19",
+        "ids": [
+          "contrasts96-db68769e501b646d7476-edit",
+          "contrasts96-db68769e501b646d7476-remark"
+        ],
+        "keys": [
+          "8875b433dd07510e58a5d5eb5d31c86c056ec58d1742f176c94fec5a0331665d",
+          "d02dc4ef3f1ede3af966751a805c92490fb9c68637d8445e155f1398ebdc1ed8"
+        ]
+      }
+    }
+  ],
+  "zeroBasedRows": true,
+  "replacementMethod": "Only the independent design cell carries over. Use a fresh pair ID and the least used eligible theme.",
+  "attempts": "Only fresh attempted witnesses are counted here. Original attempts remain pinned in the source."
+}
