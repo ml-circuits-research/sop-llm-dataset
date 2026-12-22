@@ -1,0 +1,5 @@
+# Optional domains for the target of an edit. No new operation is introduced.
+# Each target still holds exactly one reference chosen by the policy.
+@targets.set state.domain of=tool.draw-set key=target target=draw.object target=vm.value
+@targets.rename state.domain of=tool.draw-rename key=target target=draw.object target=vm.value
+@targets.scale state.domain of=tool.draw-scale key=target target=draw.node target=vm.value

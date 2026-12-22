@@ -1,0 +1,3 @@
+# Only values and sources in this transaction's input may serve as edit targets.
+# Literal, linked and control sources are allowed. The public palette is excluded.
+@targets.source state.domain of=vm.value key=source target=syntax.clause target=syntax.nominal target=syntax.coordination target=syntax.relation target=vm.evidence target=channel.turn
