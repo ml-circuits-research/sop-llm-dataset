@@ -1,0 +1,638 @@
+{
+  "kind": "neutral",
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "inputs": "10d3026a7fb1e8c0086e0d441c32a9969f30dd05ab83c39bd1328ffb3acb6c3e",
+  "archive": "bece450b983a84ba50429ed33e546a47f6fa809b457df2826c1020b37b997b51",
+  "total": {
+    "id": "all",
+    "n": 1728,
+    "admitted": 1720,
+    "committed": 1720,
+    "withUnreachablePointer": 0,
+    "silentCommits": 0,
+    "shapes": 1718,
+    "texts": 1719,
+    "failures": {
+      "soplang-nlu Cannot read committed reply \"My teammate Sam told me about selling her first illustration at a craft fair. The buyer paid in coins, all of them, and s": 1,
+      "soplang-nlu Cannot read committed reply \"On Sunday my neighbour's kid was watching me re-pot the fig tree. He asked why I put stones in the bottom, and then wante": 1,
+      "soplang-nlu Cannot read committed reply \"Last week I was clearing the kitchen windowsill and found the little notebook where I'd been logging the boiler pressure ": 1,
+      "soplang-nlu Cannot read committed reply \"Last time someone asked, I couldn't come up with anything either. I keep thinking of a shared folder, but I'm not sure an": 1,
+      "soplang-nlu Cannot read committed reply \"When our department merged, I had the option of a different contract that came with set hours. That's the situation it ca": 1,
+      "soplang-nlu Cannot read committed reply \"Someone at the market asked if the jam on my table was for sale. It wasn't \u2014 I'd brought it for lunch \u2014 but I named a pri": 1,
+      "soplang-nlu Cannot read committed reply \"We'd planned to repaint the hallway, picked the color and everything, and then the shop ran out of that tin halfway throu": 1,
+      "soplang-nlu Cannot read committed reply \"When the trains got cancelled last spring and I was stuck at a cousin's, there was an interview on with a lighthouse keep": 1
+    }
+  },
+  "empty": [],
+  "rows": [
+    {
+      "id": "neutral.lead",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.team",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.craft",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.execute",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.mentor",
+      "n": 32,
+      "admitted": 31,
+      "committed": 31,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 31,
+      "texts": 31,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"On Sunday my neighbour's kid was watching me re-pot the fig tree. He asked why I put stones in the bottom, and then wante": 1
+      }
+    },
+    {
+      "id": "neutral.adaptive",
+      "n": 32,
+      "admitted": 31,
+      "committed": 31,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 31,
+      "texts": 31,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"We'd planned to repaint the hallway, picked the color and everything, and then the shop ran out of that tin halfway throu": 1
+      }
+    },
+    {
+      "id": "neutral.mediate",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.social",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.warmth",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.order",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.steady",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.open",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.practical",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.inquiry",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.creative",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 31,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.helping",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.enterprise",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.systems",
+      "n": 32,
+      "admitted": 31,
+      "committed": 31,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 31,
+      "texts": 31,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"Last time someone asked, I couldn't come up with anything either. I keep thinking of a shared folder, but I'm not sure an": 1
+      }
+    },
+    {
+      "id": "neutral.movement",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.nature",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.travel",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.initiative",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.risk",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.experiment",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.opportunity",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.persist",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.resource",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.sales",
+      "n": 32,
+      "admitted": 30,
+      "committed": 30,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 30,
+      "texts": 30,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"My teammate Sam told me about selling her first illustration at a craft fair. The buyer paid in coins, all of them, and s": 1,
+        "soplang-nlu Cannot read committed reply \"Someone at the market asked if the jam on my table was for sale. It wasn't \u2014 I'd brought it for lunch \u2014 but I named a pri": 1
+      }
+    },
+    {
+      "id": "neutral.money",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.people",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.product",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.operations",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.marketing",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.retention",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.autonomy",
+      "n": 32,
+      "admitted": 31,
+      "committed": 31,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 31,
+      "texts": 31,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"When our department merged, I had the option of a different contract that came with set hours. That's the situation it ca": 1
+      }
+    },
+    {
+      "id": "neutral.care",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.fairness",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.security",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.achievement",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.purpose",
+      "n": 32,
+      "admitted": 31,
+      "committed": 31,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 31,
+      "texts": 31,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"Last week I was clearing the kitchen windowsill and found the little notebook where I'd been logging the boiler pressure ": 1
+      }
+    },
+    {
+      "id": "neutral.agency",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.trust",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.optimism",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.perspective",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.community",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.horizon",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.reading",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.arts",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.science",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.humanities",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.learning",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.languages",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    },
+    {
+      "id": "neutral.media",
+      "n": 32,
+      "admitted": 31,
+      "committed": 31,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 31,
+      "texts": 31,
+      "failures": {
+        "soplang-nlu Cannot read committed reply \"When the trains got cancelled last spring and I was stuck at a cousin's, there was an interview on with a lighthouse keep": 1
+      }
+    },
+    {
+      "id": "neutral.reasoning",
+      "n": 32,
+      "admitted": 32,
+      "committed": 32,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 32,
+      "texts": 32,
+      "failures": {}
+    }
+  ]
+}
