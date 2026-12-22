@@ -1,0 +1,37 @@
+{
+  "writer": "luna",
+  "split": "writer-transfer",
+  "plans": "eb23a8f5b9c3b07735ed5ac9c3361b05af15cd5a330d4895b5462a6deef3cb45",
+  "packets": "6c580a091d870e80a8810fced0c71592c8dc25e5c94d3b2fc1084a99d0e7a046",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "bundle": "27d992fc2be4e988fc86e5530cb76f458aebfca1da660c20f949f4895c7fca5a",
+  "raw": "a97b5768de1f955fdb550918ca0148267463d958e1d43eb3547885016776b78f",
+  "counts": {
+    "1": {
+      "attempted": 6,
+      "accepted": 6
+    },
+    "2": {
+      "attempted": 36,
+      "accepted": 33
+    },
+    "3": {
+      "attempted": 216,
+      "accepted": 201
+    },
+    "4": {
+      "attempted": 1296,
+      "accepted": 1121
+    }
+  },
+  "failures": {
+    "Unreachable pointer tool.draw-set.value": 175,
+    "unavailable description": 17,
+    "Rejected reading": 1
+  },
+  "completion": {
+    "packets": "871cc51d29c04645b1acf9bb182f687f8a3fc1802a326e9cc30b038d67fa3e17",
+    "priorReplay": "2f6fffaa8a7f94b8125f4d9a62fbb8b95c094c8940f373914c7ea2f741582101",
+    "assigned": 30
+  }
+}

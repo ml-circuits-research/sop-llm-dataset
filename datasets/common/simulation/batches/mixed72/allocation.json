@@ -1,0 +1,1165 @@
+{
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "labels": "aad590e547a2c1d61f25af7d88770dec28fafb9cf66f811160cdaf03ba907c28",
+  "actions": [
+    "colour",
+    "size",
+    "shape",
+    "rename",
+    "node",
+    "arrow"
+  ],
+  "profiles": 540,
+  "occurrences": {
+    "train/observe/1": 1620,
+    "writer-transfer/observe/1": 324,
+    "train/infer/1": 1620,
+    "train/infer/2": 1620,
+    "writer-transfer/infer/2": 324,
+    "writer-transfer/infer/1": 324
+  },
+  "sha256": "93adeb09c0181184020dfa4177a922c23040800f3b1870a2b59e70f69457b5d5",
+  "rejectedConstructions": [
+    {
+      "id": "mixed72-efa1f7c1f0e760d0ba",
+      "attempt": 0,
+      "error": "Gkipeldor328 Hzizinelsev and ForestRose would overlap."
+    }
+  ],
+  "questions": [
+    {
+      "id": "lead",
+      "name": "Leadership",
+      "low": "Individual craft",
+      "group": "work",
+      "question": "When a group is stuck and nobody is in charge, what do you usually find yourself doing?",
+      "opening": {
+        "say": "Pick a subject and ask me about it. Anything that helps build my profile is fine.",
+        "syntax": "@w1 syntax.clause form=imperative verb=\"Pick\" complement=$w2\n@w2 syntax.nominal dependent=\"a\" head=\"subject\"\n@w3 syntax.coordination conjunction=\"and\" conjunct=$w1 conjunct=$w4\n@w4 syntax.clause form=imperative verb=\"ask\" complement=$w5\n@w5 syntax.nominal head=\"me\"\n@w6 syntax.relation marker=\"about\" from=$w4 to=$w7\n@w7 syntax.nominal head=\"it\"\n@w8 syntax.nominal head=\"Anything\"\n@w9 syntax.relation marker=\"that\" from=$w8 to=$w10\n@w10 syntax.clause form=declarative verb=\"helps\"\n@w11 syntax.clause form=nonfinite verb=\"build\"\n@w12 syntax.nominal dependent=\"my\" head=\"profile\"\n@w13 syntax.clause form=declarative verb=\"is\" modifier=\"fine\" subject=$w12\n@w14 syntax.relation from=$w10 to=$w11\n@w15 syntax.relation from=$w11 to=$w13\n@w16 syntax.clause form=fragment complement=$w8",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "When a group is stuck and nobody is in charge, what do you usually find yourself doing?",
+        "replySyntax": "@x0 syntax.relation marker=\"When\" from=$x9 to=$x3\n@x1 syntax.nominal dependent=\"a\" head=\"group\"\n@x2 syntax.clause form=declarative auxiliary=\"is\" verb=\"stuck\" subject=$x1\n@x3 syntax.coordination conjunction=\"and\" conjunct=$x2 conjunct=$x5\n@x4 syntax.nominal head=\"nobody\"\n@x5 syntax.clause form=declarative verb=\"is\" subject=$x4\n@x6 syntax.relation marker=\"in\" from=$x5 to=$x7\n@x7 syntax.nominal head=\"charge\"\n@x8 syntax.nominal head=\"what\"\n@x9 syntax.clause form=interrogative auxiliary=\"do\" modifier=\"usually\" verb=\"find\" complement=$x8 subject=$x10\n@x10 syntax.nominal head=\"you\"\n@x11 syntax.nominal head=\"yourself\"\n@x13 syntax.clause form=nonfinite verb=\"doing\" subject=$x11\n@x12 syntax.relation from=$x9 to=$x13"
+      }
+    },
+    {
+      "id": "team",
+      "name": "Teamwork",
+      "low": "Solo work",
+      "group": "work",
+      "question": "Think of something you’re proud of. Which part worked better with someone else there?",
+      "opening": {
+        "say": "My profile's empty. Where do we start?",
+        "syntax": "@w1 syntax.nominal dependent=\"My\" head=\"profile\"\n@w2 syntax.clause form=declarative verb=\"'s\" modifier=\"empty\" subject=$w1\n@w3 syntax.clause form=interrogative modifier=\"Where\" auxiliary=\"do\" verb=\"start\" subject=$w4\n@w4 syntax.nominal head=\"we\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Think of something you’re proud of. Which part worked better with someone else there?",
+        "replySyntax": "@w1 syntax.clause form=imperative verb=\"Think\"\n@w2 syntax.relation marker=\"of\" from=$w1 to=$w3\n@w3 syntax.nominal head=\"something\"\n@w4 syntax.nominal head=\"you\"\n@w5 syntax.clause form=declarative verb=\"’re\" modifier=\"proud\" subject=$w4\n@w6 syntax.relation marker=\"of\" from=$w5 to=$w3\n@w7 syntax.relation from=$w3 to=$w5\n@w8 syntax.nominal dependent=\"Which\" head=\"part\"\n@w9 syntax.clause form=interrogative verb=\"worked\" modifier=\"better\" modifier=\"there\" subject=$w8\n@w10 syntax.relation marker=\"with\" from=$w9 to=$w11\n@w11 syntax.nominal head=\"someone\" dependent=\"else\""
+      }
+    },
+    {
+      "id": "craft",
+      "name": "Depth",
+      "low": "Breadth",
+      "group": "work",
+      "question": "What have you spent more time getting good at than most people would guess?",
+      "opening": {
+        "say": "I'm game. What's the first thing you'd like to ask?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"'m\" subject=$w1 complement=$w3\n@w3 syntax.nominal head=\"game\"\n@w4 syntax.nominal head=\"What\"\n@w5 syntax.clause form=interrogative verb=\"'s\" complement=$w4 subject=$w6\n@w6 syntax.nominal dependent=\"the\" dependent=\"first\" head=\"thing\"\n@w7 syntax.nominal head=\"you\"\n@w8 syntax.clause form=declarative auxiliary=\"'d\" verb=\"like\" subject=$w7\n@w9 syntax.relation marker=\"to\" from=$w8 to=$w10\n@w10 syntax.clause form=nonfinite verb=\"ask\"\n@w11 syntax.relation from=$w6 to=$w8",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What have you spent more time getting good at than most people would guess?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"have\" verb=\"spent\" complement=$x0 subject=$x2 complement=$x3\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.nominal dependent=\"more\" head=\"time\"\n@x5 syntax.clause form=nonfinite verb=\"getting\" modifier=\"good\"\n@x6 syntax.relation marker=\"at than\" from=$x5 to=$x8\n@x7 syntax.nominal dependent=\"most\" head=\"people\"\n@x8 syntax.clause form=declarative auxiliary=\"would\" verb=\"guess\" subject=$x7\n@x4 syntax.relation from=$x1 to=$x5"
+      }
+    },
+    {
+      "id": "execute",
+      "name": "Delivery",
+      "low": "Exploration",
+      "group": "work",
+      "question": "Where do you get the most energy in a project, from the first idea to the day it goes out?",
+      "opening": {
+        "say": "I’ve never made a profile before. Give me a place to start.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"’ve\" negation=\"never\" verb=\"made\" modifier=\"before\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"a\" head=\"profile\"\n@w4 syntax.clause form=imperative verb=\"Give\" complement=$w5 complement=$w6\n@w5 syntax.nominal head=\"me\"\n@w6 syntax.nominal dependent=\"a\" head=\"place\"\n@w7 syntax.relation marker=\"to\" from=$w6 to=$w8\n@w8 syntax.clause form=nonfinite verb=\"start\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Where do you get the most energy in a project, from the first idea to the day it goes out?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"Where\" auxiliary=\"do\" verb=\"get\" subject=$x1 complement=$x2\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.nominal dependent=\"the\" dependent=\"most\" head=\"energy\"\n@x3 syntax.relation marker=\"in\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"a\" head=\"project\"\n@x5 syntax.relation marker=\"from\" from=$x0 to=$x6\n@x6 syntax.nominal dependent=\"the\" dependent=\"first\" head=\"idea\"\n@x7 syntax.relation marker=\"to\" from=$x0 to=$x8\n@x8 syntax.nominal dependent=\"the\" head=\"day\"\n@x9 syntax.nominal head=\"it\"\n@x11 syntax.clause form=declarative verb=\"goes\" modifier=\"out\" subject=$x9\n@x10 syntax.relation from=$x8 to=$x11"
+      }
+    },
+    {
+      "id": "mentor",
+      "name": "Mentoring",
+      "low": "Own practice",
+      "group": "work",
+      "question": "What’s something someone learned from you recently, even if you weren’t trying to teach?",
+      "opening": {
+        "say": "Could we spend a moment on my profile? You ask and I'll try to answer.",
+        "syntax": "@w1 syntax.clause form=interrogative auxiliary=\"Could\" verb=\"spend\" subject=$w2 complement=$w3\n@w2 syntax.nominal head=\"we\"\n@w3 syntax.nominal dependent=\"a\" head=\"moment\"\n@w4 syntax.relation marker=\"on\" from=$w1 to=$w5\n@w5 syntax.nominal dependent=\"my\" head=\"profile\"\n@w6 syntax.nominal head=\"You\"\n@w7 syntax.clause form=declarative verb=\"ask\" subject=$w6\n@w8 syntax.coordination conjunction=\"and\" conjunct=$w7 conjunct=$w10\n@w9 syntax.nominal head=\"I\"\n@w10 syntax.clause form=declarative auxiliary=\"'ll\" verb=\"try\" subject=$w9\n@w11 syntax.relation marker=\"to\" from=$w10 to=$w12\n@w12 syntax.clause form=nonfinite verb=\"answer\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s something someone learned from you recently, even if you weren’t trying to teach?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" modifier=\"even\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"something\"\n@x3 syntax.nominal head=\"someone\"\n@x5 syntax.clause form=nonfinite verb=\"learned\" modifier=\"recently\" subject=$x3\n@x6 syntax.relation marker=\"from\" from=$x5 to=$x7\n@x7 syntax.nominal head=\"you\"\n@x8 syntax.relation marker=\"if\" from=$x1 to=$x10\n@x9 syntax.nominal head=\"you\"\n@x10 syntax.clause form=declarative auxiliary=\"were\" negation=\"n’t\" verb=\"trying\" subject=$x9\n@x11 syntax.relation marker=\"to\" from=$x10 to=$x12\n@x12 syntax.clause form=nonfinite verb=\"teach\"\n@x4 syntax.relation from=$x2 to=$x5"
+      }
+    },
+    {
+      "id": "adaptive",
+      "name": "Adaptability",
+      "low": "Continuity",
+      "group": "work",
+      "question": "What happened the last time a plan fell apart halfway through?",
+      "opening": {
+        "say": "Okay, I'll try this. Ask a question about me and I'll answer as honestly as I can.",
+        "syntax": "@w1 syntax.clause form=declarative discourse=\"Okay\" auxiliary=\"'ll\" verb=\"try\" subject=$w2 complement=$w3\n@w2 syntax.nominal head=\"I\"\n@w3 syntax.nominal head=\"this\"\n@w4 syntax.clause form=imperative verb=\"Ask\" complement=$w5\n@w5 syntax.nominal dependent=\"a\" head=\"question\"\n@w6 syntax.relation marker=\"about\" from=$w5 to=$w7\n@w7 syntax.nominal head=\"me\"\n@w8 syntax.coordination conjunction=\"and\" conjunct=$w4 conjunct=$w10\n@w9 syntax.nominal head=\"I\"\n@w10 syntax.clause form=declarative auxiliary=\"'ll\" verb=\"answer\" modifier=\"as\" modifier=\"honestly\" subject=$w9\n@w11 syntax.relation marker=\"as\" from=$w10 to=$w13\n@w12 syntax.nominal head=\"I\"\n@w13 syntax.clause form=declarative verb=\"can\" subject=$w12",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What happened the last time a plan fell apart halfway through?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"happened\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"the\" dependent=\"last\" head=\"time\"\n@x3 syntax.nominal dependent=\"a\" head=\"plan\"\n@x5 syntax.clause form=declarative verb=\"fell\" modifier=\"apart\" modifier=\"halfway\" modifier=\"through\" subject=$x3\n@x4 syntax.relation from=$x2 to=$x5"
+      }
+    },
+    {
+      "id": "mediate",
+      "name": "Mediation",
+      "low": "Direct debate",
+      "group": "work",
+      "question": "When two colleagues disagreed, what did you do?",
+      "opening": {
+        "say": "Could we spend a moment on my profile? You ask and I'll try to answer.",
+        "syntax": "@w1 syntax.clause form=interrogative auxiliary=\"Could\" verb=\"spend\" subject=$w2 complement=$w3\n@w2 syntax.nominal head=\"we\"\n@w3 syntax.nominal dependent=\"a\" head=\"moment\"\n@w4 syntax.relation marker=\"on\" from=$w1 to=$w5\n@w5 syntax.nominal dependent=\"my\" head=\"profile\"\n@w6 syntax.nominal head=\"You\"\n@w7 syntax.clause form=declarative verb=\"ask\" subject=$w6\n@w8 syntax.coordination conjunction=\"and\" conjunct=$w7 conjunct=$w10\n@w9 syntax.nominal head=\"I\"\n@w10 syntax.clause form=declarative auxiliary=\"'ll\" verb=\"try\" subject=$w9\n@w11 syntax.relation marker=\"to\" from=$w10 to=$w12\n@w12 syntax.clause form=nonfinite verb=\"answer\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "When two colleagues disagreed, what did you do?",
+        "replySyntax": "@x0 syntax.relation marker=\"When\" from=$x4 to=$x2\n@x1 syntax.nominal dependent=\"two\" head=\"colleagues\"\n@x2 syntax.clause form=declarative verb=\"disagreed\" subject=$x1\n@x3 syntax.nominal head=\"what\"\n@x4 syntax.clause form=interrogative auxiliary=\"did\" verb=\"do\" complement=$x3 subject=$x5\n@x5 syntax.nominal head=\"you\""
+      }
+    },
+    {
+      "id": "social",
+      "name": "Social energy",
+      "low": "Solitude",
+      "group": "personality",
+      "question": "After a tiring week, what sort of company, if any, leaves you feeling recharged?",
+      "opening": {
+        "say": "Let's get some information into my profile. What do you need to know?",
+        "syntax": "@w1 syntax.clause form=imperative verb=\"Let\" complement=$w2\n@w2 syntax.nominal head=\"'s\"\n@w3 syntax.clause form=nonfinite verb=\"get\" complement=$w4\n@w4 syntax.nominal dependent=\"some\" head=\"information\"\n@w5 syntax.relation marker=\"into\" from=$w3 to=$w6\n@w6 syntax.nominal dependent=\"my\" head=\"profile\"\n@w7 syntax.relation from=$w1 to=$w3\n@w8 syntax.nominal head=\"What\"\n@w9 syntax.clause form=interrogative auxiliary=\"do\" verb=\"need\" subject=$w10\n@w10 syntax.nominal head=\"you\"\n@w11 syntax.relation marker=\"to\" from=$w9 to=$w12\n@w12 syntax.clause form=nonfinite verb=\"know\" complement=$w8",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "After a tiring week, what sort of company, if any, leaves you feeling recharged?",
+        "replySyntax": "@x0 syntax.relation marker=\"After\" from=$x8 to=$x1\n@x1 syntax.nominal dependent=\"a\" dependent=\"tiring\" head=\"week\"\n@x2 syntax.nominal dependent=\"what\" head=\"sort\"\n@x3 syntax.relation marker=\"of\" from=$x2 to=$x4\n@x4 syntax.nominal head=\"company\"\n@x5 syntax.relation marker=\"if\" from=$x8 to=$x7\n@x6 syntax.nominal head=\"any\"\n@x9 syntax.clause form=interrogative auxiliary=\"leaves\" verb=\"feeling\" subject=$x10\n@x10 syntax.nominal head=\"you\"\n@x12 syntax.clause form=nonfinite verb=\"recharged\"\n@x7 syntax.clause form=fragment complement=$x6\n@x8 syntax.clause form=fragment complement=$x2\n@x11 syntax.relation from=$x9 to=$x12"
+      }
+    },
+    {
+      "id": "warmth",
+      "name": "Cooperation",
+      "low": "Directness",
+      "group": "personality",
+      "question": "When you last disagreed with someone you care about, what did you want them to understand?",
+      "opening": {
+        "say": "My turn to be interviewed for once! Go ahead.",
+        "syntax": "@w1 syntax.nominal dependent=\"My\" head=\"turn\"\n@w2 syntax.relation marker=\"to\" from=$w6 to=$w3\n@w3 syntax.clause form=nonfinite auxiliary=\"be\" verb=\"interviewed\"\n@w4 syntax.relation marker=\"for\" from=$w3 to=$w5\n@w5 syntax.nominal head=\"once\"\n@w6 syntax.clause form=fragment complement=$w1\n@w7 syntax.clause form=imperative verb=\"Go\" modifier=\"ahead\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "When you last disagreed with someone you care about, what did you want them to understand?",
+        "replySyntax": "@x0 syntax.relation marker=\"When\" from=$x10 to=$x2\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.clause form=declarative modifier=\"last\" verb=\"disagreed\" subject=$x1\n@x3 syntax.relation marker=\"with\" from=$x2 to=$x4\n@x4 syntax.nominal head=\"someone\"\n@x5 syntax.nominal head=\"you\"\n@x7 syntax.clause form=declarative verb=\"care\" subject=$x5\n@x8 syntax.relation marker=\"about\" from=$x7 to=$x4\n@x9 syntax.nominal head=\"what\"\n@x10 syntax.clause form=interrogative auxiliary=\"did\" verb=\"want\" subject=$x11 complement=$x12\n@x11 syntax.nominal head=\"you\"\n@x12 syntax.nominal head=\"them\"\n@x13 syntax.relation marker=\"to\" from=$x10 to=$x14\n@x14 syntax.clause form=nonfinite verb=\"understand\" complement=$x9 subject=$x12\n@x6 syntax.relation from=$x4 to=$x7"
+      }
+    },
+    {
+      "id": "order",
+      "name": "Structure",
+      "low": "Spontaneity",
+      "group": "personality",
+      "question": "If I saw your plans for tomorrow, how much of the day would already be decided?",
+      "opening": {
+        "say": "My turn to be interviewed for once! Go ahead.",
+        "syntax": "@w1 syntax.nominal dependent=\"My\" head=\"turn\"\n@w2 syntax.relation marker=\"to\" from=$w6 to=$w3\n@w3 syntax.clause form=nonfinite auxiliary=\"be\" verb=\"interviewed\"\n@w4 syntax.relation marker=\"for\" from=$w3 to=$w5\n@w5 syntax.nominal head=\"once\"\n@w6 syntax.clause form=fragment complement=$w1\n@w7 syntax.clause form=imperative verb=\"Go\" modifier=\"ahead\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "If I saw your plans for tomorrow, how much of the day would already be decided?",
+        "replySyntax": "@x0 syntax.relation marker=\"If\" from=$x9 to=$x2\n@x1 syntax.nominal head=\"I\"\n@x2 syntax.clause form=declarative verb=\"saw\" subject=$x1 complement=$x3\n@x3 syntax.nominal dependent=\"your\" head=\"plans\"\n@x4 syntax.relation marker=\"for\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"tomorrow\"\n@x6 syntax.nominal dependent=\"how\" head=\"much\"\n@x7 syntax.relation marker=\"of\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"the\" head=\"day\"\n@x9 syntax.clause form=interrogative auxiliary=\"would\" modifier=\"already\" auxiliary=\"be\" verb=\"decided\" subject=$x6"
+      }
+    },
+    {
+      "id": "steady",
+      "name": "Composure",
+      "low": "Sensitivity",
+      "group": "personality",
+      "question": "After something goes wrong, what helps you find your balance again?",
+      "opening": {
+        "say": "Start an interview with me.",
+        "syntax": "@x0 syntax.clause form=imperative verb=\"Start\" complement=$x1\n@x1 syntax.nominal dependent=\"an\" head=\"interview\"\n@x2 syntax.relation marker=\"with\" from=$x0 to=$x3\n@x3 syntax.nominal head=\"me\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "After something goes wrong, what helps you find your balance again?",
+        "replySyntax": "@x0 syntax.relation marker=\"After\" from=$x4 to=$x2\n@x1 syntax.nominal head=\"something\"\n@x2 syntax.clause form=declarative verb=\"goes\" modifier=\"wrong\" subject=$x1\n@x3 syntax.nominal head=\"what\"\n@x4 syntax.clause form=interrogative auxiliary=\"helps\" verb=\"find\" modifier=\"again\" complement=$x3 subject=$x5 complement=$x6\n@x5 syntax.nominal head=\"you\"\n@x6 syntax.nominal dependent=\"your\" head=\"balance\""
+      }
+    },
+    {
+      "id": "open",
+      "name": "Openness",
+      "low": "Familiarity",
+      "group": "personality",
+      "question": "What did you try recently just because it was unfamiliar?",
+      "opening": {
+        "say": "I can answer a few questions while I'm waiting for the train.",
+        "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"can\" verb=\"answer\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"few\" head=\"questions\"\n@x3 syntax.relation marker=\"while\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"I\"\n@x5 syntax.clause form=declarative auxiliary=\"'m\" verb=\"waiting\" subject=$x4\n@x6 syntax.relation marker=\"for\" from=$x5 to=$x7\n@x7 syntax.nominal dependent=\"the\" head=\"train\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What did you try recently just because it was unfamiliar?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"did\" verb=\"try\" modifier=\"recently\" modifier=\"just\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"because\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"it\"\n@x5 syntax.clause form=declarative verb=\"was\" modifier=\"unfamiliar\" subject=$x4"
+      }
+    },
+    {
+      "id": "practical",
+      "name": "Hands-on",
+      "low": "Conceptual",
+      "group": "interests",
+      "question": "What’s the last thing you made or fixed just for the pleasure of it?",
+      "opening": {
+        "say": "I have no idea what story to tell you first. Give me a prompt.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"have\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"no\" head=\"idea\"\n@w4 syntax.nominal dependent=\"what\" head=\"story\"\n@w5 syntax.relation marker=\"to\" from=$w3 to=$w6\n@w6 syntax.clause form=nonfinite verb=\"tell\" modifier=\"first\" complement=$w4 complement=$w7\n@w7 syntax.nominal head=\"you\"\n@w8 syntax.clause form=imperative verb=\"Give\" complement=$w9 complement=$w10\n@w9 syntax.nominal head=\"me\"\n@w10 syntax.nominal dependent=\"a\" head=\"prompt\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s the last thing you made or fixed just for the pleasure of it?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal dependent=\"the\" dependent=\"last\" head=\"thing\"\n@x3 syntax.nominal head=\"you\"\n@x5 syntax.clause form=declarative verb=\"made\" subject=$x3\n@x6 syntax.coordination conjunction=\"or\" conjunct=$x5 conjunct=$x7\n@x7 syntax.clause form=nonfinite verb=\"fixed\" modifier=\"just\"\n@x8 syntax.relation marker=\"for\" from=$x7 to=$x9\n@x9 syntax.nominal dependent=\"the\" head=\"pleasure\"\n@x10 syntax.relation marker=\"of\" from=$x9 to=$x11\n@x11 syntax.nominal head=\"it\"\n@x4 syntax.relation from=$x2 to=$x6"
+      }
+    },
+    {
+      "id": "inquiry",
+      "name": "Research",
+      "low": "Application",
+      "group": "interests",
+      "question": "What question sent you down a rabbit hole recently?",
+      "opening": {
+        "say": "Let's get some information into my profile. What do you need to know?",
+        "syntax": "@w1 syntax.clause form=imperative verb=\"Let\" complement=$w2\n@w2 syntax.nominal head=\"'s\"\n@w3 syntax.clause form=nonfinite verb=\"get\" complement=$w4\n@w4 syntax.nominal dependent=\"some\" head=\"information\"\n@w5 syntax.relation marker=\"into\" from=$w3 to=$w6\n@w6 syntax.nominal dependent=\"my\" head=\"profile\"\n@w7 syntax.relation from=$w1 to=$w3\n@w8 syntax.nominal head=\"What\"\n@w9 syntax.clause form=interrogative auxiliary=\"do\" verb=\"need\" subject=$w10\n@w10 syntax.nominal head=\"you\"\n@w11 syntax.relation marker=\"to\" from=$w9 to=$w12\n@w12 syntax.clause form=nonfinite verb=\"know\" complement=$w8",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What question sent you down a rabbit hole recently?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"What\" head=\"question\"\n@x1 syntax.clause form=interrogative verb=\"sent\" modifier=\"down\" modifier=\"recently\" subject=$x0 complement=$x2 complement=$x3\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.nominal dependent=\"a\" dependent=\"rabbit\" head=\"hole\""
+      }
+    },
+    {
+      "id": "creative",
+      "name": "Creative work",
+      "low": "Established forms",
+      "group": "interests",
+      "question": "If you had an uninterrupted afternoon to make something of your own, what would it be?",
+      "opening": {
+        "say": "I'm new here and I'd like to introduce myself. Any questions for me?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"'m\" modifier=\"new\" modifier=\"here\" subject=$w1\n@w3 syntax.coordination conjunction=\"and\" conjunct=$w2 conjunct=$w5\n@w4 syntax.nominal head=\"I\"\n@w5 syntax.clause form=declarative auxiliary=\"'d\" verb=\"like\" subject=$w4\n@w6 syntax.relation marker=\"to\" from=$w5 to=$w7\n@w7 syntax.clause form=nonfinite verb=\"introduce\" complement=$w8\n@w8 syntax.nominal head=\"myself\"\n@w9 syntax.nominal dependent=\"Any\" head=\"questions\"\n@w10 syntax.relation marker=\"for\" from=$w9 to=$w11\n@w11 syntax.nominal head=\"me\"\n@w12 syntax.clause form=fragment complement=$w9",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "If you had an uninterrupted afternoon to make something of your own, what would it be?",
+        "replySyntax": "@x0 syntax.relation marker=\"If\" from=$x10 to=$x2\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.clause form=declarative verb=\"had\" subject=$x1 complement=$x3\n@x3 syntax.nominal dependent=\"an\" dependent=\"uninterrupted\" head=\"afternoon\"\n@x4 syntax.relation marker=\"to\" from=$x2 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"make\" complement=$x6\n@x6 syntax.nominal head=\"something\"\n@x7 syntax.relation marker=\"of\" from=$x6 to=$x8\n@x8 syntax.nominal dependent=\"your\" head=\"own\"\n@x9 syntax.nominal head=\"what\"\n@x10 syntax.clause form=interrogative auxiliary=\"would\" verb=\"be\" complement=$x9 subject=$x11\n@x11 syntax.nominal head=\"it\""
+      }
+    },
+    {
+      "id": "helping",
+      "name": "Helping",
+      "low": "Independent tasks",
+      "group": "interests",
+      "question": "What kind of favor do friends tend to ask you for?",
+      "opening": {
+        "say": "So, how does this work? You ask me stuff about my life and I answer?",
+        "syntax": "@w1 syntax.clause form=interrogative discourse=\"So\" modifier=\"how\" auxiliary=\"does\" verb=\"work\" subject=$w2\n@w2 syntax.nominal head=\"this\"\n@w3 syntax.nominal head=\"You\"\n@w4 syntax.clause form=interrogative verb=\"ask\" discourse=\"answer\" subject=$w3 complement=$w5 complement=$w6\n@w5 syntax.nominal head=\"me\"\n@w6 syntax.nominal head=\"stuff\"\n@w7 syntax.relation marker=\"about\" from=$w6 to=$w9\n@w8 syntax.nominal dependent=\"my\" head=\"life\"\n@w9 syntax.coordination conjunction=\"and\" conjunct=$w8 conjunct=$w10\n@w10 syntax.nominal head=\"I\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What kind of favor do friends tend to ask you for?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"What\" head=\"kind\"\n@x1 syntax.relation marker=\"of\" from=$x0 to=$x2\n@x2 syntax.nominal head=\"favor\"\n@x3 syntax.clause form=interrogative auxiliary=\"do\" verb=\"tend\" complement=$x0 subject=$x4\n@x4 syntax.nominal head=\"friends\"\n@x5 syntax.relation marker=\"to\" from=$x3 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"ask\" complement=$x7\n@x7 syntax.nominal head=\"you\"\n@x8 syntax.relation marker=\"for\" from=$x6 to=$x0"
+      }
+    },
+    {
+      "id": "enterprise",
+      "name": "Persuasion",
+      "low": "Behind the scenes",
+      "group": "interests",
+      "question": "When did you last get someone excited about an idea that mattered to you?",
+      "opening": {
+        "say": "You go first. Ask me something about myself.",
+        "syntax": "@w1 syntax.nominal head=\"You\"\n@w2 syntax.clause form=declarative verb=\"go\" modifier=\"first\" subject=$w1\n@w3 syntax.clause form=imperative verb=\"Ask\" complement=$w4 complement=$w5\n@w4 syntax.nominal head=\"me\"\n@w5 syntax.nominal head=\"something\"\n@w6 syntax.relation marker=\"about\" from=$w5 to=$w7\n@w7 syntax.nominal head=\"myself\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "When did you last get someone excited about an idea that mattered to you?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"When\" auxiliary=\"did\" modifier=\"last\" verb=\"get\" modifier=\"excited\" subject=$x1 complement=$x2\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.nominal head=\"someone\"\n@x3 syntax.relation marker=\"about\" from=$x0 to=$x4\n@x4 syntax.nominal dependent=\"an\" head=\"idea\"\n@x5 syntax.relation marker=\"that\" from=$x4 to=$x6\n@x6 syntax.clause form=declarative verb=\"mattered\"\n@x7 syntax.relation marker=\"to\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"you\""
+      }
+    },
+    {
+      "id": "systems",
+      "name": "Organization",
+      "low": "Flexibility",
+      "group": "interests",
+      "question": "What have you organized so well that other people now rely on it?",
+      "opening": {
+        "say": "I’m curious what you can work out about me. Ready when you are.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"’m\" modifier=\"curious\" subject=$w1\n@w3 syntax.nominal head=\"what\"\n@w4 syntax.nominal head=\"you\"\n@w5 syntax.clause form=declarative auxiliary=\"can\" verb=\"work\" modifier=\"out\" complement=$w3 subject=$w4\n@w6 syntax.relation marker=\"about\" from=$w5 to=$w7\n@w7 syntax.nominal head=\"me\"\n@w8 syntax.relation from=$w2 to=$w5\n@w9 syntax.clause form=fragment modifier=\"Ready\"\n@w10 syntax.relation marker=\"when\" from=$w9 to=$w12\n@w11 syntax.nominal head=\"you\"\n@w12 syntax.clause form=declarative verb=\"are\" subject=$w11",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What have you organized so well that other people now rely on it?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"have\" verb=\"organized\" modifier=\"so\" modifier=\"well\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"that\" from=$x1 to=$x5\n@x4 syntax.nominal dependent=\"other\" head=\"people\"\n@x5 syntax.clause form=declarative modifier=\"now\" verb=\"rely\" subject=$x4\n@x6 syntax.relation marker=\"on\" from=$x5 to=$x7\n@x7 syntax.nominal head=\"it\""
+      }
+    },
+    {
+      "id": "movement",
+      "name": "Sport & movement",
+      "low": "Rest",
+      "group": "interests",
+      "question": "What do you remember about a time you enjoyed pushing yourself physically?",
+      "opening": {
+        "say": "Been wondering how I come across to other people. Ask me about myself and let's see.",
+        "syntax": "@w1 syntax.clause form=declarative auxiliary=\"Been\" verb=\"wondering\"\n@w2 syntax.clause form=declarative modifier=\"how\" verb=\"come\" modifier=\"across\" subject=$w3\n@w3 syntax.nominal head=\"I\"\n@w4 syntax.relation marker=\"to\" from=$w2 to=$w5\n@w5 syntax.nominal dependent=\"other\" head=\"people\"\n@w6 syntax.relation from=$w1 to=$w2\n@w7 syntax.clause form=imperative verb=\"Ask\" complement=$w8\n@w8 syntax.nominal head=\"me\"\n@w9 syntax.relation marker=\"about\" from=$w7 to=$w10\n@w10 syntax.nominal head=\"myself\"\n@w11 syntax.coordination conjunction=\"and\" conjunct=$w7 conjunct=$w12\n@w12 syntax.clause form=imperative verb=\"let\" complement=$w13\n@w13 syntax.nominal head=\"'s\"\n@w14 syntax.clause form=nonfinite verb=\"see\"\n@w15 syntax.relation from=$w12 to=$w14",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What do you remember about a time you enjoyed pushing yourself physically?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"do\" verb=\"remember\" modifier=\"physically\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"about\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"a\" head=\"time\"\n@x5 syntax.nominal head=\"you\"\n@x7 syntax.clause form=declarative verb=\"enjoyed\" subject=$x5\n@x9 syntax.clause form=nonfinite verb=\"pushing\" complement=$x10\n@x10 syntax.nominal head=\"yourself\"\n@x6 syntax.relation from=$x4 to=$x7\n@x8 syntax.relation from=$x7 to=$x9"
+      }
+    },
+    {
+      "id": "nature",
+      "name": "Outdoors",
+      "low": "Indoor pursuits",
+      "group": "interests",
+      "question": "If you could go back to one place outdoors tomorrow, where would you go?",
+      "opening": {
+        "say": "What can I tell you to help you understand me a bit better?",
+        "syntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"can\" verb=\"tell\" complement=$x0 subject=$x2 complement=$x3\n@x2 syntax.nominal head=\"I\"\n@x3 syntax.nominal head=\"you\"\n@x4 syntax.relation marker=\"to\" from=$x1 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"help\" complement=$x6\n@x6 syntax.nominal head=\"you\"\n@x8 syntax.clause form=nonfinite verb=\"understand\" modifier=\"better\" complement=$x9 complement=$x10 subject=$x6\n@x9 syntax.nominal head=\"me\"\n@x10 syntax.nominal dependent=\"a\" head=\"bit\"\n@x7 syntax.relation from=$x5 to=$x8",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "If you could go back to one place outdoors tomorrow, where would you go?",
+        "replySyntax": "@x0 syntax.relation marker=\"If\" from=$x5 to=$x2\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.clause form=declarative auxiliary=\"could\" verb=\"go\" modifier=\"back\" modifier=\"outdoors\" modifier=\"tomorrow\" subject=$x1\n@x3 syntax.relation marker=\"to\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"one\" head=\"place\"\n@x5 syntax.clause form=interrogative modifier=\"where\" auxiliary=\"would\" verb=\"go\" subject=$x6\n@x6 syntax.nominal head=\"you\""
+      }
+    },
+    {
+      "id": "travel",
+      "name": "Travel",
+      "low": "Local life",
+      "group": "interests",
+      "question": "What’s a place that turned out to be very different from what you expected?",
+      "opening": {
+        "say": "Can you ask me something so I can start my profile?",
+        "syntax": "@x0 syntax.clause form=interrogative auxiliary=\"Can\" verb=\"ask\" subject=$x1 complement=$x2 complement=$x3\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.nominal head=\"me\"\n@x3 syntax.nominal head=\"something\"\n@x4 syntax.relation marker=\"so\" from=$x0 to=$x6\n@x5 syntax.nominal head=\"I\"\n@x6 syntax.clause form=declarative auxiliary=\"can\" verb=\"start\" subject=$x5 complement=$x7\n@x7 syntax.nominal dependent=\"my\" head=\"profile\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s a place that turned out to be very different from what you expected?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"place\"\n@x3 syntax.relation marker=\"that\" from=$x2 to=$x4\n@x4 syntax.clause form=declarative verb=\"turned\" modifier=\"out\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"be\" modifier=\"very\" modifier=\"different\"\n@x7 syntax.relation marker=\"from\" from=$x6 to=$x10\n@x8 syntax.nominal head=\"what\"\n@x9 syntax.nominal head=\"you\"\n@x10 syntax.clause form=declarative verb=\"expected\" complement=$x8 subject=$x9"
+      }
+    },
+    {
+      "id": "initiative",
+      "name": "Initiative",
+      "low": "Taking a brief",
+      "group": "venture",
+      "question": "What did you start without anyone asking you to?",
+      "opening": {
+        "say": "I don't have a particular topic in mind. What do you usually want to know about someone new?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"do\" negation=\"n't\" verb=\"have\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"a\" dependent=\"particular\" head=\"topic\"\n@w4 syntax.relation marker=\"in\" from=$w2 to=$w5\n@w5 syntax.nominal head=\"mind\"\n@w6 syntax.nominal head=\"What\"\n@w7 syntax.clause form=interrogative auxiliary=\"do\" modifier=\"usually\" verb=\"want\" subject=$w8\n@w8 syntax.nominal head=\"you\"\n@w9 syntax.relation marker=\"to\" from=$w7 to=$w10\n@w10 syntax.clause form=nonfinite verb=\"know\" complement=$w6\n@w11 syntax.relation marker=\"about\" from=$w10 to=$w12\n@w12 syntax.nominal head=\"someone\" dependent=\"new\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What did you start without anyone asking you to?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"did\" verb=\"start\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"without\" from=$x1 to=$x5\n@x4 syntax.nominal head=\"anyone\"\n@x5 syntax.clause form=nonfinite verb=\"asking\" subject=$x4 complement=$x6\n@x6 syntax.nominal head=\"you\"\n@x7 syntax.relation marker=\"to\" from=$x5 to=$x0"
+      }
+    },
+    {
+      "id": "risk",
+      "name": "Risk appetite",
+      "low": "Security",
+      "group": "venture",
+      "question": "When did you last have to choose between a safe option and an exciting one?",
+      "opening": {
+        "say": "Go on, ask me a question. Otherwise I'll just sit here thinking what to say.",
+        "syntax": "@w1 syntax.clause form=imperative verb=\"Go\" modifier=\"on\"\n@w2 syntax.clause form=imperative verb=\"ask\" complement=$w3 complement=$w4\n@w3 syntax.nominal head=\"me\"\n@w4 syntax.nominal dependent=\"a\" head=\"question\"\n@w5 syntax.clause form=declarative modifier=\"Otherwise\" auxiliary=\"'ll\" modifier=\"just\" verb=\"sit\" modifier=\"here\" subject=$w6\n@w6 syntax.nominal head=\"I\"\n@w7 syntax.clause form=nonfinite verb=\"thinking\"\n@w8 syntax.nominal head=\"what\"\n@w9 syntax.relation marker=\"to\" from=$w7 to=$w10\n@w10 syntax.clause form=nonfinite verb=\"say\" complement=$w8\n@w11 syntax.relation from=$w5 to=$w7",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "When did you last have to choose between a safe option and an exciting one?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"When\" auxiliary=\"did\" modifier=\"last\" verb=\"have\" subject=$x1\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.relation marker=\"to\" from=$x0 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"choose\"\n@x4 syntax.relation marker=\"between\" from=$x3 to=$x6\n@x5 syntax.nominal dependent=\"a\" dependent=\"safe\" head=\"option\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x5 conjunct=$x7\n@x7 syntax.nominal dependent=\"an\" dependent=\"exciting\" head=\"one\""
+      }
+    },
+    {
+      "id": "experiment",
+      "name": "Testing ideas",
+      "low": "Planning first",
+      "group": "venture",
+      "question": "What’s the smallest thing you ever built to see whether an idea was worth pursuing?",
+      "opening": {
+        "say": "I've got a few minutes to spare. What would you like to know about me?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'ve\" verb=\"got\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"a\" dependent=\"few\" head=\"minutes\"\n@w4 syntax.relation marker=\"to\" from=$w3 to=$w5\n@w5 syntax.clause form=nonfinite verb=\"spare\"\n@w6 syntax.nominal head=\"What\"\n@w7 syntax.clause form=interrogative auxiliary=\"would\" verb=\"like\" subject=$w8\n@w8 syntax.nominal head=\"you\"\n@w9 syntax.relation marker=\"to\" from=$w7 to=$w10\n@w10 syntax.clause form=nonfinite verb=\"know\" complement=$w6\n@w11 syntax.relation marker=\"about\" from=$w10 to=$w12\n@w12 syntax.nominal head=\"me\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s the smallest thing you ever built to see whether an idea was worth pursuing?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal dependent=\"the\" dependent=\"smallest\" head=\"thing\"\n@x3 syntax.nominal head=\"you\"\n@x5 syntax.clause form=declarative modifier=\"ever\" verb=\"built\" subject=$x3\n@x6 syntax.relation marker=\"to\" from=$x5 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"see\"\n@x8 syntax.relation marker=\"whether\" from=$x7 to=$x10\n@x9 syntax.nominal dependent=\"an\" head=\"idea\"\n@x10 syntax.clause form=declarative verb=\"was\" modifier=\"worth\" subject=$x9\n@x12 syntax.clause form=nonfinite verb=\"pursuing\"\n@x4 syntax.relation from=$x2 to=$x5\n@x11 syntax.relation from=$x10 to=$x12"
+      }
+    },
+    {
+      "id": "opportunity",
+      "name": "Customer focus",
+      "low": "Personal vision",
+      "group": "venture",
+      "question": "How did you first notice a problem that other people had learned to live with?",
+      "opening": {
+        "say": "I've got the afternoon free and a blank profile. Want to get started?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'ve\" verb=\"got\" modifier=\"free\" subject=$w1 complement=$w4\n@w3 syntax.nominal dependent=\"the\" head=\"afternoon\"\n@w4 syntax.coordination conjunction=\"and\" conjunct=$w3 conjunct=$w5\n@w5 syntax.nominal dependent=\"a\" dependent=\"blank\" head=\"profile\"\n@w6 syntax.clause form=interrogative verb=\"Want\"\n@w7 syntax.relation marker=\"to\" from=$w6 to=$w8\n@w8 syntax.clause form=nonfinite auxiliary=\"get\" verb=\"started\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "How did you first notice a problem that other people had learned to live with?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"How\" auxiliary=\"did\" modifier=\"first\" verb=\"notice\" subject=$x1 complement=$x2\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.nominal dependent=\"a\" head=\"problem\"\n@x3 syntax.relation marker=\"that\" from=$x2 to=$x5\n@x4 syntax.nominal dependent=\"other\" head=\"people\"\n@x5 syntax.clause form=declarative auxiliary=\"had\" verb=\"learned\" subject=$x4\n@x6 syntax.relation marker=\"to\" from=$x5 to=$x7\n@x7 syntax.clause form=nonfinite verb=\"live\"\n@x8 syntax.relation marker=\"with\" from=$x7 to=$x2"
+      }
+    },
+    {
+      "id": "persist",
+      "name": "Persistence",
+      "low": "Changing course",
+      "group": "venture",
+      "question": "What told you to keep going, or to let go, the last time something got hard?",
+      "opening": {
+        "say": "Could we spend a moment on my profile? You ask and I'll try to answer.",
+        "syntax": "@w1 syntax.clause form=interrogative auxiliary=\"Could\" verb=\"spend\" subject=$w2 complement=$w3\n@w2 syntax.nominal head=\"we\"\n@w3 syntax.nominal dependent=\"a\" head=\"moment\"\n@w4 syntax.relation marker=\"on\" from=$w1 to=$w5\n@w5 syntax.nominal dependent=\"my\" head=\"profile\"\n@w6 syntax.nominal head=\"You\"\n@w7 syntax.clause form=declarative verb=\"ask\" subject=$w6\n@w8 syntax.coordination conjunction=\"and\" conjunct=$w7 conjunct=$w10\n@w9 syntax.nominal head=\"I\"\n@w10 syntax.clause form=declarative auxiliary=\"'ll\" verb=\"try\" subject=$w9\n@w11 syntax.relation marker=\"to\" from=$w10 to=$w12\n@w12 syntax.clause form=nonfinite verb=\"answer\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What told you to keep going, or to let go, the last time something got hard?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"told\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"keep\"\n@x6 syntax.clause form=nonfinite verb=\"going\"\n@x7 syntax.coordination conjunction=\"or\" conjunct=$x1 conjunct=$x16\n@x8 syntax.relation marker=\"to\" from=$x16 to=$x9\n@x9 syntax.clause form=nonfinite verb=\"let\"\n@x11 syntax.clause form=nonfinite verb=\"go\"\n@x12 syntax.nominal dependent=\"the\" dependent=\"last\" head=\"time\"\n@x13 syntax.nominal head=\"something\"\n@x15 syntax.clause form=declarative verb=\"got\" modifier=\"hard\" subject=$x13\n@x5 syntax.relation from=$x4 to=$x6\n@x10 syntax.relation from=$x9 to=$x11\n@x14 syntax.relation from=$x12 to=$x15\n@x16 syntax.clause form=fragment complement=$x12 ellipsis=$x1"
+      }
+    },
+    {
+      "id": "resource",
+      "name": "Resourcefulness",
+      "low": "Securing resources",
+      "group": "venture",
+      "question": "What did you do the last time you ran out of time or money for an idea?",
+      "opening": {
+        "say": "I'd like to get a better idea of what makes me tick. Can we talk a bit?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'d\" verb=\"like\" subject=$w1\n@w3 syntax.relation marker=\"to\" from=$w2 to=$w4\n@w4 syntax.clause form=nonfinite verb=\"get\" complement=$w5\n@w5 syntax.nominal dependent=\"a\" dependent=\"better\" head=\"idea\"\n@w6 syntax.relation marker=\"of\" from=$w5 to=$w8\n@w7 syntax.nominal head=\"what\"\n@w8 syntax.clause form=declarative verb=\"makes\" modifier=\"tick\" subject=$w7 complement=$w9\n@w9 syntax.nominal head=\"me\"\n@w10 syntax.clause form=interrogative auxiliary=\"Can\" verb=\"talk\" subject=$w11 complement=$w12\n@w11 syntax.nominal head=\"we\"\n@w12 syntax.nominal dependent=\"a\" head=\"bit\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What did you do the last time you ran out of time or money for an idea?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"did\" verb=\"do\" complement=$x0 subject=$x2 complement=$x3\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.nominal dependent=\"the\" dependent=\"last\" head=\"time\"\n@x4 syntax.nominal head=\"you\"\n@x6 syntax.clause form=declarative verb=\"ran\" subject=$x4\n@x7 syntax.relation marker=\"out of\" from=$x6 to=$x9\n@x8 syntax.nominal head=\"time\"\n@x9 syntax.coordination conjunction=\"or\" conjunct=$x8 conjunct=$x10\n@x10 syntax.nominal head=\"money\"\n@x11 syntax.relation marker=\"for\" from=$x6 to=$x12\n@x12 syntax.nominal dependent=\"an\" head=\"idea\"\n@x5 syntax.relation from=$x3 to=$x6"
+      }
+    },
+    {
+      "id": "sales",
+      "name": "Sales",
+      "low": "New to sales",
+      "group": "business",
+      "question": "What do you remember about the first time someone paid for something you offered?",
+      "opening": {
+        "say": "Pick a subject and ask me about it. Anything that helps build my profile is fine.",
+        "syntax": "@w1 syntax.clause form=imperative verb=\"Pick\" complement=$w2\n@w2 syntax.nominal dependent=\"a\" head=\"subject\"\n@w3 syntax.coordination conjunction=\"and\" conjunct=$w1 conjunct=$w4\n@w4 syntax.clause form=imperative verb=\"ask\" complement=$w5\n@w5 syntax.nominal head=\"me\"\n@w6 syntax.relation marker=\"about\" from=$w4 to=$w7\n@w7 syntax.nominal head=\"it\"\n@w8 syntax.nominal head=\"Anything\"\n@w9 syntax.relation marker=\"that\" from=$w8 to=$w10\n@w10 syntax.clause form=declarative verb=\"helps\"\n@w11 syntax.clause form=nonfinite verb=\"build\"\n@w12 syntax.nominal dependent=\"my\" head=\"profile\"\n@w13 syntax.clause form=declarative verb=\"is\" modifier=\"fine\" subject=$w12\n@w14 syntax.relation from=$w10 to=$w11\n@w15 syntax.relation from=$w11 to=$w13\n@w16 syntax.clause form=fragment complement=$w8",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What do you remember about the first time someone paid for something you offered?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"do\" verb=\"remember\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"about\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"the\" dependent=\"first\" head=\"time\"\n@x5 syntax.nominal head=\"someone\"\n@x7 syntax.clause form=declarative verb=\"paid\" subject=$x5\n@x8 syntax.relation marker=\"for\" from=$x7 to=$x9\n@x9 syntax.nominal head=\"something\"\n@x10 syntax.nominal head=\"you\"\n@x12 syntax.clause form=declarative verb=\"offered\" subject=$x10\n@x6 syntax.relation from=$x4 to=$x7\n@x11 syntax.relation from=$x9 to=$x12"
+      }
+    },
+    {
+      "id": "money",
+      "name": "Finance",
+      "low": "New to finance",
+      "group": "business",
+      "question": "Which money decision taught you something about running a project?",
+      "opening": {
+        "say": "I’m curious what you can work out about me. Ready when you are.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"’m\" modifier=\"curious\" subject=$w1\n@w3 syntax.nominal head=\"what\"\n@w4 syntax.nominal head=\"you\"\n@w5 syntax.clause form=declarative auxiliary=\"can\" verb=\"work\" modifier=\"out\" complement=$w3 subject=$w4\n@w6 syntax.relation marker=\"about\" from=$w5 to=$w7\n@w7 syntax.nominal head=\"me\"\n@w8 syntax.relation from=$w2 to=$w5\n@w9 syntax.clause form=fragment modifier=\"Ready\"\n@w10 syntax.relation marker=\"when\" from=$w9 to=$w12\n@w11 syntax.nominal head=\"you\"\n@w12 syntax.clause form=declarative verb=\"are\" subject=$w11",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Which money decision taught you something about running a project?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"Which\" dependent=\"money\" head=\"decision\"\n@x1 syntax.clause form=interrogative verb=\"taught\" subject=$x0 complement=$x2 complement=$x3\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.nominal head=\"something\"\n@x4 syntax.relation marker=\"about\" from=$x3 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"running\" complement=$x6\n@x6 syntax.nominal dependent=\"a\" head=\"project\""
+      }
+    },
+    {
+      "id": "people",
+      "name": "People",
+      "low": "New to hiring",
+      "group": "business",
+      "question": "What did working with someone new teach you about choosing a team?",
+      "opening": {
+        "say": "I've got a few minutes to spare. What would you like to know about me?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'ve\" verb=\"got\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"a\" dependent=\"few\" head=\"minutes\"\n@w4 syntax.relation marker=\"to\" from=$w3 to=$w5\n@w5 syntax.clause form=nonfinite verb=\"spare\"\n@w6 syntax.nominal head=\"What\"\n@w7 syntax.clause form=interrogative auxiliary=\"would\" verb=\"like\" subject=$w8\n@w8 syntax.nominal head=\"you\"\n@w9 syntax.relation marker=\"to\" from=$w7 to=$w10\n@w10 syntax.clause form=nonfinite verb=\"know\" complement=$w6\n@w11 syntax.relation marker=\"about\" from=$w10 to=$w12\n@w12 syntax.nominal head=\"me\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What did working with someone new teach you about choosing a team?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"did\" verb=\"working\" subject=$x0\n@x2 syntax.relation marker=\"with\" from=$x1 to=$x3\n@x3 syntax.nominal head=\"someone\" dependent=\"new\" dependent=\"teach\" dependent=\"you\"\n@x4 syntax.relation marker=\"about\" from=$x3 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"choosing\" complement=$x6\n@x6 syntax.nominal dependent=\"a\" head=\"team\""
+      }
+    },
+    {
+      "id": "product",
+      "name": "Product",
+      "low": "New to product",
+      "group": "business",
+      "question": "What’s a decision about a product or service you’d make differently now?",
+      "opening": {
+        "say": "I'll play along. What's your opening question for me?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'ll\" verb=\"play\" modifier=\"along\" subject=$w1\n@w3 syntax.nominal head=\"What\"\n@w4 syntax.clause form=interrogative verb=\"'s\" complement=$w3 subject=$w5\n@w5 syntax.nominal dependent=\"your\" dependent=\"opening\" head=\"question\"\n@w6 syntax.relation marker=\"for\" from=$w5 to=$w7\n@w7 syntax.nominal head=\"me\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s a decision about a product or service you’d make differently now?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal dependent=\"a\" head=\"decision\"\n@x3 syntax.relation marker=\"about\" from=$x2 to=$x5\n@x4 syntax.nominal dependent=\"a\" head=\"product\"\n@x5 syntax.coordination conjunction=\"or\" conjunct=$x4 conjunct=$x6\n@x6 syntax.nominal head=\"service\"\n@x7 syntax.nominal head=\"you\"\n@x9 syntax.clause form=declarative auxiliary=\"’d\" verb=\"make\" modifier=\"differently\" modifier=\"now\" subject=$x7\n@x8 syntax.relation from=$x1 to=$x9"
+      }
+    },
+    {
+      "id": "operations",
+      "name": "Operations",
+      "low": "New to operations",
+      "group": "business",
+      "question": "What used to work on a small scale and broke as things grew?",
+      "opening": {
+        "say": "Hard to write an introduction from scratch. Would you start me off with a question?",
+        "syntax": "@w1 syntax.clause form=fragment modifier=\"Hard\"\n@w2 syntax.relation marker=\"to\" from=$w1 to=$w3\n@w3 syntax.clause form=nonfinite verb=\"write\" complement=$w4\n@w4 syntax.nominal dependent=\"an\" head=\"introduction\"\n@w5 syntax.relation marker=\"from\" from=$w3 to=$w6\n@w6 syntax.nominal head=\"scratch\"\n@w7 syntax.clause form=interrogative auxiliary=\"Would\" verb=\"start\" modifier=\"off\" subject=$w8 complement=$w9\n@w8 syntax.nominal head=\"you\"\n@w9 syntax.nominal head=\"me\"\n@w10 syntax.relation marker=\"with\" from=$w7 to=$w11\n@w11 syntax.nominal dependent=\"a\" head=\"question\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What used to work on a small scale and broke as things grew?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"used\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x6\n@x3 syntax.clause form=nonfinite verb=\"work\"\n@x4 syntax.relation marker=\"on\" from=$x3 to=$x5\n@x5 syntax.nominal dependent=\"a\" dependent=\"small\" head=\"scale\"\n@x6 syntax.coordination conjunction=\"and\" conjunct=$x3 conjunct=$x7\n@x7 syntax.clause form=nonfinite verb=\"broke\"\n@x8 syntax.relation marker=\"as\" from=$x7 to=$x10\n@x9 syntax.nominal head=\"things\"\n@x10 syntax.clause form=declarative verb=\"grew\" subject=$x9"
+      }
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing",
+      "low": "New to marketing",
+      "group": "business",
+      "question": "How did the first people outside your circle hear about your work?",
+      "opening": {
+        "say": "I'd like to get a better idea of what makes me tick. Can we talk a bit?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'d\" verb=\"like\" subject=$w1\n@w3 syntax.relation marker=\"to\" from=$w2 to=$w4\n@w4 syntax.clause form=nonfinite verb=\"get\" complement=$w5\n@w5 syntax.nominal dependent=\"a\" dependent=\"better\" head=\"idea\"\n@w6 syntax.relation marker=\"of\" from=$w5 to=$w8\n@w7 syntax.nominal head=\"what\"\n@w8 syntax.clause form=declarative verb=\"makes\" modifier=\"tick\" subject=$w7 complement=$w9\n@w9 syntax.nominal head=\"me\"\n@w10 syntax.clause form=interrogative auxiliary=\"Can\" verb=\"talk\" subject=$w11 complement=$w12\n@w11 syntax.nominal head=\"we\"\n@w12 syntax.nominal dependent=\"a\" head=\"bit\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "How did the first people outside your circle hear about your work?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"How\" auxiliary=\"did\" verb=\"hear\" subject=$x1\n@x1 syntax.nominal dependent=\"the\" dependent=\"first\" head=\"people\"\n@x2 syntax.relation marker=\"outside\" from=$x1 to=$x3\n@x3 syntax.nominal dependent=\"your\" head=\"circle\"\n@x4 syntax.relation marker=\"about\" from=$x0 to=$x5\n@x5 syntax.nominal dependent=\"your\" head=\"work\""
+      }
+    },
+    {
+      "id": "retention",
+      "name": "Customer support",
+      "low": "New to support",
+      "group": "business",
+      "question": "What happened the last time someone was unhappy with what you delivered?",
+      "opening": {
+        "say": "Here for the profile chat. Fire away.",
+        "syntax": "@w1 syntax.clause form=fragment modifier=\"Here\"\n@w2 syntax.relation marker=\"for\" from=$w1 to=$w3\n@w3 syntax.nominal dependent=\"the\" dependent=\"profile\" head=\"chat\"\n@w4 syntax.nominal head=\"Fire\"\n@w5 syntax.clause form=fragment modifier=\"away\" complement=$w4",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What happened the last time someone was unhappy with what you delivered?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"happened\" subject=$x0 complement=$x2\n@x2 syntax.nominal dependent=\"the\" dependent=\"last\" head=\"time\"\n@x3 syntax.nominal head=\"someone\"\n@x5 syntax.clause form=declarative verb=\"was\" modifier=\"unhappy\" subject=$x3\n@x6 syntax.relation marker=\"with\" from=$x5 to=$x9\n@x7 syntax.nominal head=\"what\"\n@x8 syntax.nominal head=\"you\"\n@x9 syntax.clause form=declarative verb=\"delivered\" complement=$x7 subject=$x8\n@x4 syntax.relation from=$x2 to=$x5"
+      }
+    },
+    {
+      "id": "autonomy",
+      "name": "Autonomy",
+      "low": "Belonging",
+      "group": "values",
+      "question": "What have you been willing to give up to keep a choice in your own hands?",
+      "opening": {
+        "say": "I’ve never made a profile before. Give me a place to start.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"’ve\" negation=\"never\" verb=\"made\" modifier=\"before\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"a\" head=\"profile\"\n@w4 syntax.clause form=imperative verb=\"Give\" complement=$w5 complement=$w6\n@w5 syntax.nominal head=\"me\"\n@w6 syntax.nominal dependent=\"a\" head=\"place\"\n@w7 syntax.relation marker=\"to\" from=$w6 to=$w8\n@w8 syntax.clause form=nonfinite verb=\"start\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What have you been willing to give up to keep a choice in your own hands?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"have\" verb=\"been\" modifier=\"willing\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"to\" from=$x1 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"give\" modifier=\"up\"\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"keep\" complement=$x7\n@x7 syntax.nominal dependent=\"a\" head=\"choice\"\n@x8 syntax.relation marker=\"in\" from=$x6 to=$x9\n@x9 syntax.nominal dependent=\"your\" dependent=\"own\" head=\"hands\""
+      }
+    },
+    {
+      "id": "care",
+      "name": "Care",
+      "low": "Self-reliance",
+      "group": "values",
+      "question": "Who tends to come to mind when you have a big choice to make?",
+      "opening": {
+        "say": "I'd like to get a better idea of what makes me tick. Can we talk a bit?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'d\" verb=\"like\" subject=$w1\n@w3 syntax.relation marker=\"to\" from=$w2 to=$w4\n@w4 syntax.clause form=nonfinite verb=\"get\" complement=$w5\n@w5 syntax.nominal dependent=\"a\" dependent=\"better\" head=\"idea\"\n@w6 syntax.relation marker=\"of\" from=$w5 to=$w8\n@w7 syntax.nominal head=\"what\"\n@w8 syntax.clause form=declarative verb=\"makes\" modifier=\"tick\" subject=$w7 complement=$w9\n@w9 syntax.nominal head=\"me\"\n@w10 syntax.clause form=interrogative auxiliary=\"Can\" verb=\"talk\" subject=$w11 complement=$w12\n@w11 syntax.nominal head=\"we\"\n@w12 syntax.nominal dependent=\"a\" head=\"bit\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Who tends to come to mind when you have a big choice to make?",
+        "replySyntax": "@x0 syntax.nominal head=\"Who\"\n@x1 syntax.clause form=interrogative verb=\"tends\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"come\"\n@x4 syntax.relation marker=\"to\" from=$x3 to=$x5\n@x5 syntax.nominal head=\"mind\"\n@x6 syntax.relation marker=\"when\" from=$x3 to=$x8\n@x7 syntax.nominal head=\"you\"\n@x8 syntax.clause form=declarative verb=\"have\" subject=$x7 complement=$x9\n@x9 syntax.nominal dependent=\"a\" dependent=\"big\" head=\"choice\"\n@x10 syntax.relation marker=\"to\" from=$x9 to=$x11\n@x11 syntax.clause form=nonfinite verb=\"make\""
+      }
+    },
+    {
+      "id": "fairness",
+      "name": "Fairness",
+      "low": "Merit",
+      "group": "values",
+      "question": "When did you last feel it was worth speaking up for someone?",
+      "opening": {
+        "say": "I've got a few minutes to spare. What would you like to know about me?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'ve\" verb=\"got\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"a\" dependent=\"few\" head=\"minutes\"\n@w4 syntax.relation marker=\"to\" from=$w3 to=$w5\n@w5 syntax.clause form=nonfinite verb=\"spare\"\n@w6 syntax.nominal head=\"What\"\n@w7 syntax.clause form=interrogative auxiliary=\"would\" verb=\"like\" subject=$w8\n@w8 syntax.nominal head=\"you\"\n@w9 syntax.relation marker=\"to\" from=$w7 to=$w10\n@w10 syntax.clause form=nonfinite verb=\"know\" complement=$w6\n@w11 syntax.relation marker=\"about\" from=$w10 to=$w12\n@w12 syntax.nominal head=\"me\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "When did you last feel it was worth speaking up for someone?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"When\" auxiliary=\"did\" modifier=\"last\" verb=\"feel\" subject=$x1\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.nominal head=\"it\"\n@x4 syntax.clause form=declarative verb=\"was\" modifier=\"worth\" subject=$x2\n@x6 syntax.clause form=nonfinite verb=\"speaking\" modifier=\"up\"\n@x7 syntax.relation marker=\"for\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"someone\"\n@x3 syntax.relation from=$x0 to=$x4\n@x5 syntax.relation from=$x4 to=$x6"
+      }
+    },
+    {
+      "id": "security",
+      "name": "Stability",
+      "low": "Change",
+      "group": "values",
+      "question": "Which part of your life would you want to stay the same through a big change?",
+      "opening": {
+        "say": "I'd like to put together a picture of myself, one question at a time.",
+        "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"'d\" verb=\"like\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.clause form=nonfinite verb=\"put\" modifier=\"together\" complement=$x4 complement=$x7\n@x4 syntax.nominal dependent=\"a\" head=\"picture\"\n@x5 syntax.relation marker=\"of\" from=$x4 to=$x6\n@x6 syntax.nominal head=\"myself\"\n@x7 syntax.nominal dependent=\"one\" head=\"question\"\n@x8 syntax.relation marker=\"at\" from=$x3 to=$x9\n@x9 syntax.nominal dependent=\"a\" head=\"time\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Which part of your life would you want to stay the same through a big change?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"Which\" head=\"part\"\n@x1 syntax.relation marker=\"of\" from=$x0 to=$x2\n@x2 syntax.nominal dependent=\"your\" head=\"life\"\n@x3 syntax.clause form=interrogative auxiliary=\"would\" verb=\"want\" complement=$x0 subject=$x4\n@x4 syntax.nominal head=\"you\"\n@x5 syntax.relation marker=\"to\" from=$x3 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"stay\" complement=$x7\n@x7 syntax.nominal dependent=\"the\" head=\"same\"\n@x8 syntax.relation marker=\"through\" from=$x6 to=$x9\n@x9 syntax.nominal dependent=\"a\" dependent=\"big\" head=\"change\""
+      }
+    },
+    {
+      "id": "achievement",
+      "name": "Achievement",
+      "low": "Contentment",
+      "group": "values",
+      "question": "Which accomplishment would still matter to you if nobody knew about it?",
+      "opening": {
+        "say": "I'd rather answer questions than fill in a biography.",
+        "syntax": "@x0 syntax.nominal head=\"I\"\n@x1 syntax.clause form=declarative auxiliary=\"'d\" modifier=\"rather\" verb=\"answer\" subject=$x0 complement=$x2\n@x2 syntax.nominal head=\"questions\"\n@x3 syntax.relation marker=\"than\" from=$x1 to=$x4\n@x4 syntax.clause form=declarative verb=\"fill\" modifier=\"in\" complement=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"biography\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Which accomplishment would still matter to you if nobody knew about it?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"Which\" head=\"accomplishment\"\n@x1 syntax.clause form=interrogative auxiliary=\"would\" modifier=\"still\" verb=\"matter\" subject=$x0\n@x2 syntax.relation marker=\"to\" from=$x1 to=$x3\n@x3 syntax.nominal head=\"you\"\n@x4 syntax.relation marker=\"if\" from=$x1 to=$x6\n@x5 syntax.nominal head=\"nobody\"\n@x6 syntax.clause form=declarative verb=\"knew\" subject=$x5\n@x7 syntax.relation marker=\"about\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"it\""
+      }
+    },
+    {
+      "id": "purpose",
+      "name": "Contribution",
+      "low": "Personal goals",
+      "group": "values",
+      "question": "What would you keep doing even if the reward disappeared?",
+      "opening": {
+        "say": "I’m curious what you can work out about me. Ready when you are.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"’m\" modifier=\"curious\" subject=$w1\n@w3 syntax.nominal head=\"what\"\n@w4 syntax.nominal head=\"you\"\n@w5 syntax.clause form=declarative auxiliary=\"can\" verb=\"work\" modifier=\"out\" complement=$w3 subject=$w4\n@w6 syntax.relation marker=\"about\" from=$w5 to=$w7\n@w7 syntax.nominal head=\"me\"\n@w8 syntax.relation from=$w2 to=$w5\n@w9 syntax.clause form=fragment modifier=\"Ready\"\n@w10 syntax.relation marker=\"when\" from=$w9 to=$w12\n@w11 syntax.nominal head=\"you\"\n@w12 syntax.clause form=declarative verb=\"are\" subject=$w11",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What would you keep doing even if the reward disappeared?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"would\" verb=\"keep\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x4 syntax.clause form=nonfinite verb=\"doing\" modifier=\"even\"\n@x5 syntax.relation marker=\"if\" from=$x4 to=$x7\n@x6 syntax.nominal dependent=\"the\" head=\"reward\"\n@x7 syntax.clause form=declarative verb=\"disappeared\" subject=$x6\n@x3 syntax.relation from=$x1 to=$x4"
+      }
+    },
+    {
+      "id": "agency",
+      "name": "Agency",
+      "low": "Circumstance",
+      "group": "world",
+      "question": "Which part of a difficult situation turned out to be in your hands?",
+      "opening": {
+        "say": "I've got the afternoon free and a blank profile. Want to get started?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'ve\" verb=\"got\" modifier=\"free\" subject=$w1 complement=$w4\n@w3 syntax.nominal dependent=\"the\" head=\"afternoon\"\n@w4 syntax.coordination conjunction=\"and\" conjunct=$w3 conjunct=$w5\n@w5 syntax.nominal dependent=\"a\" dependent=\"blank\" head=\"profile\"\n@w6 syntax.clause form=interrogative verb=\"Want\"\n@w7 syntax.relation marker=\"to\" from=$w6 to=$w8\n@w8 syntax.clause form=nonfinite auxiliary=\"get\" verb=\"started\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Which part of a difficult situation turned out to be in your hands?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"Which\" head=\"part\"\n@x1 syntax.relation marker=\"of\" from=$x0 to=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"difficult\" head=\"situation\"\n@x3 syntax.clause form=interrogative verb=\"turned\" modifier=\"out\" subject=$x0\n@x4 syntax.relation marker=\"to\" from=$x3 to=$x5\n@x5 syntax.clause form=nonfinite verb=\"be\"\n@x6 syntax.relation marker=\"in\" from=$x5 to=$x7\n@x7 syntax.nominal dependent=\"your\" head=\"hands\""
+      }
+    },
+    {
+      "id": "trust",
+      "name": "Trust",
+      "low": "Caution",
+      "group": "world",
+      "question": "What’s a small thing that makes you comfortable trusting someone?",
+      "opening": {
+        "say": "You can get to know me a little. Where shall we begin?",
+        "syntax": "@w1 syntax.nominal head=\"You\"\n@w2 syntax.clause form=declarative auxiliary=\"can\" verb=\"get\" subject=$w1\n@w3 syntax.relation marker=\"to\" from=$w2 to=$w4\n@w4 syntax.clause form=nonfinite verb=\"know\" modifier=\"a\" modifier=\"little\" complement=$w5\n@w5 syntax.nominal head=\"me\"\n@w6 syntax.clause form=interrogative modifier=\"Where\" auxiliary=\"shall\" verb=\"begin\" subject=$w7\n@w7 syntax.nominal head=\"we\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s a small thing that makes you comfortable trusting someone?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"small\" head=\"thing\"\n@x3 syntax.relation marker=\"that\" from=$x2 to=$x4\n@x4 syntax.clause form=declarative verb=\"makes\" modifier=\"comfortable\" complement=$x5\n@x5 syntax.nominal head=\"you\"\n@x7 syntax.clause form=nonfinite verb=\"trusting\" complement=$x8\n@x8 syntax.nominal head=\"someone\"\n@x6 syntax.relation from=$x4 to=$x7"
+      }
+    },
+    {
+      "id": "optimism",
+      "name": "Optimism",
+      "low": "Caution",
+      "group": "world",
+      "question": "What’s one change in the world you’re watching with particular interest?",
+      "opening": {
+        "say": "Can we do the interview now? I just sat down with my coffee.",
+        "syntax": "@w1 syntax.clause form=interrogative auxiliary=\"Can\" verb=\"do\" modifier=\"now\" subject=$w2 complement=$w3\n@w2 syntax.nominal head=\"we\"\n@w3 syntax.nominal dependent=\"the\" head=\"interview\"\n@w4 syntax.nominal head=\"I\"\n@w5 syntax.clause form=declarative modifier=\"just\" verb=\"sat\" modifier=\"down\" subject=$w4\n@w6 syntax.relation marker=\"with\" from=$w5 to=$w7\n@w7 syntax.nominal dependent=\"my\" head=\"coffee\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s one change in the world you’re watching with particular interest?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal dependent=\"one\" head=\"change\"\n@x3 syntax.relation marker=\"in\" from=$x2 to=$x4\n@x4 syntax.nominal dependent=\"the\" head=\"world\"\n@x5 syntax.nominal head=\"you\"\n@x7 syntax.clause form=declarative auxiliary=\"’re\" verb=\"watching\" subject=$x5\n@x8 syntax.relation marker=\"with\" from=$x7 to=$x9\n@x9 syntax.nominal dependent=\"particular\" head=\"interest\"\n@x6 syntax.relation from=$x4 to=$x7"
+      }
+    },
+    {
+      "id": "perspective",
+      "name": "Perspectives",
+      "low": "Conviction",
+      "group": "world",
+      "question": "What’s something you see differently now than you did a few years ago?",
+      "opening": {
+        "say": "Been wondering how I come across to other people. Ask me about myself and let's see.",
+        "syntax": "@w1 syntax.clause form=declarative auxiliary=\"Been\" verb=\"wondering\"\n@w2 syntax.clause form=declarative modifier=\"how\" verb=\"come\" modifier=\"across\" subject=$w3\n@w3 syntax.nominal head=\"I\"\n@w4 syntax.relation marker=\"to\" from=$w2 to=$w5\n@w5 syntax.nominal dependent=\"other\" head=\"people\"\n@w6 syntax.relation from=$w1 to=$w2\n@w7 syntax.clause form=imperative verb=\"Ask\" complement=$w8\n@w8 syntax.nominal head=\"me\"\n@w9 syntax.relation marker=\"about\" from=$w7 to=$w10\n@w10 syntax.nominal head=\"myself\"\n@w11 syntax.coordination conjunction=\"and\" conjunct=$w7 conjunct=$w12\n@w12 syntax.clause form=imperative verb=\"let\" complement=$w13\n@w13 syntax.nominal head=\"'s\"\n@w14 syntax.clause form=nonfinite verb=\"see\"\n@w15 syntax.relation from=$w12 to=$w14",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s something you see differently now than you did a few years ago?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"something\"\n@x3 syntax.nominal head=\"you\"\n@x5 syntax.clause form=declarative verb=\"see\" modifier=\"differently\" modifier=\"now\" subject=$x3\n@x6 syntax.relation marker=\"than\" from=$x5 to=$x8\n@x7 syntax.nominal head=\"you\"\n@x8 syntax.clause form=declarative verb=\"did\" modifier=\"ago\" subject=$x7 complement=$x9\n@x9 syntax.nominal dependent=\"a\" dependent=\"few\" head=\"years\"\n@x4 syntax.relation from=$x2 to=$x5"
+      }
+    },
+    {
+      "id": "community",
+      "name": "Community",
+      "low": "Individual effort",
+      "group": "world",
+      "question": "Where have you seen ordinary people make a difference together?",
+      "opening": {
+        "say": "Let's see how much you can learn about me from a quick chat.",
+        "syntax": "@x0 syntax.clause form=imperative verb=\"Let\" complement=$x1\n@x1 syntax.nominal head=\"'s\"\n@x3 syntax.clause form=nonfinite verb=\"see\"\n@x5 syntax.clause form=declarative modifier=\"how\" modifier=\"much\" auxiliary=\"can\" verb=\"learn\" subject=$x6\n@x6 syntax.nominal head=\"you\"\n@x7 syntax.relation marker=\"about\" from=$x5 to=$x8\n@x8 syntax.nominal head=\"me\"\n@x9 syntax.relation marker=\"from\" from=$x5 to=$x10\n@x10 syntax.nominal dependent=\"a\" dependent=\"quick\" head=\"chat\"\n@x2 syntax.relation from=$x0 to=$x3\n@x4 syntax.relation from=$x3 to=$x5",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Where have you seen ordinary people make a difference together?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"Where\" auxiliary=\"have\" verb=\"seen\" subject=$x1\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.nominal dependent=\"ordinary\" head=\"people\"\n@x4 syntax.clause form=nonfinite verb=\"make\" modifier=\"together\" subject=$x2 complement=$x5\n@x5 syntax.nominal dependent=\"a\" head=\"difference\"\n@x3 syntax.relation from=$x0 to=$x4"
+      }
+    },
+    {
+      "id": "horizon",
+      "name": "Long view",
+      "low": "Near term",
+      "group": "world",
+      "question": "How far ahead were you looking when you made that choice?",
+      "opening": {
+        "say": "My turn to be interviewed for once! Go ahead.",
+        "syntax": "@w1 syntax.nominal dependent=\"My\" head=\"turn\"\n@w2 syntax.relation marker=\"to\" from=$w6 to=$w3\n@w3 syntax.clause form=nonfinite auxiliary=\"be\" verb=\"interviewed\"\n@w4 syntax.relation marker=\"for\" from=$w3 to=$w5\n@w5 syntax.nominal head=\"once\"\n@w6 syntax.clause form=fragment complement=$w1\n@w7 syntax.clause form=imperative verb=\"Go\" modifier=\"ahead\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "How far ahead were you looking when you made that choice?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"How\" modifier=\"far\" modifier=\"ahead\" auxiliary=\"were\" verb=\"looking\" subject=$x1\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.relation marker=\"when\" from=$x0 to=$x4\n@x3 syntax.nominal head=\"you\"\n@x4 syntax.clause form=declarative verb=\"made\" subject=$x3 complement=$x5\n@x5 syntax.nominal dependent=\"that\" head=\"choice\""
+      }
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "low": "Other media",
+      "group": "culture",
+      "question": "What’s something you read that stayed with you long after you put it down?",
+      "opening": {
+        "say": "I have no idea what story to tell you first. Give me a prompt.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"have\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"no\" head=\"idea\"\n@w4 syntax.nominal dependent=\"what\" head=\"story\"\n@w5 syntax.relation marker=\"to\" from=$w3 to=$w6\n@w6 syntax.clause form=nonfinite verb=\"tell\" modifier=\"first\" complement=$w4 complement=$w7\n@w7 syntax.nominal head=\"you\"\n@w8 syntax.clause form=imperative verb=\"Give\" complement=$w9 complement=$w10\n@w9 syntax.nominal head=\"me\"\n@w10 syntax.nominal dependent=\"a\" head=\"prompt\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What’s something you read that stayed with you long after you put it down?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative verb=\"’s\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"something\"\n@x3 syntax.nominal head=\"you\"\n@x5 syntax.clause form=declarative verb=\"read\" subject=$x3\n@x6 syntax.relation marker=\"that\" from=$x2 to=$x7\n@x7 syntax.clause form=declarative verb=\"stayed\" modifier=\"long\"\n@x8 syntax.relation marker=\"with\" from=$x7 to=$x9\n@x9 syntax.nominal head=\"you\"\n@x10 syntax.relation marker=\"after\" from=$x7 to=$x12\n@x11 syntax.nominal head=\"you\"\n@x12 syntax.clause form=declarative verb=\"put\" modifier=\"down\" subject=$x11 complement=$x13\n@x13 syntax.nominal head=\"it\"\n@x4 syntax.relation from=$x2 to=$x5"
+      }
+    },
+    {
+      "id": "arts",
+      "name": "The arts",
+      "low": "Other pursuits",
+      "group": "culture",
+      "question": "Which song, film or painting has become tied to a memory for you?",
+      "opening": {
+        "say": "I've got the afternoon free and a blank profile. Want to get started?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative auxiliary=\"'ve\" verb=\"got\" modifier=\"free\" subject=$w1 complement=$w4\n@w3 syntax.nominal dependent=\"the\" head=\"afternoon\"\n@w4 syntax.coordination conjunction=\"and\" conjunct=$w3 conjunct=$w5\n@w5 syntax.nominal dependent=\"a\" dependent=\"blank\" head=\"profile\"\n@w6 syntax.clause form=interrogative verb=\"Want\"\n@w7 syntax.relation marker=\"to\" from=$w6 to=$w8\n@w8 syntax.clause form=nonfinite auxiliary=\"get\" verb=\"started\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Which song, film or painting has become tied to a memory for you?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"Which\" head=\"song\"\n@x1 syntax.nominal head=\"film\"\n@x2 syntax.coordination conjunction=\"or\" conjunct=$x0 conjunct=$x1 conjunct=$x3\n@x3 syntax.nominal head=\"painting\"\n@x4 syntax.clause form=interrogative auxiliary=\"has\" modifier=\"become\" verb=\"tied\" subject=$x2\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.nominal dependent=\"a\" head=\"memory\"\n@x7 syntax.relation marker=\"for\" from=$x6 to=$x8\n@x8 syntax.nominal head=\"you\""
+      }
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "low": "Everyday practice",
+      "group": "culture",
+      "question": "What discovery made you want to understand how something works?",
+      "opening": {
+        "say": "I want to learn something about myself. You can start the conversation.",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"want\" subject=$w1\n@w3 syntax.relation marker=\"to\" from=$w2 to=$w4\n@w4 syntax.clause form=nonfinite verb=\"learn\" complement=$w5\n@w5 syntax.nominal head=\"something\"\n@w6 syntax.relation marker=\"about\" from=$w5 to=$w7\n@w7 syntax.nominal head=\"myself\"\n@w8 syntax.nominal head=\"You\"\n@w9 syntax.clause form=declarative auxiliary=\"can\" verb=\"start\" subject=$w8 complement=$w10\n@w10 syntax.nominal dependent=\"the\" head=\"conversation\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What discovery made you want to understand how something works?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"What\" head=\"discovery\"\n@x1 syntax.clause form=interrogative verb=\"made\" subject=$x0\n@x2 syntax.nominal head=\"you\"\n@x4 syntax.clause form=declarative verb=\"want\" subject=$x2\n@x5 syntax.relation marker=\"to\" from=$x4 to=$x6\n@x6 syntax.clause form=nonfinite verb=\"understand\"\n@x8 syntax.clause form=declarative modifier=\"how\" verb=\"works\" subject=$x9\n@x9 syntax.nominal head=\"something\"\n@x3 syntax.relation from=$x1 to=$x4\n@x7 syntax.relation from=$x6 to=$x8"
+      }
+    },
+    {
+      "id": "humanities",
+      "name": "History & ideas",
+      "low": "The present",
+      "group": "culture",
+      "question": "What idea from another time or place still feels relevant to you?",
+      "opening": {
+        "say": "I never know what to put in these things. Could you ask a question to get me going?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative negation=\"never\" verb=\"know\" subject=$w1\n@w3 syntax.nominal head=\"what\"\n@w4 syntax.relation marker=\"to\" from=$w2 to=$w5\n@w5 syntax.clause form=nonfinite verb=\"put\" modifier=\"in\" subject=$w3 complement=$w6\n@w6 syntax.nominal dependent=\"these\" head=\"things\"\n@w7 syntax.clause form=interrogative auxiliary=\"Could\" verb=\"ask\" subject=$w8 complement=$w9\n@w8 syntax.nominal head=\"you\"\n@w9 syntax.nominal dependent=\"a\" head=\"question\"\n@w10 syntax.relation marker=\"to\" from=$w9 to=$w11\n@w11 syntax.clause form=nonfinite verb=\"get\" complement=$w12\n@w12 syntax.nominal head=\"me\"\n@w13 syntax.clause form=nonfinite verb=\"going\"\n@w14 syntax.relation from=$w11 to=$w13",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What idea from another time or place still feels relevant to you?",
+        "replySyntax": "@x0 syntax.nominal dependent=\"What\" head=\"idea\"\n@x1 syntax.relation marker=\"from\" from=$x0 to=$x3\n@x2 syntax.nominal dependent=\"another\" head=\"time\"\n@x3 syntax.coordination conjunction=\"or\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal head=\"place\"\n@x5 syntax.clause form=interrogative modifier=\"still\" verb=\"feels\" modifier=\"relevant\" subject=$x0\n@x6 syntax.relation marker=\"to\" from=$x5 to=$x7\n@x7 syntax.nominal head=\"you\""
+      }
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "low": "Existing skills",
+      "group": "culture",
+      "question": "What have you taught yourself lately that nobody required you to learn?",
+      "opening": {
+        "say": "I have a hard time describing myself. Interview me?",
+        "syntax": "@w1 syntax.nominal head=\"I\"\n@w2 syntax.clause form=declarative verb=\"have\" subject=$w1 complement=$w3\n@w3 syntax.nominal dependent=\"a\" dependent=\"hard\" head=\"time\"\n@w4 syntax.clause form=nonfinite verb=\"describing\" complement=$w5\n@w5 syntax.nominal head=\"myself\"\n@w6 syntax.relation from=$w3 to=$w4\n@w7 syntax.clause form=imperative verb=\"Interview\" complement=$w8\n@w8 syntax.nominal head=\"me\"",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What have you taught yourself lately that nobody required you to learn?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"have\" verb=\"taught\" modifier=\"lately\" complement=$x0 subject=$x2 complement=$x3\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.nominal head=\"yourself\"\n@x4 syntax.relation marker=\"that\" from=$x3 to=$x6\n@x5 syntax.nominal head=\"nobody\"\n@x6 syntax.clause form=declarative verb=\"required\" subject=$x5 complement=$x7\n@x7 syntax.nominal head=\"you\"\n@x8 syntax.relation marker=\"to\" from=$x6 to=$x9\n@x9 syntax.clause form=nonfinite verb=\"learn\""
+      }
+    },
+    {
+      "id": "languages",
+      "name": "Languages",
+      "low": "One language",
+      "group": "culture",
+      "question": "What can you express in one language that you find hard to say in another?",
+      "opening": {
+        "say": "How about we start getting to know each other? I'll answer, you ask.",
+        "syntax": "@w1 syntax.clause form=fragment modifier=\"How\"\n@w2 syntax.relation marker=\"about\" from=$w1 to=$w4\n@w3 syntax.nominal head=\"we\"\n@w4 syntax.clause form=declarative verb=\"start\" subject=$w3\n@w5 syntax.clause form=nonfinite verb=\"getting\"\n@w6 syntax.relation marker=\"to\" from=$w5 to=$w7\n@w7 syntax.clause form=nonfinite verb=\"know\" complement=$w8\n@w8 syntax.nominal dependent=\"each\" head=\"other\"\n@w9 syntax.relation from=$w4 to=$w5\n@w10 syntax.nominal head=\"I\"\n@w11 syntax.clause form=declarative auxiliary=\"'ll\" verb=\"answer\" subject=$w10\n@w12 syntax.nominal head=\"you\"\n@w13 syntax.clause form=declarative verb=\"ask\" subject=$w12",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "What can you express in one language that you find hard to say in another?",
+        "replySyntax": "@x0 syntax.nominal head=\"What\"\n@x1 syntax.clause form=interrogative auxiliary=\"can\" verb=\"express\" complement=$x0 subject=$x2\n@x2 syntax.nominal head=\"you\"\n@x3 syntax.relation marker=\"in\" from=$x1 to=$x4\n@x4 syntax.nominal dependent=\"one\" head=\"language\"\n@x5 syntax.relation marker=\"that\" from=$x4 to=$x7\n@x6 syntax.nominal head=\"you\"\n@x7 syntax.clause form=declarative verb=\"find\" modifier=\"hard\" subject=$x6\n@x8 syntax.relation marker=\"to\" from=$x7 to=$x9\n@x9 syntax.clause form=nonfinite verb=\"say\"\n@x10 syntax.relation marker=\"in\" from=$x9 to=$x11\n@x11 syntax.nominal head=\"another\""
+      }
+    },
+    {
+      "id": "media",
+      "name": "Documentaries",
+      "low": "Other formats",
+      "group": "culture",
+      "question": "Was there a documentary or interview you kept thinking about afterwards?",
+      "opening": {
+        "say": "How about a few questions to help me fill in my profile?",
+        "syntax": "@x0 syntax.clause form=fragment modifier=\"How\"\n@x1 syntax.relation marker=\"about\" from=$x0 to=$x2\n@x2 syntax.nominal dependent=\"a\" dependent=\"few\" head=\"questions\"\n@x3 syntax.relation marker=\"to\" from=$x2 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"help\" complement=$x5\n@x5 syntax.nominal head=\"me\"\n@x7 syntax.clause form=nonfinite verb=\"fill\"\n@x8 syntax.relation marker=\"in\" from=$x7 to=$x9\n@x9 syntax.nominal dependent=\"my\" head=\"profile\"\n@x6 syntax.relation from=$x4 to=$x7",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "Was there a documentary or interview you kept thinking about afterwards?",
+        "replySyntax": "@x0 syntax.clause form=interrogative verb=\"Was\" subject=$x1 complement=$x3\n@x1 syntax.nominal head=\"there\"\n@x2 syntax.nominal dependent=\"a\" head=\"documentary\"\n@x3 syntax.coordination conjunction=\"or\" conjunct=$x2 conjunct=$x4\n@x4 syntax.nominal head=\"interview\"\n@x5 syntax.nominal head=\"you\"\n@x7 syntax.clause form=declarative verb=\"kept\" subject=$x5\n@x9 syntax.clause form=nonfinite verb=\"thinking\" modifier=\"afterwards\"\n@x10 syntax.relation marker=\"about\" from=$x9 to=$x4\n@x6 syntax.relation from=$x4 to=$x7\n@x8 syntax.relation from=$x7 to=$x9"
+      }
+    },
+    {
+      "id": "reasoning",
+      "name": "Comparing evidence",
+      "low": "Intuition",
+      "group": "culture",
+      "question": "How do you decide what to believe when two people give you different accounts?",
+      "opening": {
+        "say": "How about we start getting to know each other? I'll answer, you ask.",
+        "syntax": "@w1 syntax.clause form=fragment modifier=\"How\"\n@w2 syntax.relation marker=\"about\" from=$w1 to=$w4\n@w3 syntax.nominal head=\"we\"\n@w4 syntax.clause form=declarative verb=\"start\" subject=$w3\n@w5 syntax.clause form=nonfinite verb=\"getting\"\n@w6 syntax.relation marker=\"to\" from=$w5 to=$w7\n@w7 syntax.clause form=nonfinite verb=\"know\" complement=$w8\n@w8 syntax.nominal dependent=\"each\" head=\"other\"\n@w9 syntax.relation from=$w4 to=$w5\n@w10 syntax.nominal head=\"I\"\n@w11 syntax.clause form=declarative auxiliary=\"'ll\" verb=\"answer\" subject=$w10\n@w12 syntax.nominal head=\"you\"\n@w13 syntax.clause form=declarative verb=\"ask\" subject=$w12",
+        "calls": [
+          {
+            "type": "tool.profile-ask",
+            "args": {
+              "action": "action.continue"
+            }
+          }
+        ],
+        "reply": "How do you decide what to believe when two people give you different accounts?",
+        "replySyntax": "@x0 syntax.clause form=interrogative modifier=\"How\" auxiliary=\"do\" verb=\"decide\" subject=$x1\n@x1 syntax.nominal head=\"you\"\n@x2 syntax.nominal head=\"what\"\n@x3 syntax.relation marker=\"to\" from=$x0 to=$x4\n@x4 syntax.clause form=nonfinite verb=\"believe\" complement=$x2\n@x5 syntax.relation marker=\"when\" from=$x4 to=$x7\n@x6 syntax.nominal dependent=\"two\" head=\"people\"\n@x7 syntax.clause form=declarative verb=\"give\" subject=$x6 complement=$x8 complement=$x9\n@x8 syntax.nominal head=\"you\"\n@x9 syntax.nominal dependent=\"different\" head=\"accounts\""
+      }
+    }
+  ]
+}

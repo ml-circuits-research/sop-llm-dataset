@@ -1,0 +1,33 @@
+{
+  "writer": "haiku",
+  "split": "writer-transfer",
+  "plans": "eb23a8f5b9c3b07735ed5ac9c3361b05af15cd5a330d4895b5462a6deef3cb45",
+  "packets": "2a416d170e01937b8b1d20e7a5a56a718a3a57741a2d1559be7994af820f9a72",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "bundle": "27d992fc2be4e988fc86e5530cb76f458aebfca1da660c20f949f4895c7fca5a",
+  "raw": "c595e787c25501160f57e25b67c5de4ae02ba60008391d95b1d95db7f70e2172",
+  "counts": {
+    "1": {
+      "attempted": 6,
+      "accepted": 6
+    },
+    "2": {
+      "attempted": 36,
+      "accepted": 32
+    },
+    "3": {
+      "attempted": 216,
+      "accepted": 203
+    },
+    "4": {
+      "attempted": 1296,
+      "accepted": 1206
+    }
+  },
+  "failures": {
+    "unavailable description": 88,
+    "Unreachable pointer tool.draw-set.value": 4,
+    "Unreachable pointer tool.draw-rename.name": 9,
+    "Unreachable pointer tool.draw-node.name": 6
+  }
+}

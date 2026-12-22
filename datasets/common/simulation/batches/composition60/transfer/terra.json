@@ -1,0 +1,33 @@
+{
+  "writer": "terra",
+  "split": "writer-transfer",
+  "plans": "eb23a8f5b9c3b07735ed5ac9c3361b05af15cd5a330d4895b5462a6deef3cb45",
+  "packets": "5f2bef432bdee07ab99c8ea503ebd8806cea42cee493aebb4a24345a085cd377",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "bundle": "27d992fc2be4e988fc86e5530cb76f458aebfca1da660c20f949f4895c7fca5a",
+  "raw": "6a81099c219dc072d4242515a3cd573df5ff106a25bd3ae136e20acbd3c2bb0e",
+  "counts": {
+    "1": {
+      "attempted": 6,
+      "accepted": 6
+    },
+    "2": {
+      "attempted": 36,
+      "accepted": 36
+    },
+    "3": {
+      "attempted": 216,
+      "accepted": 201
+    },
+    "4": {
+      "attempted": 1296,
+      "accepted": 1178
+    }
+  },
+  "failures": {
+    "unavailable description": 113,
+    "Unreachable pointer tool.draw-set.value": 18,
+    "Rejected reading": 1,
+    "Unreachable pointer tool.draw-rename.name": 1
+  }
+}

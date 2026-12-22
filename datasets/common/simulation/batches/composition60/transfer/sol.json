@@ -1,0 +1,34 @@
+{
+  "writer": "sol",
+  "split": "writer-transfer",
+  "plans": "eb23a8f5b9c3b07735ed5ac9c3361b05af15cd5a330d4895b5462a6deef3cb45",
+  "packets": "1ca1500db7e436018acf8bcdae287d71cb04d1d3017281ed602497b627bcba3f",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "bundle": "27d992fc2be4e988fc86e5530cb76f458aebfca1da660c20f949f4895c7fca5a",
+  "raw": "08f5e612cee8a9a7ea01e5790af78e3282d70c672ae7d7dfdf85d27be5fa3d6c",
+  "counts": {
+    "1": {
+      "attempted": 6,
+      "accepted": 6
+    },
+    "2": {
+      "attempted": 36,
+      "accepted": 36
+    },
+    "3": {
+      "attempted": 216,
+      "accepted": 205
+    },
+    "4": {
+      "attempted": 1296,
+      "accepted": 1224
+    }
+  },
+  "failures": {
+    "unavailable description": 22,
+    "Unreachable pointer tool.draw-set.value": 53,
+    "Rejected reading": 2,
+    "Unreachable pointer tool.draw-rename.name": 3,
+    "Unreachable pointer tool.draw-node.name": 3
+  }
+}
