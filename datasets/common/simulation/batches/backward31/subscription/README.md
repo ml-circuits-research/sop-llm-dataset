@@ -17,3 +17,7 @@ Each manifest retains the pworker checker identity, Claude model, total measured
 ## Second wording for each double edit
 
 The [timeline writer](timeline/manifest.json) sees the same 670 approved training parents with both changes. Its middle frame presents the later board difference first. The author and the blind checker never see the other request. Of 670 new texts, SOL reproduced 667 end scenes. One more request had no usable SOP reading. All 666 admitted rewordings elicited the opposite action order from the blind checker, with 511 distinct final syntax shapes. Each pair has one shared underlying goal. Keep both descriptions together in training.
+
+## What if the user already names the target?
+
+[Named controls](control/manifest.json) preserve both prior exchanges from 192 pairs. The next request names a third node directly. 384 of 384 branches passed blind verification, with 192 distinct final requests and 168 syntax shapes. The intended scene is identical across both histories. Training on these controls makes it possible to measure whether references become less reliable when a last request sometimes overrides an earlier inspection.

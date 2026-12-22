@@ -1,0 +1,283 @@
+{
+  "split": "train",
+  "parents": "complete",
+  "campaign": "control",
+  "summary": {
+    "planned": 384,
+    "written": 384,
+    "matched": 384,
+    "accepted": 384,
+    "parents": 192,
+    "shapes": 168,
+    "sizes": {
+      "1": 384
+    },
+    "statuses": {
+      "matched": 384
+    },
+    "uniqueMessages": 192,
+    "identified": 384,
+    "reproducedAndIdentified": 384
+  },
+  "byNodes": {
+    "4": {
+      "planned": 128,
+      "written": 128,
+      "matched": 128,
+      "accepted": 128,
+      "parents": 64,
+      "shapes": 59,
+      "sizes": {
+        "1": 128
+      },
+      "statuses": {
+        "matched": 128
+      },
+      "uniqueMessages": 64
+    },
+    "6": {
+      "planned": 128,
+      "written": 128,
+      "matched": 128,
+      "accepted": 128,
+      "parents": 64,
+      "shapes": 58,
+      "sizes": {
+        "1": 128
+      },
+      "statuses": {
+        "matched": 128
+      },
+      "uniqueMessages": 64
+    },
+    "10": {
+      "planned": 128,
+      "written": 128,
+      "matched": 128,
+      "accepted": 128,
+      "parents": 64,
+      "shapes": 62,
+      "sizes": {
+        "1": 128
+      },
+      "statuses": {
+        "matched": 128
+      },
+      "uniqueMessages": 64
+    }
+  },
+  "generation": {
+    "parents": 192,
+    "steps": 384,
+    "ms": 959.065565,
+    "sha256": "b9fbaf9a03fe1e0f452235ec906ce56a1bf5bb930798f07e3b80a799031f375c"
+  },
+  "writer": {
+    "models": {
+      "claude-opus-5-5": 24
+    },
+    "cost": {
+      "cacheCreation": 68827,
+      "cacheRead": 41064,
+      "calls": 24,
+      "input": 48,
+      "ms": 109927.839,
+      "output": 7497,
+      "usageReported": 24
+    }
+  },
+  "checker": {
+    "job": {
+      "id": "job-a8f6eaf56b15",
+      "task": "sol",
+      "model": "gpt-6.2-sol",
+      "provider": "openai-sol",
+      "total": 40,
+      "purpose": "sop:diagram-verification",
+      "digest": "c9161827bf52479f57b1ee95b972feb2fdce0b7ede91b5ffbf627a12c609d065"
+    },
+    "cost": {
+      "calls": 40,
+      "input": 69012,
+      "ms": 414613.3682409999,
+      "output": 14860,
+      "usageReported": 40
+    }
+  },
+  "perAccepted": {
+    "generatorMs": 2.4976,
+    "writerCalls": 0.0625,
+    "checkerCalls": 0.1042,
+    "writerMs": 286.2704,
+    "checkerMs": 1079.7223
+  },
+  "reader": {
+    "count": 574,
+    "readerHash": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "ms": 48890.924551
+  },
+  "byManner": {
+    "name": {
+      "planned": 384,
+      "written": 384,
+      "matched": 384,
+      "accepted": 384,
+      "parents": 192,
+      "shapes": 168,
+      "sizes": {
+        "1": 384
+      },
+      "statuses": {
+        "matched": 384
+      },
+      "uniqueMessages": 192,
+      "identified": 384,
+      "reproducedAndIdentified": 384
+    }
+  },
+  "byOperation": {
+    "p.colour": {
+      "planned": 132,
+      "written": 132,
+      "matched": 132,
+      "accepted": 132,
+      "parents": 66,
+      "shapes": 62,
+      "sizes": {
+        "1": 132
+      },
+      "statuses": {
+        "matched": 132
+      },
+      "uniqueMessages": 66,
+      "identified": 132,
+      "reproducedAndIdentified": 132
+    },
+    "p.shape": {
+      "planned": 126,
+      "written": 126,
+      "matched": 126,
+      "accepted": 126,
+      "parents": 63,
+      "shapes": 59,
+      "sizes": {
+        "1": 126
+      },
+      "statuses": {
+        "matched": 126
+      },
+      "uniqueMessages": 63,
+      "identified": 126,
+      "reproducedAndIdentified": 126
+    },
+    "tool.draw-scale": {
+      "planned": 126,
+      "written": 126,
+      "matched": 126,
+      "accepted": 126,
+      "parents": 63,
+      "shapes": 52,
+      "sizes": {
+        "1": 126
+      },
+      "statuses": {
+        "matched": 126
+      },
+      "uniqueMessages": 63,
+      "identified": 126,
+      "reproducedAndIdentified": 126
+    }
+  },
+  "bySizeAndManner": {
+    "4/name": {
+      "planned": 128,
+      "written": 128,
+      "matched": 128,
+      "accepted": 128,
+      "parents": 64,
+      "shapes": 59,
+      "sizes": {
+        "1": 128
+      },
+      "statuses": {
+        "matched": 128
+      },
+      "uniqueMessages": 64,
+      "identified": 128,
+      "reproducedAndIdentified": 128
+    },
+    "6/name": {
+      "planned": 128,
+      "written": 128,
+      "matched": 128,
+      "accepted": 128,
+      "parents": 64,
+      "shapes": 58,
+      "sizes": {
+        "1": 128
+      },
+      "statuses": {
+        "matched": 128
+      },
+      "uniqueMessages": 64,
+      "identified": 128,
+      "reproducedAndIdentified": 128
+    },
+    "10/name": {
+      "planned": 128,
+      "written": 128,
+      "matched": 128,
+      "accepted": 128,
+      "parents": 64,
+      "shapes": 62,
+      "sizes": {
+        "1": 128
+      },
+      "statuses": {
+        "matched": 128
+      },
+      "uniqueMessages": 64,
+      "identified": 128,
+      "reproducedAndIdentified": 128
+    }
+  },
+  "files": {
+    "accepted.jsonl": "730665366af1a17221c19e6bfa4b2fde7caf93a4314df6836fc9d284722e2f79",
+    "generation.json": "a514b10c5e611bfbbcf946ea5c5050001c1a4938cebe8f54ed35c1f354f9e89f",
+    "goals.jsonl": "eec60cc1f7b992fcf6ee2b2a9f7faff15175cfe4aa6a795edb8df7dd11065198",
+    "inputs.jsonl": "e32e49ce4f14d78b41560f71fc210e770dbdc9370617ccf931c1cc9544acbfb3",
+    "jobs/sol-a.inputs.jsonl": "ff69f6eae86ea8110d42b34252da3dc13b83a95760079ed458eeab1173c8a524",
+    "jobs/sol-a.json": "49191c248ef770098a934dd479588e669c918461cedce9d394bd9d5f09a8357b",
+    "jobs/sol-a.outputs.jsonl": "aa30d7cfe78c6005b6d6fdb1c6d926cf288500dc35044825e0ea450b02f6b89a",
+    "part-0.jsonl": "fc027a3f0bf6a3cbc07825531e5005e3222ea008982bb2b17207bd9f9d96bc90",
+    "part-1.jsonl": "ba1d268a10aced79c9b227370227af25f675963c63678d41598024a86663b5cf",
+    "part-10.jsonl": "4e82d51a99215c5a0ee7503ff095605c168eea263690bfd2eebd485333ad460e",
+    "part-11.jsonl": "8839b820d9cbc4779f25d40a13d3d6cfa52eab004c4dbad05497350194c1a77d",
+    "part-12.jsonl": "13c40e90cd3ef56aacb77e136f7a59e8e5332157c9689a6a73c7607d7abbad93",
+    "part-13.jsonl": "48bae6b3bd18c4b4c426cf39240a140fcca9657c2d306f12b3735821a5adf2c8",
+    "part-14.jsonl": "bb6bfdbb11b57b18ca8a0a246e5da1bfb171e3d486a876e4d6d90e92cc4e2b44",
+    "part-15.jsonl": "bb9483ce23f61c78e29e2108407a466fc0792d61009f6749455a929988852ce2",
+    "part-16.jsonl": "efb75e29df08c8560c1664de05d7df931e5f6fff2d372837d45e40840b2e06ce",
+    "part-17.jsonl": "9e5498a66499cd06715d567cd6359a165895ec1a46ae5c0d63faabdab9520e88",
+    "part-18.jsonl": "9b923ad54ede60b5cab6d6f527a90e23870e17a30d5205dbefcc1bdf406331b3",
+    "part-19.jsonl": "854ef5c4a28b4e00a7539167cd5c0ffe64c0a478c227122bd3e6c66b66b2fe9a",
+    "part-2.jsonl": "0aeeaf9aefb40cd45327a149388287de2a3c2de64527f7a606430245600ff8d6",
+    "part-20.jsonl": "acf70efbb52c9c88072ee9e4b285ece6d21ce17e8b1aa6c8b11d0beda589fb47",
+    "part-21.jsonl": "e37202f9c67e9830906a866313cd606417ede8b17d6a059ee0f39b6e0846b39d",
+    "part-22.jsonl": "fd5c5f3ed75b072deaa2632d5def4554dc653b1f5300e4c657f333e1fbf6605f",
+    "part-23.jsonl": "78f1d0a58523f833546f9fc93bd057002c6a786ed35e3d0bfec93513a05d19ae",
+    "part-3.jsonl": "5ed14241acbc06fb33849d0f30b758d13ecbaafae684e8944a227d88dc35b758",
+    "part-4.jsonl": "8e0da741a71464aa11f2d3fe79e4c2fba1b634088802efb5364ad549ac606424",
+    "part-5.jsonl": "33043ccadba9564a173d37989a7ddbe29a2ef1daabf1613876f2f2ebdba649b7",
+    "part-6.jsonl": "1b40c9fe709670cab4ba8af1618cce66d68cf4f786bee81cdc87b43772e7214d",
+    "part-7.jsonl": "3e9660902b6ff7dbe0d3b29a1661da90ea2625ca29f899edb1f45b8d30886649",
+    "part-8.jsonl": "b30b9621152168f51e815366f82eae908c9415b9803912ef34647e8e7687d5a2",
+    "part-9.jsonl": "fd5679c4c925b5661fd3555e898e7cf663960b1956ef6c08d594ca5c4facadc9",
+    "reachable.jsonl": "730665366af1a17221c19e6bfa4b2fde7caf93a4314df6836fc9d284722e2f79",
+    "reader.json": "520ed59f90212fb876a18f8c4be9356ee33e363dacb4e0c74ea13822db7fc736",
+    "readings.jsonl": "e5f352a9f913f6052169a084e264784958ef551d8826cf579044e8f8747194ff",
+    "requests.jsonl": "671c64b0b6c4198ba8d0c7acd56a31dd998ad1f6dbffba04b1773939719e5f46",
+    "unreachable.jsonl": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "verification.jsonl": "b02e4bdf67e95f1ad5e73c253fc8b029f1068802a772d27328fa772b5211812e"
+  }
+}
