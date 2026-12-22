@@ -1,0 +1,42 @@
+{
+  "kind": "multi",
+  "contract": "c9268104313ee93f733a4f6ea29af278ae97da3677e6ea2052f744ffaa942253",
+  "inputs": "43f8e5da98c38c806070a3094bf9041780b00d3b0bb6814ba35a2bb731ecfbb8",
+  "archive": "77f4a6e0aa5f5ac5a648b6a74b1ddd352f1acc2810ee693c26dcfdaf2a8aac77",
+  "total": {
+    "id": "all",
+    "n": 20,
+    "admitted": 20,
+    "committed": 20,
+    "withUnreachablePointer": 0,
+    "silentCommits": 0,
+    "shapes": 20,
+    "texts": 20,
+    "failures": {}
+  },
+  "empty": [],
+  "rows": [
+    {
+      "id": "multi.pair",
+      "n": 15,
+      "admitted": 15,
+      "committed": 15,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 15,
+      "texts": 15,
+      "failures": {}
+    },
+    {
+      "id": "multi.triple",
+      "n": 5,
+      "admitted": 5,
+      "committed": 5,
+      "withUnreachablePointer": 0,
+      "silentCommits": 0,
+      "shapes": 5,
+      "texts": 5,
+      "failures": {}
+    }
+  ]
+}
