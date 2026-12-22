@@ -1,0 +1,800 @@
+{"id":"rename39-8a23b809cd8052b1-2","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":0,"key":0},"say":"hey, can the blue one be called \"Daily Document Summary Checklist\" instead?"}
+{"id":"rename39-c87454f023de5e32-0","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":0,"key":1},"say":"Rename the second node to \"Product Sheet\"."}
+{"id":"rename39-872143d5ee4aa68b-7","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":0,"key":2},"say":"Oops, the cyan one should be Hotel Support."}
+{"id":"rename39-abcabb75930425d1-1","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":0,"key":3},"say":"Circle node: rename to Order Updates."}
+{"id":"rename39-4546bdde46b16c48-7","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":0,"key":4},"say":"Could you please rename the sixth node to \"Cabin Support\"?"}
+{"id":"rename39-5d2d8ed36fe973a2-5","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":0,"key":5},"say":"Um, maybe change the first node's label to \"Stock Contact\"?"}
+{"id":"rename39-33f4001164ace05f-4","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":0,"key":6},"say":"Arrow → \"Science Team\""}
+{"id":"rename39-06298dcc0df94a39-5","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":0,"key":7},"say":"make the teal one say \"Visa Team\" pls"}
+{"id":"rename39-4546bdde46b16c48-0","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":0,"key":8},"say":"Would you mind relabeling the fifth node as \"Ticket Counter\"?"}
+{"id":"rename39-acddba14bf31f294-3","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":0,"key":9},"say":"Change the note shape's label to \"Railway List\"."}
+{"id":"rename39-b6d4cc3a8809b8c6-4","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":0,"key":10},"say":"Actually, Archive Notes should be \"Arrival Pass\"."}
+{"id":"rename39-7ec0ba30faf520e6-3","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":0,"key":11},"say":"Font Guide needs to be renamed \"Archive Findings\"."}
+{"id":"rename39-0aed8716627e668b-7","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":0,"key":12},"say":"Sorry, the node named cross should read Shuttle Access."}
+{"id":"rename39-6995cf8d0b027670-0","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":0,"key":13},"say":"Could you rename the third node to Payment Log, please?"}
+{"id":"rename39-06298dcc0df94a39-0","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":0,"key":14},"say":"I think the purple one should maybe be Public Guest Alerts?"}
+{"id":"rename39-a1c4412747364eda-7","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":0,"key":15},"say":"chevron → \"Editor Gallery\""}
+{"id":"rename39-ce1883addb78543b-5","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":0,"key":16},"say":"Wait, the hexagon should be called Campaign Resources."}
+{"id":"rename39-97e24ed6ce296e07-1","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":0,"key":17},"say":"Okay, can you switch SoftLake to \"Hotel Access\" real quick?"}
+{"id":"rename39-741bc6c58cd07e4c-7","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":0,"key":18},"say":"Shield node: Item Audit."}
+{"id":"rename39-6a0722c0f356c575-2","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":0,"key":19},"say":"Border Details should be labeled \"Open Journey Policy Checklist\"."}
+{"id":"rename39-491baa6c2bae76b6-4","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":0,"key":20},"say":"Style Library → \"Finance Log\""}
+{"id":"rename39-71623414bd07f34a-0","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":0,"key":21},"say":"Correction: the navy node is Shipping Team."}
+{"id":"rename39-ade9abc34b650630-0","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":0,"key":22},"say":"Hmm, could the shield maybe become \"Video Resources\"?"}
+{"id":"rename39-d3ddb7322ca4af52-2","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":0,"key":23},"say":"CottonGate to Invoice Tracking."}
+{"id":"rename39-71e82982badf8da3-1","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":0,"key":24},"say":"I guess Port Service could be renamed \"Test Team\"?"}
+{"id":"rename39-0aed8716627e668b-4","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":0,"key":25},"say":"Could you please rename SeaStation to \"Cabin Schedule\"?"}
+{"id":"rename39-6995cf8d0b027670-3","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":0,"key":26},"say":"No wait, the second node should be \"Service Processing\"."}
+{"id":"rename39-a9dc19fd0f2bf151-3","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":0,"key":27},"say":"Fix: eighth node should say Results Index."}
+{"id":"rename39-441da988a224e567-6","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":0,"key":28},"say":"Would you relabel the pink node as \"Survey Access\", please?"}
+{"id":"rename39-6b4d432f28992329-3","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":0,"key":29},"say":"yo, rename Luggage Office to \"Route Status\""}
+{"id":"rename39-9c7277803d5a8e78-2","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":0,"key":30},"say":"Could the note-shaped node be renamed Theme Resources?"}
+{"id":"rename39-2debe0d4db4d276f-0","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":0,"key":31},"say":"third one's gonna be Border Information now"}
+{"id":"rename39-d0f5245c6c7ba69b-7","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":0,"key":32},"say":"Rename the node called parallelogram to Analysis Access."}
+{"id":"rename39-2e3cef62fcd4ca5c-0","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":0,"key":33},"say":"call the arrow \"Sample Schedule\", thanks"}
+{"id":"rename39-fddc58e53ffb8d7b-1","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":0,"key":34},"say":"Can you rename the brown node to Brand Team, please?"}
+{"id":"rename39-2882e83d7f20b727-1","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":0,"key":35},"say":"So the first node, let's just call that Daily Mobile Gallery History."}
+{"id":"rename39-6995cf8d0b027670-6","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":0,"key":36},"say":"4th one → \"Weekly Product Contact Guide\" please"}
+{"id":"rename39-8a23b809cd8052b1-3","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":0,"key":37},"say":"navy one should be \"Price Team\" btw"}
+{"id":"rename39-97a6ef9fe606ff0f-2","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":0,"key":38},"say":"The seventh node's label is \"Website Samples\"."}
+{"id":"rename39-1a4bb013f5bf02fc-1","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":0,"key":39},"say":"HalfBloom is now Grant Lab."}
+{"id":"rename39-ec7f2c68c87a68c5-5","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":0,"key":40},"say":"Purple node: Colour Kit."}
+{"id":"rename39-872143d5ee4aa68b-6","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":0,"key":41},"say":"Set the blue node's label to \"Open Arrival Desk Queue\"."}
+{"id":"rename39-cba90dc952cf37c8-6","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":0,"key":42},"say":"SageCamp → \"Store Search\""}
+{"id":"rename39-941a5296a4fb0d3d-2","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":0,"key":43},"say":"Right, and Order Log, can we make that Feedback Brief?"}
+{"id":"rename39-195a053d526e3091-5","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":0,"key":44},"say":"Maybe rename the violet one to \"Pending Platform Team Schedule\"? If that's okay."}
+{"id":"rename39-a7d4171373c42b4e-1","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":0,"key":45},"say":"Oh, Ticket Records should actually be \"Font Preview\"."}
+{"id":"rename39-a9dc19fd0f2bf151-2","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":0,"key":46},"say":"Label the first node Article Notes."}
+{"id":"rename39-441da988a224e567-3","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":0,"key":47},"say":"violet → \"Pending Survey Approval Log\""}
+{"id":"rename39-ee37f5346bccb424-0","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":0,"key":48},"say":"Square: Local Baggage Service."}
+{"id":"rename39-4546bdde46b16c48-6","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":0,"key":49},"say":"can the third one be \"Initial Shuttle Schedule\"?"}
+{"id":"rename39-0aed8716627e668b-3","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":0,"key":50},"say":"DeltaRoad to \"Guest Information\"."}
+{"id":"rename39-2e3cef62fcd4ca5c-5","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":0,"key":51},"say":"And the star, let's rename it Regional Trial Group Report."}
+{"id":"rename39-29e12a4546116a4e-5","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":0,"key":52},"say":"Rename Shuttle Schedule to Shipping Status."}
+{"id":"rename39-ab6de0a68ac376a2-6","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":0,"key":53},"say":"Change the cyan node to \"Train Records\"."}
+{"id":"rename39-941a5296a4fb0d3d-6","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":0,"key":54},"say":"Next up, Draft Approval becomes \"Brand Research\", yeah?"}
+{"id":"rename39-2f286b22a6e138e9-4","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":0,"key":55},"say":"Okay so the shield, can we call it \"Colour Archive\"?"}
+{"id":"rename39-33f4001164ace05f-2","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":0,"key":56},"say":"Can you hop on the pentagon and rename it Experiment Index?"}
+{"id":"rename39-7ec0ba30faf520e6-4","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":0,"key":57},"say":"Correction, Report Log should be \"Science Report\"."}
+{"id":"rename39-1e2d543016a35f59-3","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":0,"key":58},"say":"make the star say \"Journey Desk\""}
+{"id":"rename39-2e3cef62fcd4ca5c-1","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":0,"key":59},"say":"Er, maybe the triangle could be Grant Meeting?"}
+{"id":"rename39-052d00d9f96a619c-0","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":0,"key":60},"say":"Could you rename Project Plan to \"Survey Analysis\", please?"}
+{"id":"rename39-ade9abc34b650630-6","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":0,"key":61},"say":"Would you mind calling the hexagon \"Main Logo List\"?"}
+{"id":"rename39-c0a06848fecf73c5-6","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":0,"key":62},"say":"Actually OldStation should be Updated Image Notes."}
+{"id":"rename39-b9dce40d9a69b5f6-1","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":0,"key":63},"say":"Product Brief should be renamed Expense Search."}
+{"id":"rename39-b0e5f19deb8a2b41-5","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":0,"key":64},"say":"Not sure, but could the circle be Main Sample Request Guide?"}
+{"id":"rename39-256403e3ad1388e7-7","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":0,"key":65},"say":"The fifth node gets the label \"Citation Archive\"."}
+{"id":"rename39-2882e83d7f20b727-6","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":0,"key":66},"say":"rename the 2nd one to Product Resources"}
+{"id":"rename39-201f00c2379bdc63-4","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":0,"key":67},"say":"Second node: Passenger Plan."}
+{"id":"rename39-d09a1ea3f2b13ca7-1","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":0,"key":68},"say":"Hmm, could RedLeaf become Public Refund Updates Archive?"}
+{"id":"rename39-29e12a4546116a4e-6","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":0,"key":69},"say":"Oops, Theme Preview should say Item Summary."}
+{"id":"rename39-1e2d543016a35f59-1","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":0,"key":70},"say":"The database node should be labeled Travel Team."}
+{"id":"rename39-1aeddc67143c70dc-4","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":0,"key":71},"say":"Navy one is Theme Templates, not what it says now."}
+{"id":"rename39-941a5296a4fb0d3d-1","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":0,"key":72},"say":"Maybe Feedback Board could be \"Colour Library\" instead?"}
+{"id":"rename39-e7b8ded01d399310-3","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":0,"key":73},"say":"Could you change Item Schedule to Analysis Design?"}
+{"id":"rename39-d09a1ea3f2b13ca7-3","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":0,"key":74},"say":"Rename FlintBell to Price Check."}
+{"id":"rename39-2882e83d7f20b727-7","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":0,"key":75},"say":"4th node → \"Photo Archive\""}
+{"id":"rename39-81eca3aa0ddfcdc1-7","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":0,"key":76},"say":"Would you rename the diamond to Item History?"}
+{"id":"rename39-9c7277803d5a8e78-0","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":0,"key":77},"say":"octagon one = \"Weekly Client Library\" please"}
+{"id":"rename39-4546bdde46b16c48-3","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":0,"key":78},"say":"Uh, could the fourth node be \"Arrival Alerts\"?"}
+{"id":"rename39-1186e2cd62533c72-4","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":0,"key":79},"say":"cyan one should just be Citation Meeting"}
+{"id":"rename39-ee37f5346bccb424-2","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":0,"key":80},"say":"Sorry, the trapezoid is \"Hotel Desk\"."}
+{"id":"rename39-ab6de0a68ac376a2-7","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":0,"key":81},"say":"The grey node's new label is \"Platform Pass\"."}
+{"id":"rename39-5d2d8ed36fe973a2-7","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":0,"key":82},"say":"Ninth node: \"Address History\"."}
+{"id":"rename39-574b86b0da8dd6f9-7","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":0,"key":83},"say":"diamond → \"Sample Approval\""}
+{"id":"rename39-c0a06848fecf73c5-7","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":0,"key":84},"say":"Could you rename the node labeled shield to Style Gallery?"}
+{"id":"rename39-6e9f6b36fdf38bc0-6","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":0,"key":85},"say":"I think the red one should be \"Campaign Sheet\", maybe?"}
+{"id":"rename39-06298dcc0df94a39-3","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":0,"key":86},"say":"And the violet node, let's make that \"Hotel Team\"."}
+{"id":"rename39-06298dcc0df94a39-4","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":0,"key":87},"say":"Would it be okay to call the brown one \"Flight Options\"?"}
+{"id":"rename39-2e3cef62fcd4ca5c-3","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":0,"key":88},"say":"The trapezoid should read Grant Results."}
+{"id":"rename39-6b4d432f28992329-4","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":0,"key":89},"say":"Change Draft Notes to Platform Information."}
+{"id":"rename39-256403e3ad1388e7-5","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":0,"key":90},"say":"Hmm, maybe rename the third node \"Weekly Experiment Group\"?"}
+{"id":"rename39-6a0722c0f356c575-6","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":0,"key":91},"say":"Travel Request becomes \"Daily Visa Access\"."}
+{"id":"rename39-ce1883addb78543b-2","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":0,"key":92},"say":"Could the hexagon perhaps be \"Public Colour Preview\"?"}
+{"id":"rename39-9d78054024b85323-6","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":0,"key":93},"say":"Navy node to Pilot Results."}
+{"id":"rename39-509a4da550edbc5a-1","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":0,"key":94},"say":"The terminator node is now \"Current Survey Meeting\"."}
+{"id":"rename39-dc889de2a1ea8244-1","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":0,"key":95},"say":"Could you please rename Mobile Files to \"Monthly Route Pass\"?"}
+{"id":"rename39-ee37f5346bccb424-4","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":0,"key":96},"say":"Wait, the shield should be Guest Support."}
+{"id":"rename39-6a0722c0f356c575-7","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":0,"key":97},"say":"rename Survey Review to Cargo Counter, ta"}
+{"id":"rename39-441da988a224e567-2","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":0,"key":98},"say":"pink one → Trial Design"}
+{"id":"rename39-ef427117341846e8-4","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":0,"key":99},"say":"2nd node: Ethics Request."}
+{"id":"rename39-9c4b05ca7bf0c7cb-5","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":1,"key":0},"say":"Rename the gold node to \"Ethics Summary\"."}
+{"id":"rename39-ce1883addb78543b-1","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":1,"key":1},"say":"The hexagon should be called \"Logo List\"."}
+{"id":"rename39-e1a4526c7812204b-0","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":1,"key":2},"say":"Hey, can you rename the callout to \"Annual Booking Alerts Overview\" while we're on?"}
+{"id":"rename39-abcabb75930425d1-4","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":1,"key":3},"say":"Change the terminator label to Open Account Log Checklist"}
+{"id":"rename39-cba90dc952cf37c8-4","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":1,"key":4},"say":"Could you please rename SnowDale to \"Annual Delivery Log\"?"}
+{"id":"rename39-a7d4171373c42b4e-4","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":1,"key":5},"say":"Ferry Counter needs to be renamed \"Content Review\"."}
+{"id":"rename39-e7b8ded01d399310-7","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":1,"key":6},"say":"Hotel Details -> Main Article Summary"}
+{"id":"rename39-b4de33b0bae86407-3","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":1,"key":7},"say":"Oops, RedCastle should actually be Weekly Railway Updates"}
+{"id":"rename39-ab6de0a68ac376a2-4","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":1,"key":8},"say":"yo, make the cyan one say Port Status"}
+{"id":"rename39-1dbc16fe4e2cf6df-7","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":1,"key":9},"say":"Would you mind renaming note to \"Refund Processing\"?"}
+{"id":"rename39-2f286b22a6e138e9-6","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":1,"key":10},"say":"Database node: \"Daily Website Samples\""}
+{"id":"rename39-b6d4cc3a8809b8c6-2","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":1,"key":11},"say":"Address Review becomes Luggage Guide"}
+{"id":"rename39-741bc6c58cd07e4c-6","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":1,"key":12},"say":"Wait, the chevron should read \"New Billing Contact\"."}
+{"id":"rename39-ee6f3a180739a796-6","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":1,"key":13},"say":"cyan node → \"Field Lab\""}
+{"id":"rename39-397d7274885e8f17-0","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":1,"key":14},"say":"Rename Refund Review to \"Icon Collection\"."}
+{"id":"rename39-60730ac6b014a634-4","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":1,"key":15},"say":"Could ReedBay be renamed \"Editor Files\", please?"}
+{"id":"rename39-b9dce40d9a69b5f6-0","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":1,"key":16},"say":"Change Client Library to \"Delivery Tracking\"."}
+{"id":"rename39-5d2d8ed36fe973a2-2","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":1,"key":17},"say":"Rename the sixth node to Account Tracking."}
+{"id":"rename39-ec7f2c68c87a68c5-1","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":1,"key":18},"say":"Set the violet node's label to \"Private Draft Archive\"."}
+{"id":"rename39-322d711ff493d380-1","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":1,"key":19},"say":"CoralMarsh should be renamed \"Arrival Guide\"."}
+{"id":"rename39-3b24fb9272b8e9a4-3","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":1,"key":20},"say":"Um, could we maybe call Archive Meeting \"Cargo Records\" instead?"}
+{"id":"rename39-f66493d985ae06b4-7","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":1,"key":21},"say":"I think the first one should be Product Concepts, if that's okay?"}
+{"id":"rename39-fb479a55b7f37808-0","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":1,"key":22},"say":"Rename Guest Service to \"Delivery Summary\"."}
+{"id":"rename39-4bf4105404871d7b-4","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":1,"key":23},"say":"Hmm, maybe rename Draft Selection to Updated Project Kit Archive?"}
+{"id":"rename39-397d7274885e8f17-7","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":1,"key":24},"say":"can Brand Gallery just be Graphic Options"}
+{"id":"rename39-9c4b05ca7bf0c7cb-4","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":1,"key":25},"say":"Could you rename the teal node to \"Survey Group\"?"}
+{"id":"rename39-2debe0d4db4d276f-2","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":1,"key":26},"say":"2nd node: Daily Border Check Dashboard"}
+{"id":"rename39-0b16cc7d58bedb2e-4","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":1,"key":27},"say":"let's call the green one Product Notes"}
+{"id":"rename39-33f4001164ace05f-6","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":1,"key":28},"say":"Could the cloud be renamed Archive Collection?"}
+{"id":"rename39-397d7274885e8f17-3","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":1,"key":29},"say":"I guess Payment Form should be \"Photo Team\"... could you change it?"}
+{"id":"rename39-4f28056a6c3e90e7-4","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":1,"key":30},"say":"Third node to Project Team"}
+{"id":"rename39-9c8471336321a897-7","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":1,"key":31},"say":"Would you rename the triangle to Monthly Sales Archive?"}
+{"id":"rename39-e1a4526c7812204b-6","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":1,"key":32},"say":"Could you please relabel the note as Luggage Access?"}
+{"id":"rename39-0b16cc7d58bedb2e-7","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":1,"key":33},"say":"The black node should be labelled \"Website Ideas\"."}
+{"id":"rename39-491baa6c2bae76b6-1","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":1,"key":34},"say":"Maybe Editor Studio could become Stock Schedule? Not sure."}
+{"id":"rename39-8f3f84eddd053bd0-1","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":1,"key":35},"say":"hey, call the green one \"Report Form\""}
+{"id":"rename39-ec7f2c68c87a68c5-3","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":1,"key":36},"say":"Can you just switch the purple one to \"Content Kit\"?"}
+{"id":"rename39-71e82982badf8da3-7","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":1,"key":37},"say":"Rename Photo Files to Study Details."}
+{"id":"rename39-6e9f6b36fdf38bc0-7","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":1,"key":38},"say":"Um, the yellow node, could it say New Theme Options?"}
+{"id":"rename39-2882e83d7f20b727-5","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":1,"key":39},"say":"The sixth node should be named Layout Templates."}
+{"id":"rename39-4546bdde46b16c48-2","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":1,"key":40},"say":"Rename the seventh node to Final Ferry Review Log."}
+{"id":"rename39-1a4bb013f5bf02fc-2","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":1,"key":41},"say":"Er, would SolarCrown work as \"Study Archive\"?"}
+{"id":"rename39-ec7f2c68c87a68c5-7","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":1,"key":42},"say":"Correction: yellow node is Colour Studio"}
+{"id":"rename39-71623414bd07f34a-2","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":1,"key":43},"say":"Actually, make the gold one \"Public Expense Check\"."}
+{"id":"rename39-9c7277803d5a8e78-7","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":1,"key":44},"say":"rename the rectangle \"Theme Collection\" pls"}
+{"id":"rename39-f058b351c4d7cd9c-5","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":1,"key":45},"say":"Sorry, the diamond should be Port Alerts."}
+{"id":"rename39-33f4001164ace05f-7","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":1,"key":46},"say":"Can you change the parallelogram to Updated Data Meeting Board?"}
+{"id":"rename39-e63b62cc450a1990-0","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":1,"key":47},"say":"The ellipse should be renamed \"Address Policy\"."}
+{"id":"rename39-71e82982badf8da3-4","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":1,"key":48},"say":"Could you rename Client Plan to Author Group real quick?"}
+{"id":"rename39-14d7e9f02092058d-1","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":1,"key":49},"say":"Brown node should be labelled Customer Form."}
+{"id":"rename39-befb6803e751a282-0","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":1,"key":50},"say":"Rename the first node to Survey Index."}
+{"id":"rename39-e966cde87581b9ce-2","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":1,"key":51},"say":"YellowCave: Brand Options"}
+{"id":"rename39-d09a1ea3f2b13ca7-4","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":1,"key":52},"say":"Change IvyLight to Address Contact."}
+{"id":"rename39-9c7277803d5a8e78-6","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":1,"key":53},"say":"The hexagon gets the label Current Page Sheet Team."}
+{"id":"rename39-97a6ef9fe606ff0f-0","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":1,"key":54},"say":"Rename the first node to Image Collection."}
+{"id":"rename39-f884428b34d0f12e-7","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":1,"key":55},"say":"cloud → \"Local Colour Templates\""}
+{"id":"rename39-97e24ed6ce296e07-7","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":1,"key":56},"say":"Rename parallelogram to \"Cabin Guide\"."}
+{"id":"rename39-dc889de2a1ea8244-4","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":1,"key":57},"say":"Maybe Border Team should be Border Control instead?"}
+{"id":"rename39-0aed8716627e668b-5","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":1,"key":58},"say":"make SandWood \"Shared Hotel Pass History\""}
+{"id":"rename39-9f4ff022a2d667fd-6","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":1,"key":59},"say":"Could you rename the fourth node to \"Product Queue\"?"}
+{"id":"rename39-71623414bd07f34a-5","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":1,"key":60},"say":"Can you rename the red node Main Purchase Tracking Records?"}
+{"id":"rename39-fb479a55b7f37808-6","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":1,"key":61},"say":"Could Account Request be renamed \"New Budget Check Team\"?"}
+{"id":"rename39-9f52b6184bda344b-2","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":1,"key":62},"say":"GrandBook → \"Departure Counter\", thx"}
+{"id":"rename39-e966cde87581b9ce-6","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":1,"key":63},"say":"CloverAtlas should read \"Project Samples\"."}
+{"id":"rename39-81eca3aa0ddfcdc1-2","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":1,"key":64},"say":"No wait, the terminator is \"Open Billing Records Team\"."}
+{"id":"rename39-1dbc16fe4e2cf6df-6","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":1,"key":65},"say":"Let's rename SnowFish to Stock Archive, yeah?"}
+{"id":"rename39-b0e5f19deb8a2b41-6","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":1,"key":66},"say":"Fix: the database should be \"Data Lab\"."}
+{"id":"rename39-a7d4171373c42b4e-7","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":1,"key":67},"say":"Can you change Billing List to Updated Video Team?"}
+{"id":"rename39-c40be8cd9d74ff3d-1","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":1,"key":68},"say":"blue one should be \"Shared Item Details\""}
+{"id":"rename39-4bf4105404871d7b-0","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":1,"key":69},"say":"Quick one, rename Baggage Policy to Campaign Team."}
+{"id":"rename39-06e1ec9e81cf9853-0","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":1,"key":70},"say":"Label the third node \"Ferry Updates\"."}
+{"id":"rename39-dc889de2a1ea8244-6","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":1,"key":71},"say":"Sorry, Finance Records should be Route Confirmation."}
+{"id":"rename39-322d711ff493d380-5","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":1,"key":72},"say":"Actually LongBeam is \"Travel Schedule\"."}
+{"id":"rename39-256403e3ad1388e7-6","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":1,"key":73},"say":"Could you make the first node \"New Trial Archive Report\"?"}
+{"id":"rename39-3b24fb9272b8e9a4-5","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":1,"key":74},"say":"swap Archive Request's name to \"Cargo Updates\""}
+{"id":"rename39-e966cde87581b9ce-7","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":1,"key":75},"say":"rename cloud to \"Public Workflow Sheet Summary\""}
+{"id":"rename39-d3ddb7322ca4af52-4","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":1,"key":76},"say":"SnowPort should just be Store Review"}
+{"id":"rename39-29e12a4546116a4e-1","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":1,"key":77},"say":"Would Port Policy maybe work as \"Monthly Billing Log Dashboard\"?"}
+{"id":"rename39-befb6803e751a282-5","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":1,"key":78},"say":"third node: Literature Plan"}
+{"id":"rename39-d09a1ea3f2b13ca7-7","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":1,"key":79},"say":"Can you rename square to \"Account Form\" for us?"}
+{"id":"rename39-389f5d2125433fbe-1","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":1,"key":80},"say":"let's call NorthEdge \"Pending Pilot Plan Queue\""}
+{"id":"rename39-a7d4171373c42b4e-6","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":1,"key":81},"say":"Hmm, maybe Theme Notes should say Graphic Files?"}
+{"id":"rename39-b9dce40d9a69b5f6-3","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":1,"key":82},"say":"Rename Flight Office to Shipping Archive."}
+{"id":"rename39-380cad501ff8e3c8-2","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":1,"key":83},"say":"first one's gonna be Customer Queue"}
+{"id":"rename39-c40be8cd9d74ff3d-2","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":1,"key":84},"say":"Correction, the grey node is Order Check."}
+{"id":"rename39-fb479a55b7f37808-4","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":1,"key":85},"say":"Can you rename Project Design to Service Policy?"}
+{"id":"rename39-ab6de0a68ac376a2-0","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":1,"key":86},"say":"Pink node: Train Alerts"}
+{"id":"rename39-976a8ba17ccacbd2-7","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":1,"key":87},"say":"Blue node to Baggage Counter"}
+{"id":"rename39-5d2d8ed36fe973a2-6","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":1,"key":88},"say":"Could you rename the third node to Report Team?"}
+{"id":"rename39-fddc58e53ffb8d7b-6","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":1,"key":89},"say":"Would you please rename the red node to \"Local Page Resources Schedule\"?"}
+{"id":"rename39-e7b8ded01d399310-6","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":1,"key":90},"say":"Rename Field Schedule to \"Shared Grant Plan Group\"."}
+{"id":"rename39-389f5d2125433fbe-4","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":1,"key":91},"say":"Oh, EagleLamp should be \"Interview Archive\"."}
+{"id":"rename39-976a8ba17ccacbd2-4","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":1,"key":92},"say":"Wait, the red one is \"Daily City Counter Overview\"."}
+{"id":"rename39-04b813c0a31b3bc0-2","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":1,"key":93},"say":"The last node should be named \"Content Sheet\"."}
+{"id":"rename39-d0f5245c6c7ba69b-0","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":1,"key":94},"say":"call WestCliff \"Research Approval\""}
+{"id":"rename39-380cad501ff8e3c8-0","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":1,"key":95},"say":"second node → \"Billing Request\" pls"}
+{"id":"rename39-3ab5def7dc56e531-2","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":1,"key":96},"say":"Rename City Request to \"Data Policy\"."}
+{"id":"rename39-71623414bd07f34a-1","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":1,"key":97},"say":"The gold node should be \"Document Review\"."}
+{"id":"rename39-4546bdde46b16c48-4","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":1,"key":98},"say":"make the last one Ferry Request"}
+{"id":"rename39-509a4da550edbc5a-7","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":1,"key":99},"say":"Could you rename the pentagon to \"Article Schedule\"?"}
+{"id":"rename39-d3ddb7322ca4af52-1","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":2,"key":0},"say":"Oops, IceCamp should actually be called \"Order Processing\"."}
+{"id":"rename39-e63b62cc450a1990-1","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":2,"key":1},"say":"Quick fix: the octagon should say Finance Review."}
+{"id":"rename39-ce1883addb78543b-6","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":2,"key":2},"say":"Rename the pentagon to Updated Product Notes History."}
+{"id":"rename39-a9dc19fd0f2bf151-0","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":2,"key":3},"say":"Change the third node's label to \"Archive List\"."}
+{"id":"rename39-9c8471336321a897-2","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":2,"key":4},"say":"Could you rename the diamond to \"Supplier Audit\"?"}
+{"id":"rename39-e1a4526c7812204b-7","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":2,"key":5},"say":"hey, make the octagon say \"Travel Office\""}
+{"id":"rename39-befb6803e751a282-3","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":2,"key":6},"say":"Um, could the fifth one be renamed Draft Request, maybe?"}
+{"id":"rename39-cba90dc952cf37c8-0","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":2,"key":7},"say":"Rename HillFern to New Payment Log Guide."}
+{"id":"rename39-f058b351c4d7cd9c-2","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":2,"key":8},"say":"yo, call the hexagon \"Travel Options\" instead"}
+{"id":"rename39-8a23b809cd8052b1-5","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":2,"key":9},"say":"Relabel the brown node as Shipping Request."}
+{"id":"rename39-2f286b22a6e138e9-7","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":2,"key":10},"say":"Cloud shape → Video Concepts."}
+{"id":"rename39-1186e2cd62533c72-6","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":2,"key":11},"say":"I think the teal one should maybe be \"Project Log\"?"}
+{"id":"rename39-97e24ed6ce296e07-4","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":2,"key":12},"say":"StarGrove needs to be renamed Flight Details."}
+{"id":"rename39-741bc6c58cd07e4c-5","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":2,"key":13},"say":"Can you just switch the trapezoid over to \"Invoice Request\" real quick?"}
+{"id":"rename39-91866f91285c3ca8-7","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":2,"key":14},"say":"Rename rectangle to Budget Check."}
+{"id":"rename39-ce1883addb78543b-3","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":2,"key":15},"say":"Would you mind renaming the star to Mobile Team?"}
+{"id":"rename39-e1a4526c7812204b-2","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":2,"key":16},"say":"Hmm, could the rectangle be called Visa Status instead?"}
+{"id":"rename39-5d2d8ed36fe973a2-0","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":2,"key":17},"say":"2nd node: \"New Sales Review\""}
+{"id":"rename39-e63b62cc450a1990-4","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":2,"key":18},"say":"Shield label → \"Pending Service Details Archive\""}
+{"id":"rename39-81eca3aa0ddfcdc1-5","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":2,"key":19},"say":"Change the terminator's name to Store Approval."}
+{"id":"rename39-9c8471336321a897-0","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":2,"key":20},"say":"Rename the terminator to \"Account Status\"."}
+{"id":"rename39-fddc58e53ffb8d7b-3","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":2,"key":21},"say":"lemme have the black one renamed \"Client Selection\""}
+{"id":"rename39-3099f361d9468951-7","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":2,"key":22},"say":"Okay, the fifth node from the left, can we label that \"Guest Confirmation\"?"}
+{"id":"rename39-cba90dc952cf37c8-2","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":2,"key":23},"say":"swap SwiftDrum's name to Account Queue pls"}
+{"id":"rename39-f884428b34d0f12e-0","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":2,"key":24},"say":"can the triangle be Client Board instead"}
+{"id":"rename39-97a6ef9fe606ff0f-7","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":2,"key":25},"say":"So the third box, let's make that \"Mobile List\", yeah?"}
+{"id":"rename39-1186e2cd62533c72-7","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":2,"key":26},"say":"Gold node: rename to \"Open Interview Plan\""}
+{"id":"rename39-4f28056a6c3e90e7-7","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":2,"key":27},"say":"Rename the last node to Initial Research Lab."}
+{"id":"rename39-9c4b05ca7bf0c7cb-0","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":2,"key":28},"say":"Right, the orange one, go ahead and call it \"Literature Access\"."}
+{"id":"rename39-1a4bb013f5bf02fc-3","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":2,"key":29},"say":"Relabel CottonBook as Research Lab."}
+{"id":"rename39-d3ddb7322ca4af52-5","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":2,"key":30},"say":"Sorry, RubyStar should read \"Monthly Document Team\"."}
+{"id":"rename39-b0e5f19deb8a2b41-7","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":2,"key":31},"say":"Correction: the shield is \"Paper Request\"."}
+{"id":"rename39-4ce6019482e0a5d1-2","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":2,"key":32},"say":"Set the fourth node's label to Payment Details."}
+{"id":"rename39-06298dcc0df94a39-6","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":2,"key":33},"say":"Actually, the cyan one should be Final Travel Desk Notes."}
+{"id":"rename39-1a4bb013f5bf02fc-5","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":2,"key":34},"say":"Wait, WhiteFord should be \"Draft Findings\"."}
+{"id":"rename39-dc889de2a1ea8244-5","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":2,"key":35},"say":"Fix: Stock Request should be \"Port Plan\"."}
+{"id":"rename39-b6d4cc3a8809b8c6-3","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":2,"key":36},"say":"Design Research gets renamed to Departure Alerts."}
+{"id":"rename39-1186e2cd62533c72-3","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":2,"key":37},"say":"And the magenta one, can we call that Pilot Notes?"}
+{"id":"rename39-29e12a4546116a4e-2","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":2,"key":38},"say":"Could Ethics History maybe become \"Invoice Management\"? If that's okay."}
+{"id":"rename39-c40be8cd9d74ff3d-0","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":2,"key":39},"say":"Could you rename the black node to Payment Tracking, please?"}
+{"id":"rename39-f884428b34d0f12e-3","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":2,"key":40},"say":"make the hexagon Campaign Brief"}
+{"id":"rename39-b6d4cc3a8809b8c6-6","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":2,"key":41},"say":"Oh, Passenger Records should be \"Airport Options\"."}
+{"id":"rename39-380cad501ff8e3c8-6","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":2,"key":42},"say":"Would you rename the sixth node to Address Queue?"}
+{"id":"rename39-c87454f023de5e32-6","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":2,"key":43},"say":"I guess the third one could be called Product List?"}
+{"id":"rename39-f884428b34d0f12e-2","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":2,"key":44},"say":"trapezoid → Design Queue, thanks"}
+{"id":"rename39-ade9abc34b650630-1","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":2,"key":45},"say":"The circle should be labelled \"Brand Templates\"."}
+{"id":"rename39-9c8471336321a897-1","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":2,"key":46},"say":"Document: Address Records"}
+{"id":"rename39-2f286b22a6e138e9-1","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":2,"key":47},"say":"Maybe rename the callout to Current Mobile Concepts Office? I think."}
+{"id":"rename39-c0a06848fecf73c5-5","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":2,"key":48},"say":"rename RockFlag to \"Product Preview\" pls"}
+{"id":"rename39-b0e5f19deb8a2b41-4","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":2,"key":49},"say":"Document node → Field Request"}
+{"id":"rename39-322d711ff493d380-6","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":2,"key":50},"say":"Correction, HalfBeam is Booking Counter."}
+{"id":"rename39-e966cde87581b9ce-5","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":2,"key":51},"say":"GreenVale should be labelled \"Theme Archive\"."}
+{"id":"rename39-3a9dd733f82c8f6b-6","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":2,"key":52},"say":"AspenBird → Shared Experiment History"}
+{"id":"rename39-3ab5def7dc56e531-5","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":2,"key":53},"say":"Okay so Graphic Brief, rename that to Refund Details."}
+{"id":"rename39-3ab5def7dc56e531-3","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":2,"key":54},"say":"Rename Payment Processing to Budget Audit."}
+{"id":"rename39-6995cf8d0b027670-5","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":2,"key":55},"say":"Could you change the last node's name to \"Data History\"?"}
+{"id":"rename39-4ce6019482e0a5d1-1","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":2,"key":56},"say":"first one should be Main Sales Status"}
+{"id":"rename39-71e82982badf8da3-2","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":2,"key":57},"say":"Change Author Log to \"Main Experiment Approval\"."}
+{"id":"rename39-fddc58e53ffb8d7b-7","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":2,"key":58},"say":"Oh, the blue one should say Design Kit."}
+{"id":"rename39-741bc6c58cd07e4c-1","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":2,"key":59},"say":"Uh, could the shield be relabelled Budget Queue?"}
+{"id":"rename39-ee37f5346bccb424-6","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":2,"key":60},"say":"Yeah, the terminator, let's rename it Guest Policy."}
+{"id":"rename39-e63b62cc450a1990-3","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":2,"key":61},"say":"Rename the database to Data Archive."}
+{"id":"rename39-9f4ff022a2d667fd-0","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":2,"key":62},"say":"Second node → Document Archive"}
+{"id":"rename39-b0e5f19deb8a2b41-3","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":2,"key":63},"say":"can the hexagon be \"Ethics Review\" instead?"}
+{"id":"rename39-e7b8ded01d399310-4","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":2,"key":64},"say":"Could you please rename Mobile Archive to \"Citation Review\"?"}
+{"id":"rename39-3ab5def7dc56e531-4","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":2,"key":65},"say":"Flight Support → Main Store Schedule"}
+{"id":"rename39-b4de33b0bae86407-0","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":2,"key":66},"say":"Maybe SandFox could be called \"Cabin Counter\"? If possible."}
+{"id":"rename39-1186e2cd62533c72-5","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":2,"key":67},"say":"Relabel the brown node \"Test Updates\"."}
+{"id":"rename39-4ce6019482e0a5d1-7","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":2,"key":68},"say":"Would you rename the third node to \"Customer Search\"?"}
+{"id":"rename39-1e2d543016a35f59-6","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":2,"key":69},"say":"Rename the rounded node to Visa Counter."}
+{"id":"rename39-ef427117341846e8-6","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":2,"key":70},"say":"The first node should be named \"Model List\"."}
+{"id":"rename39-ee37f5346bccb424-7","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":2,"key":71},"say":"The database is to be renamed \"Local Cargo Review Details\"."}
+{"id":"rename39-2882e83d7f20b727-2","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":2,"key":72},"say":"First node label: \"Style List\"."}
+{"id":"rename39-201f00c2379bdc63-0","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":2,"key":73},"say":"And the fifth one along, call it \"Railway Policy\", okay?"}
+{"id":"rename39-3b24fb9272b8e9a4-2","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":2,"key":74},"say":"Client Sheet → \"Railway Support\""}
+{"id":"rename39-201f00c2379bdc63-7","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":2,"key":75},"say":"Could the last node be renamed \"Booking Request\", please?"}
+{"id":"rename39-7ec0ba30faf520e6-6","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":2,"key":76},"say":"Correction: Shipping Check should be Test Review."}
+{"id":"rename39-201f00c2379bdc63-5","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":2,"key":77},"say":"Rename the second node to Regional Border Confirmation."}
+{"id":"rename39-f884428b34d0f12e-1","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":2,"key":78},"say":"So the rectangle, let's go with \"Private Product Options Records\" for that."}
+{"id":"rename39-0aed8716627e668b-1","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":2,"key":79},"say":"AmberCrown: \"Visa Review\""}
+{"id":"rename39-6b4d432f28992329-0","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":2,"key":80},"say":"switch Icon Team to Public Route Request Dashboard"}
+{"id":"rename39-dc889de2a1ea8244-7","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":2,"key":81},"say":"Oops, Luggage Schedule should be Journey Map."}
+{"id":"rename39-9f52b6184bda344b-4","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":2,"key":82},"say":"ValeSail → Ferry Pass"}
+{"id":"rename39-d09a1ea3f2b13ca7-5","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":2,"key":83},"say":"Um, could RushWater become Updated Order Log?"}
+{"id":"rename39-1aeddc67143c70dc-1","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":2,"key":84},"say":"The teal node should be renamed Client Collection."}
+{"id":"rename39-71623414bd07f34a-7","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":2,"key":85},"say":"Rename the teal one to Document Records."}
+{"id":"rename39-6a0722c0f356c575-5","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":2,"key":86},"say":"call Page Collection \"Guest Guide\" instead"}
+{"id":"rename39-1dbc16fe4e2cf6df-1","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":2,"key":87},"say":"Sorry, SkyShore should be Price Review."}
+{"id":"rename39-9f4ff022a2d667fd-2","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":2,"key":88},"say":"rename the last one Price Details"}
+{"id":"rename39-14d7e9f02092058d-6","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":2,"key":89},"say":"Actually the green one is Shared Stock Audit."}
+{"id":"rename39-0b16cc7d58bedb2e-2","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":2,"key":90},"say":"Change the orange node's label to Logo Team."}
+{"id":"rename39-322d711ff493d380-2","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":2,"key":91},"say":"Could CopperRock maybe be renamed Travel Guide?"}
+{"id":"rename39-4546bdde46b16c48-5","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":2,"key":92},"say":"First node on the left, let's make it Travel Details."}
+{"id":"rename39-389f5d2125433fbe-5","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":2,"key":93},"say":"Fix FoxWater, it should be Sample List."}
+{"id":"rename39-81eca3aa0ddfcdc1-4","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":2,"key":94},"say":"The triangle, yeah, rename it \"Annual Refund Queue\"."}
+{"id":"rename39-341d6c25430b1b03-2","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":2,"key":95},"say":"Rename Border Guide to \"Colour Ideas\"."}
+{"id":"rename39-91866f91285c3ca8-2","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":2,"key":96},"say":"FernWater should just be Store Audit"}
+{"id":"rename39-ef427117341846e8-3","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":2,"key":97},"say":"Could the first one perhaps be \"Archive Report\"?"}
+{"id":"rename39-ade9abc34b650630-3","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":2,"key":98},"say":"The shield is now \"Video Ideas\"."}
+{"id":"rename39-4ce6019482e0a5d1-6","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":2,"key":99},"say":"Hmm, maybe rename the last node to \"Account History\"?"}
+{"id":"rename39-1dbc16fe4e2cf6df-3","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":3,"key":0},"say":"Um, could you maybe rename CopperWatch to \"Inventory Form\"?"}
+{"id":"rename39-052d00d9f96a619c-1","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":3,"key":1},"say":"I think City Pass should be called \"Local Project Meeting Overview\"... if that's okay?"}
+{"id":"rename39-ec7f2c68c87a68c5-0","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":3,"key":2},"say":"Would you mind renaming the orange node to \"Photo Plan\"?"}
+{"id":"rename39-97a6ef9fe606ff0f-1","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":3,"key":3},"say":"Fifth node: rename to \"Updated Font Notes Summary\"."}
+{"id":"rename39-256403e3ad1388e7-2","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":3,"key":4},"say":"Oops, the sixth one should actually say \"Paper Approval\"."}
+{"id":"rename39-81eca3aa0ddfcdc1-0","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":3,"key":5},"say":"The square node needs the label \"Stock List\"."}
+{"id":"rename39-3b24fb9272b8e9a4-1","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":3,"key":6},"say":"Hmm, could Flight Guide become Arrival Information instead?"}
+{"id":"rename39-c87454f023de5e32-5","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":3,"key":7},"say":"Hey, can you flip the first node's label to \"Product Templates\"?"}
+{"id":"rename39-acddba14bf31f294-0","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":3,"key":8},"say":"Can you just change the cloud one to Cabin Check?"}
+{"id":"rename39-06298dcc0df94a39-2","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":3,"key":9},"say":"make the grey one say Route Alerts"}
+{"id":"rename39-06e1ec9e81cf9853-6","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":3,"key":10},"say":"Rename the second node to \"Booking Support\"."}
+{"id":"rename39-509a4da550edbc5a-4","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":3,"key":11},"say":"Er, maybe relabel the rectangle as Grant Index?"}
+{"id":"rename39-14d7e9f02092058d-3","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":3,"key":12},"say":"Violet node → \"Final Customer Search Schedule\""}
+{"id":"rename39-6e9f6b36fdf38bc0-1","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":3,"key":13},"say":"yo, the navy one should be Content Library"}
+{"id":"rename39-06298dcc0df94a39-1","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":3,"key":14},"say":"Wait, the yellow node should read Trip Policy."}
+{"id":"rename39-fddc58e53ffb8d7b-2","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":3,"key":15},"say":"I guess the cyan one could be renamed \"Style Guide\"?"}
+{"id":"rename39-e1a4526c7812204b-3","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":3,"key":16},"say":"Change the square's label to \"Weekly Booking Details\"."}
+{"id":"rename39-9c4b05ca7bf0c7cb-1","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":3,"key":17},"say":"Rename the pink node to Weekly Science Summary Team."}
+{"id":"rename39-872143d5ee4aa68b-0","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":3,"key":18},"say":"Could you please call the pink node \"Train Control\"?"}
+{"id":"rename39-945bcc57cb78c854-3","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":3,"key":19},"say":"can Project Ideas be \"Local Field Index Report\" now?"}
+{"id":"rename39-8f3f84eddd053bd0-6","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":3,"key":20},"say":"Could you rename the magenta node to Public Refund Form, please?"}
+{"id":"rename39-741bc6c58cd07e4c-0","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":3,"key":21},"say":"Correction: the chevron should be labelled Payment Search."}
+{"id":"rename39-1e2d543016a35f59-7","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":3,"key":22},"say":"Maybe the terminator could say \"Hotel Control\"? Not totally sure, but yes."}
+{"id":"rename39-872143d5ee4aa68b-4","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":3,"key":23},"say":"Relabel the teal node Ticket List."}
+{"id":"rename39-acddba14bf31f294-7","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":3,"key":24},"say":"Could the square be renamed \"Railway Team\", please?"}
+{"id":"rename39-befb6803e751a282-4","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":3,"key":25},"say":"So the last one, the sixth, let's make it \"Research Report\"."}
+{"id":"rename39-1aeddc67143c70dc-7","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":3,"key":26},"say":"Pink one: \"Photo Ideas\""}
+{"id":"rename39-91866f91285c3ca8-6","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":3,"key":27},"say":"Okay, while we're here, rename RoseBird to Item Form."}
+{"id":"rename39-0b16cc7d58bedb2e-3","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":3,"key":28},"say":"The purple node should be labelled Icon Resources."}
+{"id":"rename39-1aeddc67143c70dc-6","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":3,"key":29},"say":"Set the navy node's label to \"Weekly Design Files Summary\"."}
+{"id":"rename39-06e1ec9e81cf9853-4","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":3,"key":30},"say":"Could the first node maybe be Trip Information?"}
+{"id":"rename39-9c8471336321a897-5","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":3,"key":31},"say":"Quick one, the square should read Open Inventory Queue Guide."}
+{"id":"rename39-ee37f5346bccb424-3","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":3,"key":32},"say":"lemme rename the shield to \"Cargo Information\""}
+{"id":"rename39-ef427117341846e8-5","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":3,"key":33},"say":"Could you rename the fourth node to Research Request?"}
+{"id":"rename39-ade9abc34b650630-2","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":3,"key":34},"say":"Would you relabel the cloud as Theme Studio, please?"}
+{"id":"rename39-9c7277803d5a8e78-4","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":3,"key":35},"say":"The ellipse gets the label Brand Sheet."}
+{"id":"rename39-1dbc16fe4e2cf6df-4","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":3,"key":36},"say":"Can we rename BirchStation to \"Public Data Check\"?"}
+{"id":"rename39-1186e2cd62533c72-2","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":3,"key":37},"say":"Teal node label: \"Regional Trial Request Plan\"."}
+{"id":"rename39-04956324a4903526-2","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":3,"key":38},"say":"WoodBay should be renamed \"New Campaign Samples\"."}
+{"id":"rename39-945bcc57cb78c854-4","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":3,"key":39},"say":"Sorry, Style Brief is meant to be \"Experiment Log\"."}
+{"id":"rename39-3099f361d9468951-3","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":3,"key":40},"say":"first one's gonna be Guest Request"}
+{"id":"rename39-3b24fb9272b8e9a4-7","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":3,"key":41},"say":"Article Access → Shared Platform Guide"}
+{"id":"rename39-397d7274885e8f17-2","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":3,"key":42},"say":"Uh, maybe change Pilot Request to Logo Kit?"}
+{"id":"rename39-256403e3ad1388e7-0","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":3,"key":43},"say":"4th node: Study Access"}
+{"id":"rename39-97a6ef9fe606ff0f-3","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":3,"key":44},"say":"Could the last node be called Annual Layout Library, I think?"}
+{"id":"rename39-ec7f2c68c87a68c5-2","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":3,"key":45},"say":"No wait, the purple one should be \"Graphic Ideas\"."}
+{"id":"rename39-91866f91285c3ca8-5","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":3,"key":46},"say":"SnowFleet is to be renamed \"Initial Product Status Records\"."}
+{"id":"rename39-4bf4105404871d7b-1","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":3,"key":47},"say":"Rename Test Design to \"Shared Style Collection\"."}
+{"id":"rename39-441da988a224e567-4","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":3,"key":48},"say":"Would it be okay to call the grey node \"Author Lab\"? I think."}
+{"id":"rename39-195a053d526e3091-7","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":3,"key":49},"say":"Actually, the teal node should be Local Airport Confirmation."}
+{"id":"rename39-d0f5245c6c7ba69b-5","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":3,"key":50},"say":"Can you make IceField say \"Field History\"?"}
+{"id":"rename39-a1c4412747364eda-1","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":3,"key":51},"say":"change FrostCape to \"Private Photo Templates History\" pls"}
+{"id":"rename39-befb6803e751a282-1","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":3,"key":52},"say":"Okay, first node, call it Main Data Lab Schedule."}
+{"id":"rename39-2debe0d4db4d276f-4","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":3,"key":53},"say":"last one should be \"Platform Updates\" lol"}
+{"id":"rename39-cba90dc952cf37c8-3","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":3,"key":54},"say":"GreenFlag becomes Sales Updates."}
+{"id":"rename39-e7b8ded01d399310-0","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":3,"key":55},"say":"Rename Model History to Author Details."}
+{"id":"rename39-d09a1ea3f2b13ca7-2","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":3,"key":56},"say":"Oh, DriftStore should be \"Document Control\" instead."}
+{"id":"rename39-60730ac6b014a634-5","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":3,"key":57},"say":"Let's rename FlintPlane to \"Weekly Content List History\", yeah?"}
+{"id":"rename39-195a053d526e3091-3","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":3,"key":58},"say":"Can you switch the gold node to \"Cargo Guide\"?"}
+{"id":"rename39-29e12a4546116a4e-3","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":3,"key":59},"say":"City Support → \"Finance Tracking\""}
+{"id":"rename39-945bcc57cb78c854-7","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":3,"key":60},"say":"Could you rename Content Board to \"Project Access\"?"}
+{"id":"rename39-8f3f84eddd053bd0-5","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":3,"key":61},"say":"The pink node's label is \"Store Updates\"."}
+{"id":"rename39-f058b351c4d7cd9c-6","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":3,"key":62},"say":"Label the callout \"Cargo Access\"."}
+{"id":"rename39-4ce6019482e0a5d1-3","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":3,"key":63},"say":"Second node: Expense Team"}
+{"id":"rename39-c87454f023de5e32-1","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":3,"key":64},"say":"Rename the third node \"Current Logo Selection Group\"."}
+{"id":"rename39-945bcc57cb78c854-5","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":3,"key":65},"say":"Workflow Notes to Results Collection"}
+{"id":"rename39-abcabb75930425d1-5","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":3,"key":66},"say":"hey make the rounded one Store Processing"}
+{"id":"rename39-9f52b6184bda344b-5","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":3,"key":67},"say":"Change SoftLeaf to \"Daily Departure Review Office\"."}
+{"id":"rename39-e1a4526c7812204b-5","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":3,"key":68},"say":"The document node should be labelled \"Port Details\"."}
+{"id":"rename39-9d78054024b85323-2","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":3,"key":69},"say":"Correction, the yellow node is Grant Group."}
+{"id":"rename39-9f52b6184bda344b-7","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":3,"key":70},"say":"Oops, the node named rectangle should be Guest Control."}
+{"id":"rename39-e63b62cc450a1990-7","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":3,"key":71},"say":"Can you just retitle the rectangle Data List?"}
+{"id":"rename39-341d6c25430b1b03-7","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":3,"key":72},"say":"Could you rename Photo Templates to \"Daily Draft Studio\"?"}
+{"id":"rename39-97e24ed6ce296e07-2","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":3,"key":73},"say":"FireFlow: \"Ticket Map\""}
+{"id":"rename39-491baa6c2bae76b6-3","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":3,"key":74},"say":"So Sample Log, let's call it \"New Product Status\"."}
+{"id":"rename39-9c8471336321a897-6","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":3,"key":75},"say":"Maybe the arrow should be \"Service History\"? If you can."}
+{"id":"rename39-2882e83d7f20b727-4","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":3,"key":76},"say":"rename the 5th one to \"Regional Brand Notes\" pls"}
+{"id":"rename39-76c253d51c7db509-3","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":3,"key":77},"say":"Terminator shape → Final Sample Review"}
+{"id":"rename39-7ec0ba30faf520e6-7","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":3,"key":78},"say":"Address Archive is now \"Weekly Archive Report\"."}
+{"id":"rename39-6a0722c0f356c575-0","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":3,"key":79},"say":"Could you change Payment List to \"Journey Schedule\", please?"}
+{"id":"rename39-3a9dd733f82c8f6b-1","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":3,"key":80},"say":"Rename WestBird to \"Literature Analysis\"."}
+{"id":"rename39-2f286b22a6e138e9-2","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":3,"key":81},"say":"Star node: Mobile Notes"}
+{"id":"rename39-60730ac6b014a634-0","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":3,"key":82},"say":"Hmm, could SwiftBrook be renamed Style Ideas?"}
+{"id":"rename39-976a8ba17ccacbd2-5","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":3,"key":83},"say":"Actually make the violet one \"Journey Confirmation\"."}
+{"id":"rename39-04b813c0a31b3bc0-3","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":3,"key":84},"say":"the fifth node should be Regional Icon List Archive"}
+{"id":"rename39-3a9dd733f82c8f6b-7","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":3,"key":85},"say":"rename the one labelled terminator to Article Details"}
+{"id":"rename39-7ec0ba30faf520e6-2","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":3,"key":86},"say":"Alright, City Guide becomes Draft Schedule."}
+{"id":"rename39-3ab5def7dc56e531-6","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":3,"key":87},"say":"Fix: Lab Design should read \"Item Review\"."}
+{"id":"rename39-4ce6019482e0a5d1-0","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":3,"key":88},"say":"Um, could the third node be \"Shipping Queue\"?"}
+{"id":"rename39-06e1ec9e81cf9853-3","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":3,"key":89},"say":"I think the first one should be Shuttle Map, maybe?"}
+{"id":"rename39-ade9abc34b650630-7","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":3,"key":90},"say":"Relabel the hexagon Workflow Resources."}
+{"id":"rename39-e63b62cc450a1990-6","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":3,"key":91},"say":"Let's set the trapezoid to \"Supplier Approval\"."}
+{"id":"rename39-1186e2cd62533c72-0","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":3,"key":92},"say":"teal one → Experiment List"}
+{"id":"rename39-397d7274885e8f17-6","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":3,"key":93},"say":"Change Article Index to Editor Board."}
+{"id":"rename39-3a9dd733f82c8f6b-3","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":3,"key":94},"say":"Rename SouthBeam to Final Article Updates Records."}
+{"id":"rename39-6e9f6b36fdf38bc0-5","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":3,"key":95},"say":"Perhaps the navy node could be Local Brand Team Schedule?"}
+{"id":"rename39-b6d4cc3a8809b8c6-1","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":3,"key":96},"say":"Rename Inventory Team to Train Desk."}
+{"id":"rename39-76c253d51c7db509-5","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":3,"key":97},"say":"The square node is now Draft Review."}
+{"id":"rename39-6b4d432f28992329-2","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":3,"key":98},"say":"Could Product Studio maybe be Cabin Policy instead?"}
+{"id":"rename39-2debe0d4db4d276f-6","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":3,"key":99},"say":"Okay, third node, let's rename it Initial Platform Office."}
+{"id":"rename39-b6d4cc3a8809b8c6-5","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":4,"key":0},"say":"Um, could Ferry Alerts maybe be renamed to City Confirmation?"}
+{"id":"rename39-d3ddb7322ca4af52-6","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":4,"key":1},"say":"Rename WhiteCenter to Customer Details."}
+{"id":"rename39-195a053d526e3091-2","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":4,"key":2},"say":"Hey, can you switch the yellow one to \"Arrival Team\"?"}
+{"id":"rename39-9c4b05ca7bf0c7cb-7","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":4,"key":3},"say":"Would you mind renaming the blue node to Pending Trial History?"}
+{"id":"rename39-60730ac6b014a634-7","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":4,"key":4},"say":"yo, make parallelogram say \"Product Options\""}
+{"id":"rename39-945bcc57cb78c854-0","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":4,"key":5},"say":"Cabin Access → \"Experiment Analysis\""}
+{"id":"rename39-380cad501ff8e3c8-3","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":4,"key":6},"say":"Could you please relabel the last node as Service Archive?"}
+{"id":"rename39-14d7e9f02092058d-0","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":4,"key":7},"say":"Oops, the gold one should read \"Inventory Approval\"."}
+{"id":"rename39-3a9dd733f82c8f6b-5","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":4,"key":8},"say":"I think PlumDock should probably be \"Interview Summary\"... if that's okay?"}
+{"id":"rename39-5d2d8ed36fe973a2-4","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":4,"key":9},"say":"The fifth node from the left gets the label Updated Billing Queue Group."}
+{"id":"rename39-ee37f5346bccb424-5","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":4,"key":10},"say":"Okay, grab the callout shape and call it \"Railway Map\"."}
+{"id":"rename39-60730ac6b014a634-2","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":4,"key":11},"say":"Could FlintWing be renamed to Font Resources, please?"}
+{"id":"rename39-9d78054024b85323-5","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":4,"key":12},"say":"Wait, gold one is Test List, not what it says now."}
+{"id":"rename39-d3ddb7322ca4af52-7","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":4,"key":13},"say":"circle → \"Invoice History\""}
+{"id":"rename39-c0a06848fecf73c5-0","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":4,"key":14},"say":"Change MoonHall to \"Initial Page Notes Overview\"."}
+{"id":"rename39-872143d5ee4aa68b-3","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":4,"key":15},"say":"Hmm, I guess the brown node should be called Border Schedule?"}
+{"id":"rename39-397d7274885e8f17-4","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":4,"key":16},"say":"can Image Studio just be \"Brand Review\" instead?"}
+{"id":"rename39-a1c4412747364eda-5","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":4,"key":17},"say":"Would you rename PearlRoot to \"Page Review\", please?"}
+{"id":"rename39-574b86b0da8dd6f9-1","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":4,"key":18},"say":"Could you relabel FlintBloom as \"Current Field Findings\"?"}
+{"id":"rename39-3ab5def7dc56e531-1","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":4,"key":19},"say":"lemme get Project Studio renamed \"Store List\""}
+{"id":"rename39-ee6f3a180739a796-0","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":4,"key":20},"say":"Could the orange node be labelled \"Ethics Plan\", please?"}
+{"id":"rename39-3b24fb9272b8e9a4-6","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":4,"key":21},"say":"swap Feedback Archive's name to \"Booking Office\" pls"}
+{"id":"rename39-4bf4105404871d7b-5","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":4,"key":22},"say":"Okay so Booking Map, let's make that Icon Request."}
+{"id":"rename39-052d00d9f96a619c-4","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":4,"key":23},"say":"Sorry, Model Approval should be \"Grant Details\"."}
+{"id":"rename39-81eca3aa0ddfcdc1-1","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":4,"key":24},"say":"rename the octagon to Shipping Form?"}
+{"id":"rename39-c87454f023de5e32-3","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":4,"key":25},"say":"Maybe the second node could be Client Guide? I think?"}
+{"id":"rename39-e7b8ded01d399310-1","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":4,"key":26},"say":"Could Document Check be renamed to Project Approval?"}
+{"id":"rename39-441da988a224e567-1","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":4,"key":27},"say":"Gold node: Analysis Group"}
+{"id":"rename39-f66493d985ae06b4-3","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":4,"key":28},"say":"Last node: Regional Icon Request"}
+{"id":"rename39-97e24ed6ce296e07-0","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":4,"key":29},"say":"ThornSide should be labelled Monthly Departure Map."}
+{"id":"rename39-945bcc57cb78c854-1","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":4,"key":30},"say":"Right, Workflow Options — call it Annual Pilot Summary."}
+{"id":"rename39-a9dc19fd0f2bf151-1","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":4,"key":31},"say":"Would you mind renaming the sixth node to Public Grant Index Team?"}
+{"id":"rename39-a7d4171373c42b4e-2","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":4,"key":32},"say":"City Map needs to be \"Video Plan\"."}
+{"id":"rename39-abcabb75930425d1-6","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":4,"key":33},"say":"Correction: the square is \"Service Request\"."}
+{"id":"rename39-945bcc57cb78c854-2","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":4,"key":34},"say":"Actually, Draft Ideas should be Ethics Archive."}
+{"id":"rename39-e1a4526c7812204b-4","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":4,"key":35},"say":"Label the terminator Journey Status."}
+{"id":"rename39-06e1ec9e81cf9853-2","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":4,"key":36},"say":"Um, could the final node be \"Updated Port Review Overview\"?"}
+{"id":"rename39-195a053d526e3091-1","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":4,"key":37},"say":"Yellow one → Guest Pass"}
+{"id":"rename39-a9dc19fd0f2bf151-6","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":4,"key":38},"say":"Second node should read \"Field Findings\"."}
+{"id":"rename39-341d6c25430b1b03-0","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":4,"key":39},"say":"And Research Schedule, can we make that Style Collection?"}
+{"id":"rename39-76c253d51c7db509-2","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":4,"key":40},"say":"Okay, the octagon — let's call it Model Plan."}
+{"id":"rename39-f058b351c4d7cd9c-7","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":4,"key":41},"say":"Could you rename the callout to \"Passenger Service\"?"}
+{"id":"rename39-4bf4105404871d7b-3","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":4,"key":42},"say":"make Billing Approval \"Editor Library\" yeah?"}
+{"id":"rename39-dc889de2a1ea8244-2","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":4,"key":43},"say":"Rename Booking Guide to Travel Check."}
+{"id":"rename39-9c7277803d5a8e78-5","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":4,"key":44},"say":"The cloud should be labelled \"Client Samples\"."}
+{"id":"rename39-8f3f84eddd053bd0-7","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":4,"key":45},"say":"Oh wait, the cyan node is \"Expense Schedule\"."}
+{"id":"rename39-6e9f6b36fdf38bc0-0","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":4,"key":46},"say":"Green node — Client Resources"}
+{"id":"rename39-fddc58e53ffb8d7b-0","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":4,"key":47},"say":"gold one can be \"Theme Ideas\" lol"}
+{"id":"rename39-380cad501ff8e3c8-1","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":4,"key":48},"say":"Fix the seventh node: \"Updated Finance Search\"."}
+{"id":"rename39-256403e3ad1388e7-4","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":4,"key":49},"say":"Last node → Survey List"}
+{"id":"rename39-f66493d985ae06b4-6","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":4,"key":50},"say":"The second node is Image Preview."}
+{"id":"rename39-a9dc19fd0f2bf151-4","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":4,"key":51},"say":"Seventh node from the left: \"Literature History\"."}
+{"id":"rename39-491baa6c2bae76b6-7","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":4,"key":52},"say":"Change Visa Options to Invoice Search."}
+{"id":"rename39-33f4001164ace05f-5","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":4,"key":53},"say":"So the diamond — make it \"Project Details\"."}
+{"id":"rename39-9f4ff022a2d667fd-3","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":4,"key":54},"say":"Relabel the second node \"Purchase Records\"."}
+{"id":"rename39-71e82982badf8da3-0","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":4,"key":55},"say":"Colour Templates becomes Shared Citation Analysis Office."}
+{"id":"rename39-052d00d9f96a619c-2","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":4,"key":56},"say":"Purchase Request should read \"Data Collection\"."}
+{"id":"rename39-06e1ec9e81cf9853-5","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":4,"key":57},"say":"Could you rename the second node to Cargo Schedule?"}
+{"id":"rename39-97a6ef9fe606ff0f-4","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":4,"key":58},"say":"sixth one should say \"Photo Concepts\" i think"}
+{"id":"rename39-3099f361d9468951-0","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":4,"key":59},"say":"4th node: \"Ticket Request\""}
+{"id":"rename39-9f4ff022a2d667fd-4","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":4,"key":60},"say":"Maybe the third node could be \"Current Stock Summary Notes\"?"}
+{"id":"rename39-9c7277803d5a8e78-1","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":4,"key":61},"say":"Okay, the parallelogram — name it \"Graphic Concepts\"."}
+{"id":"rename39-acddba14bf31f294-5","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":4,"key":62},"say":"Can you hop on the octagon and call it \"Final Baggage Options Board\"?"}
+{"id":"rename39-8f3f84eddd053bd0-4","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":4,"key":63},"say":"Would you rename the red node to Pending Payment Summary Archive?"}
+{"id":"rename39-c0a06848fecf73c5-2","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":4,"key":64},"say":"Er, could DeepBrook become \"Image Notes\"?"}
+{"id":"rename39-e7b8ded01d399310-5","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":4,"key":65},"say":"Order Team → \"Trial Summary\""}
+{"id":"rename39-201f00c2379bdc63-6","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":4,"key":66},"say":"Third node, let's go with Cargo Control."}
+{"id":"rename39-3a9dd733f82c8f6b-2","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":4,"key":67},"say":"LongBend could be \"Citation Analysis\" instead, ya?"}
+{"id":"rename39-4bf4105404871d7b-2","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":4,"key":68},"say":"Analysis Plan is now Design Gallery."}
+{"id":"rename39-81eca3aa0ddfcdc1-6","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":4,"key":69},"say":"Could the square be renamed Invoice Archive?"}
+{"id":"rename39-341d6c25430b1b03-4","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":4,"key":70},"say":"rename Data Request to Project Options pls"}
+{"id":"rename39-741bc6c58cd07e4c-3","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":4,"key":71},"say":"Hmm, the chevron should maybe be \"Regional Price Management Team\"?"}
+{"id":"rename39-872143d5ee4aa68b-1","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":4,"key":72},"say":"Could you label the red node \"Hotel Confirmation\"?"}
+{"id":"rename39-6b4d432f28992329-5","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":4,"key":73},"say":"Rename Ethics Group to Passenger Office."}
+{"id":"rename39-201f00c2379bdc63-2","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":4,"key":74},"say":"first one can be \"Port Information\""}
+{"id":"rename39-4f28056a6c3e90e7-3","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":4,"key":75},"say":"The third node is \"Grant Request\"."}
+{"id":"rename39-3b24fb9272b8e9a4-0","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":4,"key":76},"say":"I'd like Author Schedule renamed to... Open Guest Support Plan, I think."}
+{"id":"rename39-3099f361d9468951-6","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":4,"key":77},"say":"Correction — sixth node: \"Updated Booking Information Schedule\"."}
+{"id":"rename39-abcabb75930425d1-0","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":4,"key":78},"say":"Could the cloud be renamed \"Local Address Summary\"?"}
+{"id":"rename39-a9dc19fd0f2bf151-5","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":4,"key":79},"say":"4th node: Field Archive"}
+{"id":"rename39-509a4da550edbc5a-3","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":4,"key":80},"say":"Um, maybe call the ellipse \"Science Index\"?"}
+{"id":"rename39-81eca3aa0ddfcdc1-3","parent":"rename39-81eca3aa0ddfcdc1","receipt":{"campaign":"renameauthor39","index":4,"key":81},"say":"rounded one → \"Billing Search\", thanks"}
+{"id":"rename39-b9dce40d9a69b5f6-6","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":4,"key":82},"say":"Sorry, Theme Brief should be \"Invoice Updates\"."}
+{"id":"rename39-8f3f84eddd053bd0-2","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":4,"key":83},"say":"Oh, navy is \"Sales Form\", my bad."}
+{"id":"rename39-ab6de0a68ac376a2-3","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":4,"key":84},"say":"Could the cyan node read \"Visa Information\"?"}
+{"id":"rename39-0aed8716627e668b-2","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":4,"key":85},"say":"Change SunRose to Initial Cargo Alerts."}
+{"id":"rename39-b6d4cc3a8809b8c6-7","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":4,"key":86},"say":"Could you rename Billing Management to \"Monthly Shuttle Map\"?"}
+{"id":"rename39-f058b351c4d7cd9c-3","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":4,"key":87},"say":"I guess the hexagon could be Public Cabin Review?"}
+{"id":"rename39-8a23b809cd8052b1-0","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":4,"key":88},"say":"Uh, rename the purple one to Account Approval, maybe?"}
+{"id":"rename39-b0e5f19deb8a2b41-1","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":4,"key":89},"say":"Possibly the diamond should be Trial Notes?"}
+{"id":"rename39-052d00d9f96a619c-6","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":4,"key":90},"say":"Maybe Icon Options could be Survey Collection instead?"}
+{"id":"rename39-397d7274885e8f17-1","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":4,"key":91},"say":"Rename Sales Team to \"Initial Colour Files Office\"."}
+{"id":"rename39-e63b62cc450a1990-2","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":4,"key":92},"say":"Right, the cloud — \"Local Order Processing\"."}
+{"id":"rename39-9f52b6184bda344b-0","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":4,"key":93},"say":"Set FernBranch to \"Pending City Access\"."}
+{"id":"rename39-9f4ff022a2d667fd-7","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":4,"key":94},"say":"Rename the first node Expense Form."}
+{"id":"rename39-6995cf8d0b027670-1","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":4,"key":95},"say":"Actually, first node should be Monthly Purchase Updates."}
+{"id":"rename39-9f52b6184bda344b-1","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":4,"key":96},"say":"CliffCrown is to be labelled Airport Details."}
+{"id":"rename39-c87454f023de5e32-7","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":4,"key":97},"say":"Change the fourth node to Design Collection."}
+{"id":"rename39-b6d4cc3a8809b8c6-0","parent":"rename39-b6d4cc3a8809b8c6","receipt":{"campaign":"renameauthor39","index":4,"key":98},"say":"Fix: Account Policy should read \"Weekly Journey Records Archive\"."}
+{"id":"rename39-201f00c2379bdc63-3","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":4,"key":99},"say":"First node label: Open Airport Plan Board."}
+{"id":"rename39-c0a06848fecf73c5-1","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":5,"key":0},"say":"Could you rename PondFern to Logo Notes, please?"}
+{"id":"rename39-ade9abc34b650630-4","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":5,"key":1},"say":"Rename the cloud to Video Templates."}
+{"id":"rename39-fb479a55b7f37808-1","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":5,"key":2},"say":"Change Trip Check to \"Service Team\"."}
+{"id":"rename39-befb6803e751a282-6","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":5,"key":3},"say":"Okay, the fourth one from the left, can you call that \"Trial Review\"?"}
+{"id":"rename39-b4de33b0bae86407-1","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":5,"key":4},"say":"ClearFinch should be labelled \"Travel Plan\"."}
+{"id":"rename39-1e2d543016a35f59-2","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":5,"key":5},"say":"Hey, that triangle, let's make it \"Platform List\"."}
+{"id":"rename39-201f00c2379bdc63-1","parent":"rename39-201f00c2379bdc63","receipt":{"campaign":"renameauthor39","index":5,"key":6},"say":"So the fourth node, rename it to \"Guest Desk\" for me?"}
+{"id":"rename39-941a5296a4fb0d3d-4","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":5,"key":7},"say":"Mobile Preview → Feedback Concepts"}
+{"id":"rename39-322d711ff493d380-0","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":5,"key":8},"say":"Um, could YellowCell maybe be renamed Daily Baggage Desk Report?"}
+{"id":"rename39-acddba14bf31f294-6","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":5,"key":9},"say":"database node: rename to Current Guest List"}
+{"id":"rename39-e966cde87581b9ce-3","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":5,"key":10},"say":"Relabel FlintCell as Private Colour Archive."}
+{"id":"rename39-341d6c25430b1b03-3","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":5,"key":11},"say":"Make Data Schedule say Brand Selection."}
+{"id":"rename39-2f286b22a6e138e9-0","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":5,"key":12},"say":"I think the star should probably be called Workflow Concepts?"}
+{"id":"rename39-945bcc57cb78c854-6","parent":"rename39-945bcc57cb78c854","receipt":{"campaign":"renameauthor39","index":5,"key":13},"say":"Change Colour Files to Literature Lab."}
+{"id":"rename39-06298dcc0df94a39-7","parent":"rename39-06298dcc0df94a39","receipt":{"campaign":"renameauthor39","index":5,"key":14},"say":"The grey node needs the label \"Flight Policy\"."}
+{"id":"rename39-9d78054024b85323-7","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":5,"key":15},"say":"Navy one to \"Daily Sample List\"."}
+{"id":"rename39-574b86b0da8dd6f9-5","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":5,"key":16},"say":"Rename AmberGate to Draft Report."}
+{"id":"rename39-389f5d2125433fbe-3","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":5,"key":17},"say":"Set ElmSail's label to Analysis List."}
+{"id":"rename39-5d2d8ed36fe973a2-3","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":5,"key":18},"say":"can you rename the last one to \"Payment Updates\"?"}
+{"id":"rename39-1a4bb013f5bf02fc-6","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":5,"key":19},"say":"Rename ValeStream to Trial Group."}
+{"id":"rename39-cba90dc952cf37c8-1","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":5,"key":20},"say":"Right, GreenCircle, can we switch that to Price Request?"}
+{"id":"rename39-9f4ff022a2d667fd-5","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":5,"key":21},"say":"Sorry, could the third node be renamed \"Current Account Details\", if that's okay?"}
+{"id":"rename39-04b813c0a31b3bc0-1","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":5,"key":22},"say":"Third node: Feedback Guide"}
+{"id":"rename39-9c8471336321a897-3","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":5,"key":23},"say":"yo, call the star \"Service Details\""}
+{"id":"rename39-0aed8716627e668b-6","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":5,"key":24},"say":"SilverSpring to Railway Review"}
+{"id":"rename39-b9dce40d9a69b5f6-2","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":5,"key":25},"say":"Rename Style Selection to \"Initial Billing Processing\"."}
+{"id":"rename39-ee6f3a180739a796-1","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":5,"key":26},"say":"Hmm, would it be possible to call the magenta one \"Final Citation Collection Records\"?"}
+{"id":"rename39-1aeddc67143c70dc-5","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":5,"key":27},"say":"Orange node → \"Mobile Library\""}
+{"id":"rename39-14d7e9f02092058d-4","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":5,"key":28},"say":"Would you mind renaming the grey node to \"Purchase Policy\"?"}
+{"id":"rename39-441da988a224e567-5","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":5,"key":29},"say":"Could you please label the cyan node Research Log?"}
+{"id":"rename39-4f28056a6c3e90e7-0","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":5,"key":30},"say":"And the last one on the right, let's go with \"Draft Index\"."}
+{"id":"rename39-4ce6019482e0a5d1-5","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":5,"key":31},"say":"first one should just be \"Inventory Management\" lol"}
+{"id":"rename39-b9dce40d9a69b5f6-5","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":5,"key":32},"say":"Can you flip City Plan over to \"Billing Processing\" real quick?"}
+{"id":"rename39-d09a1ea3f2b13ca7-0","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":5,"key":33},"say":"Could FoxNest be renamed to \"Address Schedule\"?"}
+{"id":"rename39-1dbc16fe4e2cf6df-2","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":5,"key":34},"say":"Would you rename WoodRoot to Price Processing?"}
+{"id":"rename39-1a4bb013f5bf02fc-7","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":5,"key":35},"say":"Okay, the one called diamond, rename it \"Current Citation Plan Group\"."}
+{"id":"rename39-f884428b34d0f12e-4","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":5,"key":36},"say":"Can you switch the triangle to Style Board?"}
+{"id":"rename39-4bf4105404871d7b-7","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":5,"key":37},"say":"make Product Processing \"Workflow Review\" pls"}
+{"id":"rename39-6b4d432f28992329-7","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":5,"key":38},"say":"Let's rename Payment Queue to \"Current Hotel Alerts\", yeah?"}
+{"id":"rename39-76c253d51c7db509-6","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":5,"key":39},"say":"Label the star \"Study Design\"."}
+{"id":"rename39-71e82982badf8da3-6","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":5,"key":40},"say":"swap Budget Processing for \"Field Collection\""}
+{"id":"rename39-76c253d51c7db509-1","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":5,"key":41},"say":"the arrow thing, call it Annual Experiment Log Office"}
+{"id":"rename39-fddc58e53ffb8d7b-5","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":5,"key":42},"say":"yellow one could be Private Theme Preview"}
+{"id":"rename39-976a8ba17ccacbd2-1","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":5,"key":43},"say":"green node → \"Local Luggage Alerts\" thx"}
+{"id":"rename39-574b86b0da8dd6f9-0","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":5,"key":44},"say":"Actually, TealCone should be Study Lab."}
+{"id":"rename39-e63b62cc450a1990-5","parent":"rename39-e63b62cc450a1990","receipt":{"campaign":"renameauthor39","index":5,"key":45},"say":"Could you rename the document to Finance Details?"}
+{"id":"rename39-91866f91285c3ca8-3","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":5,"key":46},"say":"BirchRain becomes \"Stock History\"."}
+{"id":"rename39-d0f5245c6c7ba69b-3","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":5,"key":47},"say":"Rename CliffPort to Updated Paper Archive Report."}
+{"id":"rename39-8a23b809cd8052b1-7","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":5,"key":48},"say":"The violet one, can you call it \"Daily Supplier Processing\"?"}
+{"id":"rename39-ab6de0a68ac376a2-1","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":5,"key":49},"say":"Maybe rename the red node to New Passenger Request Archive? If that works."}
+{"id":"rename39-f66493d985ae06b4-0","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":5,"key":50},"say":"Last node: \"Final Style Brief Schedule\""}
+{"id":"rename39-9c4b05ca7bf0c7cb-3","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":5,"key":51},"say":"Change the brown node to Results Review."}
+{"id":"rename39-322d711ff493d380-3","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":5,"key":52},"say":"Rename SageHall to \"Travel Map\"."}
+{"id":"rename39-97e24ed6ce296e07-6","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":5,"key":53},"say":"Oops, SpringArch should read Baggage Information."}
+{"id":"rename39-fb479a55b7f37808-3","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":5,"key":54},"say":"Relabel Route Team as Current Finance Review."}
+{"id":"rename39-c0a06848fecf73c5-4","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":5,"key":55},"say":"And RushDrum, can we make that Editor Notes?"}
+{"id":"rename39-76c253d51c7db509-4","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":5,"key":56},"say":"The callout, let's rename it \"Lab Collection\"."}
+{"id":"rename39-f058b351c4d7cd9c-1","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":5,"key":57},"say":"The ellipse is to be renamed Hotel Status."}
+{"id":"rename39-322d711ff493d380-7","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":5,"key":58},"say":"Could you rename circle to Baggage Records?"}
+{"id":"rename39-97a6ef9fe606ff0f-5","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":5,"key":59},"say":"Fourth node gets the label Colour Brief."}
+{"id":"rename39-befb6803e751a282-7","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":5,"key":60},"say":"The second node should be \"Final Analysis Findings\"."}
+{"id":"rename39-380cad501ff8e3c8-5","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":5,"key":61},"say":"Fourth from the left is \"Order Details\"."}
+{"id":"rename39-195a053d526e3091-6","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":5,"key":62},"say":"Wait, the green one should be City Team."}
+{"id":"rename39-c40be8cd9d74ff3d-6","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":5,"key":63},"say":"Could you change the cyan node's label to Regional Shipping Updates Dashboard?"}
+{"id":"rename39-6e9f6b36fdf38bc0-2","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":5,"key":64},"say":"So the purple one, rename it \"Mobile Ideas\", okay?"}
+{"id":"rename39-941a5296a4fb0d3d-0","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":5,"key":65},"say":"Citation Updates: rename to Layout Library"}
+{"id":"rename39-341d6c25430b1b03-5","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":5,"key":66},"say":"Could you rename Font Concepts to \"Layout Studio\"?"}
+{"id":"rename39-3099f361d9468951-2","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":5,"key":67},"say":"ninth one along, make it \"Shared Cabin Office\""}
+{"id":"rename39-491baa6c2bae76b6-2","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":5,"key":68},"say":"Sample Index should be renamed \"Payment Check\"."}
+{"id":"rename39-6995cf8d0b027670-2","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":5,"key":69},"say":"Could the first node be called Purchase Review?"}
+{"id":"rename39-2debe0d4db4d276f-5","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":5,"key":70},"say":"First one on the left, let's call it \"Journey Office\"."}
+{"id":"rename39-0b16cc7d58bedb2e-6","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":5,"key":71},"say":"rename the violet one to Open Draft Request Details"}
+{"id":"rename39-f66493d985ae06b4-2","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":5,"key":72},"say":"3rd node → \"Colour Request\""}
+{"id":"rename39-9d78054024b85323-0","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":5,"key":73},"say":"Um, maybe the cyan one could be \"Paper Archive\"?"}
+{"id":"rename39-052d00d9f96a619c-3","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":5,"key":74},"say":"Icon Files to Citation Lab"}
+{"id":"rename39-04956324a4903526-7","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":5,"key":75},"say":"Rename square to \"Layout Archive\"."}
+{"id":"rename39-04956324a4903526-4","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":5,"key":76},"say":"LakeBook should just be Content Guide tbh"}
+{"id":"rename39-33f4001164ace05f-1","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":5,"key":77},"say":"The chevron, can we rename that Updated Model Summary?"}
+{"id":"rename39-052d00d9f96a619c-7","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":5,"key":78},"say":"hey, Experiment History → Main Field Meeting"}
+{"id":"rename39-509a4da550edbc5a-6","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":5,"key":79},"say":"Rename the hexagon to Data Group."}
+{"id":"rename39-a7d4171373c42b4e-3","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":5,"key":80},"say":"Cargo Policy to Style Kit, please"}
+{"id":"rename39-9f52b6184bda344b-6","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":5,"key":81},"say":"Correction: HighHawk should be \"Train Details\"."}
+{"id":"rename39-380cad501ff8e3c8-4","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":5,"key":82},"say":"Would you rename the third node to \"Private Report Records Guide\"?"}
+{"id":"rename39-1e2d543016a35f59-5","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":5,"key":83},"say":"call the document Annual Airport Schedule"}
+{"id":"rename39-9f4ff022a2d667fd-1","parent":"rename39-9f4ff022a2d667fd","receipt":{"campaign":"renameauthor39","index":5,"key":84},"say":"I guess the first one should be Store Archive? If you don't mind."}
+{"id":"rename39-2debe0d4db4d276f-3","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":5,"key":85},"say":"Okay, first node, can you make it \"Railway Access\"?"}
+{"id":"rename39-7ec0ba30faf520e6-0","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":5,"key":86},"say":"Could you rename Cargo Review to Experiment Approval?"}
+{"id":"rename39-ee6f3a180739a796-4","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":5,"key":87},"say":"Hmm, perhaps the black node could be renamed Regional Research Access?"}
+{"id":"rename39-c0a06848fecf73c5-3","parent":"rename39-c0a06848fecf73c5","receipt":{"campaign":"renameauthor39","index":5,"key":88},"say":"CottonCrown → \"Feedback Gallery\""}
+{"id":"rename39-6995cf8d0b027670-4","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":5,"key":89},"say":"Maybe rename the second node to Finance Policy?"}
+{"id":"rename39-397d7274885e8f17-5","parent":"rename39-397d7274885e8f17","receipt":{"campaign":"renameauthor39","index":5,"key":90},"say":"Sorry, Price Queue should be Initial Project List."}
+{"id":"rename39-cba90dc952cf37c8-7","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":5,"key":91},"say":"Rename parallelogram to \"Purchase Status\"."}
+{"id":"rename39-04956324a4903526-5","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":5,"key":92},"say":"Could SwiftHill be... Campaign Queue, maybe?"}
+{"id":"rename39-ef427117341846e8-0","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":5,"key":93},"say":"third one's gonna be \"Regional Field Meeting Queue\""}
+{"id":"rename39-ee37f5346bccb424-1","parent":"rename39-ee37f5346bccb424","receipt":{"campaign":"renameauthor39","index":5,"key":94},"say":"Can we rename the terminator to Departure Plan?"}
+{"id":"rename39-f058b351c4d7cd9c-4","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":5,"key":95},"say":"So the square, let's call it Annual Booking Counter Plan."}
+{"id":"rename39-04956324a4903526-0","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":5,"key":96},"say":"Small fix: OrangeDale should read Client Brief."}
+{"id":"rename39-6a0722c0f356c575-3","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":5,"key":97},"say":"Journey Counter → Departure Access"}
+{"id":"rename39-8a23b809cd8052b1-4","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":5,"key":98},"say":"I think the cyan one should maybe be Delivery Updates?"}
+{"id":"rename39-91866f91285c3ca8-4","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":5,"key":99},"say":"Could you change ThornWave to \"Updated Service List\"?"}
+{"id":"rename39-14d7e9f02092058d-7","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":6,"key":0},"say":"Hey, can you rename the grey one to Payment Records?"}
+{"id":"rename39-c40be8cd9d74ff3d-4","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":6,"key":1},"say":"The teal node, call it Finance Check instead."}
+{"id":"rename39-2e3cef62fcd4ca5c-4","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":6,"key":2},"say":"Could you rename the document shape to \"Main Draft Schedule\", please?"}
+{"id":"rename39-ab6de0a68ac376a2-5","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":6,"key":3},"say":"Um, maybe change the orange one to \"Train Review\"?"}
+{"id":"rename39-60730ac6b014a634-6","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":6,"key":4},"say":"FireDeck → Current Workflow Brief"}
+{"id":"rename39-195a053d526e3091-4","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":6,"key":5},"say":"Magenta node: rename to \"Airport Desk\"."}
+{"id":"rename39-91866f91285c3ca8-0","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":6,"key":6},"say":"Rename AzureOrb to Customer Team."}
+{"id":"rename39-741bc6c58cd07e4c-2","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":6,"key":7},"say":"yo, make the rounded one say Report Updates"}
+{"id":"rename39-4f28056a6c3e90e7-5","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":6,"key":8},"say":"can the second node be \"Science Updates\" instead?"}
+{"id":"rename39-b0e5f19deb8a2b41-2","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":6,"key":9},"say":"Database shape: Regional Survey Index"}
+{"id":"rename39-1aeddc67143c70dc-2","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":6,"key":10},"say":"I think the green one should be called \"Regional Font Samples\"... if that's okay?"}
+{"id":"rename39-f66493d985ae06b4-5","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":6,"key":11},"say":"switch the 2nd one's name to Product Research"}
+{"id":"rename39-befb6803e751a282-2","parent":"rename39-befb6803e751a282","receipt":{"campaign":"renameauthor39","index":6,"key":12},"say":"Oops, the second node should read \"Data Report\"."}
+{"id":"rename39-97e24ed6ce296e07-3","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":6,"key":13},"say":"HillBridge: rename to \"Final Border Check Archive\""}
+{"id":"rename39-941a5296a4fb0d3d-3","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":6,"key":14},"say":"Rename Cabin Desk to Private Project Library."}
+{"id":"rename39-976a8ba17ccacbd2-2","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":6,"key":15},"say":"change the orange one to Visa Policy pls"}
+{"id":"rename39-1a4bb013f5bf02fc-0","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":6,"key":16},"say":"Relabel HollyCabin as \"Weekly Lab Notes\"."}
+{"id":"rename39-509a4da550edbc5a-5","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":6,"key":17},"say":"The cross shape should be renamed Project Meeting."}
+{"id":"rename39-1e2d543016a35f59-0","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":6,"key":18},"say":"Okay, the shield one — let's call it \"Trip Map\"."}
+{"id":"rename39-0aed8716627e668b-0","parent":"rename39-0aed8716627e668b","receipt":{"campaign":"renameauthor39","index":6,"key":19},"say":"hey, rename FernRain to Airport Pass"}
+{"id":"rename39-380cad501ff8e3c8-7","parent":"rename39-380cad501ff8e3c8","receipt":{"campaign":"renameauthor39","index":6,"key":20},"say":"Would you mind renaming the fifth node to Customer Approval?"}
+{"id":"rename39-b4de33b0bae86407-4","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":6,"key":21},"say":"Can we rename IronPass to Passenger Confirmation?"}
+{"id":"rename39-8f3f84eddd053bd0-3","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":6,"key":22},"say":"Pink node → Payment Approval"}
+{"id":"rename39-3099f361d9468951-5","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":6,"key":23},"say":"Maybe rename the last one, the tenth, to Luggage List?"}
+{"id":"rename39-322d711ff493d380-4","parent":"rename39-322d711ff493d380","receipt":{"campaign":"renameauthor39","index":6,"key":24},"say":"AmberTree: \"Updated Visa Map\""}
+{"id":"rename39-a1c4412747364eda-4","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":6,"key":25},"say":"LoneWing should be renamed Icon Kit."}
+{"id":"rename39-4bf4105404871d7b-6","parent":"rename39-4bf4105404871d7b","receipt":{"campaign":"renameauthor39","index":6,"key":26},"say":"Rename Purchase Audit to \"Logo Ideas\"."}
+{"id":"rename39-abcabb75930425d1-2","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":6,"key":27},"say":"Change the circle's label to \"Inventory Search\"."}
+{"id":"rename39-ec7f2c68c87a68c5-6","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":6,"key":28},"say":"Rename the yellow node to Local Design Kit Team."}
+{"id":"rename39-574b86b0da8dd6f9-6","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":6,"key":29},"say":"FireField to Monthly Science Log Schedule"}
+{"id":"rename39-a7d4171373c42b4e-0","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":6,"key":30},"say":"Actually, Luggage Map should be Daily Layout List Board."}
+{"id":"rename39-2e3cef62fcd4ca5c-2","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":6,"key":31},"say":"Correction: the circle needs to be \"Draft List\"."}
+{"id":"rename39-d0f5245c6c7ba69b-4","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":6,"key":32},"say":"FireBoat gets renamed to \"Sample Updates\"."}
+{"id":"rename39-f884428b34d0f12e-5","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":6,"key":33},"say":"So the cloud shape, can you make that \"Project Files\"?"}
+{"id":"rename39-1dbc16fe4e2cf6df-5","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":6,"key":34},"say":"Change MarbleSong to \"Refund Log\"."}
+{"id":"rename39-fb479a55b7f37808-7","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":6,"key":35},"say":"Wait, Layout Concepts should say Billing Updates instead."}
+{"id":"rename39-ce1883addb78543b-0","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":6,"key":36},"say":"Let's relabel the square one \"Website Options\"."}
+{"id":"rename39-7ec0ba30faf520e6-1","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":6,"key":37},"say":"rename Sales Search to \"Grant Archive\" real quick?"}
+{"id":"rename39-341d6c25430b1b03-6","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":6,"key":38},"say":"Can you change Graphic Sheet to \"Open Draft Samples Overview\"?"}
+{"id":"rename39-acddba14bf31f294-4","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":6,"key":39},"say":"callout one should be Visa Plan"}
+{"id":"rename39-9d78054024b85323-1","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":6,"key":40},"say":"And the grey node, rename it \"Author History\"."}
+{"id":"rename39-71623414bd07f34a-6","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":6,"key":41},"say":"Could the pink node be renamed Price Management?"}
+{"id":"rename39-29e12a4546116a4e-7","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":6,"key":42},"say":"Item Processing should be renamed Finance Summary."}
+{"id":"rename39-91866f91285c3ca8-1","parent":"rename39-91866f91285c3ca8","receipt":{"campaign":"renameauthor39","index":6,"key":43},"say":"Hmm, could TallStation become \"Document Team\"?"}
+{"id":"rename39-b9dce40d9a69b5f6-4","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":6,"key":44},"say":"Uh, maybe rename Service Check to Account Review?"}
+{"id":"rename39-d09a1ea3f2b13ca7-6","parent":"rename39-d09a1ea3f2b13ca7","receipt":{"campaign":"renameauthor39","index":6,"key":45},"say":"Let's rename HiddenField to \"Report Summary\"."}
+{"id":"rename39-574b86b0da8dd6f9-3","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":6,"key":46},"say":"Sorry, CopperPine should actually be \"Project Collection\"."}
+{"id":"rename39-3ab5def7dc56e531-0","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":6,"key":47},"say":"Shuttle Check → \"Supplier List\""}
+{"id":"rename39-195a053d526e3091-0","parent":"rename39-195a053d526e3091","receipt":{"campaign":"renameauthor39","index":6,"key":48},"say":"make the violet one Cabin Service"}
+{"id":"rename39-c40be8cd9d74ff3d-3","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":6,"key":49},"say":"Could you please rename the magenta node to \"Refund Management\"?"}
+{"id":"rename39-76c253d51c7db509-0","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":6,"key":50},"say":"The ellipse is to be renamed \"Results Details\"."}
+{"id":"rename39-fb479a55b7f37808-5","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":6,"key":51},"say":"change Test Details to Product Audit"}
+{"id":"rename39-d0f5245c6c7ba69b-2","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":6,"key":52},"say":"OldVale → Test Index"}
+{"id":"rename39-acddba14bf31f294-1","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":6,"key":53},"say":"Rename the circle to Train Information."}
+{"id":"rename39-a1c4412747364eda-0","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":6,"key":54},"say":"Can StormRock be \"Theme Gallery\" now?"}
+{"id":"rename39-dc889de2a1ea8244-3","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":6,"key":55},"say":"Could you rename Project Selection to \"Weekly Flight Desk Group\"?"}
+{"id":"rename39-b4de33b0bae86407-2","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":6,"key":56},"say":"Rename RoundFlag to Current Platform Plan Guide."}
+{"id":"rename39-9c4b05ca7bf0c7cb-2","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":6,"key":57},"say":"The blue node should be labeled \"Survey Schedule\"."}
+{"id":"rename39-04b813c0a31b3bc0-4","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":6,"key":58},"say":"First node — rename it \"Feedback List\", yeah?"}
+{"id":"rename39-abcabb75930425d1-7","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":6,"key":59},"say":"star one's now Document Log"}
+{"id":"rename39-fb479a55b7f37808-2","parent":"rename39-fb479a55b7f37808","receipt":{"campaign":"renameauthor39","index":6,"key":60},"say":"Let's switch Literature Review to \"Address Updates\"."}
+{"id":"rename39-c40be8cd9d74ff3d-5","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":6,"key":61},"say":"Navy one: \"Shipping Audit\""}
+{"id":"rename39-8a23b809cd8052b1-1","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":6,"key":62},"say":"Could the teal node become Billing History?"}
+{"id":"rename39-389f5d2125433fbe-2","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":6,"key":63},"say":"Fix: LakeWall should read \"Regional Sample Access\"."}
+{"id":"rename39-3a9dd733f82c8f6b-0","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":6,"key":64},"say":"Maybe rename QuietFork to Analysis Findings?"}
+{"id":"rename39-2882e83d7f20b727-0","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":6,"key":65},"say":"Could you rename the third node to Logo Concepts?"}
+{"id":"rename39-ee6f3a180739a796-2","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":6,"key":66},"say":"The red one, call it Field Team."}
+{"id":"rename39-04b813c0a31b3bc0-7","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":6,"key":67},"say":"I guess the sixth node could be Open Graphic Files?"}
+{"id":"rename39-ef427117341846e8-2","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":6,"key":68},"say":"Last one, fifth from left, rename it Sample Summary."}
+{"id":"rename39-ef427117341846e8-1","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":6,"key":69},"say":"No wait, the third one should be \"Experiment Design\"."}
+{"id":"rename39-ef427117341846e8-7","parent":"rename39-ef427117341846e8","receipt":{"campaign":"renameauthor39","index":6,"key":70},"say":"2nd node: Regional Test Collection"}
+{"id":"rename39-ee6f3a180739a796-3","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":6,"key":71},"say":"Correction, green node is Pilot Archive."}
+{"id":"rename39-6b4d432f28992329-6","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":6,"key":72},"say":"swap Item Details to \"Baggage Team\""}
+{"id":"rename39-ee6f3a180739a796-7","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":6,"key":73},"say":"grey → \"Science Collection\""}
+{"id":"rename39-ce1883addb78543b-4","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":6,"key":74},"say":"Actually the document shape should be \"Theme Review\"."}
+{"id":"rename39-d0f5245c6c7ba69b-6","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":6,"key":75},"say":"Rename StoneLink to Annual Draft History."}
+{"id":"rename39-509a4da550edbc5a-2","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":6,"key":76},"say":"make the hexagon say Trial Collection"}
+{"id":"rename39-14d7e9f02092058d-2","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":6,"key":77},"say":"teal one → Purchase Form, thanks"}
+{"id":"rename39-ee6f3a180739a796-5","parent":"rename39-ee6f3a180739a796","receipt":{"campaign":"renameauthor39","index":6,"key":78},"say":"Blue node: Draft Lab"}
+{"id":"rename39-c87454f023de5e32-2","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":6,"key":79},"say":"The first one, rename that Weekly Client Archive."}
+{"id":"rename39-4f28056a6c3e90e7-1","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":6,"key":80},"say":"Could the first node be renamed \"Daily Results Log Summary\"?"}
+{"id":"rename39-9f52b6184bda344b-3","parent":"rename39-9f52b6184bda344b","receipt":{"campaign":"renameauthor39","index":6,"key":81},"say":"OnyxBridge is renamed Passenger Desk."}
+{"id":"rename39-976a8ba17ccacbd2-0","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":6,"key":82},"say":"Oh, the green one should be Route Control."}
+{"id":"rename39-06e1ec9e81cf9853-7","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":6,"key":83},"say":"Rename the third node to \"Guest Office\"."}
+{"id":"rename39-fddc58e53ffb8d7b-4","parent":"rename39-fddc58e53ffb8d7b","receipt":{"campaign":"renameauthor39","index":6,"key":84},"say":"Relabel the pink node Website Notes."}
+{"id":"rename39-04b813c0a31b3bc0-6","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":6,"key":85},"say":"Fourth node from the left, call it Website Plan."}
+{"id":"rename39-d3ddb7322ca4af52-3","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":6,"key":86},"say":"Change BroadShell to \"Budget Status\"."}
+{"id":"rename39-9d78054024b85323-4","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":6,"key":87},"say":"Sorry, the black node should be Monthly Draft Report Queue."}
+{"id":"rename39-976a8ba17ccacbd2-6","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":6,"key":88},"say":"The orange node gets the label \"Cabin Control\"."}
+{"id":"rename39-6995cf8d0b027670-7","parent":"rename39-6995cf8d0b027670","receipt":{"campaign":"renameauthor39","index":6,"key":89},"say":"Fifth node is renamed \"Data Approval\"."}
+{"id":"rename39-e966cde87581b9ce-0","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":6,"key":90},"say":"Can GrandEdge be \"Draft Archive\"?"}
+{"id":"rename39-e966cde87581b9ce-1","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":6,"key":91},"say":"Would you rename OrangeField to Draft Samples?"}
+{"id":"rename39-2e3cef62fcd4ca5c-6","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":6,"key":92},"say":"So the ellipse — make it \"Sample Findings\"."}
+{"id":"rename39-0b16cc7d58bedb2e-0","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":6,"key":93},"say":"Purple: \"Annual Icon Sheet\""}
+{"id":"rename39-7ec0ba30faf520e6-5","parent":"rename39-7ec0ba30faf520e6","receipt":{"campaign":"renameauthor39","index":6,"key":94},"say":"Correction: Inventory Details should be Main Interview Schedule Records."}
+{"id":"rename39-a9dc19fd0f2bf151-7","parent":"rename39-a9dc19fd0f2bf151","receipt":{"campaign":"renameauthor39","index":6,"key":95},"say":"Last node → \"Current Pilot Findings\""}
+{"id":"rename39-f058b351c4d7cd9c-0","parent":"rename39-f058b351c4d7cd9c","receipt":{"campaign":"renameauthor39","index":6,"key":96},"say":"rename the database one \"Hotel Map\" pls"}
+{"id":"rename39-8a23b809cd8052b1-6","parent":"rename39-8a23b809cd8052b1","receipt":{"campaign":"renameauthor39","index":6,"key":97},"say":"Could you rename the gold node to \"Data Team\"?"}
+{"id":"rename39-33f4001164ace05f-0","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":6,"key":98},"say":"And the square, let's make that \"Survey Results\"."}
+{"id":"rename39-2882e83d7f20b727-3","parent":"rename39-2882e83d7f20b727","receipt":{"campaign":"renameauthor39","index":6,"key":99},"say":"2nd node: \"Content Queue\""}
+{"id":"rename39-9c8471336321a897-4","parent":"rename39-9c8471336321a897","receipt":{"campaign":"renameauthor39","index":7,"key":0},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-06e1ec9e81cf9853-1","parent":"rename39-06e1ec9e81cf9853","receipt":{"campaign":"renameauthor39","index":7,"key":1},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-6b4d432f28992329-1","parent":"rename39-6b4d432f28992329","receipt":{"campaign":"renameauthor39","index":7,"key":2},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-0b16cc7d58bedb2e-5","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":7,"key":3},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-0b16cc7d58bedb2e-1","parent":"rename39-0b16cc7d58bedb2e","receipt":{"campaign":"renameauthor39","index":7,"key":4},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-04956324a4903526-3","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":7,"key":5},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-e966cde87581b9ce-4","parent":"rename39-e966cde87581b9ce","receipt":{"campaign":"renameauthor39","index":7,"key":6},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-6e9f6b36fdf38bc0-4","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":7,"key":7},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-1a4bb013f5bf02fc-4","parent":"rename39-1a4bb013f5bf02fc","receipt":{"campaign":"renameauthor39","index":7,"key":8},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-491baa6c2bae76b6-6","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":7,"key":9},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-1dbc16fe4e2cf6df-0","parent":"rename39-1dbc16fe4e2cf6df","receipt":{"campaign":"renameauthor39","index":7,"key":10},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-052d00d9f96a619c-5","parent":"rename39-052d00d9f96a619c","receipt":{"campaign":"renameauthor39","index":7,"key":11},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-441da988a224e567-7","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":7,"key":12},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-941a5296a4fb0d3d-7","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":7,"key":13},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-491baa6c2bae76b6-0","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":7,"key":14},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-6e9f6b36fdf38bc0-3","parent":"rename39-6e9f6b36fdf38bc0","receipt":{"campaign":"renameauthor39","index":7,"key":15},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-f884428b34d0f12e-6","parent":"rename39-f884428b34d0f12e","receipt":{"campaign":"renameauthor39","index":7,"key":16},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-741bc6c58cd07e4c-4","parent":"rename39-741bc6c58cd07e4c","receipt":{"campaign":"renameauthor39","index":7,"key":17},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-4546bdde46b16c48-1","parent":"rename39-4546bdde46b16c48","receipt":{"campaign":"renameauthor39","index":7,"key":18},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-76c253d51c7db509-7","parent":"rename39-76c253d51c7db509","receipt":{"campaign":"renameauthor39","index":7,"key":19},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-14d7e9f02092058d-5","parent":"rename39-14d7e9f02092058d","receipt":{"campaign":"renameauthor39","index":7,"key":20},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-491baa6c2bae76b6-5","parent":"rename39-491baa6c2bae76b6","receipt":{"campaign":"renameauthor39","index":7,"key":21},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-5d2d8ed36fe973a2-1","parent":"rename39-5d2d8ed36fe973a2","receipt":{"campaign":"renameauthor39","index":7,"key":22},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-574b86b0da8dd6f9-4","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":7,"key":23},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-04b813c0a31b3bc0-0","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":7,"key":24},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-2f286b22a6e138e9-3","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":7,"key":25},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-256403e3ad1388e7-1","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":7,"key":26},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-04b813c0a31b3bc0-5","parent":"rename39-04b813c0a31b3bc0","receipt":{"campaign":"renameauthor39","index":7,"key":27},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-4ce6019482e0a5d1-4","parent":"rename39-4ce6019482e0a5d1","receipt":{"campaign":"renameauthor39","index":7,"key":28},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-389f5d2125433fbe-6","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":7,"key":29},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-9d78054024b85323-3","parent":"rename39-9d78054024b85323","receipt":{"campaign":"renameauthor39","index":7,"key":30},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-ade9abc34b650630-5","parent":"rename39-ade9abc34b650630","receipt":{"campaign":"renameauthor39","index":7,"key":31},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-29e12a4546116a4e-0","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":7,"key":32},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-2debe0d4db4d276f-7","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":7,"key":33},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-acddba14bf31f294-2","parent":"rename39-acddba14bf31f294","receipt":{"campaign":"renameauthor39","index":7,"key":34},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-6a0722c0f356c575-4","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":7,"key":35},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-976a8ba17ccacbd2-3","parent":"rename39-976a8ba17ccacbd2","receipt":{"campaign":"renameauthor39","index":7,"key":36},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-ab6de0a68ac376a2-2","parent":"rename39-ab6de0a68ac376a2","receipt":{"campaign":"renameauthor39","index":7,"key":37},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-71e82982badf8da3-3","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":7,"key":38},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-4f28056a6c3e90e7-6","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":7,"key":39},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-b4de33b0bae86407-7","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":7,"key":40},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-29e12a4546116a4e-4","parent":"rename39-29e12a4546116a4e","receipt":{"campaign":"renameauthor39","index":7,"key":41},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-f66493d985ae06b4-1","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":7,"key":42},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-a1c4412747364eda-2","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":7,"key":43},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-872143d5ee4aa68b-2","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":7,"key":44},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-c87454f023de5e32-4","parent":"rename39-c87454f023de5e32","receipt":{"campaign":"renameauthor39","index":7,"key":45},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-d0f5245c6c7ba69b-1","parent":"rename39-d0f5245c6c7ba69b","receipt":{"campaign":"renameauthor39","index":7,"key":46},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-b9dce40d9a69b5f6-7","parent":"rename39-b9dce40d9a69b5f6","receipt":{"campaign":"renameauthor39","index":7,"key":47},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-3a9dd733f82c8f6b-4","parent":"rename39-3a9dd733f82c8f6b","receipt":{"campaign":"renameauthor39","index":7,"key":48},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-574b86b0da8dd6f9-2","parent":"rename39-574b86b0da8dd6f9","receipt":{"campaign":"renameauthor39","index":7,"key":49},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-2e3cef62fcd4ca5c-7","parent":"rename39-2e3cef62fcd4ca5c","receipt":{"campaign":"renameauthor39","index":7,"key":50},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-04956324a4903526-1","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":7,"key":51},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-389f5d2125433fbe-7","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":7,"key":52},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-97a6ef9fe606ff0f-6","parent":"rename39-97a6ef9fe606ff0f","receipt":{"campaign":"renameauthor39","index":7,"key":53},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-1e2d543016a35f59-4","parent":"rename39-1e2d543016a35f59","receipt":{"campaign":"renameauthor39","index":7,"key":54},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-60730ac6b014a634-1","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":7,"key":55},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-3099f361d9468951-1","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":7,"key":56},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-256403e3ad1388e7-3","parent":"rename39-256403e3ad1388e7","receipt":{"campaign":"renameauthor39","index":7,"key":57},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-b0e5f19deb8a2b41-0","parent":"rename39-b0e5f19deb8a2b41","receipt":{"campaign":"renameauthor39","index":7,"key":58},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-872143d5ee4aa68b-5","parent":"rename39-872143d5ee4aa68b","receipt":{"campaign":"renameauthor39","index":7,"key":59},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-6a0722c0f356c575-1","parent":"rename39-6a0722c0f356c575","receipt":{"campaign":"renameauthor39","index":7,"key":60},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-3099f361d9468951-4","parent":"rename39-3099f361d9468951","receipt":{"campaign":"renameauthor39","index":7,"key":61},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-3b24fb9272b8e9a4-4","parent":"rename39-3b24fb9272b8e9a4","receipt":{"campaign":"renameauthor39","index":7,"key":62},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-b4de33b0bae86407-5","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":7,"key":63},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-04956324a4903526-6","parent":"rename39-04956324a4903526","receipt":{"campaign":"renameauthor39","index":7,"key":64},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-e7b8ded01d399310-2","parent":"rename39-e7b8ded01d399310","receipt":{"campaign":"renameauthor39","index":7,"key":65},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-8f3f84eddd053bd0-0","parent":"rename39-8f3f84eddd053bd0","receipt":{"campaign":"renameauthor39","index":7,"key":66},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-ce1883addb78543b-7","parent":"rename39-ce1883addb78543b","receipt":{"campaign":"renameauthor39","index":7,"key":67},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-441da988a224e567-0","parent":"rename39-441da988a224e567","receipt":{"campaign":"renameauthor39","index":7,"key":68},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-2f286b22a6e138e9-5","parent":"rename39-2f286b22a6e138e9","receipt":{"campaign":"renameauthor39","index":7,"key":69},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-e1a4526c7812204b-1","parent":"rename39-e1a4526c7812204b","receipt":{"campaign":"renameauthor39","index":7,"key":70},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-71e82982badf8da3-5","parent":"rename39-71e82982badf8da3","receipt":{"campaign":"renameauthor39","index":7,"key":71},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-1aeddc67143c70dc-0","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":7,"key":72},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-1186e2cd62533c72-1","parent":"rename39-1186e2cd62533c72","receipt":{"campaign":"renameauthor39","index":7,"key":73},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-97e24ed6ce296e07-5","parent":"rename39-97e24ed6ce296e07","receipt":{"campaign":"renameauthor39","index":7,"key":74},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-341d6c25430b1b03-1","parent":"rename39-341d6c25430b1b03","receipt":{"campaign":"renameauthor39","index":7,"key":75},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-a7d4171373c42b4e-5","parent":"rename39-a7d4171373c42b4e","receipt":{"campaign":"renameauthor39","index":7,"key":76},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-cba90dc952cf37c8-5","parent":"rename39-cba90dc952cf37c8","receipt":{"campaign":"renameauthor39","index":7,"key":77},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-71623414bd07f34a-4","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":7,"key":78},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-509a4da550edbc5a-0","parent":"rename39-509a4da550edbc5a","receipt":{"campaign":"renameauthor39","index":7,"key":79},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-ec7f2c68c87a68c5-4","parent":"rename39-ec7f2c68c87a68c5","receipt":{"campaign":"renameauthor39","index":7,"key":80},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-a1c4412747364eda-6","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":7,"key":81},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-9c4b05ca7bf0c7cb-6","parent":"rename39-9c4b05ca7bf0c7cb","receipt":{"campaign":"renameauthor39","index":7,"key":82},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-9c7277803d5a8e78-3","parent":"rename39-9c7277803d5a8e78","receipt":{"campaign":"renameauthor39","index":7,"key":83},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-2debe0d4db4d276f-1","parent":"rename39-2debe0d4db4d276f","receipt":{"campaign":"renameauthor39","index":7,"key":84},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-33f4001164ace05f-3","parent":"rename39-33f4001164ace05f","receipt":{"campaign":"renameauthor39","index":7,"key":85},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-389f5d2125433fbe-0","parent":"rename39-389f5d2125433fbe","receipt":{"campaign":"renameauthor39","index":7,"key":86},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-71623414bd07f34a-3","parent":"rename39-71623414bd07f34a","receipt":{"campaign":"renameauthor39","index":7,"key":87},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-d3ddb7322ca4af52-0","parent":"rename39-d3ddb7322ca4af52","receipt":{"campaign":"renameauthor39","index":7,"key":88},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-a1c4412747364eda-3","parent":"rename39-a1c4412747364eda","receipt":{"campaign":"renameauthor39","index":7,"key":89},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-1aeddc67143c70dc-3","parent":"rename39-1aeddc67143c70dc","receipt":{"campaign":"renameauthor39","index":7,"key":90},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-dc889de2a1ea8244-0","parent":"rename39-dc889de2a1ea8244","receipt":{"campaign":"renameauthor39","index":7,"key":91},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-b4de33b0bae86407-6","parent":"rename39-b4de33b0bae86407","receipt":{"campaign":"renameauthor39","index":7,"key":92},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-abcabb75930425d1-3","parent":"rename39-abcabb75930425d1","receipt":{"campaign":"renameauthor39","index":7,"key":93},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-60730ac6b014a634-3","parent":"rename39-60730ac6b014a634","receipt":{"campaign":"renameauthor39","index":7,"key":94},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-c40be8cd9d74ff3d-7","parent":"rename39-c40be8cd9d74ff3d","receipt":{"campaign":"renameauthor39","index":7,"key":95},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-f66493d985ae06b4-4","parent":"rename39-f66493d985ae06b4","receipt":{"campaign":"renameauthor39","index":7,"key":96},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-3ab5def7dc56e531-7","parent":"rename39-3ab5def7dc56e531","receipt":{"campaign":"renameauthor39","index":7,"key":97},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-941a5296a4fb0d3d-5","parent":"rename39-941a5296a4fb0d3d","receipt":{"campaign":"renameauthor39","index":7,"key":98},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
+{"id":"rename39-4f28056a6c3e90e7-2","parent":"rename39-4f28056a6c3e90e7","receipt":{"campaign":"renameauthor39","index":7,"key":99},"error":"The expression evaluated to a falsy value:\n\n  assert(result.model&&!is_error&&result.code===0&&num_turns===1)\n"}
