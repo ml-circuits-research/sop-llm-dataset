@@ -1,0 +1,5 @@
+@tool.draw-connect core.type of=tool.draw-connect extends=tool.call closed=true
+@tool.draw-connect.from core.slot of=tool.draw-connect key=from kind=ref to=vm.value required=true present=true
+@tool.draw-connect.from.accepts tool.param twire="tool.draw-connect" key="from" position=1 accepts=wire
+@tool.draw-connect.to core.slot of=tool.draw-connect key=to kind=ref to=vm.value required=true present=true
+@tool.draw-connect.to.accepts tool.param twire="tool.draw-connect" key="to" position=2 accepts=wire

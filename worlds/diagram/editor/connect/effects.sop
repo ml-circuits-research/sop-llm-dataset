@@ -1,0 +1,1 @@
+@out.connect state.effect call="tool.draw-connect" must="draw.revision" must="draw.edge" must="draw.result" may="draw.focus" many="draw.view" writes="document"
