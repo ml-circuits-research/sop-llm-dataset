@@ -1,0 +1,6 @@
+{"id":"brief-001","visitor":"adaptive-data-005","completed":false,"rejection":{"index":12,"reason":"Correction rejected: withdrawalUnconfirmed"},"planned":12,"acceptedTurns":11,"hash":"6e1886a2be0620d2a902b23d55b46816ed14d98b09068c18e9013fe36db4ebae"}
+{"id":"brief-002","visitor":"adaptive-data-014","completed":false,"rejection":{"index":14,"reason":"Correction rejected: replacementUnknown"},"planned":14,"acceptedTurns":13,"hash":"2090521991adef7bf65299f979f8c87796d1a2ebde743d993ac6915924ec69a5"}
+{"id":"brief-003","visitor":"adaptive-data-040","completed":true,"planned":10,"acceptedTurns":10,"hash":"22011f17de1d195410cdd225bdebff11a417c352b4235217155fc7594c8f44e1"}
+{"id":"brief-004","visitor":"adaptive-data-059","completed":false,"rejection":{"index":19,"reason":"Correction rejected: withdrawalUnconfirmed"},"planned":19,"acceptedTurns":18,"hash":"6e3fa6a057e6d712a00770922352900c4bdf56abca3c05a3368515a320b3dacf"}
+{"id":"brief-005","visitor":"adaptive-data-093","completed":true,"planned":24,"acceptedTurns":24,"hash":"1210c860ad20f3e5b4d3c05836f952bcb698eee99acf24d77b07cf918a00169d"}
+{"id":"brief-006","visitor":"adaptive-data-215","completed":true,"planned":52,"acceptedTurns":52,"hash":"ba19f6f5c3efa17fdd3d8efb617d0d4b1e98e8a82d9938c28bc4b1767511be2a"}

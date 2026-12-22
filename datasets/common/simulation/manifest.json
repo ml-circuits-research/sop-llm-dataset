@@ -165,7 +165,7 @@
       "confirmation": "job-4e1b5890ea75"
     }
   },
-  "meterUSD": 10.494964000000001,
+  "meterUSD": 11.029682000000001,
   "jobs": {
     "job-136da51bf6c5": {
       "model": "claude-opus-5-5",
@@ -364,6 +364,50 @@
       "inTokens": 139639,
       "outTokens": 3048,
       "usd": 0.304069
+    },
+    "job-3d523c63a2aa": {
+      "model": "gpt-6.2-sol",
+      "role": "training correction withdrawal",
+      "state": "completed",
+      "requests": 7,
+      "ok": 7,
+      "errors": 0,
+      "inTokens": 14996,
+      "outTokens": 90,
+      "usd": 0.030892
+    },
+    "job-93557c702f31": {
+      "model": "gpt-6.2-sol",
+      "role": "training correction replacement",
+      "state": "completed",
+      "requests": 7,
+      "ok": 7,
+      "errors": 0,
+      "inTokens": 2934,
+      "outTokens": 169,
+      "usd": 0.007558
+    },
+    "job-7d3eabbbf09c": {
+      "model": "claude-opus-5-5",
+      "role": "visitor and drawing intent",
+      "state": "completed",
+      "requests": 131,
+      "ok": 131,
+      "errors": 0,
+      "inTokens": 641944,
+      "outTokens": 28410,
+      "usd": 0
+    },
+    "job-324f444f20c8": {
+      "model": "gpt-6.2-sol",
+      "role": "training rater",
+      "state": "completed",
+      "requests": 73,
+      "ok": 73,
+      "errors": 0,
+      "inTokens": 224984,
+      "outTokens": 4630,
+      "usd": 0.496268
     },
     "job-e129904318ff": {
       "model": "gpt-6.2-sol",
@@ -674,6 +718,41 @@
       "jobs": {
         "author": "job-ee80aab3dfaf",
         "rater": "job-a140b12bed01"
+      }
+    },
+    "live-v6": {
+      "purpose": "joint visitor pilot",
+      "split": "train",
+      "modelDecisions": false,
+      "sessions": 6,
+      "accepted": 3,
+      "files": {
+        "attempts.jsonl": "724a40801f9aa2f8c4d8c1947111907c1b33c01feb4085621eb4d0b375c40acb",
+        "brief-001.json.gz": "34af477ceaa9b3ec64d21038575c6902f7c06498499509782b03d01f6608ec3f",
+        "brief-002.json.gz": "d465a5cc10fafe6d8a715d528114362bbceeccaa460bb9da87f06f5ee86cd0b3",
+        "brief-003.json.gz": "757d956eaff9e05943e8a8890fbae718c2dc83415f82041d76f5679d9fd5bf1e",
+        "brief-004.json.gz": "6b174db9aa6c414dc06d5c6537f1ea19e3005e25f5cb8aae2ddb27be2679f8bd",
+        "brief-005.json.gz": "f2957f87048f00f33d57f323cb61876467e07e8f6d77c4ba45668c55b4caf81c",
+        "brief-006.json.gz": "fd42f8ff7278a3a9ca4da50df819f51418283e839bd1ca62c31e5cc99b34d164",
+        "job-324f444f20c8.json": "c712de10f3bec4fc9b100baa00b3174bf31257bea296b8af336b25b057a50efc",
+        "job-324f444f20c8.jsonl": "f640fd0b071e4dd039802411660d4545141a16dcb8c0d154d38095e80b47b0e3",
+        "job-3d523c63a2aa.json": "8e679e334ced94dec486a09dd67bb399de823255a11a8dfaed61116ee5920416",
+        "job-3d523c63a2aa.jsonl": "3ca07f25b570f6aa4ee67362af7e5d37cd4817aac21f0c4465d006f81adc071b",
+        "job-7d3eabbbf09c.author.jsonl": "9ee47b1eeb7c892c230b62c331fd3ab9b9fdae0ca643b89b27c6959937d18a08",
+        "job-93557c702f31.json": "3dce1c61191dd7fe43e3b6942d7aee428d1552ae1d868a221c7c3be55ee09722",
+        "job-93557c702f31.jsonl": "e9ee241de34d604b7471c854fea322cbe3fe0b5f01d0d11062d979a3f40ae952",
+        "jobs.json": "31e1ef87088ffaa336c92db628de5e258cd46b96bbea91594f7b0f56572b667f",
+        "manifest.json": "b178aa788f637a4efb232dd51cb8497c2cff52460c3008311c6af9866afd52d6",
+        "records.jsonl.gz": "6a529f70b45f470d93fef41b9e8be9d6ac5adad02334026c4aefc56cafdb3260",
+        "requests.jsonl": "ac8fe1ebc11efd47e680f967158f3a0e7dd6a9a9eaf9a524c2f9c61dca97c1e0"
+      },
+      "jobs": {
+        "author": "job-7d3eabbbf09c",
+        "rater": "job-324f444f20c8",
+        "corrections": {
+          "withdrawal": "job-3d523c63a2aa",
+          "replacement": "job-93557c702f31"
+        }
       }
     },
     "mixed-v1": {

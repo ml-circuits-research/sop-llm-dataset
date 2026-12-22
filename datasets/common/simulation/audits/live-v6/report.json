@@ -1,0 +1,445 @@
+{
+  "cohort": "live-v6",
+  "split": "train",
+  "policyDecisions": false,
+  "writer": "claude-opus-5-5",
+  "author": "job-7d3eabbbf09c",
+  "reader": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+  "sol": "gpt-6.2-sol",
+  "jobs": {
+    "ratings": "job-324f444f20c8",
+    "withdrawal": "job-3d523c63a2aa",
+    "replacement": "job-93557c702f31"
+  },
+  "files": {
+    "live6/index.mjs": "d7b198af17538ef248ea756f6becf1a9e0ee98fd8f0c53b3adfa51f384bd05d7",
+    "live6/judgments.mjs": "930b408f4a658a4d2faeab5a010ed7f57d652de5e4b41483b499dd9910c84b34",
+    "writer-json.mjs": "68d62ee459b3b0bc8cff36666c663619a15a5c344608fa84bacc69568fc0f9de",
+    "live.mjs": "3b6c281ae8b95265c14b78bd7b32249e8e833491639ca39274651d54ef4233d4",
+    "brief.mjs": "c2f328f7a2a466ae514ff2b584c32f86e933afb40f8706c8427cb725ff0a7be4",
+    "character.mjs": "048d0765956f71984e1087f18dbae6caeb4865989368b23c722b6e74fa32ab3e",
+    "record.mjs": "2871d794d78a918cbf1755508b0c531879d38e8cc453d1c1a87fdfea1fa9f19f",
+    "../interview/observations.mjs": "025980f888f9b52602755c8f5da1e0eae1ea41960a62ffb4ccccd03bc2cfa01a",
+    "../interview/briefs.mjs": "0959d1134ecc9882bd7468a98dc05a261e4c5d63c4a8cbef9d615bde9976f6a7",
+    "../interview/opus.mjs": "ce2828fff43812c65ce349d1324b390d07b41e7ba6a6088405aa23389a092711",
+    "../interview/sol.mjs": "600a0aaa0e2fbbff77bb6583b069d3189891e50bdb5a72eeaf5b0f40dee4eb76"
+  },
+  "rawSHA256": {
+    "attempts.jsonl": "724a40801f9aa2f8c4d8c1947111907c1b33c01feb4085621eb4d0b375c40acb",
+    "brief-001.json.gz": "34af477ceaa9b3ec64d21038575c6902f7c06498499509782b03d01f6608ec3f",
+    "brief-002.json.gz": "d465a5cc10fafe6d8a715d528114362bbceeccaa460bb9da87f06f5ee86cd0b3",
+    "brief-003.json.gz": "757d956eaff9e05943e8a8890fbae718c2dc83415f82041d76f5679d9fd5bf1e",
+    "brief-004.json.gz": "6b174db9aa6c414dc06d5c6537f1ea19e3005e25f5cb8aae2ddb27be2679f8bd",
+    "brief-005.json.gz": "f2957f87048f00f33d57f323cb61876467e07e8f6d77c4ba45668c55b4caf81c",
+    "brief-006.json.gz": "fd42f8ff7278a3a9ca4da50df819f51418283e839bd1ca62c31e5cc99b34d164",
+    "job-324f444f20c8.json": "c712de10f3bec4fc9b100baa00b3174bf31257bea296b8af336b25b057a50efc",
+    "job-324f444f20c8.jsonl": "f640fd0b071e4dd039802411660d4545141a16dcb8c0d154d38095e80b47b0e3",
+    "job-3d523c63a2aa.json": "8e679e334ced94dec486a09dd67bb399de823255a11a8dfaed61116ee5920416",
+    "job-3d523c63a2aa.jsonl": "3ca07f25b570f6aa4ee67362af7e5d37cd4817aac21f0c4465d006f81adc071b",
+    "job-7d3eabbbf09c.author.jsonl": "9ee47b1eeb7c892c230b62c331fd3ab9b9fdae0ca643b89b27c6959937d18a08",
+    "job-93557c702f31.json": "3dce1c61191dd7fe43e3b6942d7aee428d1552ae1d868a221c7c3be55ee09722",
+    "job-93557c702f31.jsonl": "e9ee241de34d604b7471c854fea322cbe3fe0b5f01d0d11062d979a3f40ae952",
+    "jobs.json": "31e1ef87088ffaa336c92db628de5e258cd46b96bbea91594f7b0f56572b667f",
+    "manifest.json": "b178aa788f637a4efb232dd51cb8497c2cff52460c3008311c6af9866afd52d6",
+    "records.jsonl.gz": "6a529f70b45f470d93fef41b9e8be9d6ac5adad02334026c4aefc56cafdb3260",
+    "requests.jsonl": "ac8fe1ebc11efd47e680f967158f3a0e7dd6a9a9eaf9a524c2f9c61dca97c1e0"
+  },
+  "logs": {
+    "requests": 131,
+    "authors": 131,
+    "ratings": 73,
+    "withdrawal": 7,
+    "replacement": 7
+  },
+  "planned": 131,
+  "unattempted": 0,
+  "attempts": [
+    {
+      "id": "brief-001",
+      "visitor": "adaptive-data-005",
+      "completed": false,
+      "rejection": {
+        "index": 12,
+        "reason": "Correction rejected: withdrawalUnconfirmed"
+      },
+      "planned": 12,
+      "acceptedTurns": 11,
+      "hash": "6e1886a2be0620d2a902b23d55b46816ed14d98b09068c18e9013fe36db4ebae"
+    },
+    {
+      "id": "brief-002",
+      "visitor": "adaptive-data-014",
+      "completed": false,
+      "rejection": {
+        "index": 14,
+        "reason": "Correction rejected: replacementUnknown"
+      },
+      "planned": 14,
+      "acceptedTurns": 13,
+      "hash": "2090521991adef7bf65299f979f8c87796d1a2ebde743d993ac6915924ec69a5"
+    },
+    {
+      "id": "brief-003",
+      "visitor": "adaptive-data-040",
+      "completed": true,
+      "planned": 10,
+      "acceptedTurns": 10,
+      "hash": "22011f17de1d195410cdd225bdebff11a417c352b4235217155fc7594c8f44e1"
+    },
+    {
+      "id": "brief-004",
+      "visitor": "adaptive-data-059",
+      "completed": false,
+      "rejection": {
+        "index": 19,
+        "reason": "Correction rejected: withdrawalUnconfirmed"
+      },
+      "planned": 19,
+      "acceptedTurns": 18,
+      "hash": "6e3fa6a057e6d712a00770922352900c4bdf56abca3c05a3368515a320b3dacf"
+    },
+    {
+      "id": "brief-005",
+      "visitor": "adaptive-data-093",
+      "completed": true,
+      "planned": 24,
+      "acceptedTurns": 24,
+      "hash": "1210c860ad20f3e5b4d3c05836f952bcb698eee99acf24d77b07cf918a00169d"
+    },
+    {
+      "id": "brief-006",
+      "visitor": "adaptive-data-215",
+      "completed": true,
+      "planned": 52,
+      "acceptedTurns": 52,
+      "hash": "ba19f6f5c3efa17fdd3d8efb617d0d4b1e98e8a82d9938c28bc4b1767511be2a"
+    }
+  ],
+  "completed": 3,
+  "allAttempts": {
+    "counts": {
+      "turns": 131,
+      "proposals": 138,
+      "disagree": 21,
+      "retained": 106,
+      "withdrawn": 4,
+      "active": 102
+    },
+    "directions": {
+      "asked": {
+        "low": 38,
+        "high": 25
+      },
+      "proposals": {
+        "low": 29,
+        "high": 109
+      },
+      "retained": {
+        "low": 26,
+        "high": 80
+      },
+      "active": {
+        "low": 25,
+        "high": 77
+      },
+      "asked.retained": {
+        "low": 23,
+        "high": 23
+      }
+    },
+    "openRatings": {
+      "asked": {
+        "proposed": 52,
+        "disagree": 3
+      },
+      "other": {
+        "proposed": 86,
+        "disagree": 18
+      }
+    },
+    "rejected": {
+      "disagree": 21,
+      "missingExactWire": 1,
+      "replacementUnknown": 1,
+      "withdrawalUnconfirmed": 2
+    }
+  },
+  "allCommitted": {
+    "counts": {
+      "turns": 128,
+      "proposals": 127,
+      "disagree": 21,
+      "retained": 106,
+      "withdrawn": 4,
+      "active": 102
+    },
+    "directions": {
+      "asked": {
+        "low": 36,
+        "high": 24
+      },
+      "proposals": {
+        "low": 26,
+        "high": 101
+      },
+      "retained": {
+        "low": 26,
+        "high": 80
+      },
+      "active": {
+        "low": 25,
+        "high": 77
+      },
+      "asked.retained": {
+        "low": 23,
+        "high": 23
+      }
+    },
+    "openRatings": {
+      "asked": {
+        "proposed": 49,
+        "disagree": 3
+      },
+      "other": {
+        "proposed": 78,
+        "disagree": 18
+      }
+    },
+    "rejected": {
+      "disagree": 21,
+      "missingExactWire": 1
+    }
+  },
+  "complete": {
+    "counts": {
+      "turns": 86,
+      "proposals": 86,
+      "disagree": 15,
+      "retained": 71,
+      "withdrawn": 4,
+      "active": 67
+    },
+    "directions": {
+      "asked": {
+        "low": 27,
+        "high": 15
+      },
+      "proposals": {
+        "low": 21,
+        "high": 65
+      },
+      "retained": {
+        "low": 21,
+        "high": 50
+      },
+      "active": {
+        "low": 20,
+        "high": 47
+      },
+      "asked.retained": {
+        "low": 19,
+        "high": 14
+      }
+    },
+    "openRatings": {
+      "asked": {
+        "proposed": 34,
+        "disagree": 1
+      },
+      "other": {
+        "proposed": 52,
+        "disagree": 14
+      }
+    },
+    "rejected": {
+      "disagree": 15,
+      "missingExactWire": 1
+    }
+  },
+  "discardedPrefixes": {
+    "counts": {
+      "turns": 42,
+      "proposals": 41,
+      "disagree": 6,
+      "retained": 35,
+      "withdrawn": 0,
+      "active": 35
+    },
+    "directions": {
+      "asked": {
+        "low": 9,
+        "high": 9
+      },
+      "proposals": {
+        "low": 5,
+        "high": 36
+      },
+      "retained": {
+        "low": 5,
+        "high": 30
+      },
+      "active": {
+        "low": 5,
+        "high": 30
+      },
+      "asked.retained": {
+        "low": 4,
+        "high": 9
+      }
+    },
+    "openRatings": {
+      "asked": {
+        "proposed": 15,
+        "disagree": 2
+      },
+      "other": {
+        "proposed": 26,
+        "disagree": 4
+      }
+    },
+    "rejected": {
+      "disagree": 6
+    }
+  },
+  "corrections": {
+    "planned": 7,
+    "reached": 7,
+    "rated": 7,
+    "older": 7,
+    "otherAxis": 7,
+    "mismatches": 0,
+    "committed": 4,
+    "rejected": {
+      "withdrawalUnconfirmed": 2,
+      "replacementUnknown": 1
+    },
+    "details": [
+      {
+        "id": "brief-001",
+        "turn": 12,
+        "target": "profile.observation.3.2",
+        "axis": "reasoning",
+        "originalTurn": 3,
+        "older": true,
+        "otherAxis": true,
+        "priorScore": 1,
+        "confirmed": false,
+        "replacement": 1,
+        "sheet": 1,
+        "mismatch": false,
+        "accepted": false,
+        "committed": false,
+        "reason": "withdrawalUnconfirmed",
+        "discardedOpenScores": 2
+      },
+      {
+        "id": "brief-002",
+        "turn": 14,
+        "target": "profile.observation.10.2",
+        "axis": "nature",
+        "originalTurn": 10,
+        "older": true,
+        "otherAxis": true,
+        "priorScore": 4,
+        "confirmed": true,
+        "replacement": null,
+        "sheet": 4,
+        "mismatch": false,
+        "accepted": false,
+        "committed": false,
+        "reason": "replacementUnknown",
+        "discardedOpenScores": 2
+      },
+      {
+        "id": "brief-003",
+        "turn": 10,
+        "target": "profile.observation.4.1",
+        "axis": "money",
+        "originalTurn": 4,
+        "older": true,
+        "otherAxis": true,
+        "priorScore": 2,
+        "confirmed": true,
+        "replacement": 2,
+        "sheet": 1,
+        "mismatch": false,
+        "accepted": true,
+        "committed": true,
+        "reason": null,
+        "discardedOpenScores": 0
+      },
+      {
+        "id": "brief-004",
+        "turn": 19,
+        "target": "profile.observation.8.3",
+        "axis": "execute",
+        "originalTurn": 8,
+        "older": true,
+        "otherAxis": true,
+        "priorScore": 4,
+        "confirmed": false,
+        "replacement": 5,
+        "sheet": 5,
+        "mismatch": false,
+        "accepted": false,
+        "committed": false,
+        "reason": "withdrawalUnconfirmed",
+        "discardedOpenScores": 7
+      },
+      {
+        "id": "brief-005",
+        "turn": 19,
+        "target": "profile.observation.11.2",
+        "axis": "practical",
+        "originalTurn": 11,
+        "older": true,
+        "otherAxis": true,
+        "priorScore": 4,
+        "confirmed": true,
+        "replacement": 5,
+        "sheet": 5,
+        "mismatch": false,
+        "accepted": true,
+        "committed": true,
+        "reason": null,
+        "discardedOpenScores": 0
+      },
+      {
+        "id": "brief-006",
+        "turn": 26,
+        "target": "profile.observation.6.2",
+        "axis": "inquiry",
+        "originalTurn": 6,
+        "older": true,
+        "otherAxis": true,
+        "priorScore": 4,
+        "confirmed": true,
+        "replacement": 4,
+        "sheet": 4,
+        "mismatch": false,
+        "accepted": true,
+        "committed": true,
+        "reason": null,
+        "discardedOpenScores": 0
+      },
+      {
+        "id": "brief-006",
+        "turn": 50,
+        "target": "profile.observation.24.3",
+        "axis": "security",
+        "originalTurn": 24,
+        "older": true,
+        "otherAxis": true,
+        "priorScore": 4,
+        "confirmed": true,
+        "replacement": 4,
+        "sheet": 4,
+        "mismatch": false,
+        "accepted": true,
+        "committed": true,
+        "reason": null,
+        "discardedOpenScores": 0
+      }
+    ]
+  }
+}
