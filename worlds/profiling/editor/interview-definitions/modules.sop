@@ -1,0 +1,1 @@
+@module.interview-definitions core.module name=interview-definitions imports=interview imports=vm exports=profile.pole-reading

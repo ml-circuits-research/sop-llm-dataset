@@ -1,0 +1,1 @@
+@module.interview-history core.module name=interview-history imports=interview imports=vm exports=profile.past-reading

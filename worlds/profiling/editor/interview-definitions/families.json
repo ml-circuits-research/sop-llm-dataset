@@ -1,0 +1,7 @@
+{
+  "profile": {
+    "purpose": "In the offline memory experiment, link public example readings to the declared dimension and pole.",
+    "alternatives": "The control omits the reference examples. The experiment never matches user words or emits a score from a definition.",
+    "owners": ["interview-definitions"]
+  }
+}

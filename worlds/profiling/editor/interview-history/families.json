@@ -1,0 +1,7 @@
+{
+  "profile": {
+    "purpose": "Mark an archived question reading in the isolated history experiment without changing the set of selectable questions.",
+    "alternatives": "The control uses the original open-reading type even on closed exchanges. Answer wires still describe closure in either condition.",
+    "owners": ["interview-history"]
+  }
+}
