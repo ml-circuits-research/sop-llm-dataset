@@ -1,0 +1,15 @@
+# Claude Code diagram training supplements
+
+Training only, with complete histories kept together. Opus ran via the installed Claude Code agent through an explicit pworker job. Its prompt was a packet of fictional diagrams without tool names, program or final label. The separate pworker SOL job received the original board and user messages. It could see the preceding actual response when present. It could never see the requested goal. No VSS prediction is being graded in these numbers.
+
+| Cohort | Planned final requests | Exact independently executed scenes | Admitted | Distinct final texts | rVSS shapes |
+|---|---:|---:|---:|---:|---:|
+| [Previously failed author calls](retry/manifest.json) | 72 | 72 | 71 | 59 | 55 |
+| [Two histories and one common follow-up](memory/manifest.json) | 384 | 384 | 384 | 181 | 81 |
+| [One or two changes](multiple/manifest.json) | 960 | 958 | 957 | 957 | 634 |
+
+The retry reuses failed training seeds. Never replace the original attempt or add the retry to an already measured fit. Memory includes 192 pairs on 192 different starting diagrams. Both branches must pass independently. Their shared final message deliberately hides which object is meant without history. A pair can still be solved using an earlier visitor mention alone. The multiple cohort has 670 accepted two-edit and 287 accepted single-edit requests. One request was unsupported by the checker, one produced a different board, and one had no usable rVSS input. Author and checker agreement can overstate how well the request resembles ordinary use.
+
+Each manifest retains the pworker checker identity, Claude model, total measured submission times, per-admission costs and hashes. The times sum concurrent requests and include waiting. The retry does not incur the original diagram generation cost a second time. A structural shape masks literal and atomic values in the final rVSS reading. Raw author messages are in inputs.jsonl and part files. The blind prompts and returns are in jobs. The JSONL files verification and accepted contain every final decision and the admitted training subset. Earlier user messages, their syntax, prior calls, tool replies and board snapshots are in the history of each admitted follow-up.
+
+[pworker author command](https://github.com/ml-circuits-research/wireVM-webmeet/tree/main/tools/simulation/backward31) · [Execution IDs](https://github.com/ml-circuits-research/wireVM-webmeet/blob/main/tests/lineage/simulation/backward31/subscriptions.json)
