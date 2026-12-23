@@ -1,0 +1,24 @@
+{
+  "split": "train",
+  "plans": "6ff80c3373695264f04c542b4f31abcf88f46ffaf592c3e4b444ee78f61da9a1",
+  "index": "39d6742c14d725aee5c243efcc53dc6a0db5c245b998c8175592291d14469ec5",
+  "order": "3eda3d30ec6485b2ad027cf973a19f15800d8c23164582fc68a6f9e15d473b0d",
+  "script": "6106db6874d75ec3a769a6c82ff8bb74946f8cf31282c3e0c11b80dd90a86614",
+  "manifest": "b0d7e61bcd4ecf5885b53eeb606c91c3c05861771f5620a604896b7553359809",
+  "counts": {
+    "opussketch127": 32,
+    "sonnetsketch127": 32,
+    "haikusketch127": 32
+  },
+  "n": 9600,
+  "files": {
+    "assignments.jsonl": "567ba8fd1b3e944d02c3bc1d98110f5790eb38417aad3ef904b1b22dd87b954b",
+    "order.jsonl": "4854ac760646a34574df0ecbafc86a6e156bac937b3deb1262a42efeb215ec04",
+    "opussketch127/inputs.jsonl": "42964470a1f7ff4733417bd975e5fa8c4dd4f243a7d144bef01b36106097e168",
+    "opussketch127/allocation.json": "70f79950fd847546436a22703de812077a8bdfeb3f13bb3c39dd9d5aaf90515a",
+    "sonnetsketch127/inputs.jsonl": "dc6d1ceadbd9573ea196f9b87e51b90dc79cf389c2fd1242b9fdfa2e50c7266b",
+    "sonnetsketch127/allocation.json": "914290db4db57e76352047681ebfaf0f41e3f9945e450455436d3bcde7698360",
+    "haikusketch127/inputs.jsonl": "058397d64d2ea294724e7f2f57aeaea51a0766d9c4f21a75d5057b10acad49ba",
+    "haikusketch127/allocation.json": "6ca7488ea701e48071574bc688b9d68fa13b09ae1047e39670a4d14f60eea445"
+  }
+}
