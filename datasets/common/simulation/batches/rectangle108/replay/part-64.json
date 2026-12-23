@@ -1,0 +1,101 @@
+{
+  "part": 64,
+  "writerPart": 21,
+  "campaign": "sonnetrectangle108",
+  "sourceHash": "299248ffe24abde2df912b929f52b9795d879110a1932a8a64dc3d6529a54bf7",
+  "writer": "claude-sonnet-5-5",
+  "request": "84752de6d7dda47fc747764b9be4aa8a832e5408a90e6222804c2550628fdebb",
+  "file": "d6ca39b912561f5cc9e8f9ba03eda735fa6541eb76f273ae90637a2ae2002fba",
+  "claim": "0cb01aa3c57705417ce46622ed62a3e380841cdc5621c79222194ace5e0d4bc1",
+  "plans": "7139460d2797632be9cecc6a38806f171736a1923006d170587990ccb2e56267",
+  "format": "direct",
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "tools": {
+    "tools/simulation/rectangle108/replay.mjs": "a69164a94ba91d89c15c45db581b2c3af6e752dc095be13a1933fcce036c45f2",
+    "tools/simulation/rectangle108/submitted.mjs": "ee99993756ffc688e6ee8c0bc95039b3df582206c973f00d5a5bfbb3501c1664",
+    "tools/simulation/rectangle108/design.mjs": "16d815478d5a36a207200740fa2287c51e332bfa7591031171f77eab182d071d",
+    "tools/simulation/rectangle108/verify.mjs": "965cf41c466261599d77db1bdef5d63b2ff8b724e2127fbc6e0094f7e444ea7e",
+    "tools/simulation/rectangle108/transaction.mjs": "063b968f59e4f60f8a9db99dbcf389c43c9bfa23bbbe3b42beadc1cd76a981b3",
+    "tools/simulation/rectangle108/assign.mjs": "1fd9ce6b33e08878f9065b62fb5bdc57d3e522a26c81646bc20db07ec8f61938",
+    "tools/simulation/author38/verified-packets.mjs": "363f651fbbdd58928554443693d14ca3eabfe4024e95af463b01fae533d917a7",
+    "tools/simulation/count104/transaction.mjs": "6f2c66e15388f5e56cbc62817d8e3a4d517692113c3796ed98367a96807cdc1a",
+    "tools/simulation/clauses99/transaction.mjs": "098a9331d1321870c7a23e8fb1efc539389bcd1b025503fbdb85afa5ea669cf9",
+    "tools/simulation/pairs96/mentions.mjs": "0c125c1c098d38befe46fda518438a76e0666fc522a7fe99c9a3398601de9dd9",
+    "tools/simulation/contrasts74/equivalent.mjs": "b51d1e28333cf4003992f7b5977a23c48b0863d755598888148e4ce7b8195dfd",
+    "tools/simulation/contrasts74/dispatch.mjs": "86785a8dc823158f88f74d4e776d007e8223dfb011674159704be8608c872824",
+    "tools/simulation/live55/world.mjs": "f164b86fd595b7fca70622b6bd8a95a5db7e9cca87deb444115f3a6cbd2f89dc",
+    "tools/simulation/contrasts74/reader.mjs": "2b14f35bd1b44efe6c10a843446bf2d1015da9678c77681829d1c8306ff549a9",
+    "tools/simulation/author38/recover.mjs": "473fdb2ce6bd784f22667e1c3a31b474ff8b070df8de890175ad33295c4e6436",
+    "tools/simulation/author38/result.mjs": "6cd718f90c772de9c216093c7b80d92540a2c72710eeeccc06dcfc5e6a907abf",
+    "tools/simulation/arms.mjs": "516b63915fbbc8162aa92b2c78c8ea6b117cef51312ef3ae1bbfd6010f78f949",
+    "tools/simulation/paths100/repair.mjs": "e96dd8cee7acbdf8cc6aadf64f22ee4490f0bb3ce4136fb9731baab79d0b9780",
+    "tools/simulation/paths100/repair2.mjs": "74f5b02ece02e222c9545979354150972213585dc107c193ab6e9346c105f3fc",
+    "tools/simulation/backward31/core.mjs": "501c88b8c88f66aeae7276c0d27d7849a3402138074db01e7141cb908cf39d07",
+    "models/common/release.mjs": "54b2eb0a17ce603e40c075bf95c4383f34e78b4eb6c5e3ea5ac3f8b671a2d29c",
+    "models/common/exchanges.mjs": "6e8d871ce20bb2571e96a8c9b06e0b226ff462b5ad75c6d8e926adbf1800dbb4",
+    "models/common/encoder.mjs": "c5df834b165f8c8b4458354b643bcc1e71028bd52b6e29e0c6b23466d1b94351",
+    "models/common/training/translate.mjs": "c88d308ac56b110fcb08ac8983b3586184097eedc55e18f3004ab3a7b87c37d9",
+    "models/common/committed-replies.mjs": "354f810eefbcafb8b9522485e4425d9f7b418c10f5edc2756f12f7ad2b3713db",
+    "wireVMTools/common/inference.mjs": "b34685fb5a3c094cb53b3e20d810990bfdf39159e3ba1cac81f5032ff05610f2",
+    "wireVMTools/common/vm.mjs": "bbc1dd0bd8582c23701d3c421b1536e9ede3b44cfa0e0d6739ce790a49679a64",
+    "wireVMTools/common/state.mjs": "c1297af441dd6f81772ba2fbfd277b920a842f7cc9d2fed28c0545459ea2df1b",
+    "wireVMTools/common/wires.mjs": "4f36b8fcf5adab58333347e9ec5e88c50cb831bbd86663e805eab7cb16f32016",
+    "wireVMTools/common/policy-contract.mjs": "bf9a8afbe9c7d39daadc76c5e57f4d6fe6ce0dd7534d26e61c632c0b154950c9",
+    "wireVMTools/common/receipts.mjs": "fcaf6a1af5e3cd3507cf9a8db9f89bf4d4c3384bceb6ffdb21c0543b3f1d1480",
+    "wireVMTools/common/source-order.mjs": "54e76e9942f48fd0f0ee3e01b267fafd25e84c5c45b791f965b6307a7052ee70",
+    "wireVMTools/common/tool-contract.mjs": "84c097f1f0fb7a61298f7fb57c4da774fa0009788cebc97c4926a37224c30ac9",
+    "wireVMTools/common/sop-world-instance.mjs": "36e16f099d6e9fbce1f89f36a60dcb54beecd595f0a9857a6c124fdc205a93b9",
+    "wireVMTools/diagram/scene.mjs": "11b503d96c38c47a381ba08fa3ea8ff16c4a5ff530166f6514859a29116b9500",
+    "wireVMTools/diagram/draw.mjs": "da2905a726b1cdbeb3374c5cd7d983d467b849354268f0a22dd8331811e80bfb",
+    "wireVMTools/diagram/svg.mjs": "83a226b8ae61b9912acb1d961194c15247bfa937d26f54de2b432508214a6d29",
+    "wireVMTools/profiling/frames.mjs": "335129c651efbccd6fa51b7da1616958c1d620bbe4db11dd809e631c5a75340e",
+    "wireVMTools/profiling/sequence.mjs": "5fba901b8c11845d738f1cf1433b6a702622743c9522bdd46b5c7d146e7c21fd",
+    "wireVMTools/misc/acknowledgement.mjs": "cdfe8c1e8d78cbed8bc2c5d0542fce44ced5c623a2b9615188905b51248b3664",
+    "wireVMTools/misc/reply.mjs": "939012c097e848d918bba7fd7dddfc1e8e5aa74957d4540776038830023a286d"
+  },
+  "menu": "3d28ebd6e653fa402a98ebd0df70f3391049d240884c293cdcb724beb066e043",
+  "forced": true,
+  "policyInference": false,
+  "probe": false,
+  "records": 100,
+  "raw": "89cc0f936fe2f09b9b98540e35b083d63fbf3250d13fe15c6017bf25b5399433",
+  "compressed": "4b8aae175f6f2c7914c1327a490a27bba7b7c9e1df023f6285bfe8c4c6f00024",
+  "counts": {
+    "attempts": 100,
+    "read": 100,
+    "whole": 99,
+    "mentions": 100,
+    "both": 99,
+    "delivered": 100,
+    "adherent": 99
+  },
+  "byKind": {
+    "edit": {
+      "attempts": 96,
+      "read": 96,
+      "whole": 95,
+      "mentions": 96,
+      "both": 95,
+      "delivered": 96,
+      "adherent": 95
+    },
+    "remark": {
+      "attempts": 4,
+      "read": 4,
+      "whole": 4,
+      "mentions": 4,
+      "both": 4,
+      "delivered": 4,
+      "adherent": 4
+    }
+  },
+  "phases": {
+    "execution": 1
+  },
+  "errors": {
+    "Missing subject pointer": 1
+  }
+}
