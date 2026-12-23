@@ -1,0 +1,5942 @@
+[
+  {
+    "packet": 0,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 17,
+        "3": 24,
+        "4": 17,
+        "5": 20,
+        "6": 22
+      },
+      "placement": {
+        "newBranch": 10,
+        "separate": 10,
+        "decorate": 10,
+        "place": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "linkFirst": 10,
+        "newLink": 10,
+        "new": 10,
+        "rename": 10
+      },
+      "side": {
+        "above": 25,
+        "left": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "addition": 20,
+        "connection": 20,
+        "appearance": 20,
+        "revision": 20
+      },
+      "register": {
+        "planning": 20,
+        "concise": 20,
+        "correction": 20,
+        "casual": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 329,
+        "tool.draw-move": 31,
+        "tool.draw-set": 83,
+        "tool.draw-node": 70,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 16,
+        "tool.draw-rename": 30
+      },
+      "lookups": {
+        "1": 93,
+        "2": 85,
+        "3": 22
+      },
+      "edits": {
+        "1": 50,
+        "2": 99,
+        "3": 34,
+        "4": 15,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/above": 7,
+        "prior/other/above": 11,
+        "prior/other/left": 9,
+        "new/arrow/left": 9,
+        "new/other/above": 5,
+        "prior/arrow/right": 3,
+        "prior/arrow/below": 2,
+        "new/other/below": 5,
+        "new/other/right": 5,
+        "new/arrow/right": 8,
+        "prior/arrow/above": 2,
+        "prior/other/below": 11,
+        "new/other/left": 5,
+        "prior/other/right": 9,
+        "new/arrow/below": 7,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 26,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 1,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 18,
+        "3": 16,
+        "4": 23,
+        "5": 19,
+        "6": 24
+      },
+      "placement": {
+        "new": 10,
+        "newBranch": 10,
+        "place": 10,
+        "newLink": 10,
+        "newLook": 10,
+        "separate": 10,
+        "linkFirst": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "rename": 10
+      },
+      "side": {
+        "left": 25,
+        "below": 25,
+        "right": 25,
+        "above": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "appearance": 20,
+        "revision": 20,
+        "position": 20,
+        "connection": 20
+      },
+      "register": {
+        "planning": 20,
+        "casual": 20,
+        "concise": 20,
+        "correction": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 328,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 77,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 33,
+        "tool.draw-scale": 20
+      },
+      "lookups": {
+        "1": 90,
+        "2": 92,
+        "3": 18
+      },
+      "edits": {
+        "1": 53,
+        "2": 94,
+        "3": 35,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/other/left": 5,
+        "new/arrow/left": 8,
+        "prior/other/below": 11,
+        "new/arrow/right": 8,
+        "new/arrow/below": 7,
+        "prior/other/above": 11,
+        "new/other/above": 5,
+        "new/other/below": 5,
+        "prior/other/right": 9,
+        "prior/other/left": 9,
+        "new/arrow/above": 7,
+        "prior/arrow/left": 3,
+        "prior/arrow/right": 3,
+        "new/other/right": 5,
+        "prior/arrow/above": 2,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 19,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 2,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 28,
+        "3": 24,
+        "4": 19,
+        "5": 15,
+        "6": 14
+      },
+      "placement": {
+        "linkFirst": 10,
+        "decorate": 10,
+        "separate": 10,
+        "rename": 10,
+        "newLink": 10,
+        "new": 10,
+        "newBranch": 10,
+        "existingLink": 10,
+        "newLook": 10,
+        "place": 10
+      },
+      "side": {
+        "left": 25,
+        "right": 25,
+        "above": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "revision": 20,
+        "connection": 20,
+        "appearance": 20,
+        "position": 20
+      },
+      "register": {
+        "concise": 20,
+        "casual": 20,
+        "correction": 20,
+        "planning": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-node": 71,
+        "tool.draw-find": 328,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-set": 83,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 15,
+        "tool.draw-move": 33
+      },
+      "lookups": {
+        "1": 90,
+        "2": 92,
+        "3": 18
+      },
+      "edits": {
+        "1": 48,
+        "2": 102,
+        "3": 32,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/left": 8,
+        "prior/other/right": 9,
+        "prior/other/left": 8,
+        "new/arrow/right": 8,
+        "prior/other/above": 10,
+        "new/arrow/above": 7,
+        "new/other/left": 6,
+        "prior/other/below": 11,
+        "new/arrow/below": 7,
+        "prior/arrow/below": 2,
+        "new/other/right": 5,
+        "new/other/below": 5,
+        "prior/arrow/right": 3,
+        "prior/arrow/left": 3,
+        "new/other/above": 6,
+        "prior/arrow/above": 2
+      },
+      "pronouns": 22,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 3,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 16,
+        "4": 17,
+        "5": 21,
+        "6": 24
+      },
+      "placement": {
+        "rename": 10,
+        "separate": 10,
+        "newLink": 10,
+        "decorate": 10,
+        "place": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "new": 10,
+        "linkFirst": 10,
+        "newBranch": 10
+      },
+      "side": {
+        "right": 25,
+        "left": 25,
+        "below": 25,
+        "above": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "revision": 20,
+        "position": 20,
+        "connection": 20,
+        "addition": 20
+      },
+      "register": {
+        "casual": 20,
+        "correction": 20,
+        "concise": 20,
+        "planning": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 332,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-scale": 22,
+        "tool.draw-set": 80,
+        "tool.draw-node": 72,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 33
+      },
+      "lookups": {
+        "1": 91,
+        "2": 86,
+        "3": 23
+      },
+      "edits": {
+        "1": 45,
+        "2": 103,
+        "3": 34,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/right": 9,
+        "prior/other/left": 9,
+        "new/arrow/below": 7,
+        "prior/other/below": 10,
+        "prior/other/above": 9,
+        "new/arrow/right": 8,
+        "new/other/left": 7,
+        "prior/arrow/below": 2,
+        "new/other/below": 6,
+        "new/arrow/above": 9,
+        "new/other/right": 5,
+        "new/arrow/left": 7,
+        "new/other/above": 5,
+        "prior/arrow/right": 3,
+        "prior/arrow/left": 2,
+        "prior/arrow/above": 2
+      },
+      "pronouns": 29,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 54,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 4,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 25,
+        "3": 17,
+        "4": 21,
+        "5": 19,
+        "6": 18
+      },
+      "placement": {
+        "place": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "new": 10,
+        "newBranch": 10,
+        "newLook": 10,
+        "newLink": 10,
+        "rename": 10
+      },
+      "side": {
+        "below": 25,
+        "above": 25,
+        "right": 25,
+        "left": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "appearance": 20,
+        "addition": 20,
+        "connection": 20,
+        "position": 20
+      },
+      "register": {
+        "concise": 20,
+        "correction": 20,
+        "planning": 20,
+        "narrative": 20,
+        "casual": 20
+      },
+      "actions": {
+        "tool.draw-find": 324,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 85,
+        "tool.draw-node": 72,
+        "tool.draw-scale": 16,
+        "tool.draw-move": 33
+      },
+      "lookups": {
+        "1": 92,
+        "2": 92,
+        "3": 16
+      },
+      "edits": {
+        "1": 51,
+        "2": 92,
+        "3": 39,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/below": 10,
+        "prior/arrow/below": 2,
+        "prior/other/above": 9,
+        "new/arrow/above": 9,
+        "prior/other/right": 9,
+        "new/other/above": 5,
+        "new/other/left": 6,
+        "prior/other/left": 10,
+        "new/arrow/below": 7,
+        "new/other/below": 6,
+        "new/arrow/right": 8,
+        "prior/arrow/above": 2,
+        "new/other/right": 5,
+        "new/arrow/left": 7,
+        "prior/arrow/left": 2,
+        "prior/arrow/right": 3
+      },
+      "pronouns": 26,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 53,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 5,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 20,
+        "3": 16,
+        "4": 15,
+        "5": 31,
+        "6": 18
+      },
+      "placement": {
+        "linkFirst": 10,
+        "separate": 10,
+        "newLink": 10,
+        "place": 10,
+        "newBranch": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "new": 10,
+        "rename": 10,
+        "newLook": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "connection": 20,
+        "revision": 20,
+        "addition": 20,
+        "appearance": 20
+      },
+      "register": {
+        "planning": 20,
+        "casual": 20,
+        "concise": 20,
+        "correction": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 329,
+        "tool.draw-move": 33,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-scale": 30,
+        "tool.draw-set": 69,
+        "tool.draw-rename": 30
+      },
+      "lookups": {
+        "1": 93,
+        "2": 85,
+        "3": 22
+      },
+      "edits": {
+        "1": 51,
+        "2": 96,
+        "3": 35,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/above": 8,
+        "prior/other/above": 9,
+        "prior/other/below": 11,
+        "new/arrow/below": 7,
+        "new/arrow/left": 7,
+        "prior/other/right": 9,
+        "prior/arrow/above": 3,
+        "new/arrow/right": 8,
+        "new/other/above": 5,
+        "prior/other/left": 11,
+        "prior/arrow/below": 2,
+        "new/other/right": 5,
+        "prior/arrow/right": 3,
+        "prior/arrow/left": 2,
+        "new/other/left": 5,
+        "new/other/below": 5
+      },
+      "pronouns": 24,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 6,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 29,
+        "3": 22,
+        "4": 17,
+        "5": 16,
+        "6": 16
+      },
+      "placement": {
+        "newLink": 10,
+        "linkFirst": 10,
+        "existingLink": 10,
+        "new": 10,
+        "separate": 10,
+        "decorate": 10,
+        "newLook": 10,
+        "rename": 10,
+        "newBranch": 10,
+        "place": 10
+      },
+      "side": {
+        "right": 25,
+        "left": 25,
+        "below": 25,
+        "above": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "revision": 20,
+        "position": 20,
+        "appearance": 20,
+        "addition": 20
+      },
+      "register": {
+        "planning": 20,
+        "concise": 20,
+        "correction": 20,
+        "casual": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 329,
+        "tool.draw-move": 31,
+        "tool.draw-node": 71,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 83,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 16
+      },
+      "lookups": {
+        "1": 92,
+        "2": 87,
+        "3": 21
+      },
+      "edits": {
+        "1": 52,
+        "2": 94,
+        "3": 38,
+        "4": 13,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/right": 7,
+        "new/arrow/left": 7,
+        "prior/arrow/left": 2,
+        "new/other/below": 5,
+        "new/other/above": 5,
+        "new/arrow/below": 8,
+        "prior/arrow/right": 2,
+        "prior/arrow/below": 3,
+        "prior/other/right": 11,
+        "prior/other/below": 9,
+        "new/other/right": 5,
+        "prior/other/above": 9,
+        "prior/other/left": 9,
+        "new/other/left": 7,
+        "new/arrow/above": 8,
+        "prior/arrow/above": 3
+      },
+      "pronouns": 24,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 7,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 23,
+        "3": 21,
+        "4": 16,
+        "5": 18,
+        "6": 22
+      },
+      "placement": {
+        "existingLink": 10,
+        "newLook": 10,
+        "place": 10,
+        "decorate": 10,
+        "new": 10,
+        "linkFirst": 10,
+        "rename": 10,
+        "newBranch": 10,
+        "separate": 10,
+        "newLink": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "right": 25,
+        "left": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "appearance": 20,
+        "addition": 20,
+        "revision": 20,
+        "connection": 20
+      },
+      "register": {
+        "correction": 20,
+        "casual": 20,
+        "narrative": 20,
+        "concise": 20,
+        "planning": 20
+      },
+      "actions": {
+        "tool.draw-find": 330,
+        "tool.draw-move": 32,
+        "tool.draw-set": 82,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-node": 71,
+        "tool.draw-scale": 21,
+        "tool.draw-rename": 30
+      },
+      "lookups": {
+        "1": 84,
+        "2": 102,
+        "3": 14
+      },
+      "edits": {
+        "1": 45,
+        "2": 104,
+        "3": 34,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/arrow/above": 3,
+        "new/other/below": 5,
+        "prior/other/right": 11,
+        "prior/other/above": 9,
+        "new/other/right": 5,
+        "new/arrow/below": 8,
+        "prior/other/left": 9,
+        "new/arrow/right": 7,
+        "prior/arrow/below": 3,
+        "new/other/above": 5,
+        "new/arrow/above": 8,
+        "new/arrow/left": 7,
+        "new/other/left": 7,
+        "prior/other/below": 9,
+        "prior/arrow/left": 2,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 28,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 8,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 12,
+        "3": 19,
+        "4": 28,
+        "5": 28,
+        "6": 13
+      },
+      "placement": {
+        "linkFirst": 10,
+        "separate": 10,
+        "decorate": 10,
+        "newLink": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "new": 10,
+        "rename": 10,
+        "newBranch": 10,
+        "place": 10
+      },
+      "side": {
+        "right": 25,
+        "above": 25,
+        "below": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "revision": 20,
+        "addition": 20,
+        "appearance": 20,
+        "position": 20
+      },
+      "register": {
+        "casual": 20,
+        "concise": 20,
+        "correction": 20,
+        "planning": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 334,
+        "tool.draw-move": 32,
+        "tool.draw-node": 71,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 80,
+        "tool.draw-scale": 28
+      },
+      "lookups": {
+        "1": 91,
+        "2": 84,
+        "3": 25
+      },
+      "edits": {
+        "1": 45,
+        "2": 99,
+        "3": 39,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/right": 7,
+        "prior/other/right": 11,
+        "prior/other/above": 9,
+        "new/arrow/below": 8,
+        "new/other/right": 5,
+        "prior/arrow/right": 2,
+        "new/other/above": 5,
+        "new/arrow/above": 8,
+        "new/other/left": 6,
+        "new/other/below": 5,
+        "prior/arrow/above": 3,
+        "prior/other/left": 10,
+        "prior/arrow/left": 2,
+        "new/arrow/left": 7,
+        "prior/other/below": 9,
+        "prior/arrow/below": 3
+      },
+      "pronouns": 24,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 9,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 18,
+        "3": 19,
+        "4": 21,
+        "5": 19,
+        "6": 23
+      },
+      "placement": {
+        "place": 10,
+        "separate": 10,
+        "linkFirst": 10,
+        "newBranch": 10,
+        "existingLink": 10,
+        "rename": 10,
+        "decorate": 10,
+        "newLook": 10,
+        "new": 10,
+        "newLink": 10
+      },
+      "side": {
+        "above": 25,
+        "right": 25,
+        "left": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "addition": 20,
+        "connection": 20,
+        "appearance": 20,
+        "position": 20
+      },
+      "register": {
+        "planning": 20,
+        "correction": 20,
+        "casual": 20,
+        "concise": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 330,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 83,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 32,
+        "tool.draw-scale": 17
+      },
+      "lookups": {
+        "1": 91,
+        "2": 88,
+        "3": 21
+      },
+      "edits": {
+        "1": 53,
+        "2": 92,
+        "3": 38,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/above": 11,
+        "prior/other/right": 11,
+        "new/arrow/left": 8,
+        "prior/other/left": 9,
+        "new/arrow/below": 9,
+        "new/arrow/right": 7,
+        "prior/arrow/above": 2,
+        "prior/arrow/left": 3,
+        "prior/other/below": 9,
+        "new/other/above": 5,
+        "new/other/below": 5,
+        "new/other/left": 5,
+        "prior/arrow/below": 2,
+        "new/arrow/above": 7,
+        "new/other/right": 5,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 27,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 10,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 24,
+        "3": 19,
+        "4": 14,
+        "5": 17,
+        "6": 26
+      },
+      "placement": {
+        "separate": 10,
+        "newBranch": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "new": 10,
+        "rename": 10,
+        "newLink": 10,
+        "decorate": 10,
+        "place": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "left": 25,
+        "below": 25,
+        "above": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "appearance": 20,
+        "revision": 20,
+        "position": 20,
+        "addition": 20
+      },
+      "register": {
+        "narrative": 20,
+        "casual": 20,
+        "concise": 20,
+        "planning": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 329,
+        "tool.draw-place": 100,
+        "tool.draw-set": 81,
+        "tool.draw-arrow": 90,
+        "tool.draw-node": 70,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 17,
+        "tool.draw-move": 32
+      },
+      "lookups": {
+        "1": 93,
+        "2": 85,
+        "3": 22
+      },
+      "edits": {
+        "1": 56,
+        "2": 88,
+        "3": 39,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/left": 8,
+        "new/arrow/below": 9,
+        "new/other/below": 5,
+        "prior/arrow/below": 2,
+        "new/other/left": 6,
+        "prior/other/above": 9,
+        "new/arrow/left": 8,
+        "prior/arrow/left": 3,
+        "prior/other/right": 11,
+        "new/arrow/right": 7,
+        "prior/other/below": 9,
+        "new/arrow/above": 7,
+        "new/other/right": 5,
+        "new/other/above": 7,
+        "prior/arrow/above": 2,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 26,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 54,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 11,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 24,
+        "4": 16,
+        "5": 21,
+        "6": 17
+      },
+      "placement": {
+        "separate": 10,
+        "newLook": 10,
+        "decorate": 10,
+        "rename": 10,
+        "linkFirst": 10,
+        "newLink": 10,
+        "place": 10,
+        "existingLink": 10,
+        "new": 10,
+        "newBranch": 10
+      },
+      "side": {
+        "below": 25,
+        "above": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "revision": 20,
+        "position": 20,
+        "addition": 20,
+        "connection": 20
+      },
+      "register": {
+        "concise": 20,
+        "planning": 20,
+        "correction": 20,
+        "casual": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 330,
+        "tool.draw-place": 100,
+        "tool.draw-set": 84,
+        "tool.draw-node": 71,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 32,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 16
+      },
+      "lookups": {
+        "1": 89,
+        "2": 92,
+        "3": 19
+      },
+      "edits": {
+        "1": 49,
+        "2": 99,
+        "3": 35,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/below": 9,
+        "new/other/above": 5,
+        "prior/other/left": 9,
+        "prior/other/right": 11,
+        "new/arrow/below": 9,
+        "new/other/right": 5,
+        "prior/other/above": 11,
+        "new/arrow/right": 7,
+        "new/arrow/left": 9,
+        "prior/arrow/right": 2,
+        "new/other/below": 5,
+        "prior/arrow/above": 2,
+        "prior/arrow/below": 2,
+        "new/other/left": 5,
+        "new/arrow/above": 7,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 22,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 12,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 15,
+        "3": 27,
+        "4": 20,
+        "5": 25,
+        "6": 13
+      },
+      "placement": {
+        "newLook": 10,
+        "newBranch": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "rename": 10,
+        "new": 10,
+        "place": 10,
+        "decorate": 10,
+        "newLink": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "above": 25,
+        "right": 25,
+        "left": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "revision": 20,
+        "appearance": 20,
+        "connection": 20,
+        "position": 20
+      },
+      "register": {
+        "casual": 20,
+        "correction": 20,
+        "narrative": 20,
+        "concise": 20,
+        "planning": 20
+      },
+      "actions": {
+        "tool.draw-node": 71,
+        "tool.draw-find": 336,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 80,
+        "tool.draw-place": 100,
+        "tool.draw-move": 33,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 19
+      },
+      "lookups": {
+        "1": 89,
+        "2": 86,
+        "3": 25
+      },
+      "edits": {
+        "1": 48,
+        "2": 101,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/other/above": 6,
+        "new/arrow/above": 7,
+        "new/arrow/right": 8,
+        "prior/other/above": 10,
+        "new/other/left": 5,
+        "new/other/below": 6,
+        "prior/other/right": 9,
+        "prior/other/below": 10,
+        "prior/other/left": 9,
+        "new/other/right": 5,
+        "new/arrow/left": 8,
+        "new/arrow/below": 7,
+        "prior/arrow/above": 2,
+        "prior/arrow/left": 3,
+        "prior/arrow/right": 3,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 29,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 13,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 17,
+        "3": 15,
+        "4": 28,
+        "5": 19,
+        "6": 21
+      },
+      "placement": {
+        "newBranch": 10,
+        "new": 10,
+        "newLook": 10,
+        "linkFirst": 10,
+        "existingLink": 10,
+        "place": 10,
+        "rename": 10,
+        "decorate": 10,
+        "separate": 10,
+        "newLink": 10
+      },
+      "side": {
+        "left": 25,
+        "right": 25,
+        "above": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "position": 20,
+        "appearance": 20,
+        "addition": 20,
+        "revision": 20
+      },
+      "register": {
+        "casual": 20,
+        "narrative": 20,
+        "correction": 20,
+        "planning": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-find": 326,
+        "tool.draw-arrow": 90,
+        "tool.draw-node": 70,
+        "tool.draw-place": 100,
+        "tool.draw-move": 33,
+        "tool.draw-set": 75,
+        "tool.draw-scale": 24,
+        "tool.draw-rename": 30
+      },
+      "lookups": {
+        "1": 91,
+        "2": 92,
+        "3": 17
+      },
+      "edits": {
+        "1": 54,
+        "2": 90,
+        "3": 38,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/left": 8,
+        "new/other/right": 5,
+        "new/other/above": 6,
+        "new/other/below": 5,
+        "prior/arrow/right": 3,
+        "prior/other/right": 9,
+        "new/arrow/right": 8,
+        "new/arrow/above": 7,
+        "prior/other/below": 11,
+        "prior/other/left": 9,
+        "prior/other/above": 10,
+        "prior/arrow/left": 3,
+        "new/arrow/below": 7,
+        "new/other/left": 5,
+        "prior/arrow/above": 2,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 22,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 14,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 21,
+        "3": 16,
+        "4": 19,
+        "5": 17,
+        "6": 27
+      },
+      "placement": {
+        "newBranch": 10,
+        "linkFirst": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "separate": 10,
+        "new": 10,
+        "newLink": 10,
+        "decorate": 10,
+        "place": 10,
+        "rename": 10
+      },
+      "side": {
+        "below": 25,
+        "right": 25,
+        "above": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "revision": 20,
+        "connection": 20,
+        "appearance": 20,
+        "position": 20
+      },
+      "register": {
+        "correction": 20,
+        "concise": 20,
+        "planning": 20,
+        "narrative": 20,
+        "casual": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 326,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-move": 33,
+        "tool.draw-set": 77,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 23
+      },
+      "lookups": {
+        "1": 91,
+        "2": 92,
+        "3": 17
+      },
+      "edits": {
+        "1": 48,
+        "2": 101,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/below": 7,
+        "new/arrow/right": 8,
+        "new/other/below": 5,
+        "prior/arrow/below": 2,
+        "prior/other/right": 9,
+        "new/other/above": 6,
+        "prior/other/above": 10,
+        "prior/other/below": 11,
+        "prior/arrow/left": 3,
+        "new/arrow/left": 8,
+        "prior/other/left": 8,
+        "new/other/left": 6,
+        "prior/arrow/right": 3,
+        "new/arrow/above": 7,
+        "prior/arrow/above": 2,
+        "new/other/right": 5
+      },
+      "pronouns": 25,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 15,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 21,
+        "3": 15,
+        "4": 22,
+        "5": 21,
+        "6": 21
+      },
+      "placement": {
+        "separate": 10,
+        "new": 10,
+        "rename": 10,
+        "existingLink": 10,
+        "place": 10,
+        "newLook": 10,
+        "newBranch": 10,
+        "decorate": 10,
+        "newLink": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "left": 25,
+        "above": 25,
+        "below": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "connection": 20,
+        "revision": 20,
+        "position": 20,
+        "appearance": 20
+      },
+      "register": {
+        "narrative": 20,
+        "concise": 20,
+        "planning": 20,
+        "casual": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 336,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 86,
+        "tool.draw-place": 100,
+        "tool.draw-scale": 20,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 33
+      },
+      "lookups": {
+        "1": 84,
+        "2": 96,
+        "3": 20
+      },
+      "edits": {
+        "1": 46,
+        "2": 99,
+        "3": 37,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/other/left": 7,
+        "prior/other/left": 9,
+        "prior/arrow/above": 2,
+        "new/arrow/above": 9,
+        "prior/other/above": 8,
+        "new/arrow/below": 7,
+        "new/arrow/right": 8,
+        "prior/other/below": 10,
+        "new/arrow/left": 7,
+        "new/other/above": 6,
+        "prior/other/right": 9,
+        "new/other/below": 6,
+        "prior/arrow/right": 3,
+        "new/other/right": 5,
+        "prior/arrow/left": 2,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 30,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 55,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 16,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 21,
+        "3": 24,
+        "4": 20,
+        "5": 20,
+        "6": 15
+      },
+      "placement": {
+        "decorate": 10,
+        "newLook": 10,
+        "newLink": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "newBranch": 10,
+        "new": 10,
+        "rename": 10,
+        "existingLink": 10,
+        "place": 10
+      },
+      "side": {
+        "left": 25,
+        "above": 25,
+        "below": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "revision": 20,
+        "connection": 20,
+        "position": 20,
+        "addition": 20
+      },
+      "register": {
+        "concise": 20,
+        "casual": 20,
+        "planning": 20,
+        "correction": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 326,
+        "tool.draw-set": 78,
+        "tool.draw-place": 100,
+        "tool.draw-scale": 18,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 33
+      },
+      "lookups": {
+        "1": 91,
+        "2": 92,
+        "3": 17
+      },
+      "edits": {
+        "1": 52,
+        "2": 97,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/left": 10,
+        "new/other/above": 5,
+        "new/arrow/above": 9,
+        "new/arrow/left": 7,
+        "new/arrow/below": 7,
+        "prior/other/right": 9,
+        "new/other/right": 5,
+        "prior/other/below": 9,
+        "new/other/below": 7,
+        "prior/other/above": 9,
+        "prior/arrow/left": 2,
+        "new/arrow/right": 8,
+        "prior/arrow/right": 3,
+        "prior/arrow/below": 2,
+        "new/other/left": 6,
+        "prior/arrow/above": 2
+      },
+      "pronouns": 21,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 54,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 17,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 15,
+        "3": 24,
+        "4": 19,
+        "5": 24,
+        "6": 18
+      },
+      "placement": {
+        "newLink": 10,
+        "separate": 10,
+        "new": 10,
+        "place": 10,
+        "rename": 10,
+        "decorate": 10,
+        "newLook": 10,
+        "newBranch": 10,
+        "linkFirst": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "left": 25,
+        "above": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "revision": 20,
+        "position": 20,
+        "addition": 20,
+        "connection": 20
+      },
+      "register": {
+        "concise": 20,
+        "correction": 20,
+        "planning": 20,
+        "narrative": 20,
+        "casual": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 327,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 72,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 32,
+        "tool.draw-scale": 17
+      },
+      "lookups": {
+        "1": 94,
+        "2": 85,
+        "3": 21
+      },
+      "edits": {
+        "1": 57,
+        "2": 94,
+        "3": 32,
+        "4": 15,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/left": 7,
+        "new/arrow/above": 8,
+        "prior/other/above": 9,
+        "new/other/right": 5,
+        "prior/other/below": 10,
+        "new/other/below": 6,
+        "new/other/above": 5,
+        "new/arrow/right": 8,
+        "prior/other/right": 9,
+        "new/arrow/below": 7,
+        "prior/other/left": 10,
+        "prior/arrow/right": 3,
+        "prior/arrow/above": 3,
+        "new/other/left": 6,
+        "prior/arrow/left": 2,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 33,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 18,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 19,
+        "3": 16,
+        "4": 27,
+        "5": 24,
+        "6": 14
+      },
+      "placement": {
+        "place": 10,
+        "decorate": 10,
+        "newLink": 10,
+        "newLook": 10,
+        "newBranch": 10,
+        "separate": 10,
+        "rename": 10,
+        "linkFirst": 10,
+        "new": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "right": 25,
+        "below": 25,
+        "above": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "appearance": 20,
+        "position": 20,
+        "addition": 20,
+        "connection": 20
+      },
+      "register": {
+        "casual": 20,
+        "planning": 20,
+        "correction": 20,
+        "concise": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 330,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 78,
+        "tool.draw-move": 32,
+        "tool.draw-node": 71,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 18
+      },
+      "lookups": {
+        "1": 88,
+        "2": 94,
+        "3": 18
+      },
+      "edits": {
+        "1": 51,
+        "2": 99,
+        "3": 33,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/right": 11,
+        "prior/other/below": 9,
+        "new/arrow/above": 8,
+        "new/other/right": 5,
+        "new/arrow/below": 8,
+        "prior/other/left": 11,
+        "prior/other/above": 9,
+        "new/arrow/right": 7,
+        "new/other/left": 5,
+        "prior/arrow/below": 3,
+        "new/arrow/left": 7,
+        "prior/arrow/above": 3,
+        "new/other/below": 5,
+        "prior/arrow/right": 2,
+        "new/other/above": 5,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 21,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 19,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 20,
+        "3": 20,
+        "4": 12,
+        "5": 22,
+        "6": 26
+      },
+      "placement": {
+        "separate": 10,
+        "place": 10,
+        "linkFirst": 10,
+        "new": 10,
+        "newBranch": 10,
+        "newLink": 10,
+        "decorate": 10,
+        "rename": 10,
+        "newLook": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "right": 25,
+        "left": 25,
+        "below": 25,
+        "above": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "revision": 20,
+        "connection": 20,
+        "appearance": 20,
+        "position": 20
+      },
+      "register": {
+        "concise": 20,
+        "narrative": 20,
+        "casual": 20,
+        "planning": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 323,
+        "tool.draw-place": 100,
+        "tool.draw-set": 75,
+        "tool.draw-node": 71,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 20,
+        "tool.draw-move": 31
+      },
+      "lookups": {
+        "1": 92,
+        "2": 93,
+        "3": 15
+      },
+      "edits": {
+        "1": 58,
+        "2": 86,
+        "3": 40,
+        "4": 13,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/right": 11,
+        "prior/other/left": 10,
+        "new/arrow/left": 7,
+        "new/other/below": 6,
+        "prior/other/above": 8,
+        "new/arrow/below": 8,
+        "prior/other/below": 8,
+        "new/arrow/above": 8,
+        "new/other/above": 6,
+        "new/arrow/right": 7,
+        "new/other/right": 5,
+        "prior/arrow/above": 3,
+        "prior/arrow/below": 3,
+        "prior/arrow/left": 2,
+        "prior/arrow/right": 2,
+        "new/other/left": 6
+      },
+      "pronouns": 20,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 53,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 20,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 21,
+        "3": 24,
+        "4": 22,
+        "5": 17,
+        "6": 16
+      },
+      "placement": {
+        "rename": 10,
+        "place": 10,
+        "newLink": 10,
+        "separate": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "new": 10,
+        "newBranch": 10,
+        "decorate": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "right": 25,
+        "left": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "connection": 20,
+        "addition": 20,
+        "position": 20,
+        "revision": 20
+      },
+      "register": {
+        "concise": 20,
+        "correction": 20,
+        "planning": 20,
+        "casual": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 326,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-set": 74,
+        "tool.draw-arrow": 90,
+        "tool.draw-node": 72,
+        "tool.draw-move": 32,
+        "tool.draw-scale": 24
+      },
+      "lookups": {
+        "1": 93,
+        "2": 88,
+        "3": 19
+      },
+      "edits": {
+        "1": 52,
+        "2": 94,
+        "3": 37,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/above": 9,
+        "prior/other/below": 8,
+        "new/arrow/above": 8,
+        "prior/other/right": 11,
+        "new/other/right": 5,
+        "new/arrow/left": 7,
+        "new/other/above": 5,
+        "prior/arrow/below": 3,
+        "new/arrow/right": 7,
+        "prior/other/left": 11,
+        "prior/arrow/above": 3,
+        "new/arrow/below": 8,
+        "new/other/left": 5,
+        "new/other/below": 6,
+        "prior/arrow/right": 2,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 30,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 21,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 19,
+        "3": 25,
+        "4": 20,
+        "5": 18,
+        "6": 18
+      },
+      "placement": {
+        "new": 10,
+        "separate": 10,
+        "newLook": 10,
+        "decorate": 10,
+        "linkFirst": 10,
+        "rename": 10,
+        "newBranch": 10,
+        "existingLink": 10,
+        "newLink": 10,
+        "place": 10
+      },
+      "side": {
+        "left": 25,
+        "right": 25,
+        "above": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "appearance": 20,
+        "addition": 20,
+        "connection": 20,
+        "revision": 20
+      },
+      "register": {
+        "correction": 20,
+        "concise": 20,
+        "narrative": 20,
+        "casual": 20,
+        "planning": 20
+      },
+      "actions": {
+        "tool.draw-node": 71,
+        "tool.draw-find": 331,
+        "tool.draw-place": 100,
+        "tool.draw-move": 32,
+        "tool.draw-set": 80,
+        "tool.draw-scale": 21,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30
+      },
+      "lookups": {
+        "1": 91,
+        "2": 87,
+        "3": 22
+      },
+      "edits": {
+        "1": 48,
+        "2": 100,
+        "3": 35,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/other/left": 5,
+        "prior/other/left": 9,
+        "new/other/right": 6,
+        "prior/other/above": 10,
+        "new/arrow/right": 7,
+        "prior/other/right": 10,
+        "new/arrow/left": 9,
+        "new/arrow/above": 7,
+        "prior/other/below": 9,
+        "new/arrow/below": 8,
+        "new/other/above": 6,
+        "prior/arrow/right": 2,
+        "new/other/below": 5,
+        "prior/arrow/above": 2,
+        "prior/arrow/below": 3,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 22,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 53,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 22,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 28,
+        "4": 14,
+        "5": 17,
+        "6": 19
+      },
+      "placement": {
+        "newBranch": 10,
+        "linkFirst": 10,
+        "existingLink": 10,
+        "rename": 10,
+        "decorate": 10,
+        "newLook": 10,
+        "place": 10,
+        "separate": 10,
+        "new": 10,
+        "newLink": 10
+      },
+      "side": {
+        "left": 25,
+        "above": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "connection": 20,
+        "addition": 20,
+        "position": 20,
+        "revision": 20
+      },
+      "register": {
+        "narrative": 20,
+        "correction": 20,
+        "planning": 20,
+        "casual": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 328,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 79,
+        "tool.draw-move": 32,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 12
+      },
+      "lookups": {
+        "1": 93,
+        "2": 86,
+        "3": 21
+      },
+      "edits": {
+        "1": 57,
+        "2": 93,
+        "3": 33,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/left": 8,
+        "new/arrow/above": 7,
+        "new/arrow/right": 7,
+        "prior/arrow/right": 2,
+        "prior/other/above": 10,
+        "prior/other/below": 9,
+        "prior/arrow/below": 3,
+        "new/other/left": 6,
+        "prior/other/right": 11,
+        "new/arrow/below": 8,
+        "prior/arrow/above": 2,
+        "new/other/above": 6,
+        "prior/other/left": 8,
+        "new/other/right": 5,
+        "new/other/below": 5,
+        "prior/arrow/left": 3
+      },
+      "pronouns": 25,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 23,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 20,
+        "3": 19,
+        "4": 27,
+        "5": 16,
+        "6": 18
+      },
+      "placement": {
+        "newLink": 10,
+        "linkFirst": 10,
+        "newLook": 10,
+        "rename": 10,
+        "newBranch": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "new": 10,
+        "place": 10,
+        "separate": 10
+      },
+      "side": {
+        "right": 25,
+        "left": 25,
+        "above": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "addition": 20,
+        "connection": 20,
+        "position": 20,
+        "revision": 20
+      },
+      "register": {
+        "concise": 20,
+        "casual": 20,
+        "narrative": 20,
+        "planning": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 331,
+        "tool.draw-set": 80,
+        "tool.draw-move": 32,
+        "tool.draw-node": 70,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 17
+      },
+      "lookups": {
+        "1": 89,
+        "2": 91,
+        "3": 20
+      },
+      "edits": {
+        "1": 53,
+        "2": 95,
+        "3": 35,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/right": 7,
+        "new/arrow/left": 9,
+        "new/other/above": 7,
+        "prior/other/below": 9,
+        "new/arrow/below": 8,
+        "new/arrow/above": 7,
+        "prior/other/right": 11,
+        "prior/other/left": 8,
+        "prior/arrow/right": 2,
+        "new/other/below": 5,
+        "prior/arrow/left": 2,
+        "new/other/left": 6,
+        "prior/arrow/below": 3,
+        "prior/other/above": 9,
+        "prior/arrow/above": 2,
+        "new/other/right": 5
+      },
+      "pronouns": 26,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 54,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 24,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 17,
+        "3": 22,
+        "4": 18,
+        "5": 22,
+        "6": 21
+      },
+      "placement": {
+        "separate": 10,
+        "decorate": 10,
+        "newLink": 10,
+        "newLook": 10,
+        "linkFirst": 10,
+        "newBranch": 10,
+        "existingLink": 10,
+        "new": 10,
+        "rename": 10,
+        "place": 10
+      },
+      "side": {
+        "above": 25,
+        "left": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "revision": 20,
+        "connection": 20,
+        "appearance": 20,
+        "addition": 20
+      },
+      "register": {
+        "narrative": 20,
+        "correction": 20,
+        "planning": 20,
+        "casual": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-find": 331,
+        "tool.draw-place": 100,
+        "tool.draw-set": 82,
+        "tool.draw-move": 33,
+        "tool.draw-rename": 30,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 15
+      },
+      "lookups": {
+        "1": 89,
+        "2": 91,
+        "3": 20
+      },
+      "edits": {
+        "1": 51,
+        "2": 98,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/above": 10,
+        "prior/other/left": 8,
+        "new/arrow/right": 8,
+        "prior/other/right": 9,
+        "new/other/above": 6,
+        "new/arrow/below": 7,
+        "new/arrow/above": 7,
+        "prior/arrow/above": 2,
+        "new/other/below": 5,
+        "new/other/right": 5,
+        "prior/arrow/below": 2,
+        "prior/arrow/left": 3,
+        "prior/other/below": 11,
+        "new/other/left": 6,
+        "new/arrow/left": 8,
+        "prior/arrow/right": 3
+      },
+      "pronouns": 33,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 25,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 25,
+        "3": 21,
+        "4": 17,
+        "5": 13,
+        "6": 24
+      },
+      "placement": {
+        "newLook": 10,
+        "existingLink": 10,
+        "separate": 10,
+        "rename": 10,
+        "decorate": 10,
+        "place": 10,
+        "new": 10,
+        "newBranch": 10,
+        "newLink": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "left": 25,
+        "below": 25,
+        "right": 25,
+        "above": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "appearance": 20,
+        "addition": 20,
+        "position": 20,
+        "revision": 20
+      },
+      "register": {
+        "planning": 20,
+        "correction": 20,
+        "narrative": 20,
+        "concise": 20,
+        "casual": 20
+      },
+      "actions": {
+        "tool.draw-find": 325,
+        "tool.draw-arrow": 90,
+        "tool.draw-node": 70,
+        "tool.draw-set": 71,
+        "tool.draw-place": 100,
+        "tool.draw-scale": 19,
+        "tool.draw-move": 33,
+        "tool.draw-rename": 30
+      },
+      "lookups": {
+        "1": 93,
+        "2": 89,
+        "3": 18
+      },
+      "edits": {
+        "1": 58,
+        "2": 91,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/other/left": 5,
+        "prior/arrow/below": 2,
+        "prior/arrow/left": 3,
+        "prior/other/below": 10,
+        "prior/other/left": 9,
+        "prior/arrow/right": 3,
+        "prior/other/above": 9,
+        "prior/arrow/above": 2,
+        "prior/other/right": 9,
+        "new/arrow/below": 7,
+        "new/arrow/right": 8,
+        "new/arrow/above": 7,
+        "new/other/right": 5,
+        "new/other/above": 7,
+        "new/arrow/left": 8,
+        "new/other/below": 6
+      },
+      "pronouns": 27,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 53,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 26,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 20,
+        "3": 20,
+        "4": 28,
+        "5": 11,
+        "6": 21
+      },
+      "placement": {
+        "linkFirst": 10,
+        "rename": 10,
+        "newLook": 10,
+        "newBranch": 10,
+        "newLink": 10,
+        "existingLink": 10,
+        "separate": 10,
+        "decorate": 10,
+        "place": 10,
+        "new": 10
+      },
+      "side": {
+        "right": 25,
+        "left": 25,
+        "above": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "appearance": 20,
+        "connection": 20,
+        "revision": 20,
+        "addition": 20
+      },
+      "register": {
+        "casual": 20,
+        "planning": 20,
+        "narrative": 20,
+        "concise": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 330,
+        "tool.draw-move": 33,
+        "tool.draw-node": 71,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-set": 84,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 18
+      },
+      "lookups": {
+        "1": 89,
+        "2": 92,
+        "3": 19
+      },
+      "edits": {
+        "1": 49,
+        "2": 96,
+        "3": 37,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/right": 8,
+        "prior/other/left": 8,
+        "new/other/above": 6,
+        "prior/other/right": 9,
+        "new/other/left": 6,
+        "new/arrow/below": 7,
+        "prior/arrow/above": 2,
+        "new/arrow/above": 7,
+        "prior/other/below": 11,
+        "prior/other/above": 10,
+        "new/other/right": 5,
+        "new/other/below": 5,
+        "new/arrow/left": 9,
+        "prior/arrow/below": 2,
+        "prior/arrow/left": 2,
+        "prior/arrow/right": 3
+      },
+      "pronouns": 21,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 53,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 27,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 26,
+        "3": 16,
+        "4": 15,
+        "5": 21,
+        "6": 22
+      },
+      "placement": {
+        "separate": 10,
+        "new": 10,
+        "newLook": 10,
+        "place": 10,
+        "newLink": 10,
+        "linkFirst": 10,
+        "rename": 10,
+        "newBranch": 10,
+        "existingLink": 10,
+        "decorate": 10
+      },
+      "side": {
+        "below": 25,
+        "right": 25,
+        "above": 25,
+        "left": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "connection": 20,
+        "revision": 20,
+        "position": 20,
+        "appearance": 20
+      },
+      "register": {
+        "narrative": 20,
+        "correction": 20,
+        "planning": 20,
+        "casual": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 72,
+        "tool.draw-find": 326,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-set": 87,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 33,
+        "tool.draw-scale": 16
+      },
+      "lookups": {
+        "1": 91,
+        "2": 92,
+        "3": 17
+      },
+      "edits": {
+        "1": 48,
+        "2": 96,
+        "3": 38,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/below": 11,
+        "prior/other/right": 9,
+        "new/other/above": 5,
+        "new/other/left": 6,
+        "prior/other/left": 10,
+        "new/arrow/below": 7,
+        "new/arrow/left": 7,
+        "new/other/right": 5,
+        "new/arrow/right": 8,
+        "new/arrow/above": 8,
+        "prior/other/above": 9,
+        "new/other/below": 5,
+        "prior/arrow/left": 2,
+        "prior/arrow/above": 3,
+        "prior/arrow/right": 3,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 19,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 28,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 19,
+        "3": 24,
+        "4": 18,
+        "5": 20,
+        "6": 19
+      },
+      "placement": {
+        "newBranch": 10,
+        "linkFirst": 10,
+        "newLook": 10,
+        "newLink": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "new": 10,
+        "separate": 10,
+        "place": 10,
+        "rename": 10
+      },
+      "side": {
+        "below": 25,
+        "above": 25,
+        "right": 25,
+        "left": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "appearance": 20,
+        "position": 20,
+        "revision": 20,
+        "connection": 20
+      },
+      "register": {
+        "casual": 20,
+        "planning": 20,
+        "correction": 20,
+        "concise": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 331,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 83,
+        "tool.draw-move": 32,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 17
+      },
+      "lookups": {
+        "1": 92,
+        "2": 85,
+        "3": 23
+      },
+      "edits": {
+        "1": 50,
+        "2": 98,
+        "3": 34,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/below": 7,
+        "new/other/above": 5,
+        "new/arrow/right": 8,
+        "prior/arrow/below": 2,
+        "prior/other/above": 9,
+        "new/other/left": 7,
+        "prior/other/left": 9,
+        "new/arrow/above": 8,
+        "new/other/right": 5,
+        "new/other/below": 5,
+        "prior/arrow/right": 3,
+        "prior/arrow/above": 3,
+        "prior/other/below": 11,
+        "prior/arrow/left": 2,
+        "new/arrow/left": 7,
+        "prior/other/right": 9
+      },
+      "pronouns": 26,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 29,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 19,
+        "3": 11,
+        "4": 26,
+        "5": 28,
+        "6": 16
+      },
+      "placement": {
+        "newLink": 10,
+        "new": 10,
+        "place": 10,
+        "existingLink": 10,
+        "separate": 10,
+        "linkFirst": 10,
+        "newBranch": 10,
+        "rename": 10,
+        "newLook": 10,
+        "decorate": 10
+      },
+      "side": {
+        "right": 25,
+        "left": 25,
+        "above": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "appearance": 20,
+        "connection": 20,
+        "revision": 20,
+        "position": 20
+      },
+      "register": {
+        "planning": 20,
+        "concise": 20,
+        "casual": 20,
+        "narrative": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 328,
+        "tool.draw-move": 33,
+        "tool.draw-node": 70,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 78,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 16
+      },
+      "lookups": {
+        "1": 92,
+        "2": 88,
+        "3": 20
+      },
+      "edits": {
+        "1": 56,
+        "2": 91,
+        "3": 35,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/right": 8,
+        "new/other/left": 6,
+        "prior/other/above": 9,
+        "new/other/above": 5,
+        "prior/arrow/above": 2,
+        "prior/other/left": 10,
+        "prior/other/right": 9,
+        "new/arrow/above": 9,
+        "prior/arrow/left": 2,
+        "new/other/right": 5,
+        "new/arrow/below": 7,
+        "prior/arrow/right": 3,
+        "new/other/below": 5,
+        "prior/other/below": 11,
+        "new/arrow/left": 7,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 24,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 30,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 24,
+        "3": 20,
+        "4": 24,
+        "5": 12,
+        "6": 20
+      },
+      "placement": {
+        "newLook": 10,
+        "separate": 10,
+        "newLink": 10,
+        "rename": 10,
+        "linkFirst": 10,
+        "place": 10,
+        "existingLink": 10,
+        "newBranch": 10,
+        "decorate": 10,
+        "new": 10
+      },
+      "side": {
+        "above": 25,
+        "right": 25,
+        "left": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "position": 20,
+        "revision": 20,
+        "appearance": 20,
+        "addition": 20
+      },
+      "register": {
+        "casual": 20,
+        "concise": 20,
+        "correction": 20,
+        "planning": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 336,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 84,
+        "tool.draw-node": 71,
+        "tool.draw-place": 100,
+        "tool.draw-move": 32,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 23
+      },
+      "lookups": {
+        "1": 82,
+        "2": 100,
+        "3": 18
+      },
+      "edits": {
+        "1": 41,
+        "2": 108,
+        "3": 34,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/other/above": 5,
+        "prior/other/right": 11,
+        "new/arrow/above": 8,
+        "new/arrow/right": 7,
+        "prior/other/above": 9,
+        "new/arrow/left": 7,
+        "prior/arrow/right": 2,
+        "new/arrow/below": 8,
+        "prior/other/left": 9,
+        "new/other/below": 5,
+        "new/other/left": 7,
+        "prior/other/below": 9,
+        "new/other/right": 5,
+        "prior/arrow/below": 3,
+        "prior/arrow/left": 2,
+        "prior/arrow/above": 3
+      },
+      "pronouns": 21,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 31,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 21,
+        "4": 19,
+        "5": 22,
+        "6": 16
+      },
+      "placement": {
+        "decorate": 10,
+        "newLink": 10,
+        "place": 10,
+        "new": 10,
+        "linkFirst": 10,
+        "newLook": 10,
+        "rename": 10,
+        "existingLink": 10,
+        "newBranch": 10,
+        "separate": 10
+      },
+      "side": {
+        "above": 25,
+        "right": 25,
+        "left": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "connection": 20,
+        "revision": 20,
+        "position": 20,
+        "appearance": 20
+      },
+      "register": {
+        "narrative": 20,
+        "concise": 20,
+        "casual": 20,
+        "correction": 20,
+        "planning": 20
+      },
+      "actions": {
+        "tool.draw-find": 326,
+        "tool.draw-set": 80,
+        "tool.draw-place": 100,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 32,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 14
+      },
+      "lookups": {
+        "1": 94,
+        "2": 86,
+        "3": 20
+      },
+      "edits": {
+        "1": 55,
+        "2": 94,
+        "3": 34,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/above": 9,
+        "new/arrow/right": 7,
+        "prior/other/left": 10,
+        "new/other/above": 5,
+        "new/other/below": 5,
+        "new/arrow/left": 7,
+        "new/other/left": 6,
+        "prior/arrow/right": 2,
+        "prior/arrow/left": 2,
+        "prior/other/right": 11,
+        "new/arrow/below": 8,
+        "new/other/right": 5,
+        "new/arrow/above": 9,
+        "prior/other/below": 9,
+        "prior/arrow/below": 3,
+        "prior/arrow/above": 2
+      },
+      "pronouns": 24,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 32,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 23,
+        "3": 23,
+        "4": 18,
+        "5": 16,
+        "6": 20
+      },
+      "placement": {
+        "linkFirst": 10,
+        "place": 10,
+        "existingLink": 10,
+        "newBranch": 10,
+        "newLink": 10,
+        "decorate": 10,
+        "rename": 10,
+        "separate": 10,
+        "new": 10,
+        "newLook": 10
+      },
+      "side": {
+        "below": 25,
+        "left": 25,
+        "above": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "position": 20,
+        "appearance": 20,
+        "connection": 20,
+        "addition": 20
+      },
+      "register": {
+        "planning": 20,
+        "correction": 20,
+        "concise": 20,
+        "narrative": 20,
+        "casual": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 322,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 74,
+        "tool.draw-move": 32,
+        "tool.draw-scale": 21
+      },
+      "lookups": {
+        "1": 92,
+        "2": 94,
+        "3": 14
+      },
+      "edits": {
+        "1": 58,
+        "2": 87,
+        "3": 38,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/below": 8,
+        "prior/other/left": 9,
+        "prior/arrow/above": 2,
+        "new/arrow/above": 9,
+        "prior/other/right": 11,
+        "new/arrow/left": 7,
+        "prior/other/below": 9,
+        "new/arrow/right": 7,
+        "prior/arrow/below": 3,
+        "new/other/right": 5,
+        "new/other/above": 5,
+        "new/other/below": 5,
+        "new/other/left": 7,
+        "prior/arrow/left": 2,
+        "prior/other/above": 9,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 22,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 53,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 33,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 19,
+        "3": 21,
+        "4": 24,
+        "5": 20,
+        "6": 16
+      },
+      "placement": {
+        "newLook": 10,
+        "linkFirst": 10,
+        "existingLink": 10,
+        "new": 10,
+        "newLink": 10,
+        "rename": 10,
+        "separate": 10,
+        "decorate": 10,
+        "place": 10,
+        "newBranch": 10
+      },
+      "side": {
+        "left": 25,
+        "above": 25,
+        "below": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "connection": 20,
+        "revision": 20,
+        "position": 20,
+        "addition": 20
+      },
+      "register": {
+        "planning": 20,
+        "concise": 20,
+        "narrative": 20,
+        "casual": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-set": 80,
+        "tool.draw-find": 330,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 32,
+        "tool.draw-scale": 18
+      },
+      "lookups": {
+        "1": 90,
+        "2": 90,
+        "3": 20
+      },
+      "edits": {
+        "1": 50,
+        "2": 100,
+        "3": 33,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/other/left": 5,
+        "new/arrow/above": 7,
+        "new/arrow/below": 8,
+        "new/arrow/left": 8,
+        "prior/arrow/right": 2,
+        "new/other/right": 5,
+        "new/arrow/right": 7,
+        "prior/other/below": 9,
+        "prior/other/left": 9,
+        "prior/other/right": 11,
+        "prior/other/above": 11,
+        "new/other/above": 5,
+        "prior/arrow/below": 3,
+        "prior/arrow/above": 2,
+        "prior/arrow/left": 3,
+        "new/other/below": 5
+      },
+      "pronouns": 23,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 34,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 15,
+        "3": 27,
+        "4": 23,
+        "5": 17,
+        "6": 18
+      },
+      "placement": {
+        "newLink": 10,
+        "existingLink": 10,
+        "newBranch": 10,
+        "rename": 10,
+        "new": 10,
+        "separate": 10,
+        "newLook": 10,
+        "place": 10,
+        "decorate": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "right": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "addition": 20,
+        "appearance": 20,
+        "revision": 20,
+        "position": 20
+      },
+      "register": {
+        "narrative": 20,
+        "correction": 20,
+        "planning": 20,
+        "casual": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 330,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 77,
+        "tool.draw-move": 32,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 23
+      },
+      "lookups": {
+        "1": 89,
+        "2": 92,
+        "3": 19
+      },
+      "edits": {
+        "1": 51,
+        "2": 96,
+        "3": 36,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/above": 7,
+        "new/arrow/below": 9,
+        "new/arrow/right": 7,
+        "prior/other/below": 9,
+        "new/other/left": 5,
+        "new/arrow/left": 9,
+        "prior/other/left": 9,
+        "prior/other/above": 11,
+        "prior/other/right": 11,
+        "prior/arrow/right": 2,
+        "new/other/right": 5,
+        "prior/arrow/below": 2,
+        "new/other/above": 5,
+        "new/other/below": 5,
+        "prior/arrow/above": 2,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 24,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 35,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 25,
+        "3": 22,
+        "4": 20,
+        "5": 15,
+        "6": 18
+      },
+      "placement": {
+        "rename": 10,
+        "newLink": 10,
+        "separate": 10,
+        "place": 10,
+        "linkFirst": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "newBranch": 10,
+        "new": 10
+      },
+      "side": {
+        "above": 25,
+        "left": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "position": 20,
+        "connection": 20,
+        "appearance": 20,
+        "addition": 20
+      },
+      "register": {
+        "planning": 20,
+        "casual": 20,
+        "correction": 20,
+        "concise": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 329,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 75,
+        "tool.draw-place": 100,
+        "tool.draw-move": 31,
+        "tool.draw-node": 71,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 19
+      },
+      "lookups": {
+        "1": 91,
+        "2": 89,
+        "3": 20
+      },
+      "edits": {
+        "1": 53,
+        "2": 97,
+        "3": 33,
+        "4": 15,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/above": 11,
+        "new/arrow/left": 8,
+        "prior/other/right": 11,
+        "new/arrow/above": 7,
+        "new/arrow/below": 8,
+        "new/other/below": 5,
+        "prior/arrow/left": 3,
+        "prior/other/left": 9,
+        "new/other/right": 5,
+        "new/arrow/right": 7,
+        "prior/other/below": 9,
+        "prior/arrow/above": 2,
+        "new/other/above": 5,
+        "new/other/left": 5,
+        "prior/arrow/below": 3,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 25,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 36,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 17,
+        "3": 23,
+        "4": 25,
+        "5": 16,
+        "6": 19
+      },
+      "placement": {
+        "newBranch": 10,
+        "newLink": 10,
+        "decorate": 10,
+        "separate": 10,
+        "linkFirst": 10,
+        "rename": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "place": 10,
+        "new": 10
+      },
+      "side": {
+        "right": 25,
+        "above": 25,
+        "left": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "connection": 20,
+        "position": 20,
+        "revision": 20,
+        "addition": 20
+      },
+      "register": {
+        "casual": 20,
+        "narrative": 20,
+        "planning": 20,
+        "concise": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 331,
+        "tool.draw-move": 32,
+        "tool.draw-node": 71,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 87,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 19
+      },
+      "lookups": {
+        "1": 88,
+        "2": 93,
+        "3": 19
+      },
+      "edits": {
+        "1": 44,
+        "2": 103,
+        "3": 35,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/right": 8,
+        "new/arrow/above": 7,
+        "prior/other/left": 9,
+        "prior/other/below": 11,
+        "prior/other/above": 11,
+        "new/arrow/left": 8,
+        "new/arrow/below": 7,
+        "prior/other/right": 9,
+        "new/other/above": 5,
+        "prior/arrow/above": 2,
+        "new/other/below": 5,
+        "prior/arrow/left": 3,
+        "prior/arrow/below": 2,
+        "new/other/left": 5,
+        "new/other/right": 5,
+        "prior/arrow/right": 3
+      },
+      "pronouns": 24,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 37,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 20,
+        "3": 19,
+        "4": 16,
+        "5": 27,
+        "6": 18
+      },
+      "placement": {
+        "separate": 10,
+        "rename": 10,
+        "newBranch": 10,
+        "linkFirst": 10,
+        "newLink": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "place": 10,
+        "newLook": 10,
+        "new": 10
+      },
+      "side": {
+        "right": 25,
+        "left": 25,
+        "above": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "revision": 20,
+        "addition": 20,
+        "connection": 20,
+        "position": 20
+      },
+      "register": {
+        "correction": 20,
+        "planning": 20,
+        "casual": 20,
+        "narrative": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-find": 324,
+        "tool.draw-place": 100,
+        "tool.draw-scale": 16,
+        "tool.draw-set": 81,
+        "tool.draw-rename": 30,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 33
+      },
+      "lookups": {
+        "1": 92,
+        "2": 92,
+        "3": 16
+      },
+      "edits": {
+        "1": 51,
+        "2": 98,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/right": 9,
+        "prior/other/left": 8,
+        "prior/other/above": 10,
+        "new/arrow/above": 7,
+        "new/arrow/below": 7,
+        "new/arrow/right": 8,
+        "prior/arrow/right": 3,
+        "new/arrow/left": 9,
+        "new/other/below": 6,
+        "prior/arrow/above": 2,
+        "new/other/left": 6,
+        "prior/arrow/left": 2,
+        "new/other/above": 6,
+        "prior/arrow/below": 2,
+        "prior/other/below": 10,
+        "new/other/right": 5
+      },
+      "pronouns": 26,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 54,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 38,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 15,
+        "3": 21,
+        "4": 17,
+        "5": 24,
+        "6": 23
+      },
+      "placement": {
+        "newLook": 10,
+        "newLink": 10,
+        "existingLink": 10,
+        "rename": 10,
+        "new": 10,
+        "decorate": 10,
+        "newBranch": 10,
+        "place": 10,
+        "separate": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "below": 25,
+        "right": 25,
+        "left": 25,
+        "above": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "addition": 20,
+        "appearance": 20,
+        "position": 20,
+        "connection": 20
+      },
+      "register": {
+        "casual": 20,
+        "correction": 20,
+        "narrative": 20,
+        "planning": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-set": 85,
+        "tool.draw-find": 333,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 32,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 14
+      },
+      "lookups": {
+        "1": 89,
+        "2": 89,
+        "3": 22
+      },
+      "edits": {
+        "1": 52,
+        "2": 94,
+        "3": 37,
+        "4": 15,
+        "5": 2
+      },
+      "combined": {
+        "new/other/below": 6,
+        "new/arrow/right": 8,
+        "prior/arrow/right": 3,
+        "prior/arrow/left": 3,
+        "prior/other/right": 9,
+        "new/other/above": 6,
+        "prior/other/below": 10,
+        "prior/other/above": 10,
+        "new/arrow/below": 7,
+        "new/other/right": 5,
+        "new/arrow/above": 7,
+        "new/arrow/left": 8,
+        "prior/other/left": 9,
+        "new/other/left": 5,
+        "prior/arrow/above": 2,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 20,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 39,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 18,
+        "3": 15,
+        "4": 24,
+        "5": 24,
+        "6": 19
+      },
+      "placement": {
+        "new": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "newLink": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "place": 10,
+        "newBranch": 10,
+        "decorate": 10,
+        "rename": 10
+      },
+      "side": {
+        "above": 25,
+        "right": 25,
+        "left": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "appearance": 20,
+        "revision": 20,
+        "addition": 20,
+        "connection": 20
+      },
+      "register": {
+        "concise": 20,
+        "casual": 20,
+        "planning": 20,
+        "narrative": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-node": 71,
+        "tool.draw-find": 326,
+        "tool.draw-place": 100,
+        "tool.draw-move": 31,
+        "tool.draw-set": 86,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 17
+      },
+      "lookups": {
+        "1": 86,
+        "2": 102,
+        "3": 12
+      },
+      "edits": {
+        "1": 46,
+        "2": 102,
+        "3": 35,
+        "4": 15,
+        "5": 2
+      },
+      "combined": {
+        "new/other/above": 5,
+        "new/other/right": 5,
+        "prior/arrow/right": 3,
+        "new/arrow/left": 7,
+        "new/other/left": 7,
+        "new/arrow/above": 8,
+        "new/other/below": 8,
+        "prior/other/left": 9,
+        "new/arrow/below": 7,
+        "prior/other/right": 9,
+        "prior/other/above": 9,
+        "prior/other/below": 8,
+        "prior/arrow/below": 2,
+        "prior/arrow/above": 3,
+        "new/arrow/right": 8,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 27,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 55,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 40,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 16,
+        "3": 20,
+        "4": 20,
+        "5": 28,
+        "6": 16
+      },
+      "placement": {
+        "rename": 10,
+        "newBranch": 10,
+        "newLink": 10,
+        "existingLink": 10,
+        "new": 10,
+        "newLook": 10,
+        "decorate": 10,
+        "place": 10,
+        "separate": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "above": 25,
+        "left": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "addition": 20,
+        "position": 20,
+        "appearance": 20,
+        "revision": 20
+      },
+      "register": {
+        "planning": 20,
+        "casual": 20,
+        "concise": 20,
+        "narrative": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 321,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-node": 70,
+        "tool.draw-move": 33,
+        "tool.draw-scale": 29,
+        "tool.draw-set": 67
+      },
+      "lookups": {
+        "1": 95,
+        "2": 89,
+        "3": 16
+      },
+      "edits": {
+        "1": 59,
+        "2": 83,
+        "3": 40,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/above": 9,
+        "new/arrow/left": 7,
+        "new/arrow/above": 8,
+        "new/arrow/right": 8,
+        "prior/arrow/above": 3,
+        "new/other/below": 6,
+        "new/other/above": 5,
+        "prior/other/below": 10,
+        "prior/other/left": 10,
+        "prior/other/right": 9,
+        "new/other/right": 5,
+        "new/arrow/below": 7,
+        "new/other/left": 6,
+        "prior/arrow/right": 3,
+        "prior/arrow/below": 2,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 17,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 41,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 23,
+        "3": 29,
+        "4": 11,
+        "5": 17,
+        "6": 20
+      },
+      "placement": {
+        "new": 10,
+        "decorate": 10,
+        "newLook": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "newLink": 10,
+        "existingLink": 10,
+        "newBranch": 10,
+        "place": 10,
+        "rename": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "revision": 20,
+        "appearance": 20,
+        "connection": 20,
+        "addition": 20
+      },
+      "register": {
+        "casual": 20,
+        "narrative": 20,
+        "correction": 20,
+        "concise": 20,
+        "planning": 20
+      },
+      "actions": {
+        "tool.draw-find": 330,
+        "tool.draw-move": 33,
+        "tool.draw-node": 71,
+        "tool.draw-place": 100,
+        "tool.draw-set": 82,
+        "tool.draw-scale": 22,
+        "tool.draw-rename": 30,
+        "tool.draw-arrow": 90
+      },
+      "lookups": {
+        "1": 89,
+        "2": 92,
+        "3": 19
+      },
+      "edits": {
+        "1": 46,
+        "2": 100,
+        "3": 36,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/other/above": 6,
+        "prior/other/above": 8,
+        "new/other/below": 5,
+        "new/arrow/left": 7,
+        "new/arrow/right": 8,
+        "prior/other/left": 11,
+        "prior/arrow/above": 3,
+        "new/other/left": 5,
+        "new/arrow/above": 8,
+        "new/other/right": 5,
+        "prior/other/below": 11,
+        "prior/arrow/right": 3,
+        "new/arrow/below": 7,
+        "prior/other/right": 9,
+        "prior/arrow/below": 2,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 34,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 42,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 28,
+        "3": 22,
+        "4": 12,
+        "5": 16,
+        "6": 22
+      },
+      "placement": {
+        "linkFirst": 10,
+        "separate": 10,
+        "newLook": 10,
+        "rename": 10,
+        "decorate": 10,
+        "new": 10,
+        "place": 10,
+        "newLink": 10,
+        "newBranch": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "above": 25,
+        "left": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "position": 20,
+        "revision": 20,
+        "connection": 20,
+        "appearance": 20,
+        "addition": 20
+      },
+      "register": {
+        "concise": 20,
+        "planning": 20,
+        "narrative": 20,
+        "casual": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 333,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-move": 32,
+        "tool.draw-set": 81,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 21
+      },
+      "lookups": {
+        "1": 86,
+        "2": 95,
+        "3": 19
+      },
+      "edits": {
+        "1": 46,
+        "2": 104,
+        "3": 33,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/above": 8,
+        "prior/other/left": 11,
+        "new/other/right": 5,
+        "prior/other/below": 9,
+        "new/other/left": 5,
+        "new/other/above": 5,
+        "prior/other/right": 11,
+        "new/arrow/right": 7,
+        "new/other/below": 5,
+        "new/arrow/below": 8,
+        "prior/other/above": 9,
+        "new/arrow/left": 7,
+        "prior/arrow/above": 3,
+        "prior/arrow/below": 3,
+        "prior/arrow/left": 2,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 21,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 43,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 26,
+        "3": 12,
+        "4": 21,
+        "5": 21,
+        "6": 20
+      },
+      "placement": {
+        "rename": 10,
+        "newLink": 10,
+        "new": 10,
+        "newBranch": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "existingLink": 10,
+        "newLook": 10,
+        "place": 10,
+        "decorate": 10
+      },
+      "side": {
+        "below": 25,
+        "above": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "addition": 20,
+        "connection": 20,
+        "revision": 20,
+        "position": 20
+      },
+      "register": {
+        "concise": 20,
+        "casual": 20,
+        "planning": 20,
+        "correction": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 331,
+        "tool.draw-set": 81,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-node": 71,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 31,
+        "tool.draw-scale": 20
+      },
+      "lookups": {
+        "1": 85,
+        "2": 99,
+        "3": 16
+      },
+      "edits": {
+        "1": 49,
+        "2": 98,
+        "3": 36,
+        "4": 15,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/below": 9,
+        "new/arrow/below": 8,
+        "prior/other/above": 8,
+        "new/other/above": 6,
+        "new/other/left": 5,
+        "new/arrow/left": 7,
+        "new/arrow/right": 7,
+        "prior/other/right": 11,
+        "prior/arrow/right": 2,
+        "prior/arrow/above": 3,
+        "new/arrow/above": 8,
+        "prior/other/left": 11,
+        "new/other/below": 5,
+        "new/other/right": 5,
+        "prior/arrow/below": 3,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 24,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 44,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 25,
+        "4": 18,
+        "5": 15,
+        "6": 20
+      },
+      "placement": {
+        "separate": 10,
+        "newLink": 10,
+        "rename": 10,
+        "linkFirst": 10,
+        "decorate": 10,
+        "new": 10,
+        "newLook": 10,
+        "existingLink": 10,
+        "place": 10,
+        "newBranch": 10
+      },
+      "side": {
+        "below": 25,
+        "above": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "position": 20,
+        "addition": 20,
+        "revision": 20,
+        "appearance": 20
+      },
+      "register": {
+        "planning": 20,
+        "casual": 20,
+        "narrative": 20,
+        "concise": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 330,
+        "tool.draw-arrow": 90,
+        "tool.draw-place": 100,
+        "tool.draw-set": 84,
+        "tool.draw-move": 32,
+        "tool.draw-node": 71,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 18
+      },
+      "lookups": {
+        "1": 89,
+        "2": 92,
+        "3": 19
+      },
+      "edits": {
+        "1": 47,
+        "2": 101,
+        "3": 35,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/below": 8,
+        "prior/other/above": 9,
+        "prior/other/left": 8,
+        "new/arrow/below": 8,
+        "new/other/left": 8,
+        "prior/other/right": 11,
+        "new/other/above": 5,
+        "new/other/right": 5,
+        "prior/arrow/left": 2,
+        "new/arrow/above": 8,
+        "prior/arrow/above": 3,
+        "prior/arrow/right": 2,
+        "new/arrow/left": 7,
+        "new/arrow/right": 7,
+        "prior/arrow/below": 3,
+        "new/other/below": 6
+      },
+      "pronouns": 23,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 54,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 45,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 16,
+        "4": 21,
+        "5": 21,
+        "6": 20
+      },
+      "placement": {
+        "newBranch": 10,
+        "newLink": 10,
+        "new": 10,
+        "newLook": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "place": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "rename": 10
+      },
+      "side": {
+        "left": 25,
+        "below": 25,
+        "right": 25,
+        "above": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "addition": 20,
+        "revision": 20,
+        "appearance": 20,
+        "position": 20
+      },
+      "register": {
+        "planning": 20,
+        "concise": 20,
+        "correction": 20,
+        "casual": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-node": 72,
+        "tool.draw-find": 323,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 80,
+        "tool.draw-scale": 20,
+        "tool.draw-move": 32
+      },
+      "lookups": {
+        "1": 92,
+        "2": 93,
+        "3": 15
+      },
+      "edits": {
+        "1": 48,
+        "2": 100,
+        "3": 35,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/left": 8,
+        "new/arrow/below": 9,
+        "new/other/below": 5,
+        "new/other/left": 6,
+        "prior/other/right": 11,
+        "prior/arrow/right": 2,
+        "new/other/right": 5,
+        "prior/other/above": 11,
+        "new/arrow/above": 7,
+        "prior/arrow/above": 2,
+        "prior/other/left": 8,
+        "new/other/above": 5,
+        "new/arrow/right": 7,
+        "prior/arrow/left": 3,
+        "prior/arrow/below": 2,
+        "prior/other/below": 9
+      },
+      "pronouns": 18,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 46,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 14,
+        "3": 22,
+        "4": 24,
+        "5": 20,
+        "6": 20
+      },
+      "placement": {
+        "newBranch": 10,
+        "decorate": 10,
+        "place": 10,
+        "newLink": 10,
+        "separate": 10,
+        "linkFirst": 10,
+        "rename": 10,
+        "existingLink": 10,
+        "newLook": 10,
+        "new": 10
+      },
+      "side": {
+        "left": 25,
+        "above": 25,
+        "below": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "position": 20,
+        "revision": 20,
+        "connection": 20,
+        "addition": 20
+      },
+      "register": {
+        "correction": 20,
+        "planning": 20,
+        "narrative": 20,
+        "casual": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 71,
+        "tool.draw-find": 335,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 78,
+        "tool.draw-move": 32,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 26
+      },
+      "lookups": {
+        "1": 87,
+        "2": 91,
+        "3": 22
+      },
+      "edits": {
+        "1": 43,
+        "2": 107,
+        "3": 33,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/left": 8,
+        "prior/other/left": 8,
+        "prior/other/above": 10,
+        "new/arrow/above": 7,
+        "prior/other/below": 9,
+        "prior/other/right": 11,
+        "prior/arrow/left": 3,
+        "new/arrow/below": 8,
+        "new/other/left": 6,
+        "new/other/below": 5,
+        "prior/arrow/below": 3,
+        "new/arrow/right": 7,
+        "new/other/right": 5,
+        "new/other/above": 6,
+        "prior/arrow/right": 2,
+        "prior/arrow/above": 2
+      },
+      "pronouns": 21,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 47,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 26,
+        "3": 26,
+        "4": 17,
+        "5": 16,
+        "6": 15
+      },
+      "placement": {
+        "newBranch": 10,
+        "rename": 10,
+        "separate": 10,
+        "newLink": 10,
+        "linkFirst": 10,
+        "decorate": 10,
+        "new": 10,
+        "newLook": 10,
+        "place": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "above": 25,
+        "right": 25,
+        "below": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "revision": 20,
+        "connection": 20,
+        "position": 20,
+        "appearance": 20
+      },
+      "register": {
+        "planning": 20,
+        "narrative": 20,
+        "correction": 20,
+        "casual": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 71,
+        "tool.draw-find": 327,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 80,
+        "tool.draw-scale": 23,
+        "tool.draw-move": 32
+      },
+      "lookups": {
+        "1": 86,
+        "2": 101,
+        "3": 13
+      },
+      "edits": {
+        "1": 47,
+        "2": 100,
+        "3": 36,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/above": 7,
+        "prior/other/right": 10,
+        "new/other/right": 6,
+        "new/arrow/below": 8,
+        "prior/other/above": 11,
+        "prior/other/left": 9,
+        "new/other/below": 5,
+        "new/other/above": 5,
+        "prior/other/below": 9,
+        "new/other/left": 5,
+        "new/arrow/left": 8,
+        "new/arrow/right": 7,
+        "prior/arrow/below": 3,
+        "prior/arrow/left": 3,
+        "prior/arrow/above": 2,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 27,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 48,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 21,
+        "3": 14,
+        "4": 16,
+        "5": 22,
+        "6": 27
+      },
+      "placement": {
+        "rename": 10,
+        "existingLink": 10,
+        "linkFirst": 10,
+        "place": 10,
+        "separate": 10,
+        "decorate": 10,
+        "newLink": 10,
+        "newBranch": 10,
+        "newLook": 10,
+        "new": 10
+      },
+      "side": {
+        "right": 25,
+        "above": 25,
+        "below": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "revision": 20,
+        "appearance": 20,
+        "position": 20,
+        "addition": 20
+      },
+      "register": {
+        "planning": 20,
+        "correction": 20,
+        "narrative": 20,
+        "concise": 20,
+        "casual": 20
+      },
+      "actions": {
+        "tool.draw-find": 326,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 84,
+        "tool.draw-move": 33,
+        "tool.draw-node": 70,
+        "tool.draw-scale": 11
+      },
+      "lookups": {
+        "1": 93,
+        "2": 88,
+        "3": 19
+      },
+      "edits": {
+        "1": 53,
+        "2": 96,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/right": 9,
+        "prior/arrow/above": 2,
+        "prior/arrow/below": 2,
+        "prior/other/below": 11,
+        "new/arrow/right": 8,
+        "prior/other/left": 9,
+        "prior/other/above": 10,
+        "new/arrow/below": 7,
+        "prior/arrow/right": 3,
+        "new/arrow/above": 7,
+        "new/other/left": 5,
+        "new/other/below": 5,
+        "new/arrow/left": 8,
+        "new/other/right": 5,
+        "new/other/above": 6,
+        "prior/arrow/left": 3
+      },
+      "pronouns": 22,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 49,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 28,
+        "3": 18,
+        "4": 16,
+        "5": 21,
+        "6": 17
+      },
+      "placement": {
+        "newLink": 10,
+        "place": 10,
+        "separate": 10,
+        "newBranch": 10,
+        "new": 10,
+        "decorate": 10,
+        "rename": 10,
+        "newLook": 10,
+        "linkFirst": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "right": 25,
+        "above": 25,
+        "below": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "revision": 20,
+        "appearance": 20,
+        "connection": 20,
+        "position": 20
+      },
+      "register": {
+        "correction": 20,
+        "concise": 20,
+        "planning": 20,
+        "casual": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-node": 71,
+        "tool.draw-find": 320,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 33,
+        "tool.draw-place": 100,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 73,
+        "tool.draw-scale": 17
+      },
+      "lookups": {
+        "1": 95,
+        "2": 90,
+        "3": 15
+      },
+      "edits": {
+        "1": 57,
+        "2": 92,
+        "3": 33,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/right": 8,
+        "prior/other/above": 11,
+        "new/arrow/below": 7,
+        "new/other/below": 5,
+        "prior/other/left": 9,
+        "prior/other/right": 9,
+        "new/arrow/left": 8,
+        "new/other/right": 5,
+        "prior/arrow/right": 3,
+        "new/other/left": 5,
+        "prior/arrow/below": 2,
+        "new/arrow/above": 7,
+        "prior/other/below": 11,
+        "new/other/above": 5,
+        "prior/arrow/above": 2,
+        "prior/arrow/left": 3
+      },
+      "pronouns": 23,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 50,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 19,
+        "3": 29,
+        "4": 16,
+        "5": 20,
+        "6": 16
+      },
+      "placement": {
+        "newLink": 10,
+        "separate": 10,
+        "new": 10,
+        "rename": 10,
+        "place": 10,
+        "existingLink": 10,
+        "linkFirst": 10,
+        "decorate": 10,
+        "newLook": 10,
+        "newBranch": 10
+      },
+      "side": {
+        "left": 25,
+        "right": 25,
+        "below": 25,
+        "above": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "connection": 20,
+        "appearance": 20,
+        "position": 20,
+        "addition": 20
+      },
+      "register": {
+        "correction": 20,
+        "narrative": 20,
+        "concise": 20,
+        "planning": 20,
+        "casual": 20
+      },
+      "actions": {
+        "tool.draw-find": 336,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 84,
+        "tool.draw-node": 70,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 21,
+        "tool.draw-move": 32
+      },
+      "lookups": {
+        "1": 86,
+        "2": 92,
+        "3": 22
+      },
+      "edits": {
+        "1": 45,
+        "2": 102,
+        "3": 36,
+        "4": 15,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/left": 8,
+        "prior/other/right": 9,
+        "new/other/left": 5,
+        "new/other/right": 5,
+        "prior/other/below": 10,
+        "prior/arrow/left": 3,
+        "new/arrow/right": 8,
+        "prior/other/above": 10,
+        "new/other/below": 6,
+        "new/arrow/above": 7,
+        "new/arrow/below": 7,
+        "prior/arrow/right": 3,
+        "prior/arrow/above": 2,
+        "prior/arrow/below": 2,
+        "new/other/above": 6,
+        "prior/other/left": 9
+      },
+      "pronouns": 28,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 51,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 20,
+        "4": 21,
+        "5": 21,
+        "6": 16
+      },
+      "placement": {
+        "newBranch": 10,
+        "linkFirst": 10,
+        "decorate": 10,
+        "rename": 10,
+        "separate": 10,
+        "newLook": 10,
+        "place": 10,
+        "newLink": 10,
+        "new": 10,
+        "existingLink": 10
+      },
+      "side": {
+        "below": 25,
+        "above": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "position": 20,
+        "connection": 20,
+        "appearance": 20,
+        "addition": 20
+      },
+      "register": {
+        "correction": 20,
+        "narrative": 20,
+        "concise": 20,
+        "casual": 20,
+        "planning": 20
+      },
+      "actions": {
+        "tool.draw-find": 328,
+        "tool.draw-rename": 30,
+        "tool.draw-node": 70,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 33,
+        "tool.draw-scale": 16,
+        "tool.draw-set": 78
+      },
+      "lookups": {
+        "1": 95,
+        "2": 82,
+        "3": 23
+      },
+      "edits": {
+        "1": 51,
+        "2": 101,
+        "3": 30,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/arrow/below": 7,
+        "new/arrow/above": 8,
+        "prior/other/left": 11,
+        "prior/other/below": 10,
+        "new/other/right": 5,
+        "new/arrow/right": 8,
+        "prior/other/above": 9,
+        "prior/other/right": 9,
+        "new/other/below": 6,
+        "new/arrow/left": 7,
+        "prior/arrow/above": 3,
+        "prior/arrow/below": 2,
+        "new/other/above": 5,
+        "prior/arrow/right": 3,
+        "prior/arrow/left": 2,
+        "new/other/left": 5
+      },
+      "pronouns": 17,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 52,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 33,
+        "3": 15,
+        "4": 19,
+        "5": 21,
+        "6": 12
+      },
+      "placement": {
+        "separate": 10,
+        "place": 10,
+        "newBranch": 10,
+        "newLook": 10,
+        "newLink": 10,
+        "new": 10,
+        "existingLink": 10,
+        "linkFirst": 10,
+        "decorate": 10,
+        "rename": 10
+      },
+      "side": {
+        "above": 25,
+        "right": 25,
+        "below": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "connection": 20,
+        "position": 20,
+        "revision": 20,
+        "addition": 20
+      },
+      "register": {
+        "casual": 20,
+        "concise": 20,
+        "correction": 20,
+        "planning": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 317,
+        "tool.draw-set": 78,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 33,
+        "tool.draw-node": 72,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 20
+      },
+      "lookups": {
+        "1": 92,
+        "2": 99,
+        "3": 9
+      },
+      "edits": {
+        "1": 52,
+        "2": 93,
+        "3": 37,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "prior/other/above": 9,
+        "prior/other/right": 9,
+        "new/arrow/below": 7,
+        "new/other/right": 5,
+        "new/arrow/right": 8,
+        "new/other/below": 6,
+        "prior/arrow/right": 3,
+        "prior/arrow/above": 3,
+        "new/arrow/above": 8,
+        "prior/other/below": 10,
+        "new/other/above": 5,
+        "new/arrow/left": 7,
+        "new/other/left": 6,
+        "prior/other/left": 10,
+        "prior/arrow/left": 2,
+        "prior/arrow/below": 2
+      },
+      "pronouns": 22,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 53,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 23,
+        "3": 25,
+        "4": 18,
+        "5": 17,
+        "6": 17
+      },
+      "placement": {
+        "newLook": 10,
+        "rename": 10,
+        "place": 10,
+        "existingLink": 10,
+        "decorate": 10,
+        "newBranch": 10,
+        "newLink": 10,
+        "new": 10,
+        "separate": 10,
+        "linkFirst": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "connection": 20,
+        "revision": 20,
+        "appearance": 20,
+        "position": 20,
+        "addition": 20
+      },
+      "register": {
+        "correction": 20,
+        "narrative": 20,
+        "casual": 20,
+        "planning": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-set": 67,
+        "tool.draw-find": 322,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 21,
+        "tool.draw-rename": 30,
+        "tool.draw-move": 33
+      },
+      "lookups": {
+        "1": 95,
+        "2": 88,
+        "3": 17
+      },
+      "edits": {
+        "1": 63,
+        "2": 83,
+        "3": 36,
+        "4": 16,
+        "5": 2
+      },
+      "combined": {
+        "new/other/above": 6,
+        "prior/other/below": 11,
+        "prior/other/above": 8,
+        "prior/other/left": 11,
+        "new/other/right": 5,
+        "prior/arrow/below": 2,
+        "new/other/below": 5,
+        "new/arrow/right": 8,
+        "new/arrow/below": 7,
+        "new/other/left": 5,
+        "new/arrow/left": 7,
+        "prior/arrow/above": 3,
+        "prior/other/right": 9,
+        "new/arrow/above": 8,
+        "prior/arrow/right": 3,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 22,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 54,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 22,
+        "3": 21,
+        "4": 25,
+        "5": 15,
+        "6": 17
+      },
+      "placement": {
+        "existingLink": 10,
+        "newLink": 10,
+        "newBranch": 10,
+        "newLook": 10,
+        "place": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "new": 10,
+        "decorate": 10,
+        "rename": 10
+      },
+      "side": {
+        "right": 25,
+        "below": 25,
+        "above": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "position": 20,
+        "revision": 20,
+        "addition": 20,
+        "connection": 20
+      },
+      "register": {
+        "casual": 20,
+        "correction": 20,
+        "planning": 20,
+        "concise": 20,
+        "narrative": 20
+      },
+      "actions": {
+        "tool.draw-find": 331,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-scale": 15,
+        "tool.draw-set": 82,
+        "tool.draw-move": 32,
+        "tool.draw-node": 70,
+        "tool.draw-rename": 30
+      },
+      "lookups": {
+        "1": 92,
+        "2": 85,
+        "3": 23
+      },
+      "edits": {
+        "1": 55,
+        "2": 91,
+        "3": 37,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/arrow/right": 2,
+        "new/arrow/below": 8,
+        "new/arrow/right": 7,
+        "new/arrow/above": 8,
+        "new/other/right": 5,
+        "prior/arrow/above": 3,
+        "prior/other/right": 11,
+        "prior/other/above": 9,
+        "new/arrow/left": 7,
+        "new/other/below": 6,
+        "prior/other/below": 8,
+        "new/other/above": 5,
+        "prior/other/left": 11,
+        "new/other/left": 5,
+        "prior/arrow/below": 3,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 26,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 55,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 23,
+        "3": 18,
+        "4": 22,
+        "5": 20,
+        "6": 17
+      },
+      "placement": {
+        "place": 10,
+        "existingLink": 10,
+        "linkFirst": 10,
+        "newBranch": 10,
+        "separate": 10,
+        "newLink": 10,
+        "new": 10,
+        "newLook": 10,
+        "rename": 10,
+        "decorate": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "left": 25,
+        "right": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "appearance": 20,
+        "addition": 20,
+        "connection": 20,
+        "revision": 20,
+        "position": 20
+      },
+      "register": {
+        "concise": 20,
+        "casual": 20,
+        "narrative": 20,
+        "planning": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 335,
+        "tool.draw-scale": 15,
+        "tool.draw-place": 100,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 32,
+        "tool.draw-rename": 30,
+        "tool.draw-set": 88
+      },
+      "lookups": {
+        "1": 85,
+        "2": 95,
+        "3": 20
+      },
+      "edits": {
+        "1": 47,
+        "2": 101,
+        "3": 35,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/above": 8,
+        "new/arrow/below": 9,
+        "new/arrow/left": 7,
+        "new/arrow/right": 7,
+        "prior/other/below": 8,
+        "prior/other/right": 11,
+        "new/arrow/above": 8,
+        "prior/arrow/left": 2,
+        "new/other/above": 6,
+        "prior/other/left": 11,
+        "new/other/left": 5,
+        "new/other/below": 6,
+        "prior/arrow/below": 2,
+        "prior/arrow/above": 3,
+        "new/other/right": 5,
+        "prior/arrow/right": 2
+      },
+      "pronouns": 23,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 53,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 56,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 25,
+        "3": 21,
+        "4": 23,
+        "5": 13,
+        "6": 18
+      },
+      "placement": {
+        "newBranch": 10,
+        "place": 10,
+        "rename": 10,
+        "newLink": 10,
+        "existingLink": 10,
+        "linkFirst": 10,
+        "separate": 10,
+        "newLook": 10,
+        "decorate": 10,
+        "new": 10
+      },
+      "side": {
+        "left": 25,
+        "right": 25,
+        "below": 25,
+        "above": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "addition": 20,
+        "position": 20,
+        "connection": 20,
+        "revision": 20,
+        "appearance": 20
+      },
+      "register": {
+        "planning": 20,
+        "casual": 20,
+        "narrative": 20,
+        "correction": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-node": 70,
+        "tool.draw-find": 330,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-move": 32,
+        "tool.draw-set": 78,
+        "tool.draw-rename": 30,
+        "tool.draw-scale": 23
+      },
+      "lookups": {
+        "1": 87,
+        "2": 96,
+        "3": 17
+      },
+      "edits": {
+        "1": 46,
+        "2": 105,
+        "3": 32,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "new/arrow/left": 7,
+        "prior/other/right": 11,
+        "prior/other/below": 9,
+        "new/arrow/above": 8,
+        "new/arrow/right": 7,
+        "prior/arrow/right": 2,
+        "prior/other/above": 9,
+        "new/arrow/below": 8,
+        "new/other/right": 5,
+        "prior/other/left": 11,
+        "prior/arrow/below": 3,
+        "new/other/left": 5,
+        "prior/arrow/above": 3,
+        "new/other/above": 5,
+        "new/other/below": 5,
+        "prior/arrow/left": 2
+      },
+      "pronouns": 23,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 50,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 57,
+    "writer": "opusrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 20,
+        "3": 16,
+        "4": 23,
+        "5": 21,
+        "6": 20
+      },
+      "placement": {
+        "place": 10,
+        "rename": 10,
+        "existingLink": 10,
+        "new": 10,
+        "newBranch": 10,
+        "separate": 10,
+        "newLink": 10,
+        "linkFirst": 10,
+        "decorate": 10,
+        "newLook": 10
+      },
+      "side": {
+        "right": 25,
+        "below": 25,
+        "left": 25,
+        "above": 25
+      },
+      "first": {
+        "subject": 50,
+        "anchor": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "position": 20,
+        "appearance": 20,
+        "connection": 20,
+        "addition": 20
+      },
+      "register": {
+        "correction": 20,
+        "narrative": 20,
+        "casual": 20,
+        "planning": 20,
+        "concise": 20
+      },
+      "actions": {
+        "tool.draw-find": 334,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-move": 32,
+        "tool.draw-set": 82,
+        "tool.draw-arrow": 90,
+        "tool.draw-node": 70,
+        "tool.draw-scale": 23
+      },
+      "lookups": {
+        "1": 89,
+        "2": 88,
+        "3": 23
+      },
+      "edits": {
+        "1": 45,
+        "2": 103,
+        "3": 35,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/right": 11,
+        "prior/arrow/right": 2,
+        "new/other/below": 5,
+        "prior/other/below": 9,
+        "new/arrow/right": 7,
+        "new/arrow/left": 8,
+        "new/other/above": 5,
+        "new/arrow/above": 7,
+        "new/other/right": 5,
+        "new/other/left": 6,
+        "prior/other/left": 8,
+        "prior/other/above": 11,
+        "prior/arrow/left": 3,
+        "prior/arrow/below": 3,
+        "new/arrow/below": 8,
+        "prior/arrow/above": 2
+      },
+      "pronouns": 26,
+      "asides": 34,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 58,
+    "writer": "sonnetrounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 20,
+        "3": 17,
+        "4": 23,
+        "5": 18,
+        "6": 22
+      },
+      "placement": {
+        "rename": 10,
+        "newLink": 10,
+        "separate": 10,
+        "decorate": 10,
+        "existingLink": 10,
+        "newBranch": 10,
+        "newLook": 10,
+        "linkFirst": 10,
+        "place": 10,
+        "new": 10
+      },
+      "side": {
+        "above": 25,
+        "left": 25,
+        "right": 25,
+        "below": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "position": 20,
+        "appearance": 20,
+        "connection": 20,
+        "addition": 20
+      },
+      "register": {
+        "narrative": 20,
+        "casual": 20,
+        "planning": 20,
+        "concise": 20,
+        "correction": 20
+      },
+      "actions": {
+        "tool.draw-find": 331,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-node": 70,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 77,
+        "tool.draw-move": 32,
+        "tool.draw-scale": 20
+      },
+      "lookups": {
+        "1": 90,
+        "2": 89,
+        "3": 21
+      },
+      "edits": {
+        "1": 52,
+        "2": 97,
+        "3": 34,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/above": 11,
+        "new/arrow/left": 8,
+        "prior/other/right": 11,
+        "prior/other/left": 8,
+        "prior/arrow/right": 2,
+        "new/arrow/right": 7,
+        "prior/other/below": 8,
+        "new/other/right": 5,
+        "new/arrow/below": 8,
+        "new/other/above": 5,
+        "prior/arrow/above": 2,
+        "new/arrow/above": 7,
+        "new/other/below": 6,
+        "new/other/left": 6,
+        "prior/arrow/left": 3,
+        "prior/arrow/below": 3
+      },
+      "pronouns": 26,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 52,
+      "direct": 10
+    }
+  },
+  {
+    "packet": 59,
+    "writer": "haikurounds131",
+    "stats": {
+      "plans": 100,
+      "sizes": {
+        "2": 18,
+        "3": 25,
+        "4": 21,
+        "5": 16,
+        "6": 20
+      },
+      "placement": {
+        "rename": 10,
+        "existingLink": 10,
+        "newLook": 10,
+        "separate": 10,
+        "newLink": 10,
+        "decorate": 10,
+        "newBranch": 10,
+        "linkFirst": 10,
+        "new": 10,
+        "place": 10
+      },
+      "side": {
+        "above": 25,
+        "below": 25,
+        "right": 25,
+        "left": 25
+      },
+      "first": {
+        "anchor": 50,
+        "subject": 50
+      },
+      "turn": {
+        "1": 50,
+        "2": 50
+      },
+      "companion": {
+        "revision": 20,
+        "appearance": 20,
+        "addition": 20,
+        "position": 20,
+        "connection": 20
+      },
+      "register": {
+        "correction": 20,
+        "casual": 20,
+        "concise": 20,
+        "narrative": 20,
+        "planning": 20
+      },
+      "actions": {
+        "tool.draw-find": 337,
+        "tool.draw-rename": 30,
+        "tool.draw-place": 100,
+        "tool.draw-arrow": 90,
+        "tool.draw-set": 88,
+        "tool.draw-node": 70,
+        "tool.draw-scale": 25,
+        "tool.draw-move": 32
+      },
+      "lookups": {
+        "1": 84,
+        "2": 95,
+        "3": 21
+      },
+      "edits": {
+        "1": 40,
+        "2": 105,
+        "3": 38,
+        "4": 14,
+        "5": 3
+      },
+      "combined": {
+        "prior/other/above": 11,
+        "prior/arrow/below": 2,
+        "new/other/below": 5,
+        "prior/other/right": 11,
+        "new/arrow/left": 8,
+        "prior/arrow/left": 3,
+        "prior/other/left": 9,
+        "new/arrow/below": 9,
+        "prior/other/below": 9,
+        "new/other/right": 5,
+        "new/other/above": 5,
+        "new/arrow/right": 7,
+        "prior/arrow/right": 2,
+        "new/arrow/above": 7,
+        "prior/arrow/above": 2,
+        "new/other/left": 5
+      },
+      "pronouns": 19,
+      "asides": 33,
+      "arrows": 40,
+      "newTargets": 51,
+      "direct": 10
+    }
+  }
+]
