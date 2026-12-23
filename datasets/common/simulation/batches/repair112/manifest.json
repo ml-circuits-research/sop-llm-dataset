@@ -744,5 +744,152 @@
    "pack": "mass38/twins88-2",
    "packRows": 1005
   }
+ },
+ "elsewhere": {
+  "trunk59/s1/bound54-exchanges-v1": {
+   "packRows": 9150,
+   "rowsFoundById": 0,
+   "files": [
+    "exchanges-v1/turns.jsonl.gz"
+   ]
+  },
+  "trunk59/s1/mass38-factsPlans38": {
+   "packRows": 327,
+   "rowsFoundById": 327,
+   "files": [
+    "factsPlans38/accepted.jsonl.gz"
+   ]
+  },
+  "trunk59/s1/conversationPlans38-knowledge": {
+   "packRows": 0,
+   "rowsFoundById": 0,
+   "files": []
+  },
+  "conversationPlans38/observeFast": {
+   "packRows": 1989,
+   "rowsFoundById": 1989,
+   "files": [
+    "backward31/subscription/observe38/plans.jsonl"
+   ]
+  },
+  "conversationPlans38/infer": {
+   "packRows": 2118,
+   "rowsFoundById": 2118,
+   "files": [
+    "backward31/subscription/inferauthor38/messages.jsonl"
+   ]
+  },
+  "conversationPlans38/supplement": {
+   "packRows": 140,
+   "rowsFoundById": 140,
+   "files": [
+    "backward31/subscription/observeplus38/plans.jsonl"
+   ]
+  },
+  "relabel54/mass38-drawSchema39": {
+   "packRows": 58,
+   "rowsFoundById": 58,
+   "files": [
+    "backward31/subscription/drawschema39/replay.jsonl.gz"
+   ]
+  },
+  "trunk59/s1/relabel54-mass38-name39-fresh": {
+   "packRows": 1997,
+   "rowsFoundById": 1997,
+   "files": [
+    "backward31/subscription/findauthor39/messages.jsonl"
+   ]
+  },
+  "mass38/pairs39-revision": {
+   "packRows": 40,
+   "rowsFoundById": 40,
+   "files": [
+    "backward31/subscription/pairsauthor39/messages.jsonl"
+   ]
+  },
+  "conversationPlans38/multi": {
+   "packRows": 1826,
+   "rowsFoundById": 1826,
+   "files": [
+    "backward31/subscription/multiaxis38/plans.jsonl"
+   ]
+  },
+  "conversationPlans38/multiFill": {
+   "packRows": 125,
+   "rowsFoundById": 125,
+   "files": [
+    "backward31/subscription/multifill38/plans.jsonl"
+   ]
+  },
+  "conversationPlans38/multiShort": {
+   "packRows": 20,
+   "rowsFoundById": 20,
+   "files": [
+    "backward31/subscription/multishort38/plans.jsonl"
+   ]
+  },
+  "conversationPlans38/neutral": {
+   "packRows": 1720,
+   "rowsFoundById": 1720,
+   "files": [
+    "backward31/subscription/neutralauthor39/messages.jsonl"
+   ]
+  },
+  "conversationPlans38/refusal": {
+   "packRows": 432,
+   "rowsFoundById": 432,
+   "files": [
+    "backward31/subscription/neutralauthor39/messages.jsonl"
+   ]
+  },
+  "relabel54/mass38-rename39": {
+   "packRows": 658,
+   "rowsFoundById": 658,
+   "files": [
+    "backward31/subscription/renameauthor39/messages.jsonl"
+   ]
+  },
+  "interrupted39": {
+   "packRows": 4270,
+   "rowsFoundById": 4270,
+   "files": [
+    "interrupted39/assignments.jsonl.gz"
+   ]
+  },
+  "openings86/paired/trunk59-s1-live50-entry": {
+   "packRows": 969,
+   "rowsFoundById": 969,
+   "files": [
+    "backward31/subscription/entryauthor49/plans.jsonl"
+   ]
+  },
+  "live50/neutral": {
+   "packRows": 534,
+   "rowsFoundById": 534,
+   "files": [
+    "backward31/subscription/responseauthor48/plans.jsonl"
+   ]
+  },
+  "live50/refusal": {
+   "packRows": 539,
+   "rowsFoundById": 539,
+   "files": [
+    "backward31/subscription/responseauthor48/plans.jsonl"
+   ]
+  },
+  "live50/infer": {
+   "packRows": 2672,
+   "rowsFoundById": 2672,
+   "files": [
+    "backward31/subscription/responseauthor48/plans.jsonl"
+   ]
+  },
+  "trunk59/b/changed-0": {
+   "packRows": 2,
+   "rowsFoundById": 2,
+   "files": [
+    "backward31/subscription/drawsingles38/replay.jsonl.gz"
+   ]
+  }
  }
 }
