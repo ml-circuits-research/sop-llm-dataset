@@ -1,0 +1,25 @@
+{
+  "split": "train",
+  "plans": "212b88d1012509f3e8352ce867e77c696e9e28dfa823d36b5b9454222d8501da",
+  "index": "821d5306f07b61838e8281f8c5223eaad7ecf40376adf7b627e4263552bca85f",
+  "order": "a1650c6333908dc297e882bdfe80fab3034d5957daa222190aa79cb927fd130c",
+  "script": "359aa936f509af028265e1a95616b7670588ba8c2ddce86a987db9bc5847b659",
+  "initial": "d3a723c8790aff5267190b37623c8c0d77f135bc8883d71815c1dd8c39ff21cf",
+  "counts": {
+    "opuspaths100": 34,
+    "sonnetpaths100": 33,
+    "haikupaths100": 33
+  },
+  "n": 10000,
+  "files": {
+    "assignments.jsonl": "3ed397deb74e815b009222711dcb6030813b790d6639639e6c2d7ad3c899e2f7",
+    "order.jsonl": "cc059d66199135c6ff578f7d10204e53e177fa7cd76490db174a64c688b51e1c",
+    "opuspaths100/inputs.jsonl": "89fd9856dbddc485a9500e40031a4bdeeadc268783f8638de818d39aa6b2d61a",
+    "opuspaths100/allocation.json": "470cf005841c0c7f3bec65be05b4c3329aa9172aef9f5c2060443437f2d0aaef",
+    "sonnetpaths100/inputs.jsonl": "0835c3c7c0f27363c06b9ccc7d0df043dd35cb83627a31300a25211f5ecd4f4c",
+    "sonnetpaths100/allocation.json": "a50ddb05a4fc0f73e8cfddf7d05905a243af0ea53d710de0187e84a6f1695041",
+    "haikupaths100/inputs.jsonl": "1c30c539e6c432cb70da23eaf3260944cca9e939563afd26fb24b133c24cfab7",
+    "haikupaths100/allocation.json": "093d63dcce427c01f5c1ed0146b99053ff15d80474d6a853bb72ac7f4386f92d"
+  },
+  "installer": "ed46da9219f955f6f3871c8ae6d6af5e9d03fb1d7e640a5211b26295ad091a6f"
+}

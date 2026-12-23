@@ -1,0 +1,14 @@
+{
+  "plansCommit": "fe1ea25d8043ec425779ccd365ba953fc8418b93",
+  "generatorCommit": "080a8dce4e9b7d79e1440ac58bf1785c826c47f0",
+  "script": "3c3f733d799151e31bd50dfda92ab5f21236d2c53ca6a69efedefb3f778f5ed3",
+  "dispatchClaims": 0,
+  "writerReceipts": 0,
+  "files": {
+    "allocation.json": "82f03c7060d441cbd2f658d634241f30676340ff59a0a9581a3fcf064398eac0",
+    "order.jsonl": "d8ccfedef0069184be82cc1a0c85be8dcf92eff7af456d424efef05f40a270ea",
+    "assignments.jsonl": "8afca1bbd5b5c9b12c9f5d7ca5e8571c9b8e85d736142f7bebf1b858e918bb09",
+    "opuspaths100/inputs.jsonl": "8f3402c703a22b1a89f6a37cbbbfd7573a22620181b0e276e483d86023c99680",
+    "opuspaths100/allocation.json": "c740ef74a12c8eb940c94b45a87028308ab8673ff583c1455884447bf5a60777"
+  }
+}
