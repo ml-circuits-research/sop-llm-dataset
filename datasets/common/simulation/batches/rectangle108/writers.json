@@ -1,0 +1,24 @@
+{
+  "split": "train",
+  "plans": "7139460d2797632be9cecc6a38806f171736a1923006d170587990ccb2e56267",
+  "index": "7e61b9310317e8763d6db20a8a49e022727c6c213702a77c012f4547842df1a8",
+  "order": "364bc44506d19bfba149dc351e0d9745a0faf57e2aec893f3e8edb6dfee4cee7",
+  "script": "1fd9ce6b33e08878f9065b62fb5bdc57d3e522a26c81646bc20db07ec8f61938",
+  "manifest": "5399510a3250def02146eca88b7e55437369f99038f019d59d4f600fd4b381f9",
+  "counts": {
+    "opusrectangle108": 40,
+    "sonnetrectangle108": 40,
+    "haikurectangle108": 40
+  },
+  "n": 12000,
+  "files": {
+    "assignments.jsonl": "528304778ac4815682f36c11b26ef9e8ccaca31026d9272a996b524808d2e57f",
+    "order.jsonl": "130ffaca9d95892311545e4bec8c4c71d7ffd4cb054652d5789613320e1fa322",
+    "opusrectangle108/inputs.jsonl": "416b6694044e6f21df93be0ff344b3db54258b780dca29ba8e1dece5217900b9",
+    "opusrectangle108/allocation.json": "b9b16151081afe521485ad910f3f7909492ce6b52aa5cb087f00490c698e6aac",
+    "sonnetrectangle108/inputs.jsonl": "1d3782d01406c7a6204ddb01732c4031732f35161eeb13768717c53f406076cf",
+    "sonnetrectangle108/allocation.json": "38ab165c784dc3a3b08eaba28d94662279aa2719a38607245e8ba6415e25eb92",
+    "haikurectangle108/inputs.jsonl": "dce5bfaf10b200f4afe82aa9ae68e118482589f39de0766fb50d4bdc0e335072",
+    "haikurectangle108/allocation.json": "64fa5a567f3af9340a66e53e1ce75fe5f8b47f8a285ee445a6635c68d5db09a7"
+  }
+}
