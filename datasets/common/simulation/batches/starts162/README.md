@@ -1,0 +1,21 @@
+# starts162: drawing from nothing, and telling new names from existing ones
+
+Training only. Fictional requests written by Claude Opus agents for the wireVSS drawing policy. The earlier schedule opens with a lookup in 160,040 of 233,128 rows and with a new node in 9,133. This batch adds the missing side.
+
+| File | What it holds | Rows |
+| --- | --- | ---: |
+| `authored/requests.jsonl` | Single requests. Letters stand for names, `nodes` and `edges` state the drawing. | 649 |
+| `authored/conv-a.jsonl`, `conv-b`, `conv-c` | Conversations of 1 to 4 messages, drawing mixed with editing | 1,560 |
+| `authored/conv-d.jsonl` | Arrows typed on a keyboard, `->` `-->` `=>` `<-` and others | 350 |
+| `authored/conv-e.jsonl` | The same edit with existing, partly existing and new names. Complete lists. | 350 |
+| `names.jsonl` | The names put in place of the letters | 230 families |
+| `episodes/round3-*.jsonl.gz` | The rows of round three: reading, board, calls, result. Files d and e came later and are not in it. | 28,415 |
+| `BRIEF.md` | What the writers were told, and the meaning of each operation | |
+
+`manifest.json` holds the hash and row count of every file.
+
+A program in wireVM-webmeet fills in the names, executes each request in the real editor and drops and counts any row whose drawing differs from the declared one: [`tools/simulation/starts162`](https://github.com/ml-circuits-research/wireVM-webmeet/tree/main/tools/simulation/starts162), `data.sh`. The packed tensors are rebuilt from here and are not stored in git.
+
+The matching evaluation cases are in [nlu-demo](https://github.com/ml-circuits-research/nlu-demo/tree/main/benchmarks/webmeet/cases/context/starts162). Never copy them here.
+
+Known gaps: no request moves or reverses an existing arrow.

@@ -1,0 +1,100 @@
+{
+ "batch": "starts162",
+ "split": "train",
+ "writer": "claude-opus agents",
+ "source": "fictional",
+ "files": {
+  "authored/conv-a.jsonl": {
+   "sha256": "628b7dee19d69b7c507d8f0c1ec5373fff581bb106affe33dd238a313fc845ed",
+   "rows": 600
+  },
+  "authored/conv-b.jsonl": {
+   "sha256": "2e759097b4508d2edc20ab278ab69f4e8a83cb95bfa4ad9b74c23955757a6216",
+   "rows": 600
+  },
+  "authored/conv-c.jsonl": {
+   "sha256": "f61527ffb174c38b04de1d95e54708810a6568c62b88fed858cf755f4679e4de",
+   "rows": 360
+  },
+  "authored/conv-d.jsonl": {
+   "sha256": "84f920e0b2755771a4541d35ff6b83309412384c240e38a96b97f29e59cb11c3",
+   "rows": 350
+  },
+  "authored/conv-e.jsonl": {
+   "sha256": "b30593c7e9c664cbb1d916c02f673398b9571344179203f94b8bc1031d3b0e26",
+   "rows": 350
+  },
+  "authored/requests.jsonl": {
+   "sha256": "531fdf2167a8e018aaaf3d5b05317f2a0101fc0feae1b57945aa6f2fffd24ded",
+   "rows": 649
+  },
+  "episodes/round3-0.jsonl.gz": {
+   "sha256": "d9027bb2396b07dd31a3716a3cc22d93e83a620ac594e08cef5d470abd22dd98",
+   "rows": 1869
+  },
+  "episodes/round3-1.jsonl.gz": {
+   "sha256": "2225641d31155c1cb6388f7934886449660c089f3b8e65f8ecc3a2a8dd698dbe",
+   "rows": 1717
+  },
+  "episodes/round3-10.jsonl.gz": {
+   "sha256": "8a2e536ef7e5eef5bdb81a42f4b18ea47f191778c0b69e9a80103673ed2e3026",
+   "rows": 1838
+  },
+  "episodes/round3-11.jsonl.gz": {
+   "sha256": "5659b89154678adc14fd975e74526963bfdee45aabfe3cc964902f607d591261",
+   "rows": 1718
+  },
+  "episodes/round3-12.jsonl.gz": {
+   "sha256": "b8972b2de2d8b360863f67b97d7fc6afa7b929e877ffa4c3b00282769f2ed4a0",
+   "rows": 1898
+  },
+  "episodes/round3-13.jsonl.gz": {
+   "sha256": "cebf9954a9a2df20fbb8ba24bf18c937d78ef507d2262fc10264b2c6ad71e55a",
+   "rows": 1841
+  },
+  "episodes/round3-14.jsonl.gz": {
+   "sha256": "90296f9ed0403f49b77dfd624fdb2c00578b80a67f0db10fd3cccc8a7227c05e",
+   "rows": 1650
+  },
+  "episodes/round3-15.jsonl.gz": {
+   "sha256": "50e538fab2975efa097f50d4c470015613a9223546586d3e62609a64195daaba",
+   "rows": 1761
+  },
+  "episodes/round3-2.jsonl.gz": {
+   "sha256": "1c2327e3cc250d8e66e7a9049b9825580dda1ff35e0ea1e68a9c9a822e515782",
+   "rows": 1820
+  },
+  "episodes/round3-3.jsonl.gz": {
+   "sha256": "f65103994bfbcaa2e588946ce3c2a57d8059b3b8c8b31ed7f4dd17b26b359c90",
+   "rows": 1831
+  },
+  "episodes/round3-4.jsonl.gz": {
+   "sha256": "bf022c0e5110d34dad12103bf30179e0cc24382fc4c2650304fdce2d8ad2c5e4",
+   "rows": 1955
+  },
+  "episodes/round3-5.jsonl.gz": {
+   "sha256": "5d8554d20cb609ead79f5db73dcc660fc382aef3078bf44645ea0aa58c32ad7c",
+   "rows": 1713
+  },
+  "episodes/round3-6.jsonl.gz": {
+   "sha256": "ddaa5dec67ddfdb18dcf8dc03e71f3a4a1f353e0abd4f1f8699af7fe0e9a7f2e",
+   "rows": 1803
+  },
+  "episodes/round3-7.jsonl.gz": {
+   "sha256": "893baedd771267beab1ced9186cc694be12a83e2edbd11984956c0359a5a1587",
+   "rows": 1717
+  },
+  "episodes/round3-8.jsonl.gz": {
+   "sha256": "1510e39ea3e4a836d406e1d10c2641b9d0c7b501d4d5747127503d95e3645052",
+   "rows": 1571
+  },
+  "episodes/round3-9.jsonl.gz": {
+   "sha256": "abf5b2bf3272c091a4b75449f1432d2a48070756340d5cf99eec48226572bad2",
+   "rows": 1713
+  },
+  "names.jsonl": {
+   "sha256": "4c3a539d6b97ecf4c9d6c216afb1f882fe2b7202f3f06c0c1e3e9b8ec83aa682",
+   "rows": 230
+  }
+ }
+}

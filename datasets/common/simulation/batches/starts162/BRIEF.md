@@ -1,0 +1,31 @@
+# Write varied drawing conversations
+
+A person draws a diagram by chatting with an assistant. You write what the person says and what must happen on the drawing.
+A program later fills in names, executes the operations in the real editor, and drops anything that does not come out as you declared.
+
+One JSON object per line:
+{"id":"a001","kind":"grow","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Now add {C} after {B}, ","do":[["node","C"],["arrow","B","C"]]},{"text":"and paint it blue.","do":[["colour","C","blue"]]}],[{"text":"Actually rename {C} to {D}.","do":[["rename","C","D"]]}]]}
+
+- Letters A to H stand for names. In the text write {A}. Any name may be put there: "Billing", "night market", "sensor 12". The text must read well with any of them, so no "the {A}s".
+- `board` is the drawing before the conversation. Often empty. Its nodes and arrows exist and may be mentioned.
+- `turns` are the messages of one person, in order, 1 to 4. The drawing carries over. The segments of a message joined together are the exact message, with spaces and punctuation.
+- A segment is the smallest stretch of text that asks for its operations on its own. An arrow's segment holds both ends, or the word that stands for them ("it", "both", "each of them", "the last two"). One arrow per segment when the wording allows it. A greeting, a reason or a remark is a segment with "do":[].
+- Operations, in the order a careful person would do them: ["node",X] ["arrow",FROM,TO] ["colour",X,word] ["shape",X,word] ["grow",X] ["shrink",X] ["rename",OLD,NEW] ["delete",X] ["missing",X].
+  Colours: red green blue teal gold purple violet orange yellow pink. Shapes: circle ellipse rectangle diamond hexagon star document database. The word must be in the message.
+  `missing`: an edit is asked on a name that is not on the drawing, so the assistant can only ask what is meant. Use it alone in a message, never for a request that would naturally create the node.
+- When a connection mentions a name that is not there yet, the node is created too: declare "node" before the "arrow".
+- Declare exactly what an ordinary person would expect, no more. Direction matters: "{A} is fed by {B}" is B to A. "{A} depends on {B}" is arguable, so leave such wordings out unless the message states where the arrow points.
+
+Variety is the purpose. Do not reuse one sentence pattern with small changes. Vary:
+- order: consequence before cause, passive, the far end named first, arrows before nodes, nodes introduced in the middle;
+- structure: chains, fan-out, fan-in, diamonds, loops back, two separate groups, 2 to 8 nodes;
+- reference: it, that one, both, the first and the last, each of them, the one I just added, back to the start;
+- mixing: drawing with colour, shape, size, rename, delete in one message or across messages; corrections ("no, the other way, from {B} to {A}" only when the arrow is not already there);
+- register: terse, chatty, polite, spoken, second-language English, bossy, thinking aloud, a brief to a colleague, notes with line breaks or lists, story of how something works with a request around it;
+- irrelevant text around the request, and names mentioned without asking for them ("we have no {E} yet, skip that");
+- links on a drawing that already has all nodes, some of them, or none, with other unrelated nodes around.
+English, spelled correctly. No mention of tests or models.
+
+Check with: node /home/salboaie/work/sopworlds/wireVM-webmeet/tools/simulation/starts162/check.mjs YOURFILE
+Then reread your own file as a stranger and fix every line where the operations are not what the words say.
+Do not open runs/rootcause161/heldout.jsonl or any other evaluation set. Do not imitate existing files. Write by thinking, never with a template script.
