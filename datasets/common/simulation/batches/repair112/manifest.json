@@ -121,6 +121,132 @@
    "pack": "mass38/interleave88-5",
    "packRows": 1012
   },
+  "episodes/long102-patch-001.jsonl.gz": {
+   "sha256": "225124e5694ee794d2bb56811e32eea8c3d7899ea918f18e9645ba47628a3eba",
+   "rows": 1641,
+   "plainSha256": "df3984d1b3f6d70da7188639253ca1ff09f4a39bfdee39f924731f954e00425e",
+   "pack": "long102/a/collected/packs/patch-001",
+   "packRows": 1654
+  },
+  "episodes/long102-patch-002.jsonl.gz": {
+   "sha256": "dc9addd2d3954cd8bca562f2686c0b226c40a03f298dca7e4b1f51b0498b39a5",
+   "rows": 329,
+   "plainSha256": "42e4c7159512087acc0088ed2752cf14a9be5653a6120d147250cfccdc98213b",
+   "pack": "long102/a/collected/packs/patch-002",
+   "packRows": 3201
+  },
+  "episodes/long102-patch-003.jsonl.gz": {
+   "sha256": "08153c5791ae7839424ce7b46b5fa2ac2dd459a575cea5f41dfa8e5fd21e9a00",
+   "rows": 215,
+   "plainSha256": "be1d0d42332a054bc45aca845d48423214b7dda1092e8dd7d1cbd51d8fea2878",
+   "pack": "long102/a/collected/packs/patch-003",
+   "packRows": 1630
+  },
+  "episodes/long102-patch-008.jsonl.gz": {
+   "sha256": "a60304d9b214796aca2142d5710cf4e72836931760416432d729523fbc0b08d8",
+   "rows": 16,
+   "plainSha256": "ed1d3ee90384a2a0f3b8791f8846bfa043d69bf2c857dfe8a939c9f24e13c51f",
+   "pack": "long102/a/collected/packs/patch-008",
+   "packRows": 111
+  },
+  "episodes/long102-patch-010.jsonl.gz": {
+   "sha256": "96db202f38f95df221d594bde5932ff73cbcf8f8411fd2693a74e83841b5edba",
+   "rows": 5,
+   "plainSha256": "0ebb9730345addac006eb9620ce978ba5b43782697842d1f58ea754c078e46ea",
+   "pack": "long102/a/collected/packs/patch-010",
+   "packRows": 74
+  },
+  "episodes/long102-patch-014.jsonl.gz": {
+   "sha256": "bf219b83d5e10fc308b93e974d565ac7e2ada80fa102030110b03e879080c78e",
+   "rows": 249,
+   "plainSha256": "6dda0c8f8eefcc7e847cf3e950a8cd802d3b461afb6a297640ee245fece72e8d",
+   "pack": "long102/a/collected/packs/patch-014",
+   "packRows": 1467
+  },
+  "episodes/long102-patch-015.jsonl.gz": {
+   "sha256": "e37a6f0380807f928182cdf5c6079205e0eba939bbb4445eae8e01a9f90640eb",
+   "rows": 164,
+   "plainSha256": "84ce3236420fbb181df7819e6665c1c8be3477bee940c32fc6548f4a2bfa1db0",
+   "pack": "long102/a/collected/packs/patch-015",
+   "packRows": 1403
+  },
+  "episodes/long102-patch-016.jsonl.gz": {
+   "sha256": "69b35ada78e959cd19adff5d956e80834644327319efd18ea653d992ef9f12ef",
+   "rows": 154,
+   "plainSha256": "42067dc6f45ad6d090e8abcf35aaf7567ae48cd7a4e08d8e5f4b6a11624b9dfe",
+   "pack": "long102/a/collected/packs/patch-016",
+   "packRows": 1437
+  },
+  "episodes/long102-patch-017.jsonl.gz": {
+   "sha256": "da8ebbe598cf28b840faeef4f24457e3c335785549074b4fb751b1e27767a261",
+   "rows": 151,
+   "plainSha256": "ecf82e1ccbaa4d30ffc24064e1fef5f898a5cc035742017024cbe4db6ebc2d60",
+   "pack": "long102/a/collected/packs/patch-017",
+   "packRows": 1434
+  },
+  "episodes/long102-patch-018.jsonl.gz": {
+   "sha256": "dd4976d3515d34101ac15b0ff6428a4744e9e832d55526564c0c778d9955984a",
+   "rows": 233,
+   "plainSha256": "e04320f38a8623ef4066be1d2fa12ba3c54659cc83c06ec4f29b1dd604b83c47",
+   "pack": "long102/a/collected/packs/patch-018",
+   "packRows": 1433
+  },
+  "episodes/long102-patch-019.jsonl.gz": {
+   "sha256": "4c8f967db5269680ce2f4d99aa793a1b2a9999689564bb07c6e11fa0366a226d",
+   "rows": 207,
+   "plainSha256": "f2d4db97ddc035e28be98feebdb48da5f9c83c7ff4d02eab85a3e109d66171aa",
+   "pack": "long102/a/collected/packs/patch-019",
+   "packRows": 1426
+  },
+  "episodes/long102-patch-020.jsonl.gz": {
+   "sha256": "92eb8675b2c9a0bd49ef44bb6568265d5ec6c0cb89c76819a2e8506feef0a5f5",
+   "rows": 227,
+   "plainSha256": "af18b835ec4dc09c62860e993063efebb8d140fba20868423fb70d6280f5ed36",
+   "pack": "long102/a/collected/packs/patch-020",
+   "packRows": 1433
+  },
+  "episodes/long102-patch-021.jsonl.gz": {
+   "sha256": "2b9a2e9a4a97726cc46dc0445e97ddca36aeb3d796f53451ad89d23da7211903",
+   "rows": 190,
+   "plainSha256": "a78b5527f279c07c4e87e2cdeb265f8fd93d157e4096aa4a829944d1341b2214",
+   "pack": "long102/a/collected/packs/patch-021",
+   "packRows": 1413
+  },
+  "episodes/long102-patch-025.jsonl.gz": {
+   "sha256": "1be407e53d672f9adafd05147f2c149731c3b559a6b960768565c0c8857f6c44",
+   "rows": 8,
+   "plainSha256": "4db1d951d35ffbb4fec1ba763adb4aad2bed1a0af88c89e99ecfb5c69a5eee89",
+   "pack": "long102/a/collected/packs/patch-025",
+   "packRows": 1287
+  },
+  "episodes/long102-patch-065.jsonl.gz": {
+   "sha256": "d20a5ff7558adc5520af9226257390fe915855e95a99d09315bb6537a8f0e636",
+   "rows": 275,
+   "plainSha256": "4f5ee36e10dadd253c47cc33da5e5363a7e759179c265ca86a592fd00c500e35",
+   "pack": "long102/a/collected/packs/patch-065",
+   "packRows": 1342
+  },
+  "episodes/long102-patch-066.jsonl.gz": {
+   "sha256": "9ade334a9ea20497aee2449474a6e94628bda3c9208fe9da69ec4dbf45f95cd9",
+   "rows": 288,
+   "plainSha256": "5e30d35670dc6a4ba3a7ca92a0c407fa082a66c7498e999f85c82a9ca7166a7b",
+   "pack": "long102/a/collected/packs/patch-066",
+   "packRows": 1342
+  },
+  "episodes/long102-patch-067.jsonl.gz": {
+   "sha256": "3242883aa85a78cf030dc16abccd432b998b4c36d2a8c1115bfb42b4adc413b5",
+   "rows": 278,
+   "plainSha256": "3a2bf26fcfce5e23603d1155d123801b856407d4ce7f4baea900ca0bcc3077dc",
+   "pack": "long102/a/collected/packs/patch-067",
+   "packRows": 1341
+  },
+  "episodes/long102-patch-068.jsonl.gz": {
+   "sha256": "1bf993b8f3f902f5fbb3158a39e7c77523bb343c8566e6494d9795267d656dfb",
+   "rows": 276,
+   "plainSha256": "1e64408d40d55760a778ab80d1d820404f78fce43daf384d7a1de2a71ecdfcb2",
+   "pack": "long102/a/collected/packs/patch-068",
+   "packRows": 1341
+  },
   "episodes/order74-A-haiku.jsonl.gz": {
    "sha256": "fefafa213df6990fdfb0d4d384fdbb54e36023b94e000f398855be623f6e360f",
    "rows": 3234,
