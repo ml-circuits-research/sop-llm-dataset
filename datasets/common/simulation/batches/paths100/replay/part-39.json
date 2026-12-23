@@ -1,0 +1,60 @@
+{
+  "part": 39,
+  "writerPart": 13,
+  "campaign": "opuspaths100",
+  "sourceHash": "3d8b6fd47faed0b59218b1ca6680fc7379134880d71c30a80df696b49d0a89f6",
+  "writer": "claude-opus-5-5",
+  "request": "ca768afe3bf1a494c641b53fc64dd1c53cb70a0165b80efe0d77fdc548dd6606",
+  "file": "0428e4db26bba3a6c1fcc3a0b09a4ae752cff06c83ba6bebbb3d7d92813f93ac",
+  "claim": "1d07079080b0f3fa94450698f0efb7c65200631494046709b3c84e68da76211c",
+  "plans": "212b88d1012509f3e8352ce867e77c696e9e28dfa823d36b5b9454222d8501da",
+  "format": "direct",
+  "tools": {
+    "tools/simulation/paths100/replay.mjs": "13130e1099193b7f9c85e3887931cf669015a1baa573a8a14c9563e9aa556972",
+    "tools/simulation/paths100/submitted.mjs": "a348e3109db4bf311f2d8d6f2e4501d002cc2d63df8a5b1baa14ac411508e543",
+    "tools/simulation/paths100/assign.mjs": "359aa936f509af028265e1a95616b7670588ba8c2ddce86a987db9bc5847b659",
+    "tools/simulation/paths100/verify.mjs": "98c43fd545d26f60542e5e5d34f77c666295db1272d2848eb0fe850dceed8da6",
+    "tools/simulation/paths100/unsent.mjs": "ed46da9219f955f6f3871c8ae6d6af5e9d03fb1d7e640a5211b26295ad091a6f",
+    "tools/simulation/clauses99/transaction.mjs": "098a9331d1321870c7a23e8fb1efc539389bcd1b025503fbdb85afa5ea669cf9",
+    "tools/simulation/author38/recover.mjs": "473fdb2ce6bd784f22667e1c3a31b474ff8b070df8de890175ad33295c4e6436",
+    "tools/simulation/author38/result.mjs": "6cd718f90c772de9c216093c7b80d92540a2c72710eeeccc06dcfc5e6a907abf",
+    "tools/simulation/contrasts74/reader.mjs": "2b14f35bd1b44efe6c10a843446bf2d1015da9678c77681829d1c8306ff549a9",
+    "tools/simulation/contrasts74/equivalent.mjs": "b51d1e28333cf4003992f7b5977a23c48b0863d755598888148e4ce7b8195dfd",
+    "tools/simulation/live55/world.mjs": "f164b86fd595b7fca70622b6bd8a95a5db7e9cca87deb444115f3a6cbd2f89dc",
+    "tools/simulation/pairs96/mentions.mjs": "0c125c1c098d38befe46fda518438a76e0666fc522a7fe99c9a3398601de9dd9",
+    "tools/simulation/arms.mjs": "516b63915fbbc8162aa92b2c78c8ea6b117cef51312ef3ae1bbfd6010f78f949",
+    "models/common/release.mjs": "54b2eb0a17ce603e40c075bf95c4383f34e78b4eb6c5e3ea5ac3f8b671a2d29c",
+    "models/common/exchanges.mjs": "856fc11bbfa19a466b8773f024e70a2ef6805601e5b0b170db575e2d026c5435",
+    "models/common/training/translate.mjs": "c88d308ac56b110fcb08ac8983b3586184097eedc55e18f3004ab3a7b87c37d9",
+    "wireVMTools/common/inference.mjs": "b34685fb5a3c094cb53b3e20d810990bfdf39159e3ba1cac81f5032ff05610f2",
+    "wireVMTools/common/policy-contract.mjs": "bf9a8afbe9c7d39daadc76c5e57f4d6fe6ce0dd7534d26e61c632c0b154950c9",
+    "wireVMTools/common/vm.mjs": "ec3a754a9099842b1c963882f13c1a3f579a1f4d6cf3f0268304dee03e2a73dd",
+    "wireVMTools/common/state.mjs": "c1297af441dd6f81772ba2fbfd277b920a842f7cc9d2fed28c0545459ea2df1b",
+    "wireVMTools/common/wires.mjs": "4f36b8fcf5adab58333347e9ec5e88c50cb831bbd86663e805eab7cb16f32016",
+    "wireVMTools/common/tool-contract.mjs": "84c097f1f0fb7a61298f7fb57c4da774fa0009788cebc97c4926a37224c30ac9",
+    "wireVMTools/diagram/scene.mjs": "11b503d96c38c47a381ba08fa3ea8ff16c4a5ff530166f6514859a29116b9500",
+    "wireVMTools/diagram/draw.mjs": "8044166901777f58a0d32766b011686187247ac4f6ca234233eaea91699fd5ae",
+    "wireVMTools/diagram/lookup.mjs": "69a8f10b652e46c04ab80b1844eed000e4bfc1abd31929221db13d8fdaf47518",
+    "wireVMTools/diagram/lookup-book.mjs": "b9605030d5702964c5f6662732f860a98b97d7943cd5b8a6935235e007a37a10",
+    "wireVMTools/diagram/reference-book.mjs": "98a865860a99500895ba2b33446102a94586e3e3f3687c39ce7c4cac2a1c9c2d",
+    "wireVMTools/diagram/parameters/target.mjs": "6311ab5c779f0f21f588a0a8c9b2040c37806b499197427c80a479fb20de3c54",
+    "wireVMTools/misc/acknowledgement.mjs": "cdfe8c1e8d78cbed8bc2c5d0542fce44ced5c623a2b9615188905b51248b3664",
+    "wireVMTools/misc/reply.mjs": "939012c097e848d918bba7fd7dddfc1e8e5aa74957d4540776038830023a286d"
+  },
+  "reader": {
+    "model": "23342f01014c631b3e9fc6275711ea44344f70e47f6b5e6bf7aa76facdc66f1c",
+    "bundle": "0ebcc5f74057f06b59b13b179a419dd2e52aab478b070652a4f1ce0e428cd93e"
+  },
+  "raw": "fef9f862f2fec08bfcb82ad9582669ae2fe794b2c3774d783c033d9cbcf7e294",
+  "compressed": "d8f000af42239fd0d1e637c20275104c4d9ab6f83c16291aa93faa2178d320fd",
+  "records": 100,
+  "counts": {
+    "whole": 99,
+    "pieces": 98,
+    "boundaries": 95
+  },
+  "errors": {
+    "Missing subject pointer": 1,
+    "Unreachable pointer tool.draw-node.name": 1
+  }
+}
