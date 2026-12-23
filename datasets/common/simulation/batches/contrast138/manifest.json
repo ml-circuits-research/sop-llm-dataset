@@ -1,0 +1,1532 @@
+{
+  "stage": "contrast138",
+  "preview": false,
+  "split": "train",
+  "files": {
+    "plans.jsonl.gz": "6cbacc9ae5f02209bb8d0c5173425f781ca54f4deb1274a30b7a07ab03a5c73d",
+    "choices.jsonl.gz": "655bb14bc55413417b603819327d0a5a891fe7c23e8b896db9bfc03170140215",
+    "attempts.jsonl.gz": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+    "roster.json": "a76eab576879bad3c18de787953dcc77f139d1f8f73744edd50f0db6bf9fb9f7",
+    "families.json": "16b43c92dd397738f44ba92694ec43271c8afd1eca3617fef35858901e16fa40",
+    "packets.json": "8377d999ae2480516afd425365f44cdc7b9b3400413a9c8915259f275b2d422f",
+    "allocation.json": "8c8482f286422ff9e9c6d21b17438fe9d9e47961fbeb839884262e4e67f60e04"
+  },
+  "summary": {
+    "total": {
+      "plans": 6000,
+      "kinds": {
+        "remark": 3000,
+        "edit": 3000
+      },
+      "operations": {
+        "shape": 1000,
+        "background": 1000,
+        "rename": 1000,
+        "arrow": 1000,
+        "colour": 1000,
+        "size": 1000
+      },
+      "categories": {
+        "negative": 1500,
+        "opinion": 1500,
+        "reported": 1500,
+        "hypothetical": 1500
+      },
+      "asides": {
+        "none": 3000,
+        "affirmative": 1500,
+        "negative": 1500
+      },
+      "order": {
+        "V0": 1500,
+        "O1": 1500,
+        "O0": 1500,
+        "V1": 1500
+      },
+      "subject": {
+        "name": 2000,
+        "colour": 1000,
+        "left": 1000,
+        "right": 1000,
+        "shape": 1000
+      },
+      "group": {
+        "name": 2000,
+        "attribute": 2000,
+        "place": 2000
+      },
+      "destination": {
+        "-": 5000,
+        "shape": 164,
+        "left": 168,
+        "name": 338,
+        "colour": 164,
+        "right": 166
+      },
+      "focus": {
+        "none": 3000,
+        "subject": 1500,
+        "other": 1500
+      },
+      "linked": {
+        "true": 3000,
+        "false": 3000
+      },
+      "nodes": {
+        "4": 2000,
+        "6": 2000,
+        "8": 2000
+      },
+      "register": {
+        "informal": 750,
+        "practical": 750,
+        "professional": 750,
+        "conversational": 750,
+        "reflective": 750,
+        "casual": 750,
+        "concise": 750,
+        "matter of fact": 750
+      },
+      "hypotheticalQuestions": 750,
+      "selected": {
+        "tool.dialog-reply": 3000,
+        "tool.draw-find": 3500,
+        "tool.draw-set": 2000,
+        "tool.draw-arrow": 500,
+        "tool.draw-rename": 500
+      },
+      "alternative": {
+        "tool.draw-find": 3500,
+        "tool.draw-set": 2000,
+        "tool.dialog-reply": 3000,
+        "tool.draw-rename": 500,
+        "tool.draw-arrow": 500
+      }
+    },
+    "byFold": {
+      "development": {
+        "plans": 1384,
+        "kinds": {
+          "remark": 692,
+          "edit": 692
+        },
+        "operations": {
+          "shape": 230,
+          "rename": 230,
+          "colour": 232,
+          "size": 236,
+          "arrow": 224,
+          "background": 232
+        },
+        "categories": {
+          "negative": 346,
+          "reported": 356,
+          "hypothetical": 342,
+          "opinion": 340
+        },
+        "asides": {
+          "none": 674,
+          "negative": 356,
+          "affirmative": 354
+        },
+        "order": {
+          "V0": 356,
+          "O0": 318,
+          "O1": 346,
+          "V1": 364
+        },
+        "subject": {
+          "name": 446,
+          "colour": 230,
+          "shape": 236,
+          "left": 226,
+          "right": 246
+        },
+        "group": {
+          "name": 446,
+          "attribute": 466,
+          "place": 472
+        },
+        "destination": {
+          "-": 1160,
+          "name": 76,
+          "colour": 48,
+          "left": 34,
+          "shape": 42,
+          "right": 24
+        },
+        "focus": {
+          "none": 696,
+          "subject": 346,
+          "other": 342
+        },
+        "linked": {
+          "true": 670,
+          "false": 714
+        },
+        "nodes": {
+          "4": 472,
+          "6": 424,
+          "8": 488
+        },
+        "register": {
+          "informal": 168,
+          "practical": 174,
+          "reflective": 170,
+          "conversational": 182,
+          "matter of fact": 166,
+          "casual": 142,
+          "professional": 178,
+          "concise": 204
+        },
+        "hypotheticalQuestions": 168,
+        "selected": {
+          "tool.dialog-reply": 692,
+          "tool.draw-find": 804,
+          "tool.draw-rename": 115,
+          "tool.draw-set": 465,
+          "tool.draw-arrow": 112
+        },
+        "alternative": {
+          "tool.draw-find": 804,
+          "tool.draw-set": 465,
+          "tool.dialog-reply": 692,
+          "tool.draw-arrow": 112,
+          "tool.draw-rename": 115
+        }
+      },
+      "train": {
+        "plans": 4616,
+        "kinds": {
+          "remark": 2308,
+          "edit": 2308
+        },
+        "operations": {
+          "background": 768,
+          "shape": 770,
+          "rename": 770,
+          "arrow": 776,
+          "colour": 768,
+          "size": 764
+        },
+        "categories": {
+          "opinion": 1160,
+          "negative": 1154,
+          "reported": 1144,
+          "hypothetical": 1158
+        },
+        "asides": {
+          "affirmative": 1146,
+          "negative": 1144,
+          "none": 2326
+        },
+        "order": {
+          "O1": 1154,
+          "O0": 1182,
+          "V0": 1144,
+          "V1": 1136
+        },
+        "subject": {
+          "colour": 770,
+          "left": 774,
+          "right": 754,
+          "shape": 764,
+          "name": 1554
+        },
+        "group": {
+          "attribute": 1534,
+          "place": 1528,
+          "name": 1554
+        },
+        "destination": {
+          "-": 3840,
+          "shape": 122,
+          "left": 134,
+          "name": 262,
+          "colour": 116,
+          "right": 142
+        },
+        "focus": {
+          "subject": 1154,
+          "none": 2304,
+          "other": 1158
+        },
+        "linked": {
+          "true": 2330,
+          "false": 2286
+        },
+        "nodes": {
+          "4": 1528,
+          "6": 1576,
+          "8": 1512
+        },
+        "register": {
+          "practical": 576,
+          "professional": 572,
+          "conversational": 568,
+          "reflective": 580,
+          "casual": 608,
+          "concise": 546,
+          "matter of fact": 584,
+          "informal": 582
+        },
+        "hypotheticalQuestions": 582,
+        "selected": {
+          "tool.dialog-reply": 2308,
+          "tool.draw-find": 2696,
+          "tool.draw-set": 1535,
+          "tool.draw-arrow": 388,
+          "tool.draw-rename": 385
+        },
+        "alternative": {
+          "tool.draw-find": 2696,
+          "tool.draw-set": 1535,
+          "tool.dialog-reply": 2308,
+          "tool.draw-rename": 385,
+          "tool.draw-arrow": 388
+        }
+      }
+    },
+    "byWriter": {
+      "opuscontrast138": {
+        "plans": 2000,
+        "kinds": {
+          "remark": 1000,
+          "edit": 1000
+        },
+        "operations": {
+          "shape": 334,
+          "background": 334,
+          "rename": 332,
+          "arrow": 332,
+          "colour": 334,
+          "size": 334
+        },
+        "categories": {
+          "negative": 500,
+          "opinion": 500,
+          "reported": 500,
+          "hypothetical": 500
+        },
+        "asides": {
+          "none": 1000,
+          "affirmative": 500,
+          "negative": 500
+        },
+        "order": {
+          "V0": 500,
+          "O1": 500,
+          "O0": 500,
+          "V1": 500
+        },
+        "subject": {
+          "name": 668,
+          "colour": 334,
+          "left": 334,
+          "right": 332,
+          "shape": 332
+        },
+        "group": {
+          "name": 668,
+          "attribute": 666,
+          "place": 666
+        },
+        "destination": {
+          "-": 1668,
+          "shape": 58,
+          "left": 60,
+          "name": 106,
+          "colour": 48,
+          "right": 60
+        },
+        "focus": {
+          "none": 1000,
+          "subject": 500,
+          "other": 500
+        },
+        "linked": {
+          "true": 1000,
+          "false": 1000
+        },
+        "nodes": {
+          "4": 668,
+          "6": 666,
+          "8": 666
+        },
+        "register": {
+          "informal": 250,
+          "practical": 250,
+          "professional": 250,
+          "conversational": 250,
+          "reflective": 250,
+          "casual": 250,
+          "concise": 250,
+          "matter of fact": 250
+        },
+        "hypotheticalQuestions": 250,
+        "selected": {
+          "tool.dialog-reply": 1000,
+          "tool.draw-find": 1166,
+          "tool.draw-set": 668,
+          "tool.draw-arrow": 166,
+          "tool.draw-rename": 166
+        },
+        "alternative": {
+          "tool.draw-find": 1166,
+          "tool.draw-set": 668,
+          "tool.dialog-reply": 1000,
+          "tool.draw-rename": 166,
+          "tool.draw-arrow": 166
+        }
+      },
+      "sonnetcontrast138": {
+        "plans": 2000,
+        "kinds": {
+          "edit": 1000,
+          "remark": 1000
+        },
+        "operations": {
+          "background": 334,
+          "arrow": 334,
+          "size": 332,
+          "rename": 334,
+          "shape": 332,
+          "colour": 334
+        },
+        "categories": {
+          "hypothetical": 500,
+          "negative": 500,
+          "opinion": 500,
+          "reported": 500
+        },
+        "asides": {
+          "negative": 500,
+          "none": 1000,
+          "affirmative": 500
+        },
+        "order": {
+          "V1": 500,
+          "V0": 500,
+          "O0": 500,
+          "O1": 500
+        },
+        "subject": {
+          "right": 334,
+          "colour": 334,
+          "left": 332,
+          "shape": 334,
+          "name": 666
+        },
+        "group": {
+          "place": 666,
+          "attribute": 668,
+          "name": 666
+        },
+        "destination": {
+          "-": 1666,
+          "name": 120,
+          "shape": 48,
+          "left": 58,
+          "colour": 60,
+          "right": 48
+        },
+        "focus": {
+          "other": 500,
+          "subject": 500,
+          "none": 1000
+        },
+        "linked": {
+          "false": 1000,
+          "true": 1000
+        },
+        "nodes": {
+          "4": 666,
+          "6": 668,
+          "8": 666
+        },
+        "register": {
+          "concise": 250,
+          "matter of fact": 250,
+          "casual": 250,
+          "practical": 250,
+          "conversational": 250,
+          "informal": 250,
+          "professional": 250,
+          "reflective": 250
+        },
+        "hypotheticalQuestions": 250,
+        "selected": {
+          "tool.draw-find": 1167,
+          "tool.draw-set": 666,
+          "tool.dialog-reply": 1000,
+          "tool.draw-arrow": 167,
+          "tool.draw-rename": 167
+        },
+        "alternative": {
+          "tool.dialog-reply": 1000,
+          "tool.draw-find": 1167,
+          "tool.draw-arrow": 167,
+          "tool.draw-set": 666,
+          "tool.draw-rename": 167
+        }
+      },
+      "haikucontrast138": {
+        "plans": 2000,
+        "kinds": {
+          "remark": 1000,
+          "edit": 1000
+        },
+        "operations": {
+          "rename": 334,
+          "background": 332,
+          "shape": 334,
+          "arrow": 334,
+          "colour": 332,
+          "size": 334
+        },
+        "categories": {
+          "hypothetical": 500,
+          "opinion": 500,
+          "reported": 500,
+          "negative": 500
+        },
+        "asides": {
+          "none": 1000,
+          "negative": 500,
+          "affirmative": 500
+        },
+        "order": {
+          "O0": 500,
+          "O1": 500,
+          "V1": 500,
+          "V0": 500
+        },
+        "subject": {
+          "name": 666,
+          "right": 334,
+          "colour": 332,
+          "left": 334,
+          "shape": 334
+        },
+        "group": {
+          "name": 666,
+          "place": 668,
+          "attribute": 666
+        },
+        "destination": {
+          "-": 1666,
+          "colour": 56,
+          "name": 112,
+          "right": 58,
+          "left": 50,
+          "shape": 58
+        },
+        "focus": {
+          "other": 500,
+          "none": 1000,
+          "subject": 500
+        },
+        "linked": {
+          "false": 1000,
+          "true": 1000
+        },
+        "nodes": {
+          "4": 666,
+          "6": 666,
+          "8": 668
+        },
+        "register": {
+          "informal": 250,
+          "practical": 250,
+          "concise": 250,
+          "professional": 250,
+          "reflective": 250,
+          "conversational": 250,
+          "matter of fact": 250,
+          "casual": 250
+        },
+        "hypotheticalQuestions": 250,
+        "selected": {
+          "tool.dialog-reply": 1000,
+          "tool.draw-find": 1167,
+          "tool.draw-set": 666,
+          "tool.draw-rename": 167,
+          "tool.draw-arrow": 167
+        },
+        "alternative": {
+          "tool.draw-find": 1167,
+          "tool.draw-rename": 167,
+          "tool.draw-set": 666,
+          "tool.draw-arrow": 167,
+          "tool.dialog-reply": 1000
+        }
+      }
+    },
+    "byKind": {
+      "remark": {
+        "plans": 3000,
+        "kinds": {
+          "remark": 3000
+        },
+        "operations": {
+          "shape": 500,
+          "background": 500,
+          "rename": 500,
+          "size": 500,
+          "colour": 500,
+          "arrow": 500
+        },
+        "categories": {
+          "negative": 750,
+          "opinion": 750,
+          "reported": 750,
+          "hypothetical": 750
+        },
+        "asides": {
+          "none": 1500,
+          "affirmative": 750,
+          "negative": 750
+        },
+        "order": {
+          "V0": 750,
+          "O1": 750,
+          "V1": 750,
+          "O0": 750
+        },
+        "subject": {
+          "name": 1000,
+          "colour": 500,
+          "shape": 500,
+          "right": 500,
+          "left": 500
+        },
+        "group": {
+          "name": 1000,
+          "attribute": 1000,
+          "place": 1000
+        },
+        "destination": {
+          "-": 2500,
+          "left": 84,
+          "shape": 82,
+          "name": 169,
+          "colour": 82,
+          "right": 83
+        },
+        "focus": {
+          "none": 1500,
+          "subject": 750,
+          "other": 750
+        },
+        "linked": {
+          "true": 1500,
+          "false": 1500
+        },
+        "nodes": {
+          "4": 1000,
+          "6": 1000,
+          "8": 1000
+        },
+        "register": {
+          "informal": 375,
+          "practical": 375,
+          "reflective": 375,
+          "concise": 375,
+          "professional": 375,
+          "matter of fact": 375,
+          "conversational": 375,
+          "casual": 375
+        },
+        "hypotheticalQuestions": 375,
+        "selected": {
+          "tool.dialog-reply": 3000
+        },
+        "alternative": {
+          "tool.draw-find": 3500,
+          "tool.draw-set": 2000,
+          "tool.draw-rename": 500,
+          "tool.draw-arrow": 500
+        }
+      },
+      "edit": {
+        "plans": 3000,
+        "kinds": {
+          "edit": 3000
+        },
+        "operations": {
+          "shape": 500,
+          "arrow": 500,
+          "rename": 500,
+          "colour": 500,
+          "background": 500,
+          "size": 500
+        },
+        "categories": {
+          "opinion": 750,
+          "negative": 750,
+          "reported": 750,
+          "hypothetical": 750
+        },
+        "asides": {
+          "negative": 750,
+          "none": 1500,
+          "affirmative": 750
+        },
+        "order": {
+          "O1": 750,
+          "O0": 750,
+          "V1": 750,
+          "V0": 750
+        },
+        "subject": {
+          "left": 500,
+          "right": 500,
+          "colour": 500,
+          "name": 1000,
+          "shape": 500
+        },
+        "group": {
+          "place": 1000,
+          "attribute": 1000,
+          "name": 1000
+        },
+        "destination": {
+          "-": 2500,
+          "shape": 82,
+          "left": 84,
+          "name": 169,
+          "colour": 82,
+          "right": 83
+        },
+        "focus": {
+          "none": 1500,
+          "other": 750,
+          "subject": 750
+        },
+        "linked": {
+          "true": 1500,
+          "false": 1500
+        },
+        "nodes": {
+          "4": 1000,
+          "6": 1000,
+          "8": 1000
+        },
+        "register": {
+          "professional": 375,
+          "conversational": 375,
+          "practical": 375,
+          "casual": 375,
+          "reflective": 375,
+          "concise": 375,
+          "informal": 375,
+          "matter of fact": 375
+        },
+        "hypotheticalQuestions": 375,
+        "selected": {
+          "tool.draw-find": 3500,
+          "tool.draw-set": 2000,
+          "tool.draw-arrow": 500,
+          "tool.draw-rename": 500
+        },
+        "alternative": {
+          "tool.dialog-reply": 3000
+        }
+      }
+    },
+    "unique": {
+      "id": 6000,
+      "pair": 3000,
+      "key": 6000,
+      "drawing": 6000,
+      "programsWithAlternatives": 12000
+    },
+    "familyFolds": {
+      "train": 230,
+      "development": 69
+    },
+    "failures": {},
+    "attempts": 0,
+    "exposure": [
+      20,
+      21
+    ],
+    "pairs": {
+      "cross": {
+        "hypothetical/shape": 125,
+        "hypothetical/size": 125,
+        "opinion/shape": 125,
+        "hypothetical/arrow": 125,
+        "reported/rename": 125,
+        "reported/shape": 125,
+        "negative/colour": 125,
+        "hypothetical/background": 125,
+        "negative/background": 125,
+        "reported/size": 125,
+        "opinion/rename": 125,
+        "negative/arrow": 125,
+        "negative/shape": 125,
+        "hypothetical/colour": 125,
+        "reported/background": 125,
+        "opinion/arrow": 125,
+        "reported/colour": 125,
+        "opinion/size": 125,
+        "hypothetical/rename": 125,
+        "reported/arrow": 125,
+        "negative/rename": 125,
+        "opinion/colour": 125,
+        "opinion/background": 125,
+        "negative/size": 125
+      },
+      "covered": {
+        "hypothetical/shape/left/train": 17,
+        "hypothetical/size/name/train": 34,
+        "opinion/shape/name/train": 31,
+        "hypothetical/arrow/name/development": 10,
+        "reported/rename/name/development": 13,
+        "reported/shape/left/train": 15,
+        "negative/colour/left/development": 5,
+        "hypothetical/background/right/train": 14,
+        "negative/background/shape/train": 16,
+        "reported/size/name/development": 13,
+        "opinion/rename/name/train": 32,
+        "negative/arrow/left/train": 14,
+        "hypothetical/background/colour/train": 16,
+        "negative/shape/right/train": 16,
+        "hypothetical/colour/shape/train": 16,
+        "reported/background/colour/train": 15,
+        "opinion/arrow/colour/train": 18,
+        "negative/colour/name/train": 28,
+        "reported/colour/name/train": 33,
+        "opinion/shape/left/train": 17,
+        "opinion/size/right/development": 5,
+        "reported/size/name/train": 29,
+        "hypothetical/rename/shape/development": 5,
+        "reported/arrow/left/train": 16,
+        "negative/rename/right/train": 14,
+        "opinion/colour/name/train": 33,
+        "opinion/background/colour/train": 18,
+        "negative/shape/name/development": 9,
+        "hypothetical/size/shape/train": 18,
+        "hypothetical/colour/name/train": 33,
+        "opinion/colour/left/train": 16,
+        "negative/arrow/name/train": 34,
+        "negative/size/left/train": 17,
+        "reported/arrow/name/development": 10,
+        "reported/rename/colour/train": 17,
+        "hypothetical/shape/name/train": 32,
+        "negative/rename/colour/development": 3,
+        "hypothetical/arrow/name/train": 32,
+        "hypothetical/rename/right/train": 16,
+        "negative/background/shape/development": 4,
+        "opinion/arrow/name/train": 30,
+        "reported/colour/left/development": 6,
+        "negative/size/shape/train": 17,
+        "opinion/rename/shape/train": 13,
+        "opinion/size/name/train": 32,
+        "opinion/background/name/train": 36,
+        "reported/background/name/train": 30,
+        "reported/shape/colour/development": 9,
+        "negative/size/right/train": 13,
+        "hypothetical/size/right/train": 14,
+        "negative/colour/colour/train": 17,
+        "opinion/background/colour/development": 3,
+        "reported/background/name/development": 11,
+        "hypothetical/rename/left/train": 13,
+        "opinion/colour/colour/development": 7,
+        "opinion/rename/left/train": 19,
+        "negative/background/colour/train": 18,
+        "reported/rename/left/development": 4,
+        "opinion/background/right/development": 11,
+        "opinion/arrow/left/train": 18,
+        "reported/size/colour/development": 4,
+        "hypothetical/arrow/colour/train": 15,
+        "negative/shape/colour/train": 17,
+        "opinion/size/left/train": 16,
+        "negative/rename/left/train": 16,
+        "negative/size/colour/development": 4,
+        "negative/colour/shape/train": 15,
+        "reported/shape/colour/train": 13,
+        "reported/shape/name/development": 8,
+        "negative/arrow/colour/train": 16,
+        "reported/size/shape/train": 17,
+        "negative/rename/shape/train": 15,
+        "reported/arrow/shape/train": 17,
+        "negative/shape/name/train": 33,
+        "reported/colour/left/train": 14,
+        "reported/rename/name/train": 29,
+        "hypothetical/colour/shape/development": 4,
+        "negative/background/left/train": 16,
+        "hypothetical/background/shape/train": 14,
+        "reported/shape/left/development": 6,
+        "reported/colour/colour/train": 17,
+        "negative/size/left/development": 5,
+        "opinion/shape/right/train": 15,
+        "opinion/background/right/train": 10,
+        "hypothetical/background/name/train": 36,
+        "negative/arrow/shape/train": 16,
+        "hypothetical/shape/colour/development": 4,
+        "negative/shape/left/train": 16,
+        "hypothetical/arrow/shape/train": 18,
+        "hypothetical/size/left/train": 16,
+        "negative/colour/right/train": 18,
+        "opinion/colour/shape/train": 16,
+        "hypothetical/colour/left/train": 15,
+        "reported/arrow/right/development": 3,
+        "reported/background/shape/train": 16,
+        "opinion/size/colour/train": 15,
+        "reported/colour/name/development": 10,
+        "reported/size/left/development": 5,
+        "reported/rename/shape/development": 4,
+        "negative/rename/name/train": 33,
+        "negative/rename/name/development": 9,
+        "hypothetical/rename/name/train": 39,
+        "opinion/colour/right/train": 19,
+        "reported/shape/name/train": 34,
+        "hypothetical/shape/shape/train": 14,
+        "hypothetical/size/left/development": 5,
+        "hypothetical/rename/shape/train": 15,
+        "reported/shape/shape/train": 16,
+        "reported/background/right/development": 5,
+        "reported/arrow/shape/development": 6,
+        "opinion/size/left/development": 5,
+        "reported/background/left/train": 17,
+        "hypothetical/rename/colour/train": 15,
+        "opinion/arrow/shape/train": 14,
+        "hypothetical/arrow/left/train": 17,
+        "hypothetical/shape/left/development": 3,
+        "opinion/shape/shape/train": 18,
+        "opinion/background/shape/train": 16,
+        "reported/colour/right/train": 15,
+        "negative/shape/left/development": 5,
+        "hypothetical/colour/colour/train": 15,
+        "reported/arrow/colour/train": 15,
+        "negative/arrow/right/train": 17,
+        "reported/colour/shape/development": 4,
+        "reported/rename/left/train": 16,
+        "negative/arrow/left/development": 6,
+        "hypothetical/background/right/development": 6,
+        "negative/size/name/development": 10,
+        "hypothetical/shape/name/development": 8,
+        "reported/size/colour/train": 16,
+        "reported/shape/right/train": 17,
+        "opinion/rename/left/development": 3,
+        "reported/arrow/name/train": 32,
+        "negative/colour/colour/development": 3,
+        "reported/rename/right/train": 16,
+        "hypothetical/shape/right/train": 15,
+        "negative/background/left/development": 6,
+        "hypothetical/arrow/right/train": 16,
+        "negative/colour/left/train": 18,
+        "reported/arrow/right/train": 17,
+        "hypothetical/size/right/development": 8,
+        "hypothetical/arrow/right/development": 5,
+        "hypothetical/background/left/development": 5,
+        "opinion/arrow/colour/development": 3,
+        "opinion/shape/left/development": 3,
+        "reported/size/right/train": 16,
+        "negative/background/right/train": 17,
+        "negative/shape/shape/train": 14,
+        "hypothetical/shape/right/development": 7,
+        "opinion/colour/name/development": 8,
+        "negative/arrow/colour/development": 6,
+        "opinion/rename/name/development": 9,
+        "hypothetical/colour/right/development": 5,
+        "hypothetical/size/colour/development": 6,
+        "negative/size/name/train": 32,
+        "opinion/size/right/train": 17,
+        "hypothetical/size/shape/development": 3,
+        "opinion/shape/name/development": 11,
+        "negative/size/colour/train": 16,
+        "opinion/rename/colour/development": 6,
+        "opinion/background/left/train": 16,
+        "negative/arrow/right/development": 4,
+        "hypothetical/colour/right/train": 16,
+        "hypothetical/size/colour/train": 14,
+        "reported/background/colour/development": 6,
+        "reported/arrow/left/development": 4,
+        "negative/colour/shape/development": 6,
+        "hypothetical/background/name/development": 8,
+        "hypothetical/colour/name/development": 10,
+        "opinion/rename/right/train": 16,
+        "reported/size/shape/development": 4,
+        "negative/background/name/train": 30,
+        "opinion/arrow/right/train": 16,
+        "hypothetical/background/left/train": 16,
+        "opinion/colour/left/development": 5,
+        "negative/rename/colour/train": 18,
+        "opinion/arrow/name/development": 10,
+        "hypothetical/rename/right/development": 4,
+        "opinion/background/name/development": 6,
+        "reported/background/right/train": 17,
+        "negative/background/name/development": 10,
+        "hypothetical/rename/colour/development": 6,
+        "reported/rename/colour/development": 4,
+        "opinion/shape/colour/train": 17,
+        "hypothetical/rename/left/development": 7,
+        "reported/colour/shape/train": 17,
+        "reported/rename/shape/train": 17,
+        "opinion/rename/colour/train": 16,
+        "opinion/arrow/shape/development": 6,
+        "opinion/size/shape/train": 17,
+        "opinion/rename/right/development": 4,
+        "negative/size/shape/development": 4,
+        "negative/arrow/name/development": 8,
+        "opinion/size/name/development": 8,
+        "hypothetical/rename/name/development": 5,
+        "hypothetical/size/name/development": 7,
+        "reported/colour/right/development": 5,
+        "hypothetical/arrow/shape/development": 4,
+        "negative/colour/name/development": 12,
+        "reported/size/right/development": 5,
+        "opinion/colour/colour/train": 13,
+        "opinion/rename/shape/development": 7,
+        "reported/size/left/train": 16,
+        "hypothetical/colour/colour/development": 6,
+        "reported/background/left/development": 4,
+        "negative/size/right/development": 7,
+        "reported/shape/right/development": 3,
+        "negative/rename/shape/development": 7,
+        "hypothetical/shape/colour/train": 18,
+        "hypothetical/arrow/left/development": 3,
+        "opinion/colour/shape/development": 5,
+        "negative/rename/right/development": 6,
+        "opinion/size/shape/development": 4,
+        "opinion/size/colour/development": 6,
+        "opinion/arrow/left/development": 5,
+        "hypothetical/background/shape/development": 6,
+        "opinion/colour/right/development": 3,
+        "opinion/shape/right/development": 5,
+        "hypothetical/colour/left/development": 5,
+        "reported/background/shape/development": 4,
+        "reported/arrow/colour/development": 5,
+        "negative/shape/colour/development": 4,
+        "hypothetical/arrow/colour/development": 5,
+        "opinion/arrow/right/development": 5,
+        "hypothetical/shape/shape/development": 7,
+        "negative/rename/left/development": 4,
+        "negative/background/right/development": 5,
+        "reported/shape/shape/development": 4,
+        "negative/arrow/shape/development": 4,
+        "negative/shape/right/development": 4,
+        "reported/colour/colour/development": 4,
+        "opinion/shape/colour/development": 4,
+        "negative/shape/shape/development": 7,
+        "opinion/background/left/development": 4,
+        "opinion/shape/shape/development": 4,
+        "opinion/background/shape/development": 5,
+        "hypothetical/background/colour/development": 4,
+        "negative/colour/right/development": 3,
+        "reported/rename/right/development": 5,
+        "negative/background/colour/development": 3
+      },
+      "byFold": {
+        "train": {
+          "plans": 2308,
+          "kinds": {
+            "edit": 2308
+          },
+          "operations": {
+            "shape": 385,
+            "size": 382,
+            "background": 384,
+            "rename": 385,
+            "arrow": 388,
+            "colour": 384
+          },
+          "categories": {
+            "hypothetical": 579,
+            "opinion": 580,
+            "reported": 572,
+            "negative": 577
+          },
+          "asides": {
+            "none": 1163,
+            "affirmative": 573,
+            "negative": 572
+          },
+          "order": {
+            "V0": 572,
+            "V1": 568,
+            "O1": 577,
+            "O0": 591
+          },
+          "subject": {
+            "left": 387,
+            "name": 777,
+            "right": 377,
+            "shape": 382,
+            "colour": 385
+          },
+          "group": {
+            "place": 764,
+            "name": 777,
+            "attribute": 767
+          },
+          "destination": {
+            "-": 1920,
+            "left": 67,
+            "name": 131,
+            "shape": 61,
+            "right": 71,
+            "colour": 58
+          },
+          "focus": {
+            "other": 579,
+            "none": 1152,
+            "subject": 577
+          },
+          "linked": {
+            "false": 1143,
+            "true": 1165
+          },
+          "nodes": {
+            "4": 764,
+            "6": 788,
+            "8": 756
+          },
+          "register": {
+            "matter of fact": 292,
+            "reflective": 290,
+            "practical": 288,
+            "concise": 273,
+            "casual": 304,
+            "conversational": 284,
+            "informal": 291,
+            "professional": 286
+          },
+          "hypotheticalQuestions": 291,
+          "selected": {
+            "tool.draw-find": 2696,
+            "tool.draw-set": 1535,
+            "tool.draw-rename": 385,
+            "tool.draw-arrow": 388
+          },
+          "alternative": {
+            "tool.dialog-reply": 2308
+          }
+        },
+        "development": {
+          "plans": 692,
+          "kinds": {
+            "edit": 692
+          },
+          "operations": {
+            "arrow": 112,
+            "rename": 115,
+            "colour": 116,
+            "size": 118,
+            "shape": 115,
+            "background": 116
+          },
+          "categories": {
+            "hypothetical": 171,
+            "reported": 178,
+            "negative": 173,
+            "opinion": 170
+          },
+          "asides": {
+            "none": 337,
+            "affirmative": 177,
+            "negative": 178
+          },
+          "order": {
+            "V0": 178,
+            "O0": 159,
+            "V1": 182,
+            "O1": 173
+          },
+          "subject": {
+            "name": 223,
+            "left": 113,
+            "right": 123,
+            "shape": 118,
+            "colour": 115
+          },
+          "group": {
+            "name": 223,
+            "place": 236,
+            "attribute": 233
+          },
+          "destination": {
+            "colour": 24,
+            "-": 580,
+            "name": 38,
+            "left": 17,
+            "shape": 21,
+            "right": 12
+          },
+          "focus": {
+            "none": 348,
+            "other": 171,
+            "subject": 173
+          },
+          "linked": {
+            "true": 335,
+            "false": 357
+          },
+          "nodes": {
+            "4": 236,
+            "6": 212,
+            "8": 244
+          },
+          "register": {
+            "casual": 71,
+            "reflective": 85,
+            "conversational": 91,
+            "informal": 84,
+            "matter of fact": 83,
+            "practical": 87,
+            "professional": 89,
+            "concise": 102
+          },
+          "hypotheticalQuestions": 84,
+          "selected": {
+            "tool.draw-find": 804,
+            "tool.draw-arrow": 112,
+            "tool.draw-rename": 115,
+            "tool.draw-set": 465
+          },
+          "alternative": {
+            "tool.dialog-reply": 692
+          }
+        }
+      },
+      "byWriter": {
+        "opuscontrast138": {
+          "plans": 1000,
+          "kinds": {
+            "edit": 1000
+          },
+          "operations": {
+            "shape": 167,
+            "size": 167,
+            "arrow": 166,
+            "rename": 166,
+            "colour": 167,
+            "background": 167
+          },
+          "categories": {
+            "hypothetical": 250,
+            "opinion": 250,
+            "reported": 250,
+            "negative": 250
+          },
+          "asides": {
+            "none": 500,
+            "affirmative": 250,
+            "negative": 250
+          },
+          "order": {
+            "V0": 250,
+            "V1": 250,
+            "O0": 250,
+            "O1": 250
+          },
+          "subject": {
+            "left": 167,
+            "name": 334,
+            "right": 166,
+            "shape": 166,
+            "colour": 167
+          },
+          "group": {
+            "place": 333,
+            "name": 334,
+            "attribute": 333
+          },
+          "destination": {
+            "-": 834,
+            "colour": 24,
+            "left": 30,
+            "name": 53,
+            "shape": 29,
+            "right": 30
+          },
+          "focus": {
+            "other": 250,
+            "none": 500,
+            "subject": 250
+          },
+          "linked": {
+            "false": 500,
+            "true": 500
+          },
+          "nodes": {
+            "4": 334,
+            "6": 333,
+            "8": 333
+          },
+          "register": {
+            "matter of fact": 125,
+            "reflective": 125,
+            "casual": 125,
+            "conversational": 125,
+            "practical": 125,
+            "concise": 125,
+            "informal": 125,
+            "professional": 125
+          },
+          "hypotheticalQuestions": 125,
+          "selected": {
+            "tool.draw-find": 1166,
+            "tool.draw-set": 668,
+            "tool.draw-arrow": 166,
+            "tool.draw-rename": 166
+          },
+          "alternative": {
+            "tool.dialog-reply": 1000
+          }
+        },
+        "sonnetcontrast138": {
+          "plans": 1000,
+          "kinds": {
+            "edit": 1000
+          },
+          "operations": {
+            "size": 166,
+            "arrow": 167,
+            "colour": 167,
+            "background": 167,
+            "rename": 167,
+            "shape": 166
+          },
+          "categories": {
+            "negative": 250,
+            "hypothetical": 250,
+            "opinion": 250,
+            "reported": 250
+          },
+          "asides": {
+            "affirmative": 250,
+            "none": 500,
+            "negative": 250
+          },
+          "order": {
+            "O1": 250,
+            "O0": 250,
+            "V0": 250,
+            "V1": 250
+          },
+          "subject": {
+            "right": 167,
+            "name": 333,
+            "colour": 167,
+            "shape": 167,
+            "left": 166
+          },
+          "group": {
+            "place": 333,
+            "name": 333,
+            "attribute": 334
+          },
+          "destination": {
+            "-": 833,
+            "left": 29,
+            "shape": 24,
+            "name": 60,
+            "colour": 30,
+            "right": 24
+          },
+          "focus": {
+            "subject": 250,
+            "none": 500,
+            "other": 250
+          },
+          "linked": {
+            "false": 500,
+            "true": 500
+          },
+          "nodes": {
+            "4": 333,
+            "6": 334,
+            "8": 333
+          },
+          "register": {
+            "concise": 125,
+            "reflective": 125,
+            "practical": 125,
+            "professional": 125,
+            "casual": 125,
+            "conversational": 125,
+            "informal": 125,
+            "matter of fact": 125
+          },
+          "hypotheticalQuestions": 125,
+          "selected": {
+            "tool.draw-find": 1167,
+            "tool.draw-set": 666,
+            "tool.draw-arrow": 167,
+            "tool.draw-rename": 167
+          },
+          "alternative": {
+            "tool.dialog-reply": 1000
+          }
+        },
+        "haikucontrast138": {
+          "plans": 1000,
+          "kinds": {
+            "edit": 1000
+          },
+          "operations": {
+            "shape": 167,
+            "size": 167,
+            "colour": 166,
+            "background": 166,
+            "rename": 167,
+            "arrow": 167
+          },
+          "categories": {
+            "reported": 250,
+            "opinion": 250,
+            "negative": 250,
+            "hypothetical": 250
+          },
+          "asides": {
+            "none": 500,
+            "negative": 250,
+            "affirmative": 250
+          },
+          "order": {
+            "V0": 250,
+            "O0": 250,
+            "O1": 250,
+            "V1": 250
+          },
+          "subject": {
+            "left": 167,
+            "colour": 166,
+            "shape": 167,
+            "name": 333,
+            "right": 167
+          },
+          "group": {
+            "place": 334,
+            "attribute": 333,
+            "name": 333
+          },
+          "destination": {
+            "-": 833,
+            "right": 29,
+            "colour": 28,
+            "name": 56,
+            "left": 25,
+            "shape": 29
+          },
+          "focus": {
+            "none": 500,
+            "subject": 250,
+            "other": 250
+          },
+          "linked": {
+            "true": 500,
+            "false": 500
+          },
+          "nodes": {
+            "4": 333,
+            "6": 333,
+            "8": 334
+          },
+          "register": {
+            "informal": 125,
+            "conversational": 125,
+            "professional": 125,
+            "concise": 125,
+            "practical": 125,
+            "reflective": 125,
+            "matter of fact": 125,
+            "casual": 125
+          },
+          "hypotheticalQuestions": 125,
+          "selected": {
+            "tool.draw-find": 1167,
+            "tool.draw-set": 666,
+            "tool.draw-rename": 167,
+            "tool.draw-arrow": 167
+          },
+          "alternative": {
+            "tool.dialog-reply": 1000
+          }
+        }
+      }
+    }
+  },
+  "own": {
+    "design.mjs": "af2926359728714f5fee3b68a1f3f9e5a02c0c2b513800c4758909e7c7f9bc67",
+    "verify.mjs": "85f8710e96c027978effb758049bf899d86844f79988b8de825832629840ab3b",
+    "inventory.mjs": "872f52c9b238c1f9021fde1d9a8bd435d190be97ffc1dcddd0a53bbdefefb29d",
+    "plans.mjs": "df2568bce0674a37dc3741af455ee3c88f4ece1cbbcf36de92c97cc5356be97d",
+    "assign.mjs": "c6f3f7b8cb1415ef1cdaa8fa73e9fe71f607573bdfca94d402b2c5888e022e22",
+    "../sketch127/plans.mjs": "55eec40a0ac02c0cd63e0f9db5aa2b1016b9b9b0a940e6c846a6cfed1317b0ee",
+    "../sketch127/design.mjs": "a0680968d558ca4e18de17c90a00587e9d0d07339d3b7efca1dd6aa619c67609",
+    "../sketch127/inventory.mjs": "fccad46cc0b88cca8d24d879e21ae1c52e8e47af8ab2b823c2aa992931091323",
+    "../rectangle108/plans.mjs": "07d1eb809148e52bc1628fa175fe0119789168645543e4b839816992682d9b9b",
+    "../paths100/design.mjs": "5df7d8714b064a05bc42b4a4d9f185b2c83027e051ca0fc74fa9252414d08cdf",
+    "../contrasts74/world.mjs": "66545aa5a7498aefb0aad8338ac6646a88d0b67500b238dbb31850dcf0c00692",
+    "../drawPlans38/world.mjs": "ca115a16d6c3cf0fa9dd6cd23258d0832817010aa0fafa165c74b4cda5300542",
+    "../count104/plans.mjs": "6f1f098dd684f47cb2d74301836e3163177627beafcdc0e9d3a918647b0168b1",
+    "../count104/design.mjs": "a16ab780463e0c7126f8edf61f113745b0b5330f03aecf01173a423f1d2581e2",
+    "../paths100/plans.mjs": "a8a14d0cadeb8a9553ab46c23229c62bc3b29a444492c3311868a4b4a72e1097",
+    "../paths100/verify.mjs": "98c43fd545d26f60542e5e5d34f77c666295db1272d2848eb0fe850dceed8da6",
+    "../clauses99/plans.mjs": "7fc9d2a0251f967b6b8c001637ecb59d640ba4edc3529752a35a674bbb841dee",
+    "../clauses99/design.mjs": "cd218732b67a0c55dec1c8a1d2aec8674eabba2e88091f5f9034f38bec92c616",
+    "../backward31/core.mjs": "501c88b8c88f66aeae7276c0d27d7849a3402138074db01e7141cb908cf39d07",
+    "../pairs96/mentions.mjs": "0c125c1c098d38befe46fda518438a76e0666fc522a7fe99c9a3398601de9dd9",
+    "../pairs96/world.mjs": "eddfe269d2b4912c0851f22e1a83da2ad9583e9f0ed447492c4fc4b903ae2df0",
+    "../pairs96/roster.mjs": "d7dc84db479d3daf1cd13f53732184dee040cd55697edb563665267638913728",
+    "../pairs96/verify.mjs": "a8ce0c8cb60bfe5d0025dee06ac19344f75f7d87df643fc69f726d52c142e85e",
+    "../arms.mjs": "516b63915fbbc8162aa92b2c78c8ea6b117cef51312ef3ae1bbfd6010f78f949",
+    "../../../models/common/encoder.mjs": "c5df834b165f8c8b4458354b643bcc1e71028bd52b6e29e0c6b23466d1b94351",
+    "../../../models/common/assets/runtime.zip": "073c67869678346144c9e1ffd9c20e2dd921b75c5f49db03ff95c4bf6a8d3f90",
+    "../../../models/common/assets/manifest.json": "e7439753a0ab3585b46180021f7b8104c34f76516991c893db6896c198bf2800",
+    "../../../wireVMTools/common/policy-contract.mjs": "bf9a8afbe9c7d39daadc76c5e57f4d6fe6ce0dd7534d26e61c632c0b154950c9",
+    "../../../wireVMTools/profiling/sequence.mjs": "5fba901b8c11845d738f1cf1433b6a702622743c9522bdd46b5c7d146e7c21fd",
+    "../../../models/profiling/interview/adjacent.mjs": "fa9c2820ab635b727b59eee8bd6d1d2719ae60351be7bf403db74e6e342e299c",
+    "../../../models/profiling/interview/policy-config.mjs": "f8af7e7de2f3301737873f5e7a579e87012a08be2f0ce44bd05b8205de272f79"
+  },
+  "dependencies": {
+    "plans.mjs": "861e4cdb7cb09f214b538b3991baed8bed0480c455097c566c84606b1ad4b498",
+    "verify.mjs": "a8ce0c8cb60bfe5d0025dee06ac19344f75f7d87df643fc69f726d52c142e85e",
+    "world.mjs": "eddfe269d2b4912c0851f22e1a83da2ad9583e9f0ed447492c4fc4b903ae2df0",
+    "enumerate.mjs": "8a028a8f5cdc1967e2f151d79f0e01b6c90688557556fc9bfdb5b542ab4f7106",
+    "../contrasts74/world.mjs": "66545aa5a7498aefb0aad8338ac6646a88d0b67500b238dbb31850dcf0c00692",
+    "../backward31/core.mjs": "501c88b8c88f66aeae7276c0d27d7849a3402138074db01e7141cb908cf39d07",
+    "../drawPlans38/world.mjs": "ca115a16d6c3cf0fa9dd6cd23258d0832817010aa0fafa165c74b4cda5300542",
+    "../../../models/common/release.mjs": "54b2eb0a17ce603e40c075bf95c4383f34e78b4eb6c5e3ea5ac3f8b671a2d29c",
+    "../../../wireVMTools/common/vm.mjs": "6b03947b9e67922073fdc5b00e8e7924ceccbafd1c1fc97454d67c32b556eba9",
+    "../../../wireVMTools/common/state.mjs": "c1297af441dd6f81772ba2fbfd277b920a842f7cc9d2fed28c0545459ea2df1b",
+    "../../../wireVMTools/common/wires.mjs": "4f36b8fcf5adab58333347e9ec5e88c50cb831bbd86663e805eab7cb16f32016",
+    "../../../wireVMTools/common/tool-contract.mjs": "84c097f1f0fb7a61298f7fb57c4da774fa0009788cebc97c4926a37224c30ac9",
+    "../../../wireVMTools/diagram/scene.mjs": "11b503d96c38c47a381ba08fa3ea8ff16c4a5ff530166f6514859a29116b9500",
+    "../../../wireVMTools/diagram/draw.mjs": "da2905a726b1cdbeb3374c5cd7d983d467b849354268f0a22dd8331811e80bfb",
+    "../../../wireVMTools/diagram/lookup.mjs": "e05cabed5f89275733fdc83e796586c359e47a5c22fe2cd09f679ee6b3224ed1",
+    "../../../wireVMTools/diagram/lookup-book.mjs": "b9605030d5702964c5f6662732f860a98b97d7943cd5b8a6935235e007a37a10",
+    "../../../wireVMTools/diagram/reference-book.mjs": "98a865860a99500895ba2b33446102a94586e3e3f3687c39ce7c4cac2a1c9c2d",
+    "../../../wireVMTools/diagram/parameters/target.mjs": "4db1eb452733e45695e7ece98581ddb174b241a2826b56cb5169107fe27a6379",
+    "../../../wireVMTools/diagram/svg.mjs": "83a226b8ae61b9912acb1d961194c15247bfa937d26f54de2b432508214a6d29",
+    "../../../wireVMTools/misc/acknowledgement.mjs": "cdfe8c1e8d78cbed8bc2c5d0542fce44ced5c623a2b9615188905b51248b3664",
+    "../../../wireVMTools/misc/reply.mjs": "939012c097e848d918bba7fd7dddfc1e8e5aa74957d4540776038830023a286d",
+    "../../../../sop-llm-dataset/worlds/diagram/editor/catalog.sop": "8e4dd524a610278474599875ac25f25dbc6b91a05ae429ae96e6a2e517a56eac",
+    "../../../../sop-llm-dataset/worlds/diagram/editor/palette.csv": "138493af27f492548165f089d3254b05b8ceb9f662e3260a09293b4106d90de3",
+    "../../../../sop-llm-dataset/worlds/diagram/editor/values.sop": "3a9d762f115adbd227deba3c99a8f0aecc6cea1e6c9b06cf4240f362150f156c",
+    "../../../../sop-llm-dataset/schemas/diagram/tools/editor.sop": "f0b2a29b2475f5cc58604c03bd713ec0e5b76c720cc4aab99c2d42229c23f6e2",
+    "lookup41": "efb296825d305a94fb532af6d92711798775e233ac8a462b4c2b5a2a88b1ab47"
+  },
+  "forced": true,
+  "policyInference": false,
+  "limits": {
+    "original": 12,
+    "limit": 4096,
+    "positions": 4096,
+    "dataset": "6912ad40e3f93afe7bb16096ef3cff8db8a466b679246fe54b762229ad44b390"
+  },
+  "authorship": {
+    "assignment": "c6f3f7b8cb1415ef1cdaa8fa73e9fe71f607573bdfca94d402b2c5888e022e22",
+    "themeSources": {
+      "creative": "c02d4efc285e4d8d205170e7bff764a5ed8a2384ccbe5a1b37e72ac35d7e5aab",
+      "places": "9c5e3e2ade28808a213b63e78c8b1dcaa120aab4e46e80da1d685f147f7955de",
+      "work": "b938ddea978eb1e8ec0385db0f6fd020687abf1ee7e84409c26ee3617dcca91f"
+    }
+  },
+  "scope": "One selected typed witness per board. The opposite witness establishes availability only."
+}

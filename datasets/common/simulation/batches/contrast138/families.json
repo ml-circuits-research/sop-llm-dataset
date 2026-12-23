@@ -1,0 +1,2394 @@
+{
+  "connections86-creative-0": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-creative-1": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-creative-2": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-creative-3": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 18,
+    "renameSource": 0
+  },
+  "connections86-creative-4": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-creative-5": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-creative-6": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-creative-7": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 0
+  },
+  "connections86-creative-8": {
+    "fold": "development",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 6,
+    "renameSource": 10
+  },
+  "connections86-creative-9": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-creative-10": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 4
+  },
+  "connections86-creative-11": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-creative-12": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 6
+  },
+  "connections86-creative-13": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 2
+  },
+  "connections86-creative-14": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 20,
+    "renameSource": 6
+  },
+  "connections86-creative-15": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-creative-16": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-creative-17": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-creative-18": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 4
+  },
+  "connections86-creative-19": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 6
+  },
+  "connections86-creative-20": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-creative-21": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-creative-22": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 8
+  },
+  "connections86-creative-23": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-creative-24": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-creative-25": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-creative-26": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-creative-27": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 2
+  },
+  "connections86-creative-28": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-creative-29": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 0
+  },
+  "connections86-creative-30": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-creative-31": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-creative-32": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-creative-33": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-creative-34": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-creative-35": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-creative-36": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 12,
+    "renameSource": 6
+  },
+  "connections86-creative-37": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-creative-38": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 22,
+    "renameSource": 6
+  },
+  "connections86-creative-39": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-creative-40": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-creative-41": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-creative-42": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 12,
+    "renameSource": 10
+  },
+  "connections86-creative-43": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 0
+  },
+  "connections86-creative-44": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 6
+  },
+  "connections86-creative-45": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-creative-46": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 18,
+    "renameSource": 2
+  },
+  "connections86-creative-47": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-creative-48": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-creative-49": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 0
+  },
+  "connections86-creative-50": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 18,
+    "renameSource": 10
+  },
+  "connections86-creative-51": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-creative-52": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-creative-53": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-creative-54": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-creative-55": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-creative-56": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 0
+  },
+  "connections86-creative-57": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 6
+  },
+  "connections86-creative-58": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-creative-59": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-creative-60": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-creative-61": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-creative-62": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-creative-63": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 8
+  },
+  "connections86-creative-64": {
+    "fold": "development",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-creative-65": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-creative-66": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-creative-67": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-creative-68": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-creative-69": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-creative-70": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 16,
+    "renameSource": 4
+  },
+  "connections86-creative-71": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-creative-72": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-creative-73": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-creative-74": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-creative-75": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 16,
+    "renameSource": 6
+  },
+  "connections86-creative-76": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-creative-77": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-creative-78": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 8
+  },
+  "connections86-creative-79": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-creative-80": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-creative-81": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 8
+  },
+  "connections86-creative-82": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-creative-83": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-creative-84": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-creative-85": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 10
+  },
+  "connections86-creative-86": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-creative-87": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-creative-88": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-creative-89": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-creative-90": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-creative-91": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-creative-92": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-creative-93": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-creative-94": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-creative-95": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-creative-96": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-creative-97": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-creative-98": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-creative-99": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-places-100": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 6
+  },
+  "connections86-places-101": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-places-102": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-103": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 16,
+    "renameSource": 0
+  },
+  "connections86-places-104": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 0
+  },
+  "connections86-places-105": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-places-106": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-places-107": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-places-108": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-places-109": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-places-110": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-places-111": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-places-112": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 0
+  },
+  "connections86-places-113": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 16,
+    "renameSource": 2
+  },
+  "connections86-places-114": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-places-115": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-places-116": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 4
+  },
+  "connections86-places-117": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-places-118": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 8
+  },
+  "connections86-places-119": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 0
+  },
+  "connections86-places-120": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-places-121": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-places-122": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-places-123": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-places-124": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-places-125": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-places-126": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-places-127": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-places-128": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-129": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-places-130": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-places-131": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-places-132": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-places-133": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-134": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-places-135": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-places-136": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 6
+  },
+  "connections86-places-137": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-places-138": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-places-139": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 10
+  },
+  "connections86-places-140": {
+    "fold": "development",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-141": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 6
+  },
+  "connections86-places-142": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-places-143": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-places-144": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-places-145": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-places-146": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-places-147": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-places-148": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-149": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 4
+  },
+  "connections86-places-150": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 12,
+    "renameSource": 6
+  },
+  "connections86-places-151": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-places-152": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 4
+  },
+  "connections86-places-153": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-places-154": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-places-155": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 8
+  },
+  "connections86-places-156": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-places-157": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-places-158": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-159": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-places-160": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-161": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-places-162": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-places-163": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-places-164": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-places-165": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-places-166": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-places-168": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-places-169": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-places-170": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-places-171": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-places-172": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 0
+  },
+  "connections86-places-173": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-places-174": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 4
+  },
+  "connections86-places-175": {
+    "fold": "development",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-places-176": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 0
+  },
+  "connections86-places-177": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-places-178": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-places-179": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 6
+  },
+  "connections86-places-180": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-places-181": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 0
+  },
+  "connections86-places-182": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 2
+  },
+  "connections86-places-183": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-places-184": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 0
+  },
+  "connections86-places-185": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 0
+  },
+  "connections86-places-186": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 0
+  },
+  "connections86-places-187": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-places-188": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 8
+  },
+  "connections86-places-189": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-places-190": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-191": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-places-192": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-193": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-places-194": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-places-195": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-places-196": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-places-197": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 12
+  },
+  "connections86-places-198": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 0
+  },
+  "connections86-places-199": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-work-200": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 0
+  },
+  "connections86-work-201": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-work-202": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 0
+  },
+  "connections86-work-203": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-work-204": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-work-205": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-work-206": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-work-207": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-work-208": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 2
+  },
+  "connections86-work-209": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-work-210": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-work-211": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-work-212": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-work-213": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-work-214": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 16,
+    "renameSource": 4
+  },
+  "connections86-work-215": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-work-216": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-work-217": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-work-218": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 4
+  },
+  "connections86-work-219": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-work-220": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-work-221": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-work-222": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 6
+  },
+  "connections86-work-223": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-work-224": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 8
+  },
+  "connections86-work-225": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 6
+  },
+  "connections86-work-226": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-work-227": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-work-228": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-work-229": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-work-230": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-work-231": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 6
+  },
+  "connections86-work-232": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-work-233": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-work-234": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 4
+  },
+  "connections86-work-235": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 10
+  },
+  "connections86-work-236": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 16,
+    "renameSource": 4
+  },
+  "connections86-work-237": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-work-238": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-work-239": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 6
+  },
+  "connections86-work-240": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-work-241": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 8
+  },
+  "connections86-work-242": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-work-243": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-work-244": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 4
+  },
+  "connections86-work-245": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-work-246": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-work-247": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-work-248": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 0
+  },
+  "connections86-work-249": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-work-250": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-work-251": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-work-252": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-work-253": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 0
+  },
+  "connections86-work-254": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 4
+  },
+  "connections86-work-255": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-work-256": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-work-257": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-work-258": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 0
+  },
+  "connections86-work-259": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 2
+  },
+  "connections86-work-260": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-work-261": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 18,
+    "renameSource": 6
+  },
+  "connections86-work-262": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 6
+  },
+  "connections86-work-263": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 8
+  },
+  "connections86-work-264": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-work-265": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-work-266": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-work-267": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 8
+  },
+  "connections86-work-268": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 2
+  },
+  "connections86-work-269": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-work-270": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 18,
+    "renameSource": 12
+  },
+  "connections86-work-271": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-work-272": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-work-273": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 0
+  },
+  "connections86-work-274": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 10,
+    "remark": 11,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-work-275": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 2
+  },
+  "connections86-work-276": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-work-277": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-work-278": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 8
+  },
+  "connections86-work-279": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 2
+  },
+  "connections86-work-280": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-work-281": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 6
+  },
+  "connections86-work-282": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 10,
+    "renameSource": 6
+  },
+  "connections86-work-283": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 0
+  },
+  "connections86-work-284": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  },
+  "connections86-work-285": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 2
+  },
+  "connections86-work-286": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 0,
+    "renameSource": 4
+  },
+  "connections86-work-287": {
+    "fold": "train",
+    "plans": 21,
+    "edit": 11,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 2
+  },
+  "connections86-work-288": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 0
+  },
+  "connections86-work-289": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 2
+  },
+  "connections86-work-290": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 14,
+    "renameSource": 10
+  },
+  "connections86-work-291": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-work-292": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 6,
+    "renameSource": 4
+  },
+  "connections86-work-293": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 4,
+    "renameSource": 4
+  },
+  "connections86-work-294": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-work-295": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 2
+  },
+  "connections86-work-296": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 6
+  },
+  "connections86-work-297": {
+    "fold": "development",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 8,
+    "renameSource": 8
+  },
+  "connections86-work-298": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 2,
+    "renameSource": 8
+  },
+  "connections86-work-299": {
+    "fold": "train",
+    "plans": 20,
+    "edit": 10,
+    "remark": 10,
+    "nameSource": 12,
+    "renameSource": 4
+  }
+}

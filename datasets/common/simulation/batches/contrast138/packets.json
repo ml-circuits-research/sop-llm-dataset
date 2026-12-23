@@ -1,0 +1,5640 @@
+[
+  {
+    "packet": 0,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 16,
+        "background": 18,
+        "rename": 16,
+        "arrow": 16,
+        "colour": 18,
+        "size": 16
+      },
+      "categories": {
+        "negative": 24,
+        "opinion": 26,
+        "reported": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "none": 42,
+        "affirmative": 28,
+        "negative": 30
+      },
+      "order": {
+        "V0": 24,
+        "O1": 26,
+        "O0": 18,
+        "V1": 32
+      },
+      "subject": {
+        "name": 44,
+        "colour": 14,
+        "left": 18,
+        "right": 10,
+        "shape": 14
+      },
+      "group": {
+        "name": 44,
+        "attribute": 28,
+        "place": 28
+      },
+      "destination": {
+        "-": 84,
+        "shape": 4,
+        "left": 6,
+        "name": 4,
+        "colour": 2
+      },
+      "focus": {
+        "none": 54,
+        "subject": 26,
+        "other": 20
+      },
+      "linked": {
+        "true": 46,
+        "false": 54
+      },
+      "nodes": {
+        "4": 36,
+        "6": 38,
+        "8": 26
+      },
+      "register": {
+        "informal": 12,
+        "practical": 14,
+        "professional": 12,
+        "conversational": 8,
+        "reflective": 20,
+        "casual": 10,
+        "concise": 10,
+        "matter of fact": 14
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 1,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "arrow": 18,
+        "size": 16,
+        "rename": 18,
+        "shape": 16,
+        "colour": 16
+      },
+      "categories": {
+        "hypothetical": 26,
+        "negative": 24,
+        "opinion": 26,
+        "reported": 24
+      },
+      "asides": {
+        "negative": 28,
+        "none": 50,
+        "affirmative": 22
+      },
+      "order": {
+        "V1": 34,
+        "V0": 20,
+        "O0": 30,
+        "O1": 16
+      },
+      "subject": {
+        "right": 12,
+        "colour": 22,
+        "left": 20,
+        "shape": 14,
+        "name": 32
+      },
+      "group": {
+        "place": 32,
+        "attribute": 36,
+        "name": 32
+      },
+      "destination": {
+        "-": 82,
+        "name": 12,
+        "shape": 2,
+        "left": 4
+      },
+      "focus": {
+        "other": 30,
+        "subject": 30,
+        "none": 40
+      },
+      "linked": {
+        "false": 60,
+        "true": 40
+      },
+      "nodes": {
+        "4": 34,
+        "6": 40,
+        "8": 26
+      },
+      "register": {
+        "concise": 18,
+        "matter of fact": 10,
+        "casual": 12,
+        "practical": 10,
+        "conversational": 20,
+        "informal": 12,
+        "professional": 6,
+        "reflective": 12
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 2,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "rename": 16,
+        "background": 16,
+        "shape": 18,
+        "arrow": 16,
+        "colour": 16,
+        "size": 18
+      },
+      "categories": {
+        "hypothetical": 24,
+        "opinion": 26,
+        "reported": 26,
+        "negative": 24
+      },
+      "asides": {
+        "none": 44,
+        "negative": 30,
+        "affirmative": 26
+      },
+      "order": {
+        "O0": 26,
+        "O1": 32,
+        "V1": 24,
+        "V0": 18
+      },
+      "subject": {
+        "name": 30,
+        "right": 12,
+        "colour": 12,
+        "left": 24,
+        "shape": 22
+      },
+      "group": {
+        "name": 30,
+        "place": 36,
+        "attribute": 34
+      },
+      "destination": {
+        "-": 84,
+        "colour": 4,
+        "name": 6,
+        "right": 6
+      },
+      "focus": {
+        "other": 28,
+        "none": 40,
+        "subject": 32
+      },
+      "linked": {
+        "false": 48,
+        "true": 52
+      },
+      "nodes": {
+        "4": 36,
+        "6": 34,
+        "8": 30
+      },
+      "register": {
+        "informal": 14,
+        "practical": 10,
+        "concise": 10,
+        "professional": 16,
+        "reflective": 18,
+        "conversational": 10,
+        "matter of fact": 16,
+        "casual": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.dialog-reply": 50
+      }
+    }
+  },
+  {
+    "packet": 3,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "shape": 18,
+        "size": 18,
+        "rename": 16,
+        "arrow": 16,
+        "colour": 16,
+        "background": 16
+      },
+      "categories": {
+        "negative": 26,
+        "opinion": 24,
+        "reported": 24,
+        "hypothetical": 26
+      },
+      "asides": {
+        "affirmative": 26,
+        "negative": 32,
+        "none": 42
+      },
+      "order": {
+        "O1": 34,
+        "V1": 24,
+        "V0": 14,
+        "O0": 28
+      },
+      "subject": {
+        "colour": 20,
+        "left": 20,
+        "name": 24,
+        "shape": 24,
+        "right": 12
+      },
+      "group": {
+        "attribute": 44,
+        "place": 32,
+        "name": 24
+      },
+      "destination": {
+        "-": 84,
+        "right": 2,
+        "name": 8,
+        "colour": 6
+      },
+      "focus": {
+        "none": 54,
+        "other": 18,
+        "subject": 28
+      },
+      "linked": {
+        "true": 42,
+        "false": 58
+      },
+      "nodes": {
+        "4": 30,
+        "6": 32,
+        "8": 38
+      },
+      "register": {
+        "casual": 14,
+        "informal": 26,
+        "matter of fact": 8,
+        "professional": 8,
+        "reflective": 16,
+        "practical": 12,
+        "concise": 14,
+        "conversational": 2
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 4,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 18,
+        "arrow": 16,
+        "size": 16,
+        "shape": 16,
+        "colour": 18,
+        "rename": 16
+      },
+      "categories": {
+        "reported": 26,
+        "negative": 26,
+        "hypothetical": 24,
+        "opinion": 24
+      },
+      "asides": {
+        "none": 44,
+        "affirmative": 30,
+        "negative": 26
+      },
+      "order": {
+        "V0": 24,
+        "O0": 20,
+        "V1": 30,
+        "O1": 26
+      },
+      "subject": {
+        "name": 22,
+        "left": 28,
+        "colour": 18,
+        "right": 24,
+        "shape": 8
+      },
+      "group": {
+        "name": 22,
+        "place": 52,
+        "attribute": 26
+      },
+      "destination": {
+        "-": 84,
+        "left": 4,
+        "name": 6,
+        "colour": 4,
+        "shape": 2
+      },
+      "focus": {
+        "subject": 32,
+        "other": 26,
+        "none": 42
+      },
+      "linked": {
+        "true": 54,
+        "false": 46
+      },
+      "nodes": {
+        "4": 38,
+        "6": 36,
+        "8": 26
+      },
+      "register": {
+        "professional": 14,
+        "conversational": 14,
+        "informal": 14,
+        "practical": 16,
+        "reflective": 4,
+        "matter of fact": 14,
+        "casual": 18,
+        "concise": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 5,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 16,
+        "colour": 16,
+        "rename": 18,
+        "size": 16,
+        "background": 16,
+        "arrow": 18
+      },
+      "categories": {
+        "hypothetical": 26,
+        "negative": 26,
+        "opinion": 24,
+        "reported": 24
+      },
+      "asides": {
+        "none": 48,
+        "affirmative": 22,
+        "negative": 30
+      },
+      "order": {
+        "V0": 28,
+        "O0": 20,
+        "V1": 34,
+        "O1": 18
+      },
+      "subject": {
+        "right": 18,
+        "shape": 20,
+        "name": 28,
+        "colour": 18,
+        "left": 16
+      },
+      "group": {
+        "place": 34,
+        "attribute": 38,
+        "name": 28
+      },
+      "destination": {
+        "-": 82,
+        "colour": 4,
+        "name": 8,
+        "left": 6
+      },
+      "focus": {
+        "none": 64,
+        "other": 18,
+        "subject": 18
+      },
+      "linked": {
+        "true": 58,
+        "false": 42
+      },
+      "nodes": {
+        "4": 34,
+        "6": 36,
+        "8": 30
+      },
+      "register": {
+        "matter of fact": 12,
+        "casual": 16,
+        "concise": 20,
+        "conversational": 12,
+        "professional": 12,
+        "informal": 10,
+        "reflective": 10,
+        "practical": 8
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-rename": 9,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 6,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "background": 16,
+        "shape": 16,
+        "size": 16,
+        "rename": 18,
+        "colour": 16,
+        "arrow": 18
+      },
+      "categories": {
+        "hypothetical": 24,
+        "reported": 26,
+        "negative": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "affirmative": 36,
+        "none": 42,
+        "negative": 22
+      },
+      "order": {
+        "V1": 36,
+        "O0": 18,
+        "O1": 22,
+        "V0": 24
+      },
+      "subject": {
+        "name": 30,
+        "colour": 22,
+        "left": 18,
+        "right": 18,
+        "shape": 12
+      },
+      "group": {
+        "name": 30,
+        "attribute": 34,
+        "place": 36
+      },
+      "destination": {
+        "-": 82,
+        "shape": 2,
+        "right": 6,
+        "name": 10
+      },
+      "focus": {
+        "none": 60,
+        "other": 22,
+        "subject": 18
+      },
+      "linked": {
+        "true": 54,
+        "false": 46
+      },
+      "nodes": {
+        "4": 40,
+        "6": 24,
+        "8": 36
+      },
+      "register": {
+        "concise": 14,
+        "practical": 10,
+        "casual": 18,
+        "conversational": 6,
+        "professional": 20,
+        "informal": 12,
+        "reflective": 8,
+        "matter of fact": 12
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 7,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "rename": 16,
+        "colour": 16,
+        "size": 18,
+        "arrow": 16,
+        "shape": 18
+      },
+      "categories": {
+        "hypothetical": 26,
+        "negative": 24,
+        "reported": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "affirmative": 28,
+        "none": 46,
+        "negative": 26
+      },
+      "order": {
+        "O1": 22,
+        "V1": 32,
+        "V0": 26,
+        "O0": 20
+      },
+      "subject": {
+        "name": 34,
+        "shape": 14,
+        "colour": 18,
+        "right": 20,
+        "left": 14
+      },
+      "group": {
+        "name": 34,
+        "attribute": 32,
+        "place": 34
+      },
+      "destination": {
+        "-": 84,
+        "name": 4,
+        "colour": 2,
+        "right": 4,
+        "left": 6
+      },
+      "focus": {
+        "subject": 26,
+        "none": 56,
+        "other": 18
+      },
+      "linked": {
+        "false": 56,
+        "true": 44
+      },
+      "nodes": {
+        "4": 30,
+        "6": 42,
+        "8": 28
+      },
+      "register": {
+        "conversational": 14,
+        "informal": 8,
+        "matter of fact": 18,
+        "reflective": 18,
+        "casual": 6,
+        "professional": 12,
+        "concise": 18,
+        "practical": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 8,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 18,
+        "rename": 16,
+        "shape": 16,
+        "size": 16,
+        "colour": 18,
+        "arrow": 16
+      },
+      "categories": {
+        "reported": 24,
+        "opinion": 26,
+        "hypothetical": 26,
+        "negative": 24
+      },
+      "asides": {
+        "none": 46,
+        "affirmative": 20,
+        "negative": 34
+      },
+      "order": {
+        "V0": 14,
+        "O0": 32,
+        "V1": 28,
+        "O1": 26
+      },
+      "subject": {
+        "name": 38,
+        "right": 20,
+        "shape": 10,
+        "left": 18,
+        "colour": 14
+      },
+      "group": {
+        "name": 38,
+        "place": 38,
+        "attribute": 24
+      },
+      "destination": {
+        "-": 84,
+        "right": 6,
+        "left": 4,
+        "shape": 2,
+        "colour": 2,
+        "name": 2
+      },
+      "focus": {
+        "other": 34,
+        "subject": 30,
+        "none": 36
+      },
+      "linked": {
+        "false": 64,
+        "true": 36
+      },
+      "nodes": {
+        "4": 30,
+        "6": 32,
+        "8": 38
+      },
+      "register": {
+        "conversational": 10,
+        "matter of fact": 10,
+        "informal": 18,
+        "practical": 12,
+        "reflective": 16,
+        "professional": 16,
+        "casual": 8,
+        "concise": 10
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 9,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "size": 16,
+        "shape": 16,
+        "colour": 18,
+        "rename": 16,
+        "arrow": 16,
+        "background": 18
+      },
+      "categories": {
+        "opinion": 24,
+        "hypothetical": 26,
+        "negative": 26,
+        "reported": 24
+      },
+      "asides": {
+        "none": 50,
+        "negative": 28,
+        "affirmative": 22
+      },
+      "order": {
+        "V0": 26,
+        "V1": 24,
+        "O1": 26,
+        "O0": 24
+      },
+      "subject": {
+        "name": 34,
+        "right": 16,
+        "shape": 12,
+        "left": 16,
+        "colour": 22
+      },
+      "group": {
+        "name": 34,
+        "place": 32,
+        "attribute": 34
+      },
+      "destination": {
+        "-": 84,
+        "shape": 10,
+        "name": 4,
+        "left": 2
+      },
+      "focus": {
+        "other": 20,
+        "none": 46,
+        "subject": 34
+      },
+      "linked": {
+        "true": 50,
+        "false": 50
+      },
+      "nodes": {
+        "4": 38,
+        "6": 26,
+        "8": 36
+      },
+      "register": {
+        "professional": 20,
+        "matter of fact": 14,
+        "casual": 8,
+        "reflective": 14,
+        "concise": 14,
+        "informal": 14,
+        "conversational": 6,
+        "practical": 10
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 10,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "size": 16,
+        "arrow": 18,
+        "background": 16,
+        "colour": 16,
+        "rename": 18,
+        "shape": 16
+      },
+      "categories": {
+        "hypothetical": 24,
+        "negative": 26,
+        "reported": 26,
+        "opinion": 24
+      },
+      "asides": {
+        "none": 58,
+        "negative": 18,
+        "affirmative": 24
+      },
+      "order": {
+        "V0": 20,
+        "V1": 16,
+        "O0": 38,
+        "O1": 26
+      },
+      "subject": {
+        "right": 22,
+        "shape": 24,
+        "left": 10,
+        "name": 28,
+        "colour": 16
+      },
+      "group": {
+        "place": 32,
+        "attribute": 40,
+        "name": 28
+      },
+      "destination": {
+        "-": 82,
+        "right": 6,
+        "shape": 2,
+        "colour": 2,
+        "name": 8
+      },
+      "focus": {
+        "none": 54,
+        "subject": 24,
+        "other": 22
+      },
+      "linked": {
+        "false": 52,
+        "true": 48
+      },
+      "nodes": {
+        "4": 36,
+        "6": 30,
+        "8": 34
+      },
+      "register": {
+        "professional": 16,
+        "matter of fact": 8,
+        "conversational": 14,
+        "concise": 20,
+        "casual": 16,
+        "reflective": 8,
+        "informal": 6,
+        "practical": 12
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 11,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "colour": 16,
+        "size": 18,
+        "rename": 16,
+        "shape": 18,
+        "background": 16,
+        "arrow": 16
+      },
+      "categories": {
+        "opinion": 24,
+        "negative": 26,
+        "reported": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "affirmative": 22,
+        "none": 56,
+        "negative": 22
+      },
+      "order": {
+        "V1": 18,
+        "O0": 22,
+        "V0": 34,
+        "O1": 26
+      },
+      "subject": {
+        "left": 20,
+        "name": 46,
+        "right": 14,
+        "colour": 12,
+        "shape": 8
+      },
+      "group": {
+        "place": 34,
+        "name": 46,
+        "attribute": 20
+      },
+      "destination": {
+        "-": 84,
+        "left": 4,
+        "right": 4,
+        "colour": 4,
+        "name": 4
+      },
+      "focus": {
+        "subject": 24,
+        "none": 52,
+        "other": 24
+      },
+      "linked": {
+        "true": 56,
+        "false": 44
+      },
+      "nodes": {
+        "4": 36,
+        "6": 34,
+        "8": 30
+      },
+      "register": {
+        "conversational": 10,
+        "matter of fact": 10,
+        "concise": 8,
+        "reflective": 16,
+        "casual": 6,
+        "professional": 14,
+        "practical": 24,
+        "informal": 12
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 12,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "arrow": 16,
+        "size": 18,
+        "shape": 18,
+        "colour": 16,
+        "background": 16,
+        "rename": 16
+      },
+      "categories": {
+        "negative": 24,
+        "reported": 26,
+        "hypothetical": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "negative": 20,
+        "affirmative": 32,
+        "none": 48
+      },
+      "order": {
+        "O1": 34,
+        "V1": 18,
+        "O0": 22,
+        "V0": 26
+      },
+      "subject": {
+        "right": 18,
+        "name": 42,
+        "colour": 14,
+        "shape": 12,
+        "left": 14
+      },
+      "group": {
+        "place": 32,
+        "name": 42,
+        "attribute": 26
+      },
+      "destination": {
+        "right": 2,
+        "-": 84,
+        "name": 12,
+        "left": 2
+      },
+      "focus": {
+        "subject": 28,
+        "none": 52,
+        "other": 20
+      },
+      "linked": {
+        "false": 52,
+        "true": 48
+      },
+      "nodes": {
+        "4": 42,
+        "6": 28,
+        "8": 30
+      },
+      "register": {
+        "practical": 16,
+        "professional": 8,
+        "concise": 16,
+        "casual": 8,
+        "matter of fact": 12,
+        "reflective": 10,
+        "informal": 10,
+        "conversational": 20
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-arrow": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 13,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "size": 16,
+        "colour": 18,
+        "shape": 16,
+        "background": 18,
+        "arrow": 16,
+        "rename": 16
+      },
+      "categories": {
+        "opinion": 26,
+        "hypothetical": 24,
+        "reported": 26,
+        "negative": 24
+      },
+      "asides": {
+        "negative": 22,
+        "none": 54,
+        "affirmative": 24
+      },
+      "order": {
+        "O1": 22,
+        "V0": 28,
+        "V1": 24,
+        "O0": 26
+      },
+      "subject": {
+        "name": 32,
+        "right": 26,
+        "colour": 14,
+        "shape": 14,
+        "left": 14
+      },
+      "group": {
+        "name": 32,
+        "place": 40,
+        "attribute": 28
+      },
+      "destination": {
+        "-": 84,
+        "shape": 4,
+        "colour": 2,
+        "right": 4,
+        "name": 6
+      },
+      "focus": {
+        "none": 54,
+        "other": 16,
+        "subject": 30
+      },
+      "linked": {
+        "false": 46,
+        "true": 54
+      },
+      "nodes": {
+        "4": 24,
+        "6": 42,
+        "8": 34
+      },
+      "register": {
+        "casual": 12,
+        "matter of fact": 20,
+        "concise": 12,
+        "professional": 20,
+        "practical": 10,
+        "informal": 8,
+        "conversational": 12,
+        "reflective": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 14,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "arrow": 18,
+        "colour": 16,
+        "rename": 18,
+        "size": 16,
+        "background": 16,
+        "shape": 16
+      },
+      "categories": {
+        "reported": 24,
+        "negative": 24,
+        "opinion": 26,
+        "hypothetical": 26
+      },
+      "asides": {
+        "negative": 20,
+        "none": 58,
+        "affirmative": 22
+      },
+      "order": {
+        "V1": 16,
+        "O0": 24,
+        "V0": 34,
+        "O1": 26
+      },
+      "subject": {
+        "shape": 14,
+        "name": 34,
+        "left": 16,
+        "colour": 28,
+        "right": 8
+      },
+      "group": {
+        "attribute": 42,
+        "name": 34,
+        "place": 24
+      },
+      "destination": {
+        "colour": 6,
+        "name": 4,
+        "-": 82,
+        "shape": 4,
+        "left": 4
+      },
+      "focus": {
+        "other": 20,
+        "none": 52,
+        "subject": 28
+      },
+      "linked": {
+        "false": 44,
+        "true": 56
+      },
+      "nodes": {
+        "4": 48,
+        "6": 24,
+        "8": 28
+      },
+      "register": {
+        "reflective": 10,
+        "concise": 24,
+        "casual": 10,
+        "informal": 10,
+        "professional": 10,
+        "conversational": 10,
+        "matter of fact": 18,
+        "practical": 8
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 15,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "colour": 16,
+        "shape": 16,
+        "arrow": 18,
+        "rename": 18,
+        "size": 16
+      },
+      "categories": {
+        "opinion": 24,
+        "hypothetical": 26,
+        "reported": 24,
+        "negative": 26
+      },
+      "asides": {
+        "affirmative": 32,
+        "negative": 24,
+        "none": 44
+      },
+      "order": {
+        "O1": 28,
+        "V1": 28,
+        "O0": 24,
+        "V0": 20
+      },
+      "subject": {
+        "name": 36,
+        "left": 16,
+        "shape": 18,
+        "right": 22,
+        "colour": 8
+      },
+      "group": {
+        "name": 36,
+        "place": 38,
+        "attribute": 26
+      },
+      "destination": {
+        "-": 82,
+        "right": 4,
+        "left": 10,
+        "shape": 4
+      },
+      "focus": {
+        "none": 36,
+        "subject": 30,
+        "other": 34
+      },
+      "linked": {
+        "true": 46,
+        "false": 54
+      },
+      "nodes": {
+        "4": 34,
+        "6": 32,
+        "8": 34
+      },
+      "register": {
+        "casual": 8,
+        "matter of fact": 26,
+        "conversational": 14,
+        "professional": 10,
+        "concise": 10,
+        "reflective": 14,
+        "informal": 8,
+        "practical": 10
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 16,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "colour": 16,
+        "rename": 16,
+        "shape": 18,
+        "background": 16,
+        "size": 18,
+        "arrow": 16
+      },
+      "categories": {
+        "negative": 26,
+        "hypothetical": 26,
+        "reported": 24,
+        "opinion": 24
+      },
+      "asides": {
+        "negative": 30,
+        "none": 56,
+        "affirmative": 14
+      },
+      "order": {
+        "O1": 24,
+        "O0": 26,
+        "V0": 30,
+        "V1": 20
+      },
+      "subject": {
+        "name": 36,
+        "shape": 20,
+        "right": 22,
+        "left": 14,
+        "colour": 8
+      },
+      "group": {
+        "name": 36,
+        "attribute": 28,
+        "place": 36
+      },
+      "destination": {
+        "-": 84,
+        "left": 2,
+        "colour": 4,
+        "right": 6,
+        "shape": 4
+      },
+      "focus": {
+        "other": 28,
+        "none": 52,
+        "subject": 20
+      },
+      "linked": {
+        "true": 60,
+        "false": 40
+      },
+      "nodes": {
+        "4": 32,
+        "6": 28,
+        "8": 40
+      },
+      "register": {
+        "informal": 12,
+        "professional": 12,
+        "matter of fact": 20,
+        "conversational": 14,
+        "practical": 22,
+        "reflective": 8,
+        "casual": 8,
+        "concise": 4
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 17,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "size": 16,
+        "background": 18,
+        "rename": 16,
+        "arrow": 16,
+        "shape": 16,
+        "colour": 18
+      },
+      "categories": {
+        "negative": 26,
+        "reported": 26,
+        "opinion": 24,
+        "hypothetical": 24
+      },
+      "asides": {
+        "none": 64,
+        "affirmative": 12,
+        "negative": 24
+      },
+      "order": {
+        "O0": 34,
+        "V0": 30,
+        "O1": 16,
+        "V1": 20
+      },
+      "subject": {
+        "shape": 22,
+        "right": 16,
+        "name": 38,
+        "colour": 12,
+        "left": 12
+      },
+      "group": {
+        "attribute": 34,
+        "place": 28,
+        "name": 38
+      },
+      "destination": {
+        "-": 84,
+        "right": 6,
+        "left": 4,
+        "colour": 4,
+        "name": 2
+      },
+      "focus": {
+        "none": 48,
+        "subject": 24,
+        "other": 28
+      },
+      "linked": {
+        "true": 50,
+        "false": 50
+      },
+      "nodes": {
+        "4": 28,
+        "6": 48,
+        "8": 24
+      },
+      "register": {
+        "reflective": 12,
+        "matter of fact": 18,
+        "informal": 10,
+        "conversational": 14,
+        "practical": 16,
+        "professional": 10,
+        "casual": 16,
+        "concise": 4
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8,
+        "tool.dialog-reply": 50
+      }
+    }
+  },
+  {
+    "packet": 18,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 18,
+        "arrow": 16,
+        "rename": 16,
+        "colour": 18,
+        "shape": 16,
+        "size": 16
+      },
+      "categories": {
+        "negative": 24,
+        "opinion": 26,
+        "hypothetical": 26,
+        "reported": 24
+      },
+      "asides": {
+        "none": 46,
+        "negative": 24,
+        "affirmative": 30
+      },
+      "order": {
+        "O0": 20,
+        "O1": 30,
+        "V0": 26,
+        "V1": 24
+      },
+      "subject": {
+        "colour": 14,
+        "shape": 16,
+        "name": 38,
+        "left": 8,
+        "right": 24
+      },
+      "group": {
+        "attribute": 30,
+        "name": 38,
+        "place": 32
+      },
+      "destination": {
+        "-": 84,
+        "colour": 4,
+        "shape": 2,
+        "right": 6,
+        "left": 2,
+        "name": 2
+      },
+      "focus": {
+        "none": 52,
+        "other": 30,
+        "subject": 18
+      },
+      "linked": {
+        "false": 54,
+        "true": 46
+      },
+      "nodes": {
+        "4": 44,
+        "6": 36,
+        "8": 20
+      },
+      "register": {
+        "reflective": 20,
+        "practical": 16,
+        "concise": 12,
+        "casual": 12,
+        "matter of fact": 8,
+        "professional": 12,
+        "conversational": 10,
+        "informal": 10
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8,
+        "tool.draw-set": 34
+      }
+    }
+  },
+  {
+    "packet": 19,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "arrow": 18,
+        "shape": 16,
+        "rename": 18,
+        "background": 16,
+        "size": 16,
+        "colour": 16
+      },
+      "categories": {
+        "negative": 24,
+        "reported": 26,
+        "hypothetical": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "none": 60,
+        "negative": 30,
+        "affirmative": 10
+      },
+      "order": {
+        "V0": 26,
+        "V1": 22,
+        "O0": 34,
+        "O1": 18
+      },
+      "subject": {
+        "name": 32,
+        "colour": 10,
+        "shape": 20,
+        "right": 18,
+        "left": 20
+      },
+      "group": {
+        "name": 32,
+        "attribute": 30,
+        "place": 38
+      },
+      "destination": {
+        "colour": 4,
+        "name": 10,
+        "-": 82,
+        "shape": 2,
+        "left": 2
+      },
+      "focus": {
+        "none": 54,
+        "other": 28,
+        "subject": 18
+      },
+      "linked": {
+        "false": 54,
+        "true": 46
+      },
+      "nodes": {
+        "4": 30,
+        "6": 30,
+        "8": 40
+      },
+      "register": {
+        "informal": 14,
+        "reflective": 26,
+        "casual": 10,
+        "concise": 16,
+        "professional": 8,
+        "conversational": 4,
+        "practical": 14,
+        "matter of fact": 8
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9,
+        "tool.draw-set": 32
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 20,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "shape": 18,
+        "arrow": 16,
+        "colour": 16,
+        "rename": 16,
+        "background": 16,
+        "size": 18
+      },
+      "categories": {
+        "opinion": 26,
+        "reported": 24,
+        "negative": 24,
+        "hypothetical": 26
+      },
+      "asides": {
+        "affirmative": 28,
+        "negative": 34,
+        "none": 38
+      },
+      "order": {
+        "O1": 32,
+        "V1": 30,
+        "O0": 18,
+        "V0": 20
+      },
+      "subject": {
+        "shape": 16,
+        "right": 10,
+        "name": 34,
+        "left": 16,
+        "colour": 24
+      },
+      "group": {
+        "attribute": 40,
+        "place": 26,
+        "name": 34
+      },
+      "destination": {
+        "-": 84,
+        "colour": 4,
+        "name": 4,
+        "shape": 4,
+        "left": 4
+      },
+      "focus": {
+        "none": 48,
+        "subject": 24,
+        "other": 28
+      },
+      "linked": {
+        "false": 44,
+        "true": 56
+      },
+      "nodes": {
+        "4": 36,
+        "6": 32,
+        "8": 32
+      },
+      "register": {
+        "conversational": 14,
+        "concise": 10,
+        "informal": 10,
+        "matter of fact": 8,
+        "reflective": 12,
+        "practical": 16,
+        "casual": 16,
+        "professional": 14
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 21,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 18,
+        "colour": 16,
+        "arrow": 16,
+        "size": 18,
+        "background": 16,
+        "rename": 16
+      },
+      "categories": {
+        "reported": 26,
+        "opinion": 24,
+        "negative": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "negative": 38,
+        "none": 40,
+        "affirmative": 22
+      },
+      "order": {
+        "O1": 20,
+        "V0": 20,
+        "O0": 20,
+        "V1": 40
+      },
+      "subject": {
+        "name": 40,
+        "colour": 20,
+        "right": 16,
+        "left": 10,
+        "shape": 14
+      },
+      "group": {
+        "name": 40,
+        "attribute": 34,
+        "place": 26
+      },
+      "destination": {
+        "-": 84,
+        "name": 10,
+        "left": 4,
+        "shape": 2
+      },
+      "focus": {
+        "other": 36,
+        "subject": 26,
+        "none": 38
+      },
+      "linked": {
+        "false": 60,
+        "true": 40
+      },
+      "nodes": {
+        "4": 26,
+        "6": 36,
+        "8": 38
+      },
+      "register": {
+        "professional": 20,
+        "reflective": 8,
+        "concise": 10,
+        "practical": 20,
+        "informal": 12,
+        "conversational": 12,
+        "casual": 8,
+        "matter of fact": 10
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 22,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "colour": 18,
+        "shape": 16,
+        "background": 18,
+        "arrow": 16,
+        "rename": 16,
+        "size": 16
+      },
+      "categories": {
+        "negative": 26,
+        "hypothetical": 26,
+        "opinion": 24,
+        "reported": 24
+      },
+      "asides": {
+        "negative": 30,
+        "affirmative": 30,
+        "none": 40
+      },
+      "order": {
+        "V1": 28,
+        "O1": 32,
+        "V0": 20,
+        "O0": 20
+      },
+      "subject": {
+        "name": 34,
+        "left": 18,
+        "colour": 16,
+        "right": 16,
+        "shape": 16
+      },
+      "group": {
+        "name": 34,
+        "place": 34,
+        "attribute": 32
+      },
+      "destination": {
+        "-": 84,
+        "right": 2,
+        "left": 4,
+        "name": 4,
+        "colour": 4,
+        "shape": 2
+      },
+      "focus": {
+        "none": 46,
+        "other": 30,
+        "subject": 24
+      },
+      "linked": {
+        "false": 64,
+        "true": 36
+      },
+      "nodes": {
+        "4": 34,
+        "6": 28,
+        "8": 38
+      },
+      "register": {
+        "concise": 6,
+        "matter of fact": 10,
+        "conversational": 6,
+        "casual": 16,
+        "professional": 14,
+        "reflective": 14,
+        "informal": 16,
+        "practical": 18
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 23,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "size": 16,
+        "arrow": 18,
+        "background": 16,
+        "shape": 16,
+        "rename": 18,
+        "colour": 16
+      },
+      "categories": {
+        "hypothetical": 24,
+        "reported": 26,
+        "opinion": 24,
+        "negative": 26
+      },
+      "asides": {
+        "none": 50,
+        "affirmative": 26,
+        "negative": 24
+      },
+      "order": {
+        "O0": 34,
+        "V1": 26,
+        "V0": 16,
+        "O1": 24
+      },
+      "subject": {
+        "name": 34,
+        "left": 14,
+        "colour": 10,
+        "right": 28,
+        "shape": 14
+      },
+      "group": {
+        "name": 34,
+        "place": 42,
+        "attribute": 24
+      },
+      "destination": {
+        "-": 82,
+        "colour": 2,
+        "name": 4,
+        "right": 2,
+        "shape": 6,
+        "left": 4
+      },
+      "focus": {
+        "subject": 16,
+        "none": 54,
+        "other": 30
+      },
+      "linked": {
+        "true": 56,
+        "false": 44
+      },
+      "nodes": {
+        "4": 30,
+        "6": 44,
+        "8": 26
+      },
+      "register": {
+        "casual": 16,
+        "practical": 4,
+        "professional": 8,
+        "informal": 16,
+        "concise": 20,
+        "reflective": 16,
+        "conversational": 10,
+        "matter of fact": 10
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 24,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "rename": 18,
+        "shape": 16,
+        "size": 16,
+        "background": 16,
+        "arrow": 18,
+        "colour": 16
+      },
+      "categories": {
+        "opinion": 26,
+        "hypothetical": 26,
+        "reported": 24,
+        "negative": 24
+      },
+      "asides": {
+        "negative": 16,
+        "none": 58,
+        "affirmative": 26
+      },
+      "order": {
+        "V1": 18,
+        "O0": 38,
+        "O1": 24,
+        "V0": 20
+      },
+      "subject": {
+        "name": 28,
+        "shape": 18,
+        "colour": 28,
+        "left": 14,
+        "right": 12
+      },
+      "group": {
+        "name": 28,
+        "attribute": 46,
+        "place": 26
+      },
+      "destination": {
+        "-": 82,
+        "shape": 8,
+        "name": 4,
+        "right": 2,
+        "left": 4
+      },
+      "focus": {
+        "none": 64,
+        "other": 16,
+        "subject": 20
+      },
+      "linked": {
+        "false": 54,
+        "true": 46
+      },
+      "nodes": {
+        "4": 30,
+        "6": 32,
+        "8": 38
+      },
+      "register": {
+        "conversational": 18,
+        "concise": 14,
+        "matter of fact": 14,
+        "informal": 12,
+        "casual": 10,
+        "reflective": 6,
+        "practical": 18,
+        "professional": 8
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-rename": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 25,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "colour": 16,
+        "shape": 18,
+        "arrow": 16,
+        "size": 18,
+        "rename": 16
+      },
+      "categories": {
+        "opinion": 26,
+        "reported": 26,
+        "hypothetical": 24,
+        "negative": 24
+      },
+      "asides": {
+        "none": 46,
+        "affirmative": 26,
+        "negative": 28
+      },
+      "order": {
+        "V0": 26,
+        "O0": 20,
+        "V1": 24,
+        "O1": 30
+      },
+      "subject": {
+        "name": 38,
+        "right": 10,
+        "shape": 26,
+        "left": 18,
+        "colour": 8
+      },
+      "group": {
+        "name": 38,
+        "place": 28,
+        "attribute": 34
+      },
+      "destination": {
+        "-": 84,
+        "left": 4,
+        "name": 6,
+        "colour": 4,
+        "right": 2
+      },
+      "focus": {
+        "none": 54,
+        "other": 22,
+        "subject": 24
+      },
+      "linked": {
+        "true": 48,
+        "false": 52
+      },
+      "nodes": {
+        "4": 32,
+        "6": 42,
+        "8": 26
+      },
+      "register": {
+        "conversational": 10,
+        "casual": 12,
+        "matter of fact": 20,
+        "reflective": 10,
+        "practical": 8,
+        "professional": 14,
+        "informal": 12,
+        "concise": 14
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 26,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "size": 16,
+        "colour": 18,
+        "background": 18,
+        "shape": 16,
+        "arrow": 16,
+        "rename": 16
+      },
+      "categories": {
+        "reported": 26,
+        "hypothetical": 24,
+        "negative": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "none": 58,
+        "negative": 14,
+        "affirmative": 28
+      },
+      "order": {
+        "V0": 24,
+        "O1": 22,
+        "V1": 20,
+        "O0": 34
+      },
+      "subject": {
+        "shape": 14,
+        "colour": 40,
+        "name": 28,
+        "right": 8,
+        "left": 10
+      },
+      "group": {
+        "attribute": 54,
+        "name": 28,
+        "place": 18
+      },
+      "destination": {
+        "-": 84,
+        "name": 10,
+        "colour": 2,
+        "right": 2,
+        "shape": 2
+      },
+      "focus": {
+        "subject": 28,
+        "other": 20,
+        "none": 52
+      },
+      "linked": {
+        "false": 54,
+        "true": 46
+      },
+      "nodes": {
+        "4": 32,
+        "6": 32,
+        "8": 36
+      },
+      "register": {
+        "reflective": 4,
+        "practical": 12,
+        "conversational": 20,
+        "professional": 18,
+        "concise": 10,
+        "matter of fact": 16,
+        "casual": 20
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 27,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "colour": 18,
+        "rename": 16,
+        "arrow": 16,
+        "background": 18,
+        "shape": 16,
+        "size": 16
+      },
+      "categories": {
+        "hypothetical": 24,
+        "opinion": 24,
+        "reported": 26,
+        "negative": 26
+      },
+      "asides": {
+        "none": 58,
+        "affirmative": 20,
+        "negative": 22
+      },
+      "order": {
+        "O0": 26,
+        "V0": 32,
+        "O1": 30,
+        "V1": 12
+      },
+      "subject": {
+        "left": 26,
+        "shape": 18,
+        "name": 26,
+        "colour": 16,
+        "right": 14
+      },
+      "group": {
+        "place": 40,
+        "attribute": 34,
+        "name": 26
+      },
+      "destination": {
+        "-": 84,
+        "name": 6,
+        "colour": 4,
+        "left": 6
+      },
+      "focus": {
+        "none": 38,
+        "subject": 30,
+        "other": 32
+      },
+      "linked": {
+        "true": 54,
+        "false": 46
+      },
+      "nodes": {
+        "4": 44,
+        "6": 36,
+        "8": 20
+      },
+      "register": {
+        "casual": 18,
+        "concise": 30,
+        "conversational": 16,
+        "matter of fact": 10,
+        "professional": 6,
+        "reflective": 6,
+        "informal": 6,
+        "practical": 8
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-arrow": 8,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 28,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "shape": 16,
+        "background": 16,
+        "rename": 18,
+        "colour": 16,
+        "size": 16,
+        "arrow": 18
+      },
+      "categories": {
+        "reported": 24,
+        "hypothetical": 26,
+        "negative": 26,
+        "opinion": 24
+      },
+      "asides": {
+        "none": 44,
+        "negative": 32,
+        "affirmative": 24
+      },
+      "order": {
+        "V0": 30,
+        "O1": 32,
+        "V1": 24,
+        "O0": 14
+      },
+      "subject": {
+        "right": 16,
+        "name": 42,
+        "left": 18,
+        "shape": 8,
+        "colour": 16
+      },
+      "group": {
+        "place": 34,
+        "name": 42,
+        "attribute": 24
+      },
+      "destination": {
+        "-": 82,
+        "colour": 6,
+        "right": 6,
+        "left": 4,
+        "name": 2
+      },
+      "focus": {
+        "none": 38,
+        "other": 28,
+        "subject": 34
+      },
+      "linked": {
+        "true": 66,
+        "false": 34
+      },
+      "nodes": {
+        "4": 28,
+        "6": 30,
+        "8": 42
+      },
+      "register": {
+        "reflective": 8,
+        "matter of fact": 18,
+        "informal": 16,
+        "professional": 14,
+        "concise": 14,
+        "practical": 10,
+        "conversational": 8,
+        "casual": 12
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 29,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 18,
+        "rename": 16,
+        "arrow": 16,
+        "background": 16,
+        "colour": 16,
+        "size": 18
+      },
+      "categories": {
+        "reported": 24,
+        "opinion": 24,
+        "hypothetical": 26,
+        "negative": 26
+      },
+      "asides": {
+        "negative": 24,
+        "affirmative": 24,
+        "none": 52
+      },
+      "order": {
+        "V1": 30,
+        "O0": 32,
+        "O1": 18,
+        "V0": 20
+      },
+      "subject": {
+        "shape": 12,
+        "right": 16,
+        "name": 34,
+        "left": 20,
+        "colour": 18
+      },
+      "group": {
+        "attribute": 30,
+        "place": 36,
+        "name": 34
+      },
+      "destination": {
+        "-": 84,
+        "left": 2,
+        "shape": 4,
+        "colour": 4,
+        "name": 6
+      },
+      "focus": {
+        "subject": 14,
+        "none": 60,
+        "other": 26
+      },
+      "linked": {
+        "false": 50,
+        "true": 50
+      },
+      "nodes": {
+        "4": 32,
+        "6": 26,
+        "8": 42
+      },
+      "register": {
+        "concise": 8,
+        "informal": 18,
+        "practical": 14,
+        "reflective": 16,
+        "casual": 14,
+        "professional": 16,
+        "matter of fact": 6,
+        "conversational": 8
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8,
+        "tool.draw-set": 34
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 30,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "shape": 18,
+        "background": 16,
+        "arrow": 16,
+        "colour": 16,
+        "size": 18,
+        "rename": 16
+      },
+      "categories": {
+        "hypothetical": 26,
+        "opinion": 26,
+        "reported": 24,
+        "negative": 24
+      },
+      "asides": {
+        "none": 58,
+        "negative": 18,
+        "affirmative": 24
+      },
+      "order": {
+        "O0": 30,
+        "V0": 28,
+        "V1": 24,
+        "O1": 18
+      },
+      "subject": {
+        "colour": 22,
+        "shape": 12,
+        "right": 14,
+        "name": 36,
+        "left": 16
+      },
+      "group": {
+        "attribute": 34,
+        "place": 30,
+        "name": 36
+      },
+      "destination": {
+        "-": 84,
+        "colour": 6,
+        "name": 6,
+        "right": 4
+      },
+      "focus": {
+        "none": 48,
+        "subject": 18,
+        "other": 34
+      },
+      "linked": {
+        "true": 58,
+        "false": 42
+      },
+      "nodes": {
+        "4": 38,
+        "6": 30,
+        "8": 32
+      },
+      "register": {
+        "reflective": 18,
+        "matter of fact": 8,
+        "concise": 8,
+        "informal": 10,
+        "conversational": 26,
+        "casual": 8,
+        "professional": 8,
+        "practical": 14
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 31,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "arrow": 16,
+        "shape": 16,
+        "size": 16,
+        "background": 18,
+        "rename": 16,
+        "colour": 18
+      },
+      "categories": {
+        "negative": 24,
+        "opinion": 26,
+        "hypothetical": 26,
+        "reported": 24
+      },
+      "asides": {
+        "affirmative": 20,
+        "negative": 22,
+        "none": 58
+      },
+      "order": {
+        "O1": 18,
+        "V1": 24,
+        "V0": 32,
+        "O0": 26
+      },
+      "subject": {
+        "shape": 22,
+        "left": 10,
+        "name": 36,
+        "colour": 22,
+        "right": 10
+      },
+      "group": {
+        "attribute": 44,
+        "place": 20,
+        "name": 36
+      },
+      "destination": {
+        "name": 10,
+        "-": 84,
+        "shape": 4,
+        "colour": 2
+      },
+      "focus": {
+        "none": 36,
+        "other": 32,
+        "subject": 32
+      },
+      "linked": {
+        "true": 48,
+        "false": 52
+      },
+      "nodes": {
+        "4": 50,
+        "6": 34,
+        "8": 16
+      },
+      "register": {
+        "concise": 8,
+        "conversational": 16,
+        "casual": 12,
+        "informal": 16,
+        "matter of fact": 4,
+        "practical": 12,
+        "reflective": 14,
+        "professional": 18
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-arrow": 8,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 32,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "shape": 16,
+        "arrow": 18,
+        "size": 16,
+        "colour": 16,
+        "rename": 18
+      },
+      "categories": {
+        "reported": 26,
+        "hypothetical": 24,
+        "negative": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "negative": 32,
+        "none": 50,
+        "affirmative": 18
+      },
+      "order": {
+        "O1": 38,
+        "V0": 28,
+        "V1": 12,
+        "O0": 22
+      },
+      "subject": {
+        "name": 30,
+        "right": 24,
+        "colour": 24,
+        "shape": 16,
+        "left": 6
+      },
+      "group": {
+        "name": 30,
+        "place": 30,
+        "attribute": 40
+      },
+      "destination": {
+        "-": 82,
+        "name": 6,
+        "shape": 6,
+        "left": 2,
+        "colour": 2,
+        "right": 2
+      },
+      "focus": {
+        "subject": 24,
+        "none": 58,
+        "other": 18
+      },
+      "linked": {
+        "true": 58,
+        "false": 42
+      },
+      "nodes": {
+        "4": 32,
+        "6": 28,
+        "8": 40
+      },
+      "register": {
+        "practical": 22,
+        "professional": 20,
+        "conversational": 12,
+        "informal": 16,
+        "casual": 8,
+        "concise": 14,
+        "reflective": 4,
+        "matter of fact": 4
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 33,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "background": 16,
+        "shape": 16,
+        "arrow": 18,
+        "rename": 18,
+        "size": 16,
+        "colour": 16
+      },
+      "categories": {
+        "reported": 26,
+        "hypothetical": 24,
+        "opinion": 24,
+        "negative": 26
+      },
+      "asides": {
+        "none": 52,
+        "negative": 28,
+        "affirmative": 20
+      },
+      "order": {
+        "O0": 24,
+        "O1": 22,
+        "V0": 28,
+        "V1": 26
+      },
+      "subject": {
+        "left": 36,
+        "colour": 10,
+        "shape": 24,
+        "name": 22,
+        "right": 8
+      },
+      "group": {
+        "place": 44,
+        "attribute": 34,
+        "name": 22
+      },
+      "destination": {
+        "-": 82,
+        "right": 4,
+        "name": 8,
+        "left": 2,
+        "colour": 2,
+        "shape": 2
+      },
+      "focus": {
+        "subject": 26,
+        "other": 24,
+        "none": 50
+      },
+      "linked": {
+        "false": 64,
+        "true": 36
+      },
+      "nodes": {
+        "4": 34,
+        "6": 38,
+        "8": 28
+      },
+      "register": {
+        "conversational": 18,
+        "informal": 16,
+        "matter of fact": 18,
+        "professional": 14,
+        "concise": 4,
+        "practical": 16,
+        "reflective": 10,
+        "casual": 4
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9,
+        "tool.dialog-reply": 50
+      }
+    }
+  },
+  {
+    "packet": 34,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "shape": 18,
+        "arrow": 16,
+        "background": 16,
+        "colour": 16,
+        "rename": 16,
+        "size": 18
+      },
+      "categories": {
+        "opinion": 24,
+        "negative": 26,
+        "reported": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "none": 42,
+        "affirmative": 46,
+        "negative": 12
+      },
+      "order": {
+        "V0": 16,
+        "V1": 32,
+        "O1": 26,
+        "O0": 26
+      },
+      "subject": {
+        "right": 14,
+        "colour": 24,
+        "name": 32,
+        "left": 14,
+        "shape": 16
+      },
+      "group": {
+        "place": 28,
+        "attribute": 40,
+        "name": 32
+      },
+      "destination": {
+        "-": 84,
+        "name": 10,
+        "shape": 4,
+        "left": 2
+      },
+      "focus": {
+        "other": 24,
+        "none": 52,
+        "subject": 24
+      },
+      "linked": {
+        "false": 66,
+        "true": 34
+      },
+      "nodes": {
+        "4": 32,
+        "6": 26,
+        "8": 42
+      },
+      "register": {
+        "casual": 18,
+        "matter of fact": 10,
+        "practical": 12,
+        "reflective": 14,
+        "conversational": 8,
+        "informal": 10,
+        "professional": 12,
+        "concise": 16
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-arrow": 8,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 35,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "rename": 16,
+        "colour": 18,
+        "shape": 16,
+        "arrow": 16,
+        "size": 16,
+        "background": 18
+      },
+      "categories": {
+        "opinion": 24,
+        "negative": 26,
+        "reported": 24,
+        "hypothetical": 26
+      },
+      "asides": {
+        "none": 36,
+        "affirmative": 32,
+        "negative": 32
+      },
+      "order": {
+        "V0": 20,
+        "O1": 30,
+        "O0": 16,
+        "V1": 34
+      },
+      "subject": {
+        "left": 18,
+        "name": 40,
+        "shape": 22,
+        "colour": 12,
+        "right": 8
+      },
+      "group": {
+        "place": 26,
+        "name": 40,
+        "attribute": 34
+      },
+      "destination": {
+        "-": 84,
+        "right": 4,
+        "shape": 4,
+        "name": 4,
+        "colour": 2,
+        "left": 2
+      },
+      "focus": {
+        "subject": 24,
+        "none": 42,
+        "other": 34
+      },
+      "linked": {
+        "true": 42,
+        "false": 58
+      },
+      "nodes": {
+        "4": 24,
+        "6": 36,
+        "8": 40
+      },
+      "register": {
+        "casual": 12,
+        "informal": 24,
+        "concise": 10,
+        "conversational": 16,
+        "professional": 14,
+        "practical": 8,
+        "reflective": 10,
+        "matter of fact": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-set": 34
+      }
+    }
+  },
+  {
+    "packet": 36,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "size": 16,
+        "shape": 16,
+        "rename": 16,
+        "colour": 18,
+        "arrow": 16,
+        "background": 18
+      },
+      "categories": {
+        "reported": 26,
+        "opinion": 26,
+        "hypothetical": 24,
+        "negative": 24
+      },
+      "asides": {
+        "negative": 22,
+        "none": 62,
+        "affirmative": 16
+      },
+      "order": {
+        "V1": 26,
+        "O0": 26,
+        "V0": 36,
+        "O1": 12
+      },
+      "subject": {
+        "right": 16,
+        "name": 32,
+        "shape": 20,
+        "left": 16,
+        "colour": 16
+      },
+      "group": {
+        "place": 32,
+        "name": 32,
+        "attribute": 36
+      },
+      "destination": {
+        "-": 84,
+        "shape": 4,
+        "left": 4,
+        "right": 6,
+        "name": 2
+      },
+      "focus": {
+        "other": 32,
+        "none": 50,
+        "subject": 18
+      },
+      "linked": {
+        "true": 58,
+        "false": 42
+      },
+      "nodes": {
+        "4": 22,
+        "6": 52,
+        "8": 26
+      },
+      "register": {
+        "matter of fact": 10,
+        "informal": 12,
+        "concise": 14,
+        "reflective": 14,
+        "practical": 8,
+        "professional": 10,
+        "casual": 24,
+        "conversational": 8
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 37,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "shape": 16,
+        "arrow": 18,
+        "size": 16,
+        "colour": 16,
+        "rename": 18
+      },
+      "categories": {
+        "hypothetical": 26,
+        "negative": 24,
+        "opinion": 26,
+        "reported": 24
+      },
+      "asides": {
+        "negative": 32,
+        "affirmative": 24,
+        "none": 44
+      },
+      "order": {
+        "O1": 30,
+        "V1": 26,
+        "V0": 20,
+        "O0": 24
+      },
+      "subject": {
+        "left": 14,
+        "name": 36,
+        "colour": 20,
+        "shape": 10,
+        "right": 20
+      },
+      "group": {
+        "place": 34,
+        "name": 36,
+        "attribute": 30
+      },
+      "destination": {
+        "-": 82,
+        "colour": 4,
+        "left": 4,
+        "shape": 8,
+        "right": 2
+      },
+      "focus": {
+        "subject": 22,
+        "none": 46,
+        "other": 32
+      },
+      "linked": {
+        "true": 62,
+        "false": 38
+      },
+      "nodes": {
+        "4": 36,
+        "6": 32,
+        "8": 32
+      },
+      "register": {
+        "concise": 10,
+        "conversational": 14,
+        "matter of fact": 18,
+        "reflective": 18,
+        "practical": 8,
+        "informal": 16,
+        "casual": 12,
+        "professional": 4
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 38,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 18,
+        "size": 18,
+        "rename": 16,
+        "arrow": 16,
+        "background": 16,
+        "colour": 16
+      },
+      "categories": {
+        "negative": 24,
+        "hypothetical": 24,
+        "opinion": 26,
+        "reported": 26
+      },
+      "asides": {
+        "none": 56,
+        "affirmative": 22,
+        "negative": 22
+      },
+      "order": {
+        "O0": 32,
+        "O1": 18,
+        "V1": 26,
+        "V0": 24
+      },
+      "subject": {
+        "colour": 26,
+        "left": 18,
+        "right": 12,
+        "name": 26,
+        "shape": 18
+      },
+      "group": {
+        "attribute": 44,
+        "place": 30,
+        "name": 26
+      },
+      "destination": {
+        "-": 84,
+        "name": 8,
+        "left": 2,
+        "colour": 2,
+        "right": 2,
+        "shape": 2
+      },
+      "focus": {
+        "none": 44,
+        "subject": 30,
+        "other": 26
+      },
+      "linked": {
+        "false": 48,
+        "true": 52
+      },
+      "nodes": {
+        "4": 36,
+        "6": 34,
+        "8": 30
+      },
+      "register": {
+        "reflective": 14,
+        "professional": 14,
+        "informal": 16,
+        "concise": 10,
+        "matter of fact": 14,
+        "casual": 12,
+        "practical": 14,
+        "conversational": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 39,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "colour": 16,
+        "rename": 16,
+        "arrow": 16,
+        "size": 18,
+        "shape": 18
+      },
+      "categories": {
+        "reported": 24,
+        "opinion": 24,
+        "negative": 26,
+        "hypothetical": 26
+      },
+      "asides": {
+        "negative": 20,
+        "affirmative": 30,
+        "none": 50
+      },
+      "order": {
+        "O1": 26,
+        "V0": 32,
+        "V1": 24,
+        "O0": 18
+      },
+      "subject": {
+        "right": 32,
+        "shape": 12,
+        "name": 20,
+        "colour": 20,
+        "left": 16
+      },
+      "group": {
+        "place": 48,
+        "attribute": 32,
+        "name": 20
+      },
+      "destination": {
+        "-": 84,
+        "colour": 8,
+        "name": 2,
+        "right": 4,
+        "left": 2
+      },
+      "focus": {
+        "none": 50,
+        "subject": 24,
+        "other": 26
+      },
+      "linked": {
+        "true": 54,
+        "false": 46
+      },
+      "nodes": {
+        "4": 28,
+        "6": 26,
+        "8": 46
+      },
+      "register": {
+        "professional": 14,
+        "concise": 22,
+        "conversational": 16,
+        "reflective": 8,
+        "matter of fact": 12,
+        "practical": 6,
+        "casual": 16,
+        "informal": 6
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 40,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "rename": 16,
+        "size": 16,
+        "shape": 16,
+        "background": 18,
+        "arrow": 16,
+        "colour": 18
+      },
+      "categories": {
+        "negative": 26,
+        "hypothetical": 24,
+        "opinion": 24,
+        "reported": 26
+      },
+      "asides": {
+        "none": 54,
+        "affirmative": 28,
+        "negative": 18
+      },
+      "order": {
+        "V0": 20,
+        "O0": 34,
+        "O1": 30,
+        "V1": 16
+      },
+      "subject": {
+        "right": 14,
+        "name": 36,
+        "shape": 22,
+        "left": 12,
+        "colour": 16
+      },
+      "group": {
+        "place": 26,
+        "name": 36,
+        "attribute": 38
+      },
+      "destination": {
+        "-": 84,
+        "name": 6,
+        "left": 6,
+        "colour": 2,
+        "shape": 2
+      },
+      "focus": {
+        "other": 22,
+        "subject": 22,
+        "none": 56
+      },
+      "linked": {
+        "false": 48,
+        "true": 52
+      },
+      "nodes": {
+        "4": 40,
+        "6": 26,
+        "8": 34
+      },
+      "register": {
+        "casual": 16,
+        "professional": 18,
+        "concise": 12,
+        "matter of fact": 12,
+        "reflective": 12,
+        "informal": 16,
+        "practical": 8,
+        "conversational": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 41,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 16,
+        "rename": 18,
+        "colour": 16,
+        "background": 16,
+        "arrow": 18,
+        "size": 16
+      },
+      "categories": {
+        "reported": 24,
+        "hypothetical": 26,
+        "opinion": 24,
+        "negative": 26
+      },
+      "asides": {
+        "none": 58,
+        "affirmative": 20,
+        "negative": 22
+      },
+      "order": {
+        "V0": 32,
+        "O1": 20,
+        "V1": 22,
+        "O0": 26
+      },
+      "subject": {
+        "right": 28,
+        "name": 28,
+        "shape": 20,
+        "colour": 14,
+        "left": 10
+      },
+      "group": {
+        "place": 38,
+        "name": 28,
+        "attribute": 34
+      },
+      "destination": {
+        "-": 82,
+        "left": 2,
+        "name": 8,
+        "shape": 4,
+        "right": 2,
+        "colour": 2
+      },
+      "focus": {
+        "none": 44,
+        "other": 30,
+        "subject": 26
+      },
+      "linked": {
+        "false": 52,
+        "true": 48
+      },
+      "nodes": {
+        "4": 30,
+        "6": 34,
+        "8": 36
+      },
+      "register": {
+        "professional": 18,
+        "casual": 18,
+        "conversational": 10,
+        "practical": 14,
+        "concise": 4,
+        "reflective": 4,
+        "informal": 18,
+        "matter of fact": 14
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 42,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "arrow": 18,
+        "colour": 16,
+        "shape": 16,
+        "background": 16,
+        "size": 16,
+        "rename": 18
+      },
+      "categories": {
+        "reported": 26,
+        "opinion": 26,
+        "hypothetical": 24,
+        "negative": 24
+      },
+      "asides": {
+        "none": 62,
+        "affirmative": 16,
+        "negative": 22
+      },
+      "order": {
+        "O0": 28,
+        "O1": 24,
+        "V1": 14,
+        "V0": 34
+      },
+      "subject": {
+        "shape": 12,
+        "right": 28,
+        "left": 16,
+        "name": 28,
+        "colour": 16
+      },
+      "group": {
+        "attribute": 28,
+        "place": 44,
+        "name": 28
+      },
+      "destination": {
+        "colour": 6,
+        "-": 82,
+        "right": 4,
+        "name": 4,
+        "left": 4
+      },
+      "focus": {
+        "none": 50,
+        "other": 30,
+        "subject": 20
+      },
+      "linked": {
+        "false": 52,
+        "true": 48
+      },
+      "nodes": {
+        "4": 42,
+        "6": 24,
+        "8": 34
+      },
+      "register": {
+        "casual": 14,
+        "matter of fact": 14,
+        "reflective": 10,
+        "professional": 18,
+        "informal": 22,
+        "conversational": 8,
+        "concise": 6,
+        "practical": 8
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 43,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "colour": 16,
+        "size": 18,
+        "rename": 16,
+        "background": 16,
+        "arrow": 16,
+        "shape": 18
+      },
+      "categories": {
+        "opinion": 26,
+        "negative": 24,
+        "hypothetical": 26,
+        "reported": 24
+      },
+      "asides": {
+        "none": 46,
+        "affirmative": 30,
+        "negative": 24
+      },
+      "order": {
+        "V0": 28,
+        "O1": 30,
+        "O0": 18,
+        "V1": 24
+      },
+      "subject": {
+        "colour": 22,
+        "name": 26,
+        "left": 22,
+        "right": 16,
+        "shape": 14
+      },
+      "group": {
+        "attribute": 36,
+        "name": 26,
+        "place": 38
+      },
+      "destination": {
+        "-": 84,
+        "left": 4,
+        "name": 8,
+        "shape": 2,
+        "right": 2
+      },
+      "focus": {
+        "none": 60,
+        "subject": 28,
+        "other": 12
+      },
+      "linked": {
+        "true": 50,
+        "false": 50
+      },
+      "nodes": {
+        "4": 30,
+        "6": 38,
+        "8": 32
+      },
+      "register": {
+        "matter of fact": 8,
+        "professional": 20,
+        "practical": 14,
+        "casual": 4,
+        "conversational": 12,
+        "concise": 22,
+        "informal": 12,
+        "reflective": 8
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 44,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "rename": 16,
+        "colour": 18,
+        "size": 16,
+        "shape": 16,
+        "arrow": 16,
+        "background": 18
+      },
+      "categories": {
+        "opinion": 26,
+        "negative": 24,
+        "reported": 24,
+        "hypothetical": 26
+      },
+      "asides": {
+        "none": 52,
+        "negative": 24,
+        "affirmative": 24
+      },
+      "order": {
+        "V0": 26,
+        "V1": 28,
+        "O1": 20,
+        "O0": 26
+      },
+      "subject": {
+        "shape": 22,
+        "left": 26,
+        "name": 26,
+        "right": 22,
+        "colour": 4
+      },
+      "group": {
+        "attribute": 26,
+        "place": 48,
+        "name": 26
+      },
+      "destination": {
+        "-": 84,
+        "name": 6,
+        "shape": 8,
+        "right": 2
+      },
+      "focus": {
+        "other": 28,
+        "none": 54,
+        "subject": 18
+      },
+      "linked": {
+        "true": 38,
+        "false": 62
+      },
+      "nodes": {
+        "4": 28,
+        "6": 38,
+        "8": 34
+      },
+      "register": {
+        "concise": 26,
+        "professional": 6,
+        "casual": 10,
+        "informal": 6,
+        "matter of fact": 18,
+        "reflective": 12,
+        "conversational": 18,
+        "practical": 4
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 45,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 16,
+        "rename": 16,
+        "colour": 18,
+        "size": 16,
+        "background": 18,
+        "arrow": 16
+      },
+      "categories": {
+        "opinion": 24,
+        "negative": 26,
+        "reported": 24,
+        "hypothetical": 26
+      },
+      "asides": {
+        "none": 50,
+        "negative": 18,
+        "affirmative": 32
+      },
+      "order": {
+        "O0": 22,
+        "O1": 28,
+        "V1": 22,
+        "V0": 28
+      },
+      "subject": {
+        "colour": 18,
+        "left": 20,
+        "shape": 14,
+        "name": 28,
+        "right": 20
+      },
+      "group": {
+        "attribute": 32,
+        "place": 40,
+        "name": 28
+      },
+      "destination": {
+        "-": 84,
+        "left": 2,
+        "colour": 4,
+        "shape": 6,
+        "right": 2,
+        "name": 2
+      },
+      "focus": {
+        "subject": 24,
+        "none": 58,
+        "other": 18
+      },
+      "linked": {
+        "true": 56,
+        "false": 44
+      },
+      "nodes": {
+        "4": 32,
+        "6": 36,
+        "8": 32
+      },
+      "register": {
+        "matter of fact": 18,
+        "reflective": 14,
+        "casual": 18,
+        "conversational": 16,
+        "practical": 12,
+        "concise": 14,
+        "informal": 2,
+        "professional": 6
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 46,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "rename": 18,
+        "size": 16,
+        "background": 16,
+        "arrow": 18,
+        "colour": 16,
+        "shape": 16
+      },
+      "categories": {
+        "opinion": 24,
+        "hypothetical": 24,
+        "reported": 26,
+        "negative": 26
+      },
+      "asides": {
+        "negative": 20,
+        "affirmative": 36,
+        "none": 44
+      },
+      "order": {
+        "O1": 34,
+        "V0": 22,
+        "O0": 22,
+        "V1": 22
+      },
+      "subject": {
+        "right": 16,
+        "name": 32,
+        "colour": 18,
+        "shape": 20,
+        "left": 14
+      },
+      "group": {
+        "place": 30,
+        "name": 32,
+        "attribute": 38
+      },
+      "destination": {
+        "-": 82,
+        "name": 8,
+        "colour": 6,
+        "shape": 4
+      },
+      "focus": {
+        "none": 58,
+        "subject": 24,
+        "other": 18
+      },
+      "linked": {
+        "false": 54,
+        "true": 46
+      },
+      "nodes": {
+        "4": 38,
+        "6": 24,
+        "8": 38
+      },
+      "register": {
+        "concise": 10,
+        "practical": 14,
+        "conversational": 18,
+        "matter of fact": 8,
+        "professional": 12,
+        "informal": 10,
+        "reflective": 16,
+        "casual": 12
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 59,
+        "tool.draw-rename": 9,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-arrow": 9,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 47,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "background": 16,
+        "size": 18,
+        "arrow": 16,
+        "colour": 16,
+        "rename": 16,
+        "shape": 18
+      },
+      "categories": {
+        "reported": 26,
+        "opinion": 24,
+        "negative": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "affirmative": 28,
+        "none": 48,
+        "negative": 24
+      },
+      "order": {
+        "O1": 30,
+        "O0": 22,
+        "V0": 26,
+        "V1": 22
+      },
+      "subject": {
+        "right": 18,
+        "shape": 20,
+        "left": 22,
+        "name": 32,
+        "colour": 8
+      },
+      "group": {
+        "place": 40,
+        "attribute": 28,
+        "name": 32
+      },
+      "destination": {
+        "-": 84,
+        "left": 2,
+        "name": 8,
+        "shape": 4,
+        "right": 2
+      },
+      "focus": {
+        "other": 14,
+        "subject": 22,
+        "none": 64
+      },
+      "linked": {
+        "false": 52,
+        "true": 48
+      },
+      "nodes": {
+        "4": 32,
+        "6": 30,
+        "8": 38
+      },
+      "register": {
+        "professional": 8,
+        "matter of fact": 16,
+        "practical": 16,
+        "casual": 8,
+        "concise": 10,
+        "informal": 10,
+        "reflective": 14,
+        "conversational": 18
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 48,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "arrow": 16,
+        "shape": 18,
+        "size": 18,
+        "background": 16,
+        "colour": 16,
+        "rename": 16
+      },
+      "categories": {
+        "opinion": 26,
+        "negative": 24,
+        "reported": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "none": 46,
+        "affirmative": 20,
+        "negative": 34
+      },
+      "order": {
+        "V0": 22,
+        "V1": 32,
+        "O1": 22,
+        "O0": 24
+      },
+      "subject": {
+        "shape": 28,
+        "name": 38,
+        "right": 18,
+        "colour": 10,
+        "left": 6
+      },
+      "group": {
+        "attribute": 38,
+        "name": 38,
+        "place": 24
+      },
+      "destination": {
+        "right": 4,
+        "-": 84,
+        "shape": 4,
+        "name": 6,
+        "colour": 2
+      },
+      "focus": {
+        "other": 26,
+        "none": 54,
+        "subject": 20
+      },
+      "linked": {
+        "true": 60,
+        "false": 40
+      },
+      "nodes": {
+        "4": 28,
+        "6": 28,
+        "8": 44
+      },
+      "register": {
+        "matter of fact": 10,
+        "practical": 12,
+        "professional": 16,
+        "informal": 14,
+        "casual": 14,
+        "concise": 12,
+        "conversational": 12,
+        "reflective": 10
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-arrow": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 49,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "rename": 16,
+        "shape": 16,
+        "size": 16,
+        "colour": 18,
+        "arrow": 16,
+        "background": 18
+      },
+      "categories": {
+        "opinion": 26,
+        "reported": 26,
+        "hypothetical": 24,
+        "negative": 24
+      },
+      "asides": {
+        "affirmative": 26,
+        "none": 54,
+        "negative": 20
+      },
+      "order": {
+        "O1": 22,
+        "V0": 20,
+        "O0": 34,
+        "V1": 24
+      },
+      "subject": {
+        "colour": 20,
+        "name": 36,
+        "right": 8,
+        "left": 16,
+        "shape": 20
+      },
+      "group": {
+        "attribute": 40,
+        "name": 36,
+        "place": 24
+      },
+      "destination": {
+        "-": 84,
+        "name": 6,
+        "right": 4,
+        "colour": 2,
+        "left": 4
+      },
+      "focus": {
+        "subject": 18,
+        "none": 50,
+        "other": 32
+      },
+      "linked": {
+        "false": 42,
+        "true": 58
+      },
+      "nodes": {
+        "4": 34,
+        "6": 28,
+        "8": 38
+      },
+      "register": {
+        "reflective": 10,
+        "matter of fact": 12,
+        "casual": 16,
+        "informal": 14,
+        "practical": 14,
+        "concise": 14,
+        "conversational": 12,
+        "professional": 8
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 50,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "size": 16,
+        "rename": 18,
+        "background": 16,
+        "colour": 16,
+        "shape": 16,
+        "arrow": 18
+      },
+      "categories": {
+        "opinion": 26,
+        "hypothetical": 26,
+        "negative": 24,
+        "reported": 24
+      },
+      "asides": {
+        "none": 54,
+        "negative": 16,
+        "affirmative": 30
+      },
+      "order": {
+        "O0": 18,
+        "O1": 22,
+        "V1": 24,
+        "V0": 36
+      },
+      "subject": {
+        "name": 34,
+        "right": 22,
+        "shape": 14,
+        "left": 20,
+        "colour": 10
+      },
+      "group": {
+        "name": 34,
+        "place": 42,
+        "attribute": 24
+      },
+      "destination": {
+        "-": 82,
+        "name": 8,
+        "left": 4,
+        "colour": 2,
+        "right": 4
+      },
+      "focus": {
+        "none": 46,
+        "subject": 36,
+        "other": 18
+      },
+      "linked": {
+        "true": 52,
+        "false": 48
+      },
+      "nodes": {
+        "4": 38,
+        "6": 30,
+        "8": 32
+      },
+      "register": {
+        "conversational": 26,
+        "professional": 16,
+        "practical": 8,
+        "casual": 18,
+        "matter of fact": 10,
+        "informal": 14,
+        "reflective": 2,
+        "concise": 6
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 51,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "background": 16,
+        "colour": 16,
+        "shape": 16,
+        "arrow": 18,
+        "size": 16,
+        "rename": 18
+      },
+      "categories": {
+        "reported": 24,
+        "hypothetical": 26,
+        "opinion": 24,
+        "negative": 26
+      },
+      "asides": {
+        "none": 44,
+        "affirmative": 28,
+        "negative": 28
+      },
+      "order": {
+        "V0": 10,
+        "V1": 26,
+        "O0": 34,
+        "O1": 30
+      },
+      "subject": {
+        "right": 12,
+        "colour": 16,
+        "shape": 18,
+        "name": 40,
+        "left": 14
+      },
+      "group": {
+        "place": 26,
+        "attribute": 34,
+        "name": 40
+      },
+      "destination": {
+        "-": 82,
+        "name": 4,
+        "right": 2,
+        "shape": 4,
+        "left": 6,
+        "colour": 2
+      },
+      "focus": {
+        "none": 46,
+        "other": 16,
+        "subject": 38
+      },
+      "linked": {
+        "false": 44,
+        "true": 56
+      },
+      "nodes": {
+        "4": 20,
+        "6": 40,
+        "8": 40
+      },
+      "register": {
+        "matter of fact": 14,
+        "reflective": 12,
+        "concise": 8,
+        "informal": 16,
+        "professional": 22,
+        "casual": 8,
+        "conversational": 14,
+        "practical": 6
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-rename": 9,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      }
+    }
+  },
+  {
+    "packet": 52,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 18,
+        "colour": 16,
+        "size": 18,
+        "background": 16,
+        "rename": 16,
+        "arrow": 16
+      },
+      "categories": {
+        "reported": 24,
+        "negative": 26,
+        "hypothetical": 26,
+        "opinion": 24
+      },
+      "asides": {
+        "negative": 28,
+        "none": 54,
+        "affirmative": 18
+      },
+      "order": {
+        "O1": 14,
+        "O0": 24,
+        "V0": 30,
+        "V1": 32
+      },
+      "subject": {
+        "name": 34,
+        "shape": 16,
+        "colour": 10,
+        "right": 24,
+        "left": 16
+      },
+      "group": {
+        "name": 34,
+        "attribute": 26,
+        "place": 40
+      },
+      "destination": {
+        "-": 84,
+        "colour": 4,
+        "right": 4,
+        "shape": 4,
+        "name": 4
+      },
+      "focus": {
+        "subject": 26,
+        "none": 40,
+        "other": 34
+      },
+      "linked": {
+        "true": 68,
+        "false": 32
+      },
+      "nodes": {
+        "4": 28,
+        "6": 42,
+        "8": 30
+      },
+      "register": {
+        "conversational": 24,
+        "casual": 8,
+        "professional": 10,
+        "informal": 14,
+        "practical": 26,
+        "reflective": 6,
+        "matter of fact": 6,
+        "concise": 6
+      },
+      "hypotheticalQuestions": 14,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 53,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 16,
+        "rename": 16,
+        "size": 16,
+        "colour": 18,
+        "arrow": 16,
+        "background": 18
+      },
+      "categories": {
+        "opinion": 24,
+        "reported": 26,
+        "negative": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "none": 40,
+        "affirmative": 42,
+        "negative": 18
+      },
+      "order": {
+        "O0": 22,
+        "V1": 32,
+        "O1": 28,
+        "V0": 18
+      },
+      "subject": {
+        "left": 22,
+        "right": 12,
+        "name": 34,
+        "shape": 16,
+        "colour": 16
+      },
+      "group": {
+        "place": 34,
+        "name": 34,
+        "attribute": 32
+      },
+      "destination": {
+        "-": 84,
+        "shape": 2,
+        "left": 2,
+        "name": 6,
+        "right": 6
+      },
+      "focus": {
+        "none": 44,
+        "other": 28,
+        "subject": 28
+      },
+      "linked": {
+        "false": 48,
+        "true": 52
+      },
+      "nodes": {
+        "4": 40,
+        "6": 24,
+        "8": 36
+      },
+      "register": {
+        "practical": 18,
+        "reflective": 14,
+        "conversational": 10,
+        "professional": 8,
+        "concise": 12,
+        "matter of fact": 12,
+        "casual": 14,
+        "informal": 12
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 54,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "rename": 16,
+        "background": 18,
+        "colour": 18,
+        "size": 16,
+        "arrow": 16,
+        "shape": 16
+      },
+      "categories": {
+        "negative": 24,
+        "hypothetical": 26,
+        "opinion": 26,
+        "reported": 24
+      },
+      "asides": {
+        "negative": 38,
+        "none": 46,
+        "affirmative": 16
+      },
+      "order": {
+        "O1": 22,
+        "V1": 32,
+        "O0": 20,
+        "V0": 26
+      },
+      "subject": {
+        "left": 20,
+        "shape": 18,
+        "right": 12,
+        "name": 34,
+        "colour": 16
+      },
+      "group": {
+        "place": 32,
+        "attribute": 34,
+        "name": 34
+      },
+      "destination": {
+        "-": 84,
+        "name": 8,
+        "shape": 2,
+        "left": 2,
+        "right": 4
+      },
+      "focus": {
+        "none": 48,
+        "subject": 28,
+        "other": 24
+      },
+      "linked": {
+        "false": 50,
+        "true": 50
+      },
+      "nodes": {
+        "4": 26,
+        "6": 42,
+        "8": 32
+      },
+      "register": {
+        "informal": 16,
+        "professional": 6,
+        "casual": 16,
+        "matter of fact": 8,
+        "reflective": 16,
+        "practical": 14,
+        "conversational": 12,
+        "concise": 12
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 55,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "rename": 18,
+        "size": 16,
+        "shape": 16,
+        "arrow": 18,
+        "colour": 16,
+        "background": 16
+      },
+      "categories": {
+        "hypothetical": 24,
+        "reported": 26,
+        "negative": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "none": 48,
+        "affirmative": 20,
+        "negative": 32
+      },
+      "order": {
+        "O0": 24,
+        "V0": 24,
+        "V1": 30,
+        "O1": 22
+      },
+      "subject": {
+        "colour": 24,
+        "right": 8,
+        "left": 20,
+        "name": 28,
+        "shape": 20
+      },
+      "group": {
+        "attribute": 44,
+        "place": 28,
+        "name": 28
+      },
+      "destination": {
+        "-": 82,
+        "right": 4,
+        "left": 4,
+        "colour": 6,
+        "name": 2,
+        "shape": 2
+      },
+      "focus": {
+        "subject": 22,
+        "other": 24,
+        "none": 54
+      },
+      "linked": {
+        "true": 36,
+        "false": 64
+      },
+      "nodes": {
+        "4": 30,
+        "6": 26,
+        "8": 44
+      },
+      "register": {
+        "matter of fact": 12,
+        "casual": 18,
+        "practical": 8,
+        "reflective": 20,
+        "conversational": 10,
+        "informal": 10,
+        "professional": 8,
+        "concise": 14
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9,
+        "tool.draw-rename": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-rename": 9,
+        "tool.dialog-reply": 50,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9
+      }
+    }
+  },
+  {
+    "packet": 56,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "colour": 16,
+        "shape": 18,
+        "rename": 16,
+        "size": 18,
+        "background": 16,
+        "arrow": 16
+      },
+      "categories": {
+        "hypothetical": 26,
+        "reported": 24,
+        "negative": 24,
+        "opinion": 26
+      },
+      "asides": {
+        "none": 50,
+        "affirmative": 26,
+        "negative": 24
+      },
+      "order": {
+        "O0": 22,
+        "V0": 28,
+        "V1": 24,
+        "O1": 26
+      },
+      "subject": {
+        "shape": 10,
+        "colour": 14,
+        "name": 36,
+        "right": 24,
+        "left": 16
+      },
+      "group": {
+        "attribute": 24,
+        "name": 36,
+        "place": 40
+      },
+      "destination": {
+        "-": 84,
+        "colour": 4,
+        "name": 6,
+        "right": 4,
+        "shape": 2
+      },
+      "focus": {
+        "other": 24,
+        "none": 48,
+        "subject": 28
+      },
+      "linked": {
+        "true": 42,
+        "false": 58
+      },
+      "nodes": {
+        "4": 36,
+        "6": 32,
+        "8": 32
+      },
+      "register": {
+        "reflective": 26,
+        "practical": 14,
+        "informal": 8,
+        "concise": 14,
+        "casual": 12,
+        "matter of fact": 16,
+        "conversational": 8,
+        "professional": 2
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 57,
+    "writer": "opuscontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "edit": 50,
+        "remark": 50
+      },
+      "operations": {
+        "colour": 16,
+        "rename": 16,
+        "size": 18,
+        "shape": 18,
+        "background": 16,
+        "arrow": 16
+      },
+      "categories": {
+        "reported": 26,
+        "opinion": 24,
+        "negative": 26,
+        "hypothetical": 24
+      },
+      "asides": {
+        "affirmative": 24,
+        "none": 60,
+        "negative": 16
+      },
+      "order": {
+        "V1": 18,
+        "V0": 24,
+        "O1": 22,
+        "O0": 36
+      },
+      "subject": {
+        "right": 10,
+        "name": 48,
+        "colour": 12,
+        "left": 14,
+        "shape": 16
+      },
+      "group": {
+        "place": 24,
+        "name": 48,
+        "attribute": 28
+      },
+      "destination": {
+        "-": 84,
+        "shape": 4,
+        "right": 4,
+        "name": 4,
+        "left": 2,
+        "colour": 2
+      },
+      "focus": {
+        "none": 52,
+        "other": 22,
+        "subject": 26
+      },
+      "linked": {
+        "true": 52,
+        "false": 48
+      },
+      "nodes": {
+        "4": 34,
+        "6": 30,
+        "8": 36
+      },
+      "register": {
+        "casual": 14,
+        "informal": 14,
+        "matter of fact": 10,
+        "conversational": 8,
+        "reflective": 16,
+        "professional": 12,
+        "concise": 6,
+        "practical": 20
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-rename": 8,
+        "tool.draw-set": 34,
+        "tool.draw-arrow": 8
+      }
+    }
+  },
+  {
+    "packet": 58,
+    "writer": "sonnetcontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "shape": 16,
+        "size": 16,
+        "background": 18,
+        "arrow": 16,
+        "rename": 16,
+        "colour": 18
+      },
+      "categories": {
+        "opinion": 24,
+        "hypothetical": 26,
+        "reported": 24,
+        "negative": 26
+      },
+      "asides": {
+        "negative": 22,
+        "none": 58,
+        "affirmative": 20
+      },
+      "order": {
+        "V1": 16,
+        "V0": 38,
+        "O0": 20,
+        "O1": 26
+      },
+      "subject": {
+        "name": 40,
+        "left": 20,
+        "shape": 10,
+        "colour": 12,
+        "right": 18
+      },
+      "group": {
+        "name": 40,
+        "place": 38,
+        "attribute": 22
+      },
+      "destination": {
+        "-": 84,
+        "left": 4,
+        "name": 8,
+        "right": 2,
+        "colour": 2
+      },
+      "focus": {
+        "none": 58,
+        "other": 22,
+        "subject": 20
+      },
+      "linked": {
+        "false": 50,
+        "true": 50
+      },
+      "nodes": {
+        "4": 30,
+        "6": 44,
+        "8": 26
+      },
+      "register": {
+        "concise": 10,
+        "casual": 12,
+        "reflective": 18,
+        "conversational": 14,
+        "professional": 10,
+        "matter of fact": 14,
+        "informal": 14,
+        "practical": 8
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.draw-rename": 8,
+        "tool.draw-arrow": 8
+      },
+      "alternative": {
+        "tool.draw-find": 58,
+        "tool.draw-set": 34,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 8,
+        "tool.draw-rename": 8
+      }
+    }
+  },
+  {
+    "packet": 59,
+    "writer": "haikucontrast138",
+    "stats": {
+      "plans": 100,
+      "kinds": {
+        "remark": 50,
+        "edit": 50
+      },
+      "operations": {
+        "rename": 18,
+        "background": 16,
+        "colour": 16,
+        "size": 16,
+        "shape": 16,
+        "arrow": 18
+      },
+      "categories": {
+        "hypothetical": 24,
+        "reported": 26,
+        "opinion": 24,
+        "negative": 26
+      },
+      "asides": {
+        "affirmative": 28,
+        "negative": 30,
+        "none": 42
+      },
+      "order": {
+        "O1": 28,
+        "V0": 24,
+        "O0": 18,
+        "V1": 30
+      },
+      "subject": {
+        "colour": 16,
+        "shape": 24,
+        "name": 36,
+        "left": 10,
+        "right": 14
+      },
+      "group": {
+        "attribute": 40,
+        "name": 36,
+        "place": 24
+      },
+      "destination": {
+        "-": 82,
+        "colour": 6,
+        "right": 4,
+        "left": 2,
+        "shape": 4,
+        "name": 2
+      },
+      "focus": {
+        "none": 50,
+        "subject": 26,
+        "other": 24
+      },
+      "linked": {
+        "false": 48,
+        "true": 52
+      },
+      "nodes": {
+        "4": 28,
+        "6": 38,
+        "8": 34
+      },
+      "register": {
+        "reflective": 20,
+        "informal": 8,
+        "practical": 8,
+        "casual": 10,
+        "matter of fact": 16,
+        "professional": 10,
+        "conversational": 8,
+        "concise": 20
+      },
+      "hypotheticalQuestions": 12,
+      "selected": {
+        "tool.dialog-reply": 50,
+        "tool.draw-find": 59,
+        "tool.draw-rename": 9,
+        "tool.draw-set": 32,
+        "tool.draw-arrow": 9
+      },
+      "alternative": {
+        "tool.draw-find": 59,
+        "tool.draw-rename": 9,
+        "tool.draw-set": 32,
+        "tool.dialog-reply": 50,
+        "tool.draw-arrow": 9
+      }
+    }
+  }
+]

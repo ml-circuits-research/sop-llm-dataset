@@ -1,0 +1,24 @@
+{
+  "split": "train",
+  "plans": "4e44925d936b74722185cddbeb280d97c2c94f764025475b7594948356ee4a4b",
+  "index": "3e765dd967becbc04a934144ae2d3cb14ccc510efb27619f948d2a16ebb0ff35",
+  "order": "2c53c6804a987e8fb7811776268b3c9bd26c8708575b4bf412b32783cf13a508",
+  "script": "c6f3f7b8cb1415ef1cdaa8fa73e9fe71f607573bdfca94d402b2c5888e022e22",
+  "manifest": "ddb4e0dbe14ce5b569d04617542dbf8834097a517c4bfdcadfbbb9961ab580c2",
+  "counts": {
+    "opuscontrast138": 20,
+    "sonnetcontrast138": 20,
+    "haikucontrast138": 20
+  },
+  "n": 6000,
+  "files": {
+    "assignments.jsonl": "e4aa8954bf60318aecaa1b0e389d2a1876276e06430cd469e58810b6b1200f00",
+    "order.jsonl": "031c95e167a65ee4f03e73529826723e6e63118654addb03b610306c9e264a60",
+    "opuscontrast138/inputs.jsonl": "506a24947709747242259a2da3f9cb038eab6b59b1adb5c1768f6de36b01283e",
+    "opuscontrast138/allocation.json": "937c360ef57332e01aa0fc0217ef6a853ac03f964009aa05f2094171d0afffde",
+    "sonnetcontrast138/inputs.jsonl": "670af2b4e9c0f524a7a5a188f54889812dd193edca6ce13598a3582d3b0bbd36",
+    "sonnetcontrast138/allocation.json": "54d18d50c6f918a1b7ec6b2489afdb1bb46a00ce1ca827081f6b5c8c1bbd79cd",
+    "haikucontrast138/inputs.jsonl": "3b1fc69ac0af3119324380e39e5b2920dcb35f0b017328862da9d8a0b206ecbd",
+    "haikucontrast138/allocation.json": "c134f2e6fc17f096f544b29d8f241c013d7a64849ae465f8707ceee47d23ffaf"
+  }
+}
