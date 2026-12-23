@@ -1,0 +1,512 @@
+[
+  {
+    "packet": 0,
+    "campaign": "opuscount104",
+    "classes": {
+      "remark": 20,
+      "count": 40,
+      "name": 40
+    },
+    "folds": {
+      "development": 26,
+      "train": 74
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 1,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "name": 40,
+      "remark": 20,
+      "count": 40
+    },
+    "folds": {
+      "train": 86,
+      "development": 14
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 2,
+    "campaign": "haikucount104",
+    "classes": {
+      "remark": 20,
+      "name": 40,
+      "count": 40
+    },
+    "folds": {
+      "train": 71,
+      "development": 29
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 3,
+    "campaign": "opuscount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 75,
+      "development": 25
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 4,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "remark": 20,
+      "count": 40,
+      "name": 40
+    },
+    "folds": {
+      "development": 19,
+      "train": 81
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 5,
+    "campaign": "haikucount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "development": 25,
+      "train": 75
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 6,
+    "campaign": "opuscount104",
+    "classes": {
+      "count": 40,
+      "name": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 77,
+      "development": 23
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 7,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 69,
+      "development": 31
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 8,
+    "campaign": "haikucount104",
+    "classes": {
+      "remark": 20,
+      "count": 40,
+      "name": 40
+    },
+    "folds": {
+      "train": 85,
+      "development": 15
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 9,
+    "campaign": "opuscount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "development": 22,
+      "train": 78
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 10,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "count": 40,
+      "remark": 20,
+      "name": 40
+    },
+    "folds": {
+      "development": 27,
+      "train": 73
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 11,
+    "campaign": "haikucount104",
+    "classes": {
+      "name": 40,
+      "remark": 20,
+      "count": 40
+    },
+    "folds": {
+      "train": 80,
+      "development": 20
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 12,
+    "campaign": "opuscount104",
+    "classes": {
+      "count": 40,
+      "name": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 74,
+      "development": 26
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 13,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "count": 40,
+      "name": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 79,
+      "development": 21
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 14,
+    "campaign": "haikucount104",
+    "classes": {
+      "name": 40,
+      "remark": 20,
+      "count": 40
+    },
+    "folds": {
+      "train": 78,
+      "development": 22
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 15,
+    "campaign": "opuscount104",
+    "classes": {
+      "count": 40,
+      "remark": 20,
+      "name": 40
+    },
+    "folds": {
+      "development": 28,
+      "train": 72
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 16,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "count": 40,
+      "remark": 20,
+      "name": 40
+    },
+    "folds": {
+      "train": 82,
+      "development": 18
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 17,
+    "campaign": "haikucount104",
+    "classes": {
+      "remark": 20,
+      "name": 40,
+      "count": 40
+    },
+    "folds": {
+      "train": 76,
+      "development": 24
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 18,
+    "campaign": "opuscount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 72,
+      "development": 28
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 19,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "development": 28,
+      "train": 72
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 20,
+    "campaign": "haikucount104",
+    "classes": {
+      "name": 40,
+      "remark": 20,
+      "count": 40
+    },
+    "folds": {
+      "train": 85,
+      "development": 15
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 21,
+    "campaign": "opuscount104",
+    "classes": {
+      "remark": 20,
+      "name": 40,
+      "count": 40
+    },
+    "folds": {
+      "train": 80,
+      "development": 20
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 22,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "count": 40,
+      "name": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 78,
+      "development": 22
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 23,
+    "campaign": "haikucount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 74,
+      "development": 26
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 24,
+    "campaign": "opuscount104",
+    "classes": {
+      "count": 40,
+      "name": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 77,
+      "development": 23
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 25,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "name": 40,
+      "remark": 20,
+      "count": 40
+    },
+    "folds": {
+      "development": 25,
+      "train": 75
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 26,
+    "campaign": "haikucount104",
+    "classes": {
+      "count": 40,
+      "name": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 81,
+      "development": 19
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 27,
+    "campaign": "opuscount104",
+    "classes": {
+      "remark": 20,
+      "count": 40,
+      "name": 40
+    },
+    "folds": {
+      "train": 76,
+      "development": 24
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 28,
+    "campaign": "sonnetcount104",
+    "classes": {
+      "count": 40,
+      "name": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 78,
+      "development": 22
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  },
+  {
+    "packet": 29,
+    "campaign": "haikucount104",
+    "classes": {
+      "name": 40,
+      "count": 40,
+      "remark": 20
+    },
+    "folds": {
+      "train": 71,
+      "development": 29
+    },
+    "calls": {
+      "1": 60,
+      "2": 40
+    }
+  }
+]
