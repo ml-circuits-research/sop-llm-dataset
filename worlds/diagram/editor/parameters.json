@@ -43,5 +43,8 @@
     "requires":"to", "needs":"to", "depends":"to", "depends on":"to", "relies":"to", "relies on":"to",
     "feeds":"from", "leads":"from", "points":"from", "flows":"from", "hands":"from", "triggers":"from"
   },
+  "directSubject": {"feed":"from", "lead":"from", "trigger":"from", "require":"to", "need":"to"},
+  "agentMarker": ["by"],
+  "passiveSubject": {"fed":"to", "triggered":"to", "supplied":"to", "caused":"to", "informed":"to", "required":"from"},
   "negative": ["not", "never", "without", "don't", "don’t", "neither"]
 }
