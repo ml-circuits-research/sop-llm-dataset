@@ -8,6 +8,7 @@ Training only. Fictional requests written by Claude Opus agents for the wireVSS 
 | `authored/conv-a.jsonl`, `conv-b`, `conv-c` | Conversations of 1 to 4 messages, drawing mixed with editing | 1,560 |
 | `authored/conv-d.jsonl` | Arrows typed on a keyboard, `->` `-->` `=>` `<-` and others | 350 |
 | `authored/conv-e.jsonl` | The same edit with existing, partly existing and new names. Complete lists. | 350 |
+| `authored/conv-g.jsonl` | A node referred to without its name: it, both, the first and the last, the other one, the new one, a node described through an arrow, there. Written by an Opus agent on 23 December. Not yet in a fit. | 300 |
 | `names.jsonl` | The names put in place of the letters | 230 families |
 | `episodes/round3-*.jsonl.gz` | The rows of round three: reading, board, calls, result. Files d and e came later and are not in it. | 28,415 |
 | `BRIEF.md` | What the writers were told, and the meaning of each operation | |
