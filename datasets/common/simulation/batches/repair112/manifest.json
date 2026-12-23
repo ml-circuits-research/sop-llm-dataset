@@ -1,0 +1,622 @@
+{
+ "batch": "repair112",
+ "split": "train",
+ "files": {
+  "episodes/connections86-0.jsonl.gz": {
+   "sha256": "9b28be35a067e15f2771629bff305de9ed3a5f02af1642723c0f75cacf1f215f",
+   "rows": 2095,
+   "plainSha256": "7c0e7246d9c110db7524a62718bd26d352c06877ecf05fedbb1deddaf32436c0",
+   "pack": "mass38/connections86-0",
+   "packRows": 2095
+  },
+  "episodes/connections86-1.jsonl.gz": {
+   "sha256": "d965bf9ef9b86d6fb01b4cf3e5525f6a112db613a128517ae9cf035e3e066ede",
+   "rows": 2100,
+   "plainSha256": "29cacf65369f48c0709f84be5c4c91070975452b45b25aa94e7dd81408f38983",
+   "pack": "mass38/connections86-1",
+   "packRows": 2100
+  },
+  "episodes/connections86-2.jsonl.gz": {
+   "sha256": "f7be3625e61f59f90fd88a2cd9a9da01b288e34d74b8a4c7f8570137b8decf68",
+   "rows": 2140,
+   "plainSha256": "ba07a48d559f7ecde08cffc1921b49b159dc9a270dc214adea9bcad9e663460d",
+   "pack": "mass38/connections86-2",
+   "packRows": 2140
+  },
+  "episodes/connections86-3.jsonl.gz": {
+   "sha256": "aa217b3df7bfa130ebe6daec0011e6f04350f37356dea1fda6081a3af6e89788",
+   "rows": 2109,
+   "plainSha256": "91dc8bb35dde06c132561e9168898ad15e90906b1b0ab1b686f11c5ec4c12720",
+   "pack": "mass38/blend86-connections86-3",
+   "packRows": 2066
+  },
+  "episodes/connections86-4.jsonl.gz": {
+   "sha256": "337908c9ff25767b7c1744ca8afe98cf2b067c674af0311114299ca704102044",
+   "rows": 2164,
+   "plainSha256": "1635c6166986653bf5fe4cc041d592adacb823499aadf164489015f60e0b55df",
+   "pack": "mass38/connections86-4",
+   "packRows": 2164
+  },
+  "episodes/connections86-5.jsonl.gz": {
+   "sha256": "aa9ce2e4badbc411a3bcc43c06b8fd869f0ff3ee0027d91785425e12d09e64b7",
+   "rows": 2171,
+   "plainSha256": "abf2145b11e83b90b02db211837cdad2e5f10b3678345bae9e3b8149766da07f",
+   "pack": "mass38/connections86-5",
+   "packRows": 2171
+  },
+  "episodes/contrasts96-0.jsonl.gz": {
+   "sha256": "20ba78d817d26800a7aecac42027188d5e04059bf6079e59b380bf2a4423d537",
+   "rows": 1375,
+   "plainSha256": "f7deadbac0c9a840c4b129516d5aeec6809cf39debf3e904f47ac16010746013",
+   "pack": "mass38/contrasts96-0",
+   "packRows": 1375
+  },
+  "episodes/contrasts96-1.jsonl.gz": {
+   "sha256": "6a34a8e44e02ba5ca90e3cdcdc0e5b2b4c8e39e1380d1d5863a673c83cfb1986",
+   "rows": 1392,
+   "plainSha256": "caf8e8c2dbc32ad8693d25ea3200b889c007f94a84ab43e1164cfa4a4069d67a",
+   "pack": "mass38/contrasts96-1",
+   "packRows": 1392
+  },
+  "episodes/contrasts96-2.jsonl.gz": {
+   "sha256": "5451740dee808456e9d7b4f60a549d11e0598e50ff6e2514b3f5cf9c40b02686",
+   "rows": 1392,
+   "plainSha256": "60fef5982e99ceb7ef2a750f6eb3c6996831db152a0d4525a294eceb978200c0",
+   "pack": "mass38/contrasts96-2",
+   "packRows": 1392
+  },
+  "episodes/contrasts96-3.jsonl.gz": {
+   "sha256": "f97202b12764646b889a6806a1663224b5075e53728c78482910506b625c1259",
+   "rows": 1392,
+   "plainSha256": "dacf69159bcfbd3553e8262ec308945e7f6dc79c4edff95927f7a3def915b822",
+   "pack": "mass38/contrasts96-3",
+   "packRows": 1392
+  },
+  "episodes/contrasts96-4.jsonl.gz": {
+   "sha256": "1d03cb67db143f1d3a2cceca1055246e1411ccc92848825034eb1c4dfe0a28a3",
+   "rows": 1392,
+   "plainSha256": "b0eff356105c92b6a8db190a9886ed8c7328090aca2a000634177219aeca54cf",
+   "pack": "mass38/contrasts96-4",
+   "packRows": 1392
+  },
+  "episodes/interleave88-0.jsonl.gz": {
+   "sha256": "2c6b75337d6c88d6cd8a537aa0bb7def3d059f36d870466534ee75a00383f6df",
+   "rows": 886,
+   "plainSha256": "ed43af72e59c3e14882784f566f392b8e912cb096ffa09cb66923f115c0312ca",
+   "pack": "mass38/interleave88-0",
+   "packRows": 886
+  },
+  "episodes/interleave88-1.jsonl.gz": {
+   "sha256": "94fdc7cbb9a709eb6e3a6463b4bcbcf1c0d9fed97f32dab303c9d1f16fce9ec8",
+   "rows": 965,
+   "plainSha256": "c59ce99c69e4817bed5c3f90d7428c9162a7d7ebbd08204929122c9ee09b97fc",
+   "pack": "mass38/blend86-interleave88-1",
+   "packRows": 951
+  },
+  "episodes/interleave88-2.jsonl.gz": {
+   "sha256": "3180f70bce39fd667133a7492509f8febb04848eb3d4774073932f8cf812f2ce",
+   "rows": 996,
+   "plainSha256": "1e5ffa0c65ce53206826fc124551040fa12c52121f4ea4ae9a1909e7a3f95af7",
+   "pack": "mass38/interleave88-2",
+   "packRows": 996
+  },
+  "episodes/interleave88-3.jsonl.gz": {
+   "sha256": "aae4a457e26d8c8b1b5485c44ad66eca0babeaa0bdfe65c9acce7d70cae7548d",
+   "rows": 907,
+   "plainSha256": "8ea694e519bee463bd937657d93219c2f9a20aa4858871ac62d140c4593a6058",
+   "pack": "mass38/interleave88-3",
+   "packRows": 907
+  },
+  "episodes/interleave88-4.jsonl.gz": {
+   "sha256": "433cac694799e418ab28810e4d20e61ba2775c59326ca467116a92c2acc9550b",
+   "rows": 941,
+   "plainSha256": "0a8501ce458bb17652f8d7a4639c42e2b6088fec57eb1d5150d1a5b7a0a1d9ed",
+   "pack": "mass38/interleave88-4",
+   "packRows": 941
+  },
+  "episodes/interleave88-5.jsonl.gz": {
+   "sha256": "d96fa94b4b9db2e7b559c2923e501206ce9471837ea2ae1c6956c679d1cc7ac5",
+   "rows": 1012,
+   "plainSha256": "5ced85ccf3a1a6655c1fd7d5cee73a926470682c2f9ac768a09b779cbf56d8a7",
+   "pack": "mass38/interleave88-5",
+   "packRows": 1012
+  },
+  "episodes/order74-A-haiku.jsonl.gz": {
+   "sha256": "fefafa213df6990fdfb0d4d384fdbb54e36023b94e000f398855be623f6e360f",
+   "rows": 3234,
+   "plainSha256": "53a73add577c60416a2c2fc19d51b0dc2beaaa5b75b03cf2d3c4bc2c4a562bfe",
+   "pack": "mass38/order74-A-haiku",
+   "packRows": 3234
+  },
+  "episodes/order74-A-luna.jsonl.gz": {
+   "sha256": "504693fb527b90f550a29b16149565cd4d49b8969339f1e9553f9105002a294f",
+   "rows": 3214,
+   "plainSha256": "3ec61d15fb412ea09c8864b51fe1c7a227460a80dba92e98eac90c2f7afa395b",
+   "pack": "mass38/order74-A-luna",
+   "packRows": 3214
+  },
+  "episodes/order74-A-opus.jsonl.gz": {
+   "sha256": "a5c885eca45575246c46612fc995f494015cac18a75332ad3468e2b135126f77",
+   "rows": 3226,
+   "plainSha256": "9d8c0ce480c8e5d5b10ed31241853b676f1dd324728a50f2af67dc4090f4f426",
+   "pack": "mass38/order74-A-opus",
+   "packRows": 3226
+  },
+  "episodes/order74-A-sol.jsonl.gz": {
+   "sha256": "502b372fafa2e439c4620427e52fe8ef7b3783f687ad6f6aad5aede7437d7b55",
+   "rows": 1048,
+   "plainSha256": "3dcfe38fceca3d4fb0b4ef9a1522d183caeed4275e3b3b8b29f90bb9e5612b9d",
+   "pack": "mass38/order74-A-sol",
+   "packRows": 1048
+  },
+  "episodes/order74-A-sonnet.jsonl.gz": {
+   "sha256": "877ff6888b2cdc362abf6eb9e85b19dd495ad88a760395874e27974bab517af3",
+   "rows": 3229,
+   "plainSha256": "b472c1f5d86b2472fb2c03f09771ee5c3ef2ba426f3efb3f30b26a015fb2d4d4",
+   "pack": "mass38/order74-A-sonnet",
+   "packRows": 3229
+  },
+  "episodes/order74-A-terra.jsonl.gz": {
+   "sha256": "76e026b53420be9e732d7dcc92840b0441c7c5e14056a09f988b88773d44d93f",
+   "rows": 1858,
+   "plainSha256": "217f0c04bb5aa107ea732883010dce90d2cc51efb829440ce98d0cc56e8013c6",
+   "pack": "mass38/order74-A-terra",
+   "packRows": 1858
+  },
+  "episodes/order74-B-contrast-0.jsonl.gz": {
+   "sha256": "7716428a43df1d9d57999406544651fdb71525e7a676d10b173c535ab23e95dd",
+   "rows": 2978,
+   "plainSha256": "775761be193ddca803554e63da11f8027e426d9f0308714b8ee9071290a30188",
+   "pack": "mass38/order74-B-contrast-0",
+   "packRows": 2978
+  },
+  "episodes/order74-B-contrast-1.jsonl.gz": {
+   "sha256": "de9a622719b05bb67102d9d8c0a246019a83af643697e513988668cc907f109c",
+   "rows": 2960,
+   "plainSha256": "80df6f0f068be507bffcf68b6be99f03441d55dd74181e5ddd3fd3141d789fae",
+   "pack": "mass38/order74-B-contrast-1",
+   "packRows": 2960
+  },
+  "episodes/order74-B-contrast-2.jsonl.gz": {
+   "sha256": "46b046c612d484ba604edaeba7c80bc5af07cbe09d428b4078967499a85f1842",
+   "rows": 2950,
+   "plainSha256": "23f51865272fb0fec6fb045516ce2c49a7ff7d9134625e08a4c45fd488a358a4",
+   "pack": "mass38/order74-B-contrast-2",
+   "packRows": 2950
+  },
+  "episodes/order74-B-contrast-3.jsonl.gz": {
+   "sha256": "0b3c9e1180e4cbb93588b0ce7f0f59e90baa99e8d32528b5e60293c1151ad674",
+   "rows": 2979,
+   "plainSha256": "7752c8adf12acb2f8c044399bd6258e1a8cf31d4263efec4cab7f7eaa1e5538d",
+   "pack": "mass38/order74-B-contrast-3",
+   "packRows": 2979
+  },
+  "episodes/order74-B-contrast-4.jsonl.gz": {
+   "sha256": "3d4fc0af7465d3cefa395cde0687e5c9b92cef584c71914ed456e2fe11fe9ab1",
+   "rows": 2950,
+   "plainSha256": "e5c6dc0c830150f817084cc8378b7ac9cbf9c949614c6fea087e6fe4da1fa60d",
+   "pack": "mass38/order74-B-contrast-4",
+   "packRows": 2950
+  },
+  "episodes/order74-B-contrast-5.jsonl.gz": {
+   "sha256": "e185d757cde68378cf4c9e8bb1035554fe34c55b03266eb0f788195397c429e6",
+   "rows": 2969,
+   "plainSha256": "28d7f547421a8fa056255715f3fda192ac276cbde7127be896f22683d5818a4b",
+   "pack": "mass38/order74-B-contrast-5",
+   "packRows": 2969
+  },
+  "episodes/order74-C-contrast.jsonl.gz": {
+   "sha256": "218a9f1ae47fdf874f7af9d7bf6f67c39b0b47de6464fabf228591e03e14dd96",
+   "rows": 2383,
+   "plainSha256": "a0a1c8387e96c2074d604195d9a194515e9a344e113684bc57d07e1c1aeee7c4",
+   "pack": "mass38/order74-C-contrast",
+   "packRows": 2383
+  },
+  "episodes/order74-D-contrast.jsonl.gz": {
+   "sha256": "ee15d680c1efd02e25bcc41dcfa43843a34af66774d56921be5a43eda5c75175",
+   "rows": 2368,
+   "plainSha256": "69f47b225637e3180b23f1b827b9d1e58aa73d3758cb0a17a7bf3eb9e9f69985",
+   "pack": "mass38/order74-D-contrast",
+   "packRows": 2368
+  },
+  "episodes/order74-E-contrast.jsonl.gz": {
+   "sha256": "4897c645ea280fabe38bad9b8345e894d46fa7812dc812ab220b6e144afd9335",
+   "rows": 2959,
+   "plainSha256": "318de328696b483cc25c8cb3505e65dc55d578afa7d0efcc1525645d6d0f9d0d",
+   "pack": "mass38/order74-E-contrast",
+   "packRows": 2959
+  },
+  "episodes/order74-F-contrast.jsonl.gz": {
+   "sha256": "664ecbb732fb01d2a0ec4dae8523caa677c269882f125d44c8261244d2f5a58b",
+   "rows": 2439,
+   "plainSha256": "31b1d03a32c749e65db9e23b6f1c4ea92b193eac0eb06debf658da32d002d75d",
+   "pack": "mass38/order74-F-contrast",
+   "packRows": 2439
+  },
+  "episodes/order74-G-contrast.jsonl.gz": {
+   "sha256": "82484675779e57f0da3e4141fa968d0e8ce18358f83a9a903a988630d9e278dc",
+   "rows": 2357,
+   "plainSha256": "5ea0d9c6b11327cbbe0e91ae3cdeeeab192584d9a64ad8890607762f4a51b7ec",
+   "pack": "mass38/order74-G-contrast",
+   "packRows": 2357
+  },
+  "episodes/order74-H-contrast.jsonl.gz": {
+   "sha256": "b6296dd0ded1b993f911db464bcbb18572b4e49f116fcb7dd045cb543a0f7cc6",
+   "rows": 1191,
+   "plainSha256": "713fa14ade98d1d6fe2584eefc1aaef757a0a140f4db61762a0ea1f93a7b1365",
+   "pack": "mass38/order74-H-contrast",
+   "packRows": 1191
+  },
+  "episodes/order74-I-contrast.jsonl.gz": {
+   "sha256": "dbdb8b6b7b1157988ab1a21bd6d43006fbab11a8017b3b7858256c61c2e94f03",
+   "rows": 1176,
+   "plainSha256": "0cd811fab8d26abe6aee15cd1ce4501c457cf06bb55f1d703fd61b8343ea827e",
+   "pack": "mass38/order74-I-contrast",
+   "packRows": 1176
+  },
+  "episodes/order74-J-contrast.jsonl.gz": {
+   "sha256": "6d73922192b07248d50bb92e98742ce194bc4249aa60f32365da3ac1ac21a17c",
+   "rows": 796,
+   "plainSha256": "bcb12c000f2b9bf14ae0660a37a0b5ec9d841ee0194c3e85d7187b942bd67f34",
+   "pack": "mass38/order74-J-contrast",
+   "packRows": 796
+  },
+  "episodes/order74-refresh-composition60-haiku.jsonl.gz": {
+   "sha256": "98b92f84a25458dd11e8df80e20e7a0781a86f0e51253992de2e8e3362ccaf7c",
+   "rows": 1522,
+   "plainSha256": "a08e5d37e2a6749d14e4d2e9e0fc91ff7a223f2067a65ecfc4f51a393742f5fa",
+   "pack": "mass38/order74-refresh-composition60-haiku",
+   "packRows": 1522
+  },
+  "episodes/order74-refresh-composition60-luna.jsonl.gz": {
+   "sha256": "300da108ee0db91fd0e368e76c6e177332fad8a3705073270f03cb94199d3120",
+   "rows": 1359,
+   "plainSha256": "6a7a97c56117eebc70424ac6ccc1eed20bf058acc58a55e8047efeecaa9b310f",
+   "pack": "mass38/order74-refresh-composition60-luna",
+   "packRows": 1359
+  },
+  "episodes/order74-refresh-composition60-opus.jsonl.gz": {
+   "sha256": "9b593bb4edb9441c7afd59635fbc9f2e63cb165bc4acfee09a578c093acca5b9",
+   "rows": 1461,
+   "plainSha256": "1dde05e16819c01c06fe961c2f6fa37e76d88118eac40399ac67c8201a828195",
+   "pack": "mass38/order74-refresh-composition60-opus",
+   "packRows": 1461
+  },
+  "episodes/order74-refresh-composition60-sol.jsonl.gz": {
+   "sha256": "3b182fa5af044bafe484e03f58dc960a5aaa586232e00de294633ac2eab51734",
+   "rows": 1504,
+   "plainSha256": "6f59ac27b63e2d2783d6969a44230fcb6ecab6bbc6731aac7057faf74cd84eb4",
+   "pack": "mass38/order74-refresh-composition60-sol",
+   "packRows": 1504
+  },
+  "episodes/order74-refresh-composition60-sonnet.jsonl.gz": {
+   "sha256": "af4da0b3aed29609e22ee4a2b8e06363a2f607a48fec82167094c01700f9dfd0",
+   "rows": 1495,
+   "plainSha256": "3977069564281a20dd6e21c7a77f5f0ace27439aa6d9d90b41b7703e93258b0c",
+   "pack": "mass38/order74-refresh-composition60-sonnet",
+   "packRows": 1495
+  },
+  "episodes/order74-refresh-composition60-terra.jsonl.gz": {
+   "sha256": "4831a2c59c020b687c03ff2feb6abe711f01d4fcf30a7484c76e4bf9712783ad",
+   "rows": 1467,
+   "plainSha256": "0ce322fbf59a159dba3695c6ee3b84326061a8e87fe25a4796968f338bcb070f",
+   "pack": "mass38/order74-refresh-composition60-terra",
+   "packRows": 1467
+  },
+  "episodes/order74-refresh-lookup41-compound-0-1-opus-0.jsonl.gz": {
+   "sha256": "3ae3151d9fb6c6f3f7bdd3ad3e340ff9486ca4a86cce91696a425fa2d9eb1ccc",
+   "rows": 2009,
+   "plainSha256": "5036ca7e073787f61ebdcc61b9439a11d0874dc7d578263efb64c349ecaf878c",
+   "pack": "mass38/order74-refresh-lookup41-compound-0-1-opus-0",
+   "packRows": 2009
+  },
+  "episodes/order74-refresh-lookup41-compound-0-1-opus-1.jsonl.gz": {
+   "sha256": "a2ffe4ae1ba30896e3db7dbd3263002e80d9b77884598bc9e4df6204909abb75",
+   "rows": 2008,
+   "plainSha256": "0b77773916ce67848d80a8b71e23cdced69835472defaa4475d110c61aa05591",
+   "pack": "mass38/order74-refresh-lookup41-compound-0-1-opus-1",
+   "packRows": 2008
+  },
+  "episodes/order74-refresh-lookup41-compound-0-1-opus-2.jsonl.gz": {
+   "sha256": "ffff28944a9ead2ad2041267125a2bebeba899eebe00353080de4b4f1ea2c6d8",
+   "rows": 2009,
+   "plainSha256": "4a0f276be54d413a8e723978552e85e8b85439b087c90d83cf3434fc26bd1e5d",
+   "pack": "mass38/order74-refresh-lookup41-compound-0-1-opus-2",
+   "packRows": 2009
+  },
+  "episodes/order74-refresh-lookup41-compound45-opus-0.jsonl.gz": {
+   "sha256": "762913fbd23ff9ef354d26f1840bb3dfb89a12073ff935ef54fec1beffb38b4c",
+   "rows": 1015,
+   "plainSha256": "f8979a8c95157476d947df0ea22b894e216965726b22778c1ba494afcf7c1dca",
+   "pack": "mass38/order74-refresh-lookup41-compound45-opus-0",
+   "packRows": 1015
+  },
+  "episodes/order74-refresh-lookup41-compound45-opus-1.jsonl.gz": {
+   "sha256": "f668ab141e0bc61238879b545573cad42ddf012dcf04a24365d1198e99c5ec11",
+   "rows": 1013,
+   "plainSha256": "88cd612874ca43008f53146c81577c2e8bb049f682848c5e6ae868e080e63523",
+   "pack": "mass38/order74-refresh-lookup41-compound45-opus-1",
+   "packRows": 1013
+  },
+  "episodes/order74-refresh-lookup41-compound45-opus-2.jsonl.gz": {
+   "sha256": "c8ec565014c42fdc9972b42e56c3a3fcc5151d532beaff460720ab7f7a545971",
+   "rows": 1013,
+   "plainSha256": "00cf5ec74bb0de68f0e763473cd3a239f3bea7491632c5a81d1afda80c911819",
+   "pack": "mass38/order74-refresh-lookup41-compound45-opus-2",
+   "packRows": 1013
+  },
+  "episodes/order74-refresh-lookup41-controls-0-0.jsonl.gz": {
+   "sha256": "b4e5063a48ea75e8456774f76304d84f73d1ef870033e376d52ff31fb23682bc",
+   "rows": 1953,
+   "plainSha256": "8eb021452f154490e9e2df49de3ac2b3024ae2288e78b49d401043aec8a1f979",
+   "pack": "mass38/order74-refresh-lookup41-controls-0-0",
+   "packRows": 1953
+  },
+  "episodes/order74-refresh-lookup41-controls-0-1.jsonl.gz": {
+   "sha256": "d21d85cb1048ae31ee20b53bfdab401892a7e987ff9cc46f36d18d986ff9a916",
+   "rows": 1959,
+   "plainSha256": "ef4f47d1bc7ed2bee6819a96a5b2e42dec22e0b290af7baa5867f3d60cbc36ad",
+   "pack": "mass38/order74-refresh-lookup41-controls-0-1",
+   "packRows": 1959
+  },
+  "episodes/order74-refresh-lookup41-controls-0-2.jsonl.gz": {
+   "sha256": "734db8001a99f674062cd0df17aa8a7476e3e65948b4cd4ed9f59a1cec369dd9",
+   "rows": 1951,
+   "plainSha256": "e6d38a447213f0874411b1a766974d1e66d75249915b6f51f53fe35591f3b54f",
+   "pack": "mass38/order74-refresh-lookup41-controls-0-2",
+   "packRows": 1951
+  },
+  "episodes/order74-refresh-lookup41-controls45-opus-0.jsonl.gz": {
+   "sha256": "f57e012ae51ab79ff817ac034256033662476d7314f110b6fe807b10fca7c7db",
+   "rows": 2395,
+   "plainSha256": "655141a283b574af10bfebe562dcb0b06c327e8061003671946192ef80d36e36",
+   "pack": "mass38/order74-refresh-lookup41-controls45-opus-0",
+   "packRows": 2395
+  },
+  "episodes/order74-refresh-lookup41-controls45-opus-1.jsonl.gz": {
+   "sha256": "a1013ba598653190b28c62046bb0aba836360240f048a450fdd211d6604eb39c",
+   "rows": 2403,
+   "plainSha256": "db830928721b79c8227a5374aa81ecbeb5a66e43b9a15aff8152225b7d13ae39",
+   "pack": "mass38/order74-refresh-lookup41-controls45-opus-1",
+   "packRows": 2403
+  },
+  "episodes/order74-refresh-lookup41-controls45-opus-2.jsonl.gz": {
+   "sha256": "d9266ef51e5f9b8eecd0af52c32979e420e48234e2fb74c357fe711a3809c8da",
+   "rows": 2401,
+   "plainSha256": "5f4854548a269aa0e4653c48031d255eb514a6c349bbe31998b9a23c9df63d90",
+   "pack": "mass38/order74-refresh-lookup41-controls45-opus-2",
+   "packRows": 2401
+  },
+  "episodes/order74-refresh-lookup41-neighbours-0-1-2-3-4-0.jsonl.gz": {
+   "sha256": "83c02dc09708b968795c6e17bbf320fb8c8121a6833f5ad2975f1cb23757fba3",
+   "rows": 4209,
+   "plainSha256": "7ea8c2e2b9240b428dd25cd915ae723c239e4dc194feb75d25f9e61bbf6ffca4",
+   "pack": "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-0",
+   "packRows": 4209
+  },
+  "episodes/order74-refresh-lookup41-neighbours-0-1-2-3-4-1.jsonl.gz": {
+   "sha256": "4d3c7ecd4f0a293448dcc554a74c51d28271a06774c6298ceee149d35eb3df40",
+   "rows": 4209,
+   "plainSha256": "300ee905bb8ea8f7c3570a097755e97d6c8b84e0cfc18b7239654c53c5a0b9c8",
+   "pack": "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-1",
+   "packRows": 4209
+  },
+  "episodes/order74-refresh-lookup41-neighbours-0-1-2-3-4-2.jsonl.gz": {
+   "sha256": "f175b515c6e2d6ba482e70e26d890c09614272bf119b60420227bfd15b9bc792",
+   "rows": 4208,
+   "plainSha256": "e36e5045321fbe49d558c4a3f48f280cd15aa8c993cfff7269e1d915bdd904a1",
+   "pack": "mass38/order74-refresh-lookup41-neighbours-0-1-2-3-4-2",
+   "packRows": 4208
+  },
+  "episodes/order74-refresh-lookup41-neighbours45-agent45-0.jsonl.gz": {
+   "sha256": "636114903d926c128fe32b275b2f01ee7fe3e32aac997ac344db7edbaafb14cd",
+   "rows": 84,
+   "plainSha256": "88c64c6e417e945902930cdb289af93f53f2c32ffbc67101c95f23a9c6d6b78d",
+   "pack": "mass38/order74-refresh-lookup41-neighbours45-agent45-0",
+   "packRows": 84
+  },
+  "episodes/order74-refresh-lookup41-neighbours45-opus-0.jsonl.gz": {
+   "sha256": "db28c453b4f2d1dd3ba934b8902eca5dad34cd77733f2791cd4da7e75d9a0a7c",
+   "rows": 4106,
+   "plainSha256": "cbabcdaf682aefca187bb4ff9681d88e868be45952cd69f3428bcfa8c4df8620",
+   "pack": "mass38/order74-refresh-lookup41-neighbours45-opus-0",
+   "packRows": 4106
+  },
+  "episodes/order74-refresh-lookup41-neighbours45-opus-1.jsonl.gz": {
+   "sha256": "92138a77b3caeb803bd124eb5a5c53f91ee99c9b79c30c1a2267ac036ae65139",
+   "rows": 4109,
+   "plainSha256": "d1967c593010a527a27041e4bd62210e210230c789669f1a58abbd2450aa520d",
+   "pack": "mass38/order74-refresh-lookup41-neighbours45-opus-1",
+   "packRows": 4109
+  },
+  "episodes/order74-refresh-lookup41-neighbours45-opus-2.jsonl.gz": {
+   "sha256": "7a1cf2e00d8a9a801cb4e51fb43f6fea997e8ac9635691f3bcaed5bfbc6470f6",
+   "rows": 4104,
+   "plainSha256": "be578813713bfe91ff56df19d25f1abf7e7d0083d2d7691349bfcf6791c44b50",
+   "pack": "mass38/order74-refresh-lookup41-neighbours45-opus-2",
+   "packRows": 4104
+  },
+  "episodes/order74-refresh-lookup41-plans-0-1-opus-0.jsonl.gz": {
+   "sha256": "bcfcd1bb92dbfb2920f13e187ffec85e22556e640057097a3d4678300752e66b",
+   "rows": 4121,
+   "plainSha256": "05e71f5264bf8d6fe440d2a73fd5d46fad105ba4014cc8800bd685bbaa2dd3ce",
+   "pack": "mass38/order74-refresh-lookup41-plans-0-1-opus-0",
+   "packRows": 4121
+  },
+  "episodes/order74-refresh-lookup41-plans-0-1-opus-1.jsonl.gz": {
+   "sha256": "fd21c5ac732c03123b7e6921bc86eae8e0a719994216ba804ea969c62755dd4e",
+   "rows": 4129,
+   "plainSha256": "ac2881821ed56359738b0f1b984681a04f5b3e52bdc1b4e663e9c877607eff00",
+   "pack": "mass38/order74-refresh-lookup41-plans-0-1-opus-1",
+   "packRows": 4129
+  },
+  "episodes/order74-refresh-lookup41-plans-0-1-opus-2.jsonl.gz": {
+   "sha256": "45bb6b3a5001a23265421469c2632da8e910d9346994f10e0f3ccea5c3572f92",
+   "rows": 4121,
+   "plainSha256": "2c878a849bfc941967d864198d58e80e918a885b97db6ffa8fe8bf0dc7daad37",
+   "pack": "mass38/order74-refresh-lookup41-plans-0-1-opus-2",
+   "packRows": 4121
+  },
+  "episodes/order74-refresh-lookup41-plans45-opus-0.jsonl.gz": {
+   "sha256": "2dce8c9ee0c906492fa2466922463dbb2602a3c497459b38112b8c9714d2608f",
+   "rows": 541,
+   "plainSha256": "f26d93cc7ae9b7f449be62e192db10c793d456d56d5e7fd199c3e6c622dce396",
+   "pack": "mass38/order74-refresh-lookup41-plans45-opus-0",
+   "packRows": 541
+  },
+  "episodes/order74-refresh-lookup41-plans45-opus-1.jsonl.gz": {
+   "sha256": "eddad5a0a028b817d5b3e64104529e4c0d0abe31cb567b541391c6c0c7fcd243",
+   "rows": 541,
+   "plainSha256": "ff8b030b2bb737967e9b056f5129832747fb6221a80c6f6b2ebb885c8f09025a",
+   "pack": "mass38/order74-refresh-lookup41-plans45-opus-1",
+   "packRows": 541
+  },
+  "episodes/order74-refresh-lookup41-plans45-opus-2.jsonl.gz": {
+   "sha256": "dc538f3dc7577cbb4e1eaa0c27492731d320b30bbf9faeebd5e2d8191cdbd562",
+   "rows": 542,
+   "plainSha256": "49b541e659d23ade3f81f7173b006f5e9264ba7ebed2acc44bc6c1b4edc0b103",
+   "pack": "mass38/order74-refresh-lookup41-plans45-opus-2",
+   "packRows": 542
+  },
+  "episodes/order74-refresh-lookup41-relative-0-1-opus-0.jsonl.gz": {
+   "sha256": "e3073675e5e38df72fbe53231b487026370c166e1ba9f7fb526bc2abe7c1652c",
+   "rows": 3726,
+   "plainSha256": "5e1e079798482873d9f893831829b45bbaf5d5ee9a8bb771c3d726f5be38f704",
+   "pack": "mass38/order74-refresh-lookup41-relative-0-1-opus-0",
+   "packRows": 3726
+  },
+  "episodes/order74-refresh-lookup41-relative-0-1-opus-1.jsonl.gz": {
+   "sha256": "81c786dbcd5f02e57c7be83e54106cd1158ba0f0971f9d2dfe1e5881c5462519",
+   "rows": 3725,
+   "plainSha256": "e34355476ceaa4e164b3be5e5e896cd4e60eb6acf0f66f18c8ed9773ffbe90e0",
+   "pack": "mass38/order74-refresh-lookup41-relative-0-1-opus-1",
+   "packRows": 3725
+  },
+  "episodes/order74-refresh-lookup41-relative-0-1-opus-2.jsonl.gz": {
+   "sha256": "6c51f940d2d6fa5825d19d1d7682b7ca9a7a16d8eff61ac5b00c527b327c4348",
+   "rows": 3725,
+   "plainSha256": "4261da1b7943054ea305c1888c75d2a7933163939a5d4625ad788391f03c9e5a",
+   "pack": "mass38/order74-refresh-lookup41-relative-0-1-opus-2",
+   "packRows": 3725
+  },
+  "episodes/order74-refresh-lookup41-relative45-opus-0.jsonl.gz": {
+   "sha256": "4da0b7b312ab412b938126ec2c58077a6e5550acc833b69e833bb32658da9f59",
+   "rows": 1603,
+   "plainSha256": "1c3377204cfbd08835157ef6dcdf0fa8f228a1516fbde03dffd926abc9e1b2c2",
+   "pack": "mass38/order74-refresh-lookup41-relative45-opus-0",
+   "packRows": 1603
+  },
+  "episodes/order74-refresh-lookup41-relative45-opus-1.jsonl.gz": {
+   "sha256": "b9b160fa1da4b584a62209bd6811e18caf3dcd12ffe8e6d4d425c688938601c0",
+   "rows": 1602,
+   "plainSha256": "72bd9eacde1e4da8242333d1703c5d36d4a468c50b31f1ceb65f060f35a2a62e",
+   "pack": "mass38/order74-refresh-lookup41-relative45-opus-1",
+   "packRows": 1602
+  },
+  "episodes/order74-refresh-lookup41-relative45-opus-2.jsonl.gz": {
+   "sha256": "7fced4f0ba8a4a164f20398288b861c110b4dc6bfcf217cc4a0ae50293ed880a",
+   "rows": 1599,
+   "plainSha256": "71e47a77e53fc5729ffd4b95eccba4bc59e91b164ff51964ee5fc76155800a2a",
+   "pack": "mass38/order74-refresh-lookup41-relative45-opus-2",
+   "packRows": 1599
+  },
+  "episodes/rectangle108-0.jsonl.gz": {
+   "sha256": "864fec5f386081d921e4e979c66d73bb46ba33791cef843beb99c069c39e1aa7",
+   "rows": 1794,
+   "plainSha256": "aa3478043e013c1afec6da1054b7af960887d305b14b343f0cda33df5d6e45c6",
+   "pack": "mass38/rectangle108-0",
+   "packRows": 1794
+  },
+  "episodes/rectangle108-1.jsonl.gz": {
+   "sha256": "db60436292769464877383ba19c3fc50e2d3e7398ae8e56b30c1909406c5dfed",
+   "rows": 1978,
+   "plainSha256": "1893de1c87f992e3339bd2e0a6087c2079c47a727c6b96aa733ad0823d387baf",
+   "pack": "mass38/rectangle108-1",
+   "packRows": 1978
+  },
+  "episodes/rectangle108-2.jsonl.gz": {
+   "sha256": "c132d9635667d98e80483b669bce34fa7b4402091a4c7085979d6d24a5726440",
+   "rows": 1672,
+   "plainSha256": "bf0d7ecd01d6dfed5dc3b1334c825ead84a79ed4655c688578606f2fb2bda26f",
+   "pack": "mass38/rectangle108-2",
+   "packRows": 1672
+  },
+  "episodes/rectangle108-3.jsonl.gz": {
+   "sha256": "0db6dde56683398766e73333a1c3f2b65a4ffbd6aee9d1344096c7e68e542187",
+   "rows": 1945,
+   "plainSha256": "5d5eac75b7966a79646ee604f3d0ac781a9aecc44f91fd8e47318819472d396a",
+   "pack": "mass38/rectangle108-3",
+   "packRows": 1945
+  },
+  "episodes/rectangle108-4.jsonl.gz": {
+   "sha256": "2a617c28a3c8d11b5121af64b3ba2c75e42de54f7bac151161d50c8e4cbf2a05",
+   "rows": 1755,
+   "plainSha256": "81de2e6fa64fcf4f96b07514103fbfb2fed58309df0088aeca09f1471f00ef37",
+   "pack": "mass38/rectangle108-4",
+   "packRows": 1755
+  },
+  "episodes/renames86-0.jsonl.gz": {
+   "sha256": "f50679fbae683dc4f3ba6449a1226f20f7ec4636d84c2f3baaf005d67a62d382",
+   "rows": 1011,
+   "plainSha256": "622fae31fad15437359b92a76715b4a189e76ff4c22d0dafa10097dbf8714108",
+   "pack": "mass38/renames86-0",
+   "packRows": 1011
+  },
+  "episodes/renames86-1.jsonl.gz": {
+   "sha256": "24e435532dedffa9bbbd46418d85ca4b224564573f95b4fd4d065a42dc54e701",
+   "rows": 1002,
+   "plainSha256": "6b7bb660968aab6375a3c616f5a1db9f21f6d86bcc119bec6c30dd4aaa01b8a8",
+   "pack": "mass38/renames86-1",
+   "packRows": 1002
+  },
+  "episodes/renames86-2.jsonl.gz": {
+   "sha256": "60a0aa11ae6f64fff79424dfac0d56feef3a913282c0281dc4f984095680b93b",
+   "rows": 1024,
+   "plainSha256": "ff7d2de49b14f06688cbf047015f3f2006ec98f60de38c780444c38f512fa081",
+   "pack": "mass38/renames86-2",
+   "packRows": 1024
+  },
+  "episodes/renames86-3.jsonl.gz": {
+   "sha256": "771b52c87de4e5464f07cd6fd62c7fc402b556ea0bb4dccbee798a7675b69f98",
+   "rows": 999,
+   "plainSha256": "094b2e00414de834bdd1697a6c86eaa9d320a5efd72baf83a143d99a26aa5d1d",
+   "pack": "mass38/blend86-renames86-3",
+   "packRows": 978
+  },
+  "episodes/renames86-4.jsonl.gz": {
+   "sha256": "6ce2da8bf42137f8054279fdd3836484ea64501729c89b5401e668c3b6a30f44",
+   "rows": 1023,
+   "plainSha256": "989d4699391755959d89fde4f4535cde38cb04e14e3e96376b5d109fcb86431b",
+   "pack": "mass38/renames86-4",
+   "packRows": 1023
+  },
+  "episodes/renames86-5.jsonl.gz": {
+   "sha256": "713b63178891584d0f9ba9e1f5c211ab2c766bcee5d09a1f64a1bb91f06e0d73",
+   "rows": 1022,
+   "plainSha256": "bc50dd7b5bfcbdd6d032c532fa99a539a5f0014c150985d1d56a6c7f2845228e",
+   "pack": "mass38/renames86-5",
+   "packRows": 1022
+  },
+  "episodes/twins88-0.jsonl.gz": {
+   "sha256": "f139d3f544b2ed4fc6e9c92ab46e58b9a5cf09a2e51561ec8627f0aae765b882",
+   "rows": 996,
+   "plainSha256": "82a8702fc76b0ac5bb401305b0faaa957ee9692d0344dde176aad3654997f112",
+   "pack": "mass38/twins88-0",
+   "packRows": 996
+  },
+  "episodes/twins88-1.jsonl.gz": {
+   "sha256": "bf1de806b63740fc22e88d699bb329e3bb67b3f19f2c867379967a44defaa7af",
+   "rows": 996,
+   "plainSha256": "f4447f22342d374b35eb5589f16aa474f58dfc61c0f5cb44f582ec566e6f8ab7",
+   "pack": "mass38/blend86-twins88-1",
+   "packRows": 991
+  },
+  "episodes/twins88-2.jsonl.gz": {
+   "sha256": "6651aa1037f1ed505422c0c92a5fc1285483ceef8fa0f5bd17778324485a61cd",
+   "rows": 1005,
+   "plainSha256": "21be595b7b6962ee9f9d8860b3840e2ee41138728b4187e385daf9de04ead04f",
+   "pack": "mass38/twins88-2",
+   "packRows": 1005
+  }
+ }
+}
