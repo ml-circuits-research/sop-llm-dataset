@@ -57,6 +57,9 @@
   "stayWord": ["stay", "stays", "remain", "remains"],
   "againWord": ["second", "another", "more", "extra", "additional"],
   "speaker": ["you", "we", "i"],
+  "rangeWord": ["to", "through", "thru", "until", "till", "-", "–", "..", "...", "…"],
+  "rangeOnly": ["through", "thru"],
+  "seriesStem": "L",
   "layoutWord": {
     "row": "row", "line": "row", "horizontal": "row", "side-by-side": "row",
     "column": "column", "stack": "column", "stacked": "column", "vertical": "column",
