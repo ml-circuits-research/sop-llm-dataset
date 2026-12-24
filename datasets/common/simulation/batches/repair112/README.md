@@ -39,3 +39,30 @@ These rows get the format of this folder when all packs are rebuilt for the next
 | `conversationPlans38/multiShort` | 20 | 20 | `backward31/subscription/multishort38/plans.jsonl` |
 | `trunk59/b/changed-0` | 2 | 2 | `backward31/subscription/drawsingles38/replay.jsonl.gz` |
 | `trunk59/s1/conversationPlans38-knowledge` | 0 | – | – |
+
+## Converted from the earlier batches
+
+`converted/` holds rows of the packs listed above in the format of this folder: one line per taught turn with the turns before it. They are written by `wireVM-webmeet/tools/simulation/starts162/convert.sh` from the conversations recorded in `conversationPlans38`, `response48` and `factsPlans38`, and stored by `store-converted.py`. The message of each turn is read again by the reader of the page (rVSS, model `23342f01014c631b…`, portable bundle `0ebcc5f74057f06b…`); the taught calls, the replies and the states are as recorded. Nothing is filtered: a row is stored whether it packs for a version of execution or not. `manifest.json` lists the files under `converted`.
+
+| File | Rows | Pack of the page model | Rows that pack for version 5 of execution |
+| --- | ---: | --- | ---: |
+| `converted/conversationPlans38-flows.jsonl.gz` | 216 | `conversationPlans38/flows (in episodes of the page model as plans)` | 207 |
+| `converted/conversationPlans38-knowledge.jsonl.gz` | 118 | `conversationPlans38-knowledge` | 118 |
+| `converted/conversationPlans38-multi.jsonl.gz` | 1,826 | `conversationPlans38/multi` | 1,826 |
+| `converted/conversationPlans38-multiFill.jsonl.gz` | 125 | `conversationPlans38/multiFill` | 125 |
+| `converted/conversationPlans38-multiShort.jsonl.gz` | 20 | `conversationPlans38/multiShort` | 20 |
+| `converted/conversationPlans38-neutral.jsonl.gz` | 1,720 | `conversationPlans38/neutral` | 1,720 |
+| `converted/conversationPlans38-observe.jsonl.gz` | 1,989 | `conversationPlans38/observeFast` | 1,989 |
+| `converted/conversationPlans38-refusal.jsonl.gz` | 432 | `conversationPlans38/refusal` | 432 |
+| `converted/conversationPlans38-returns.jsonl.gz` | 1,588 | `conversationPlans38/returns` | 746 |
+| `converted/conversationPlans38-supplement.jsonl.gz` | 140 | `conversationPlans38/supplement` | 140 |
+| `converted/factsPlans38.jsonl.gz` | 328 | `trunk59/s1/mass38-factsPlans38` | 328 |
+| `converted/response48-entry.jsonl.gz` | 1,076 | `openings86/paired/trunk59-s1-live50-entry` | 1,076 |
+| `converted/response48-infer.jsonl.gz` | 2,672 | `live50/infer` | 2,672 |
+| `converted/response48-neutral.jsonl.gz` | 534 | `live50/neutral` | 534 |
+| `converted/response48-refusal.jsonl.gz` | 539 | `live50/refusal` | 539 |
+
+13,323 rows in 15 files, converted on 24 December 2026. Of `conversationPlans38-returns`, 842 rows do not replay: the order of the questions of those conversations was fixed by a table this conversion does not read yet.
+
+Not converted yet: `conversationPlans38/infer` (2,118 rows, in work), `exchanges-v1` (9,150), `interrupted39` (4,270), and the drawing packs by name and rename (2,755).
+

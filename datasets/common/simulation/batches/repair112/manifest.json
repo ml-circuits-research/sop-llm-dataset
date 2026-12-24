@@ -891,5 +891,97 @@
     "backward31/subscription/drawsingles38/replay.jsonl.gz"
    ]
   }
+ },
+ "converted": {
+  "converted/conversationPlans38-flows.jsonl.gz": {
+   "sha256": "bca8ccc9cebedf82e34a01f2f150e47f9c1fab6b0335b052a061cf3cfbdbf29f",
+   "rows": 216,
+   "plainSha256": "bcb46f1c165b63c0707f4db7a682cff8557aa6aac410eab93d60459707d1e054",
+   "source": "conversationPlans38/flows"
+  },
+  "converted/conversationPlans38-knowledge.jsonl.gz": {
+   "sha256": "ac9cb55ea7c1ddc7e836fec87c9d772736802395e4d0f0b08e21534479d041d7",
+   "rows": 118,
+   "plainSha256": "bbb9db22db15d88547800b81e6aa6a31963ef3102ed564defaa3a8856f8188b8",
+   "source": "conversationPlans38/knowledge"
+  },
+  "converted/conversationPlans38-multi.jsonl.gz": {
+   "sha256": "1a9e1704171953fd0758bf21c6da301bb29dc23ed68d12bb791c20af80c2377b",
+   "rows": 1826,
+   "plainSha256": "0140ba7349afcd0f94e154a3dd7a9e4124ec38e594dc42186ad62b9ead988848",
+   "source": "conversationPlans38/multi"
+  },
+  "converted/conversationPlans38-multiFill.jsonl.gz": {
+   "sha256": "70c41612c44283c3447cf476ab76d46b81389125ad5d30c0a1dc44952c91d426",
+   "rows": 125,
+   "plainSha256": "c72e49140ccaa9294e37c8a42a77cb3a3764b475e4c89b032f5e6ce3a6d58dfa",
+   "source": "conversationPlans38/multiFill"
+  },
+  "converted/conversationPlans38-multiShort.jsonl.gz": {
+   "sha256": "16f8e83d4c697e929be7611be6a0257b87008b7c6a90dc3ee0c9b49423d5510e",
+   "rows": 20,
+   "plainSha256": "8fca7755704387c081c9a7973d6b8f01b3c741a9960a1a58f23500de1838286c",
+   "source": "conversationPlans38/multiShort"
+  },
+  "converted/conversationPlans38-neutral.jsonl.gz": {
+   "sha256": "fa0caa957a4565a428ead1ec39fbf4deab2b7f5a82ef547222efb87fce8434df",
+   "rows": 1720,
+   "plainSha256": "5267b22b8e56e126f62e522dd7310c85b0947ce6a0aca563317ca145a71774af",
+   "source": "conversationPlans38/neutral"
+  },
+  "converted/conversationPlans38-observe.jsonl.gz": {
+   "sha256": "2b05c496b02d0fb6b3c47ae2588ae0890f8c45bdca45c321dbd5c08fb371d022",
+   "rows": 1989,
+   "plainSha256": "be317c8979a420e82373cbe225c6f598878c5997643a4f9e86c869caf6d18bed",
+   "source": "conversationPlans38/observe"
+  },
+  "converted/conversationPlans38-refusal.jsonl.gz": {
+   "sha256": "e1c80b1d26d40328474be7167132e26372aa8e1e2d4a7d83626736cd00e63ce4",
+   "rows": 432,
+   "plainSha256": "eaa3cfd093fb4a425d74e0961c092e70307e9055e64611fb56978b00a8e7d1fa",
+   "source": "conversationPlans38/refusal"
+  },
+  "converted/conversationPlans38-returns.jsonl.gz": {
+   "sha256": "a38767985ac38c33571867599fc7659e7db385bf467b87a6c848310239f77a82",
+   "rows": 1588,
+   "plainSha256": "0bc6efadb76129094ea2e3c0c68d2d0b7cf49417baad750197af8c1ee6f663d1",
+   "source": "conversationPlans38/returns"
+  },
+  "converted/conversationPlans38-supplement.jsonl.gz": {
+   "sha256": "670e358c745a72eeb2b7eebfaf876277c588af75ed27044a25f53e21d827c86b",
+   "rows": 140,
+   "plainSha256": "edb5c36167cd6c775093754b9522a983fe87b6f88a3d06a271f85a70695991ff",
+   "source": "conversationPlans38/supplement"
+  },
+  "converted/factsPlans38.jsonl.gz": {
+   "sha256": "78b4f338ca2a57d97565a700bd75dce34128eadd7d459e323efa886609002658",
+   "rows": 328,
+   "plainSha256": "d05901bf6c16af442ccd42c87e429d11dbf5b7e8f2d7d39e18250d6569e95b84",
+   "source": "factsPlans38/accepted.jsonl.gz"
+  },
+  "converted/response48-entry.jsonl.gz": {
+   "sha256": "e482e52a017f8614854bd184e8d9356aa311f8cb606c624ce7448b4438cefaf1",
+   "rows": 1076,
+   "plainSha256": "4276bab23b5b801f1826e28289cbd6166ed4e62097d2c868b4886531f63fb411",
+   "source": "response48/entry"
+  },
+  "converted/response48-infer.jsonl.gz": {
+   "sha256": "e3b4315026dbab1e0ec3c1fb9f14d59d2cbeda5c85c302f4a92d6ef3cce72d42",
+   "rows": 2672,
+   "plainSha256": "5b4b767040ff0bae1b6eb5c567795fe17f5cf4876a7017cf312ea4540c99341e",
+   "source": "response48/infer"
+  },
+  "converted/response48-neutral.jsonl.gz": {
+   "sha256": "886a38840f163ab39065ab7fc82787e5e134d2bd7e9348635fc96f69ca4be10e",
+   "rows": 534,
+   "plainSha256": "89b1cba5c773584d9ff2546f9e0f3c48fc7e1b997157170aeb8d2bfa53b449e4",
+   "source": "response48/neutral"
+  },
+  "converted/response48-refusal.jsonl.gz": {
+   "sha256": "1a4a8139a33eec43e1ceef5ffb30c0c21869485b037ee2522e1f25bf26cd550e",
+   "rows": 539,
+   "plainSha256": "0afceef8c4172c0b6d8644bd8ac1155bd5d1403b98f237a99f777eb1a08be3c1",
+   "source": "response48/refusal"
+  }
  }
 }
