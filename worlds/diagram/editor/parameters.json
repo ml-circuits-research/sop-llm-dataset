@@ -54,5 +54,6 @@
   "negative": ["not", "never", "without", "don't", "don’t", "neither"],
   "unlinkWord": ["unlink", "disconnect", "detach", "uncouple", "unhook"],
   "keepWord": ["stay", "stays", "keep", "keeps", "remain", "remains"],
-  "againWord": ["second", "another", "more", "extra", "additional"]
+  "againWord": ["second", "another", "more", "extra", "additional"],
+  "speaker": ["you", "we", "i"]
 }
