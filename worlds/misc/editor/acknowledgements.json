@@ -1,0 +1,1060 @@
+{
+ "about": "Wordings of an acknowledgement, for the reply tool from version 10 of execution. plain: fits after any remark. more: leaves room to go on, after a statement. lead and tail: stand before or after the visitor's sentence said back in the second person. Written by Opus 5.5 on 24 December 2026 (420 lines, 119 taken out by hand: summary words, doubt, agreement, a curt tone, the speech of a radio or a machine). The readings are those of the rVSS reader of the page. reflect, agree, second, lower: words of grammar for saying a sentence back.",
+ "plain": [
+  {
+   "text": "Okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Okay\""
+  },
+  {
+   "text": "Okay, got it.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Okay\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"it\""
+  },
+  {
+   "text": "Okay, I'm with you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Okay\" verb=\"'m\" subject=$x1 @x1 syntax.nominal head=\"I\" @x2 syntax.relation marker=\"with\" from=$x0 to=$x3 @x3 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Okay then.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Okay\" modifier=\"then\""
+  },
+  {
+   "text": "Okay, understood.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Okay\" complement=$x1 @x1 syntax.nominal head=\"understood\""
+  },
+  {
+   "text": "Right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Right\""
+  },
+  {
+   "text": "Right then.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Right\" modifier=\"then\""
+  },
+  {
+   "text": "Right, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Right\" discourse=\"okay\""
+  },
+  {
+   "text": "Right, I'm following.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Right\" auxiliary=\"'m\" verb=\"following\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Right, noted.",
+   "syntax": "@x0 syntax.clause form=nonfinite modifier=\"Right\" verb=\"noted\""
+  },
+  {
+   "text": "Alright.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Alright\""
+  },
+  {
+   "text": "Alright then.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Alright\" modifier=\"then\""
+  },
+  {
+   "text": "Alright, got it.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Alright\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"it\""
+  },
+  {
+   "text": "Alright, I hear you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Alright\" verb=\"hear\" subject=$x1 complement=$x2 @x1 syntax.nominal head=\"I\" @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Alright, taking that in.",
+   "syntax": "@x0 syntax.clause form=nonfinite discourse=\"Alright\" verb=\"taking\" modifier=\"in\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Alright, with you.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Alright\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "All right, I follow.",
+   "syntax": "@x0 syntax.clause form=declarative modifier=\"All\" modifier=\"right\" verb=\"follow\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "All right, heard.",
+   "syntax": "@x0 syntax.clause form=nonfinite modifier=\"All\" modifier=\"right\" verb=\"heard\""
+  },
+  {
+   "text": "All right, noted.",
+   "syntax": "@x0 syntax.clause form=nonfinite modifier=\"All\" modifier=\"right\" verb=\"noted\""
+  },
+  {
+   "text": "All understood.",
+   "syntax": "@x0 syntax.nominal dependent=\"All\" head=\"understood\" @x1 syntax.clause form=fragment complement=$x0"
+  },
+  {
+   "text": "Got it.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Got\" complement=$x1 @x1 syntax.nominal head=\"it\""
+  },
+  {
+   "text": "Got that.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Got\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Got you.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Got it, yep.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Got\" discourse=\"yep\" complement=$x1 @x1 syntax.nominal head=\"it\""
+  },
+  {
+   "text": "Got all that.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Got\" complement=$x1 @x1 syntax.nominal dependent=\"all\" head=\"that\""
+  },
+  {
+   "text": "Got the gist.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Got\" complement=$x1 @x1 syntax.nominal dependent=\"the\" head=\"gist\""
+  },
+  {
+   "text": "I see.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"see\" subject=$x0"
+  },
+  {
+   "text": "I see, okay.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"see\" discourse=\"okay\" subject=$x0"
+  },
+  {
+   "text": "I hear you.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"hear\" subject=$x0 complement=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "I'm with you.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"'m\" subject=$x0 @x2 syntax.relation marker=\"with\" from=$x1 to=$x3 @x3 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "I follow.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"follow\" subject=$x0"
+  },
+  {
+   "text": "I'm listening.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative auxiliary=\"'m\" verb=\"listening\" subject=$x0"
+  },
+  {
+   "text": "Understood.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Understood\""
+  },
+  {
+   "text": "Understood, completely.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Understood\" modifier=\"completely\""
+  },
+  {
+   "text": "Understood, right.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Understood\" modifier=\"right\""
+  },
+  {
+   "text": "Mm.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\""
+  },
+  {
+   "text": "Mm, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\" discourse=\"okay\""
+  },
+  {
+   "text": "Mm, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\" discourse=\"right\""
+  },
+  {
+   "text": "Mm, I see.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Mm\" verb=\"see\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Mm, got it.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Mm\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"it\""
+  },
+  {
+   "text": "Mm, noted.",
+   "syntax": "@x0 syntax.clause form=nonfinite discourse=\"Mm\" verb=\"noted\""
+  },
+  {
+   "text": "Mhm.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Mhm\""
+  },
+  {
+   "text": "Mhm, heard you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Mhm\" verb=\"heard\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Mhm, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mhm\" discourse=\"right\""
+  },
+  {
+   "text": "Mhm, understood.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Mhm\" modifier=\"understood\""
+  },
+  {
+   "text": "Mhm, yep.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mhm\" discourse=\"yep\""
+  },
+  {
+   "text": "Mhm, I follow.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Mhm\" verb=\"follow\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Mm-hm.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\" discourse=\"hm\""
+  },
+  {
+   "text": "Mm-hm, sure.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\" discourse=\"hm\" discourse=\"sure\""
+  },
+  {
+   "text": "Mm-hm, heard.",
+   "syntax": "@x0 syntax.nominal head=\"Mm-hm\" @x1 syntax.clause form=declarative verb=\"heard\" subject=$x0"
+  },
+  {
+   "text": "Mm-hm, with you.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\" discourse=\"hm\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Mm-hm, all right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\" discourse=\"hm\" modifier=\"all\" modifier=\"right\""
+  },
+  {
+   "text": "Mm-hm, I'm listening.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Mm\" discourse=\"hm\" auxiliary=\"'m\" verb=\"listening\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Uh-huh.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Uh\" discourse=\"huh\""
+  },
+  {
+   "text": "Uh-huh, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Uh\" discourse=\"huh\" discourse=\"okay\""
+  },
+  {
+   "text": "Uh-huh, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Uh\" discourse=\"huh\" discourse=\"right\""
+  },
+  {
+   "text": "Uh-huh, got that.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Uh\" discourse=\"huh\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Uh-huh, I hear you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Uh\" discourse=\"huh\" verb=\"hear\" subject=$x1 complement=$x2 @x1 syntax.nominal head=\"I\" @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Uh-huh, noted.",
+   "syntax": "@x0 syntax.clause form=nonfinite discourse=\"Uh\" discourse=\"huh\" verb=\"noted\""
+  },
+  {
+   "text": "Yep.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yep\""
+  },
+  {
+   "text": "Yep, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yep\" discourse=\"okay\""
+  },
+  {
+   "text": "Yep, got you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yep\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Yep, heard.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Yep\" verb=\"heard\""
+  },
+  {
+   "text": "Yep, I'm with you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yep\" verb=\"'m\" subject=$x1 @x1 syntax.nominal head=\"I\" @x2 syntax.relation marker=\"with\" from=$x0 to=$x3 @x3 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Yep, understood.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Yep\" verb=\"understood\""
+  },
+  {
+   "text": "Yes, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yes\" discourse=\"okay\""
+  },
+  {
+   "text": "Yes, I see.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yes\" verb=\"see\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Yes, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yes\" discourse=\"right\""
+  },
+  {
+   "text": "Yes, understood.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Yes\" verb=\"understood\""
+  },
+  {
+   "text": "Yes, I'm following.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yes\" auxiliary=\"'m\" verb=\"following\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Yeah.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yeah\""
+  },
+  {
+   "text": "Yeah, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yeah\" discourse=\"okay\""
+  },
+  {
+   "text": "Yeah, got that.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yeah\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Yeah, I hear you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yeah\" verb=\"hear\" subject=$x1 complement=$x2 @x1 syntax.nominal head=\"I\" @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Yeah, with you.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yeah\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Yeah, heard.",
+   "syntax": "@x0 syntax.clause form=nonfinite discourse=\"Yeah\" verb=\"heard\""
+  },
+  {
+   "text": "Sure, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Sure\" discourse=\"okay\""
+  },
+  {
+   "text": "Sure, understood.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Sure\" modifier=\"understood\""
+  },
+  {
+   "text": "Sure, noted.",
+   "syntax": "@x0 syntax.clause form=nonfinite modifier=\"Sure\" verb=\"noted\""
+  },
+  {
+   "text": "Sure, I follow.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Sure\" verb=\"follow\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Ah.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Ah\""
+  },
+  {
+   "text": "Ah, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Ah\" discourse=\"okay\""
+  },
+  {
+   "text": "Ah, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Ah\" modifier=\"right\""
+  },
+  {
+   "text": "Ah, understood.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Ah\" verb=\"understood\""
+  },
+  {
+   "text": "Ah, got you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Ah\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Ah, all right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Ah\" modifier=\"all\" modifier=\"right\""
+  },
+  {
+   "text": "Oh, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Oh\" discourse=\"okay\""
+  },
+  {
+   "text": "Oh, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Oh\" discourse=\"right\""
+  },
+  {
+   "text": "Oh, understood.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Oh\" complement=$x1 @x1 syntax.nominal head=\"understood\""
+  },
+  {
+   "text": "Oh, all right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Oh\" modifier=\"all\" modifier=\"right\""
+  },
+  {
+   "text": "Oh, got you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Oh\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Hmm.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Hmm\""
+  },
+  {
+   "text": "Hmm, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Hmm\" discourse=\"okay\""
+  },
+  {
+   "text": "Hmm, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Hmm\" discourse=\"right\""
+  },
+  {
+   "text": "Hmm, I follow.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Hmm\" verb=\"follow\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Hmm, I'm listening.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Hmm\" auxiliary=\"'m\" verb=\"listening\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Hmm, with you.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Hmm\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Hm, understood.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Hm\" verb=\"understood\""
+  },
+  {
+   "text": "Hm, all right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Hm\" modifier=\"all\" modifier=\"right\""
+  },
+  {
+   "text": "Hm, heard.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Hm\" verb=\"heard\""
+  },
+  {
+   "text": "Hm, got that.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Hm\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Gotcha.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Gotcha\""
+  },
+  {
+   "text": "Gotcha, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Gotcha\" discourse=\"okay\""
+  },
+  {
+   "text": "Gotcha, yep.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Gotcha\" discourse=\"yep\""
+  },
+  {
+   "text": "Gotcha, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Gotcha\" discourse=\"right\""
+  },
+  {
+   "text": "Gotcha, I'm with you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Gotcha\" verb=\"'m\" subject=$x1 @x1 syntax.nominal head=\"I\" @x2 syntax.relation marker=\"with\" from=$x0 to=$x3 @x3 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Gotcha, heard.",
+   "syntax": "@x0 syntax.clause form=nonfinite discourse=\"Gotcha\" verb=\"heard\""
+  },
+  {
+   "text": "Roger.",
+   "syntax": "@x0 syntax.nominal head=\"Roger\" @x1 syntax.clause form=fragment complement=$x0"
+  },
+  {
+   "text": "Roger that!",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Roger\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Roger, understood.",
+   "syntax": "@x0 syntax.nominal head=\"Roger\" @x1 syntax.clause form=fragment modifier=\"understood\" complement=$x0"
+  },
+  {
+   "text": "Roger, got you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Roger\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Roger, okay.",
+   "syntax": "@x0 syntax.nominal head=\"Roger\" @x1 syntax.clause form=fragment discourse=\"okay\" complement=$x0"
+  },
+  {
+   "text": "Roger, heard.",
+   "syntax": "@x0 syntax.nominal head=\"Roger\" @x1 syntax.clause form=declarative verb=\"heard\" subject=$x0"
+  },
+  {
+   "text": "Heard.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Heard\""
+  },
+  {
+   "text": "Heard you.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Heard\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Heard, okay.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Heard\" complement=$x1 @x1 syntax.nominal head=\"okay\""
+  },
+  {
+   "text": "Heard that.",
+   "syntax": "@x0 syntax.clause form=declarative verb=\"Heard\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "So, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"So\" discourse=\"okay\""
+  },
+  {
+   "text": "So, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"So\" discourse=\"right\""
+  },
+  {
+   "text": "So, understood.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"So\" modifier=\"understood\""
+  },
+  {
+   "text": "So, I'm with you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"So\" verb=\"'m\" subject=$x1 @x1 syntax.nominal head=\"I\" @x2 syntax.relation marker=\"with\" from=$x0 to=$x3 @x3 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "So, got you.",
+   "syntax": "@x0 syntax.clause form=declarative modifier=\"So\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "So, all right.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"So\" modifier=\"all\" modifier=\"right\""
+  },
+  {
+   "text": "Well, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Well\" discourse=\"okay\""
+  },
+  {
+   "text": "Well, all right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Well\" modifier=\"all\" modifier=\"right\""
+  },
+  {
+   "text": "Well, understood.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Well\" complement=$x1 @x1 syntax.nominal head=\"understood\""
+  },
+  {
+   "text": "Well, I hear you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Well\" verb=\"hear\" subject=$x1 complement=$x2 @x1 syntax.nominal head=\"I\" @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Well, right.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Well\" discourse=\"right\""
+  },
+  {
+   "text": "That's registered.",
+   "syntax": "@x0 syntax.nominal head=\"That\" @x1 syntax.clause form=declarative auxiliary=\"'s\" verb=\"registered\" subject=$x0"
+  },
+  {
+   "text": "Righto!",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Righto\""
+  },
+  {
+   "text": "Righto, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Righto\" discourse=\"okay\""
+  },
+  {
+   "text": "Righto, got you.",
+   "syntax": "@x0 syntax.clause form=declarative modifier=\"Righto\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Righto then.",
+   "syntax": "@x0 syntax.nominal head=\"Righto\" @x1 syntax.clause form=fragment modifier=\"then\" complement=$x0"
+  },
+  {
+   "text": "Righto, understood.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Righto\" modifier=\"understood\""
+  },
+  {
+   "text": "Righto, with you.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Righto\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Aye.",
+   "syntax": "@x0 syntax.nominal head=\"Aye\" @x1 syntax.clause form=fragment complement=$x0"
+  },
+  {
+   "text": "Aye, okay.",
+   "syntax": "@x0 syntax.nominal head=\"Aye\" @x1 syntax.clause form=fragment discourse=\"okay\" complement=$x0"
+  },
+  {
+   "text": "Aye, understood.",
+   "syntax": "@x0 syntax.nominal head=\"Aye\" @x1 syntax.clause form=fragment modifier=\"understood\" complement=$x0"
+  },
+  {
+   "text": "Aye, got you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Aye\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Aye, I hear you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Aye\" verb=\"hear\" subject=$x1 complement=$x2 @x1 syntax.nominal head=\"I\" @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Aye, heard.",
+   "syntax": "@x0 syntax.nominal head=\"Aye\" @x1 syntax.clause form=declarative verb=\"heard\" subject=$x0"
+  },
+  {
+   "text": "Yup.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yup\""
+  },
+  {
+   "text": "Yup, okay.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Yup\" discourse=\"okay\""
+  },
+  {
+   "text": "Yup, got that.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yup\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Yup, heard you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yup\" verb=\"heard\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Yup, following.",
+   "syntax": "@x0 syntax.clause form=nonfinite discourse=\"Yup\" verb=\"following\""
+  },
+  {
+   "text": "Yup, I hear you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Yup\" verb=\"hear\" subject=$x1 complement=$x2 @x1 syntax.nominal head=\"I\" @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Very well.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Very\" modifier=\"well\""
+  },
+  {
+   "text": "Very well, understood.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Very\" modifier=\"well\" modifier=\"understood\""
+  },
+  {
+   "text": "Very well then.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Very\" modifier=\"well\" modifier=\"then\""
+  },
+  {
+   "text": "Very well, okay.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Very\" modifier=\"well\" discourse=\"okay\""
+  },
+  {
+   "text": "Very well, I follow.",
+   "syntax": "@x0 syntax.clause form=declarative modifier=\"Very\" modifier=\"well\" verb=\"follow\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Following.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Following\""
+  },
+  {
+   "text": "Following you.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Following\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Following along.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Following\" modifier=\"along\""
+  },
+  {
+   "text": "Following, okay.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Following\" complement=$x1 @x1 syntax.nominal head=\"okay\""
+  },
+  {
+   "text": "Following closely.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Following\" modifier=\"closely\""
+  },
+  {
+   "text": "Listening.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Listening\""
+  },
+  {
+   "text": "Listening, all ears.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Listening\" complement=$x1 @x1 syntax.nominal dependent=\"all\" head=\"ears\""
+  },
+  {
+   "text": "Listening, okay.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Listening\" complement=$x1 @x1 syntax.nominal head=\"okay\""
+  },
+  {
+   "text": "Listening closely.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Listening\" modifier=\"closely\""
+  },
+  {
+   "text": "Listening, with you.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Listening\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "With you.",
+   "syntax": "@x0 syntax.relation marker=\"With\" from=$x2 to=$x1 @x1 syntax.nominal head=\"you\" @x2 syntax.clause form=fragment"
+  },
+  {
+   "text": "With you, okay.",
+   "syntax": "@x0 syntax.relation marker=\"With\" from=$x2 to=$x1 @x1 syntax.nominal head=\"you\" @x2 syntax.clause form=fragment discourse=\"okay\""
+  },
+  {
+   "text": "With you so far.",
+   "syntax": "@x0 syntax.relation marker=\"With\" from=$x2 to=$x1 @x1 syntax.nominal head=\"you\" @x2 syntax.clause form=fragment modifier=\"so\" modifier=\"far\""
+  },
+  {
+   "text": "Still with you.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Still\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Still listening.",
+   "syntax": "@x0 syntax.clause form=nonfinite modifier=\"Still\" verb=\"listening\""
+  },
+  {
+   "text": "Still here.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Still\" modifier=\"here\""
+  },
+  {
+   "text": "Still following.",
+   "syntax": "@x0 syntax.clause form=nonfinite modifier=\"Still\" verb=\"following\""
+  },
+  {
+   "text": "Okey-doke!",
+   "syntax": "@x0 syntax.nominal head=\"Okey-doke\" @x1 syntax.clause form=fragment complement=$x0"
+  },
+  {
+   "text": "Taking that in.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Taking\" modifier=\"in\" complement=$x1 @x1 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "Taking note.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Taking\" complement=$x1 @x1 syntax.nominal head=\"note\""
+  },
+  {
+   "text": "Taking that on board.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Taking\" complement=$x1 @x1 syntax.nominal head=\"that\" @x2 syntax.relation marker=\"on\" from=$x0 to=$x3 @x3 syntax.nominal head=\"board\""
+  },
+  {
+   "text": "Taking it all in.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Taking\" modifier=\"in\" complement=$x1 @x1 syntax.nominal head=\"it\" @x3 syntax.nominal head=\"all\" @x2 syntax.relation from=$x1 to=$x3"
+  },
+  {
+   "text": "Alrighty.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Alrighty\""
+  },
+  {
+   "text": "Alrighty then!",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Alrighty\" modifier=\"then\""
+  },
+  {
+   "text": "Alrighty, understood.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Alrighty\" modifier=\"understood\""
+  },
+  {
+   "text": "Alrighty, with you.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Alrighty\" @x1 syntax.relation marker=\"with\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Alrighty, got you.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Alrighty\" verb=\"got\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Mmm, I follow.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Mmm\" verb=\"follow\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Mmm, understood.",
+   "syntax": "@x0 syntax.nominal head=\"Mmm\" @x1 syntax.clause form=fragment modifier=\"understood\" complement=$x0"
+  },
+  {
+   "text": "Mm-kay.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Mm\" verb=\"kay\""
+  }
+ ],
+ "more": [
+  {
+   "text": "I'm listening.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative auxiliary=\"'m\" verb=\"listening\" subject=$x0"
+  },
+  {
+   "text": "Go on, I'm listening.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Go\" modifier=\"on\" @x1 syntax.nominal head=\"I\" @x2 syntax.clause form=declarative auxiliary=\"'m\" verb=\"listening\" subject=$x1"
+  },
+  {
+   "text": "Tell me more.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Tell\" modifier=\"more\" complement=$x1 @x1 syntax.nominal head=\"me\""
+  },
+  {
+   "text": "Carry on.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Carry\" modifier=\"on\""
+  },
+  {
+   "text": "Keep going.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Keep\" @x2 syntax.clause form=nonfinite verb=\"going\" @x1 syntax.relation from=$x0 to=$x2"
+  },
+  {
+   "text": "Take your time.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Take\" complement=$x1 @x1 syntax.nominal dependent=\"your\" head=\"time\""
+  },
+  {
+   "text": "I'm with you so far.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"'m\" modifier=\"so\" modifier=\"far\" subject=$x0 @x2 syntax.relation marker=\"with\" from=$x1 to=$x3 @x3 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "I'm all ears.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"'m\" subject=$x0 complement=$x2 @x2 syntax.nominal dependent=\"all\" head=\"ears\""
+  },
+  {
+   "text": "Following you so far.",
+   "syntax": "@x0 syntax.clause form=nonfinite verb=\"Following\" modifier=\"so\" modifier=\"far\" complement=$x1 @x1 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "Say more if you like.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Say\" complement=$x1 @x1 syntax.nominal head=\"more\" @x2 syntax.relation marker=\"if\" from=$x0 to=$x4 @x3 syntax.nominal head=\"you\" @x4 syntax.clause form=declarative verb=\"like\" subject=$x3"
+  },
+  {
+   "text": "Go ahead.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Go\" modifier=\"ahead\""
+  },
+  {
+   "text": "Keep talking, I'm here.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Keep\" @x2 syntax.clause form=nonfinite verb=\"talking\" @x3 syntax.nominal head=\"I\" @x4 syntax.clause form=declarative verb=\"'m\" modifier=\"here\" subject=$x3 @x1 syntax.relation from=$x0 to=$x2"
+  },
+  {
+   "text": "I'm still listening.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative auxiliary=\"'m\" modifier=\"still\" verb=\"listening\" subject=$x0"
+  },
+  {
+   "text": "Carry on, I'm following.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Carry\" modifier=\"on\" @x1 syntax.nominal head=\"I\" @x2 syntax.clause form=declarative auxiliary=\"'m\" verb=\"following\" subject=$x1"
+  },
+  {
+   "text": "More whenever you're ready.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"More\" @x1 syntax.relation marker=\"whenever\" from=$x0 to=$x3 @x2 syntax.nominal head=\"you\" @x3 syntax.clause form=declarative verb=\"'re\" modifier=\"ready\" subject=$x2"
+  },
+  {
+   "text": "I'd like to hear more.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative auxiliary=\"'d\" verb=\"like\" subject=$x0 @x2 syntax.relation marker=\"to\" from=$x1 to=$x3 @x3 syntax.clause form=nonfinite verb=\"hear\" modifier=\"more\""
+  },
+  {
+   "text": "Feel free to go on.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Feel\" modifier=\"free\" @x1 syntax.relation marker=\"to\" from=$x0 to=$x2 @x2 syntax.clause form=nonfinite verb=\"go\" modifier=\"on\""
+  },
+  {
+   "text": "Mm-hm, keep going.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Mm\" discourse=\"hm\" verb=\"keep\" @x2 syntax.clause form=nonfinite verb=\"going\" @x1 syntax.relation from=$x0 to=$x2"
+  },
+  {
+   "text": "Okay, I'm following along.",
+   "syntax": "@x0 syntax.clause form=declarative discourse=\"Okay\" auxiliary=\"'m\" verb=\"following\" modifier=\"along\" subject=$x1 @x1 syntax.nominal head=\"I\""
+  },
+  {
+   "text": "Continue when you like.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Continue\" @x1 syntax.relation marker=\"when\" from=$x0 to=$x3 @x2 syntax.nominal head=\"you\" @x3 syntax.clause form=declarative verb=\"like\" subject=$x2"
+  },
+  {
+   "text": "Go on, then.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Go\" modifier=\"on\" modifier=\"then\""
+  },
+  {
+   "text": "Don't let me stop you.",
+   "syntax": "@x0 syntax.clause form=imperative auxiliary=\"Do\" negation=\"n't\" verb=\"let\" complement=$x1 @x1 syntax.nominal head=\"me\" @x3 syntax.clause form=nonfinite verb=\"stop\" complement=$x4 @x4 syntax.nominal head=\"you\" @x2 syntax.relation from=$x0 to=$x3"
+  },
+  {
+   "text": "Please, go on.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Please\" verb=\"go\" modifier=\"on\""
+  },
+  {
+   "text": "The floor is yours.",
+   "syntax": "@x0 syntax.nominal dependent=\"The\" head=\"floor\" @x1 syntax.clause form=declarative verb=\"is\" subject=$x0 complement=$x2 @x2 syntax.nominal head=\"yours\""
+  },
+  {
+   "text": "Over to you.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Over\" @x1 syntax.relation marker=\"to\" from=$x0 to=$x2 @x2 syntax.nominal head=\"you\""
+  },
+  {
+   "text": "I'm here, carry on.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"'m\" modifier=\"here\" subject=$x0 @x2 syntax.clause form=imperative verb=\"carry\" modifier=\"on\""
+  },
+  {
+   "text": "Keep it coming.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Keep\" @x1 syntax.nominal head=\"it\" @x3 syntax.clause form=nonfinite verb=\"coming\" subject=$x1 @x2 syntax.relation from=$x0 to=$x3"
+  },
+  {
+   "text": "Tell me the rest.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Tell\" complement=$x1 complement=$x2 @x1 syntax.nominal head=\"me\" @x2 syntax.nominal dependent=\"the\" head=\"rest\""
+  },
+  {
+   "text": "There's room for more.",
+   "syntax": "@x0 syntax.nominal head=\"There\" @x1 syntax.clause form=declarative verb=\"'s\" subject=$x0 complement=$x2 @x2 syntax.nominal head=\"room\" @x3 syntax.relation marker=\"for\" from=$x2 to=$x4 @x4 syntax.nominal head=\"more\""
+  },
+  {
+   "text": "Do continue.",
+   "syntax": "@x0 syntax.clause form=declarative auxiliary=\"Do\" verb=\"continue\""
+  },
+  {
+   "text": "No rush, go on.",
+   "syntax": "@x0 syntax.nominal dependent=\"No\" head=\"rush\" @x2 syntax.clause form=imperative verb=\"go\" modifier=\"on\" @x1 syntax.clause form=fragment complement=$x0"
+  },
+  {
+   "text": "Listening, go ahead.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Listening\" @x1 syntax.clause form=imperative verb=\"go\" modifier=\"ahead\""
+  },
+  {
+   "text": "Mm, and after that.",
+   "syntax": "@x0 syntax.clause form=fragment discourse=\"Mm\" discourse=\"and\" @x1 syntax.relation marker=\"after\" from=$x0 to=$x2 @x2 syntax.nominal head=\"that\""
+  },
+  {
+   "text": "I'm taking it all in.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative auxiliary=\"'m\" verb=\"taking\" modifier=\"in\" subject=$x0 complement=$x2 @x2 syntax.nominal head=\"it\" @x4 syntax.nominal head=\"all\" @x3 syntax.relation from=$x2 to=$x4"
+  },
+  {
+   "text": "Happy to hear more.",
+   "syntax": "@x0 syntax.clause form=fragment modifier=\"Happy\" @x1 syntax.relation marker=\"to\" from=$x0 to=$x2 @x2 syntax.clause form=nonfinite verb=\"hear\" modifier=\"more\""
+  },
+  {
+   "text": "Right, keep it going.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Right\" verb=\"keep\" complement=$x1 @x1 syntax.nominal head=\"it\" @x3 syntax.clause form=nonfinite verb=\"going\" @x2 syntax.relation from=$x0 to=$x3"
+  },
+  {
+   "text": "Uh-huh, carry on.",
+   "syntax": "@x0 syntax.clause form=imperative discourse=\"Uh\" discourse=\"huh\" verb=\"carry\" modifier=\"on\""
+  },
+  {
+   "text": "Whenever you're ready, continue.",
+   "syntax": "@x0 syntax.relation marker=\"Whenever\" from=$x3 to=$x2 @x1 syntax.nominal head=\"you\" @x2 syntax.clause form=declarative verb=\"'re\" modifier=\"ready\" subject=$x1 @x3 syntax.clause form=imperative verb=\"continue\""
+  },
+  {
+   "text": "I'm right here, go on.",
+   "syntax": "@x0 syntax.nominal head=\"I\" @x1 syntax.clause form=declarative verb=\"'m\" modifier=\"right\" modifier=\"here\" subject=$x0 @x2 syntax.clause form=imperative verb=\"go\" modifier=\"on\""
+  },
+  {
+   "text": "Fill me in on the rest.",
+   "syntax": "@x0 syntax.clause form=imperative verb=\"Fill\" modifier=\"in\" complement=$x1 @x1 syntax.nominal head=\"me\" @x2 syntax.relation marker=\"on\" from=$x0 to=$x3 @x3 syntax.nominal dependent=\"the\" head=\"rest\""
+  }
+ ],
+ "lead": [
+  "So",
+  "Okay",
+  "Okay so",
+  "Right",
+  "Right so",
+  "Alright",
+  "All right so",
+  "Ah",
+  "Ah right",
+  "Ah okay",
+  "Oh okay",
+  "Oh right",
+  "Mm okay",
+  "Understood",
+  "Gotcha",
+  "Mhm",
+  "Mm-hm",
+  "Uh-huh",
+  "Yep",
+  "Yeah",
+  "Yes",
+  "Sure",
+  "Right then",
+  "Alright then",
+  "So then",
+  "Okay then",
+  "Well",
+  "Well okay",
+  "Hmm",
+  "Hmm okay",
+  "Hm right",
+  "If I follow",
+  "As I understand it",
+  "From what you say",
+  "From what I gather",
+  "As I hear it",
+  "Okay right",
+  "Right okay",
+  "Yep okay",
+  "Sure okay",
+  "Mhm right",
+  "Gotcha so",
+  "Righto",
+  "Alrighty",
+  "Very well",
+  "Yup",
+  "Aye",
+  "Right okay so",
+  "Mm right",
+  "Okay yes"
+ ],
+ "tail": [
+  "right",
+  "okay",
+  "then",
+  "you said",
+  "as you say",
+  "as you put it",
+  "from what you say",
+  "yes",
+  "yeah",
+  "mm-hm",
+  "uh-huh",
+  "understood",
+  "gotcha",
+  "so then",
+  "all right",
+  "right then",
+  "okay then",
+  "with you",
+  "heard",
+  "roger",
+  "copy that",
+  "as you tell it",
+  "as you described",
+  "you mentioned",
+  "as you mentioned",
+  "you told me",
+  "mhm",
+  "yep",
+  "sure"
+ ],
+ "reflect": {
+  "i": "you",
+  "me": "you",
+  "my": "your",
+  "mine": "yours",
+  "myself": "yourself",
+  "we": "you",
+  "us": "you",
+  "our": "your",
+  "ours": "yours",
+  "ourselves": "yourselves"
+ },
+ "agree": {
+  "am": "are",
+  "'m": "'re",
+  "’m": "’re",
+  "was": "were"
+ },
+ "second": [
+  "you",
+  "your",
+  "yours",
+  "yourself",
+  "yourselves",
+  "you're",
+  "you’ve",
+  "you've",
+  "you’re",
+  "u",
+  "ur"
+ ],
+ "lower": [
+  "the",
+  "a",
+  "an",
+  "this",
+  "that",
+  "these",
+  "those",
+  "my",
+  "our",
+  "his",
+  "her",
+  "their",
+  "its",
+  "it",
+  "he",
+  "she",
+  "they",
+  "we",
+  "there",
+  "one",
+  "some",
+  "every",
+  "each",
+  "all",
+  "both",
+  "no",
+  "last",
+  "next",
+  "then",
+  "when",
+  "after",
+  "before",
+  "once",
+  "at",
+  "in",
+  "on",
+  "yesterday",
+  "today",
+  "tomorrow",
+  "now",
+  "later",
+  "sometimes",
+  "usually",
+  "often",
+  "still",
+  "also",
+  "so",
+  "and",
+  "but"
+ ]
+}
