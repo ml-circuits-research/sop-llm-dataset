@@ -53,5 +53,6 @@
   "passiveSubject": {"fed":"to", "triggered":"to", "supplied":"to", "caused":"to", "informed":"to", "required":"from"},
   "negative": ["not", "never", "without", "don't", "don’t", "neither"],
   "unlinkWord": ["unlink", "disconnect", "detach", "uncouple", "unhook"],
-  "keepWord": ["stay", "stays", "keep", "keeps", "remain", "remains"]
+  "keepWord": ["stay", "stays", "keep", "keeps", "remain", "remains"],
+  "againWord": ["second", "another", "more", "extra", "additional"]
 }
