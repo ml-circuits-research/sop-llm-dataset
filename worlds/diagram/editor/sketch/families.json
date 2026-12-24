@@ -1,0 +1,7 @@
+{
+  "tool": {
+    "purpose": "Draw what a message tells about one subject: the subject and the things its clauses relate it to become nodes, each verb an arrow with its label. The policy selects the subject from the reading; the tool reads the clauses of that subject and refuses when drawing from the discussion is switched off.",
+    "alternatives": "draw-node and draw-arrow draw what a request asks for by name. A sentence of a story asks for nothing; its relations are in the clause, not in a list of names.",
+    "owners": ["drawing"]
+  }
+}

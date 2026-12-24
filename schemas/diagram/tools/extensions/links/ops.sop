@@ -1,0 +1,3 @@
+@tool.draw-links core.type of=tool.draw-links extends=tool.call closed=true
+@tool.draw-links.members core.slot of=tool.draw-links key=members kind=ref to=draw.selection required=true present=true
+@tool.draw-links.members.accepts tool.param twire="tool.draw-links" key="members" position=1 accepts=wire

@@ -1,0 +1,7 @@
+{
+  "tool": {
+    "purpose": "Connect a selection of nodes by the arrows that their layout suggests, in one revision: an outline closes on itself, a line is a chain, a hub spreads from its first node. Each new arrow takes the next automatic label. The policy selects the nodes; the layout is the one of the drawing, or the one the request names.",
+    "alternatives": "draw-arrow makes one arrow between two nodes that the policy has looked up. A request to connect all the nodes names no pairs, so it cannot be told as a list of draw-arrow calls.",
+    "owners": ["drawing"]
+  }
+}

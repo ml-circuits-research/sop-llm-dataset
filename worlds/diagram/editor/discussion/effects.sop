@@ -1,0 +1,1 @@
+@out.discussion state.effect call="tool.draw-discussion" must="draw.result"

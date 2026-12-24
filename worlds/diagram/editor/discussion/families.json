@@ -1,0 +1,7 @@
+{
+  "tool": {
+    "purpose": "Switch drawing from the discussion on or off. The policy selects the tool for a request to start or stop it, and for the button of the board, which sends the same sentence; the tool reads from the wording which of the two is asked.",
+    "alternatives": "No other tool changes a setting of the conversation. draw-sketch only reads the switch.",
+    "owners": ["drawing"]
+  }
+}

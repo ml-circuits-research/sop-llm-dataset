@@ -1,0 +1,3 @@
+@tool.draw-sketch core.type of=tool.draw-sketch extends=tool.call closed=true
+@tool.draw-sketch.subject core.slot of=tool.draw-sketch key=subject kind=ref to=vm.value required=true present=true
+@tool.draw-sketch.subject.accepts tool.param twire="tool.draw-sketch" key="subject" position=1 accepts=wire

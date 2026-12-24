@@ -1,0 +1,1 @@
+@out.sketch state.effect call="tool.draw-sketch" must="draw.revision" must="draw.result" may="draw.focus" many="draw.view" many="draw.node" many="draw.edge" writes="document"

@@ -1,0 +1,1 @@
+@out.links state.effect call="tool.draw-links" must="draw.revision" must="draw.result" may="draw.focus" many="draw.view" many="draw.edge" writes="document"
