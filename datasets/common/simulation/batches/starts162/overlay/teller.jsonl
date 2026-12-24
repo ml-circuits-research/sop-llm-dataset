@@ -1,0 +1,330 @@
+{"id": "h001", "turn": 0, "segment": 0, "labels": [["practical", 4], ["nature", 4]], "text": "I'm Tomasz. I keep three beehives on the roof of our block of flats."}
+{"id": "h001", "turn": 2, "segment": 0, "labels": [], "text": "My neighbour Ines held a cardboard box under it."}
+{"id": "h001", "turn": 2, "segment": 1, "labels": [["practical", 4]], "text": "I brushed the bees into the box with a feather."}
+{"id": "h001", "turn": 3, "segment": 0, "labels": [["steady", 1]], "text": "Honestly, I was terrified."}
+{"id": "h002", "turn": 0, "segment": 0, "labels": [["practical", 4], ["nature", 4]], "text": "I pilot the little ferry across the Kessel estuary."}
+{"id": "h002", "turn": 0, "segment": 1, "labels": [["persist", 5], ["security", 4]], "text": "Forty years now, give or take."}
+{"id": "h002", "turn": 2, "segment": 0, "labels": [["helping", 4]], "text": "I threw them a tow rope."}
+{"id": "h002", "turn": 3, "segment": 0, "labels": [["persist", 4]], "text": "We crawled home at two knots."}
+{"id": "h003", "turn": 0, "segment": 0, "labels": [["helping", 4], ["operations", 4]], "text": "Hi! I'm Priya and I cook lunch for three hundred kids at Elm Road Primary."}
+{"id": "h003", "turn": 1, "segment": 0, "labels": [["steady", 2]], "text": "Last Friday the big oven died at half ten. Total panic."}
+{"id": "h003", "turn": 2, "segment": 1, "labels": [["adaptive", 5], ["resource", 5]], "text": "I made forty litres of pasta on them."}
+{"id": "h003", "turn": 3, "segment": 1, "labels": [["optimism", 4]], "text": "Best day of the year, I swear."}
+{"id": "h004", "turn": 0, "segment": 0, "labels": [["helping", 4]], "text": "Night nurse, ward six."}
+{"id": "h004", "turn": 0, "segment": 1, "labels": [["team", 2], ["steady", 4]], "text": "I run the late shift alone on weekends."}
+{"id": "h004", "turn": 2, "segment": 0, "labels": [], "text": "I pressed the bell for the doctor."}
+{"id": "h005", "turn": 0, "segment": 0, "labels": [], "text": "Name's Gary."}
+{"id": "h005", "turn": 0, "segment": 1, "labels": [["craft", 5], ["practical", 5]], "text": "I've opened every kind of lock in Harlow, no question."}
+{"id": "h005", "turn": 2, "segment": 0, "labels": [["practical", 5]], "text": "I had that door open in forty seconds."}
+{"id": "h005", "turn": 3, "segment": 0, "labels": [["achievement", 4]], "text": "Forty seconds. Not bad, eh?"}
+{"id": "h006", "turn": 0, "segment": 0, "labels": [["mentor", 5], ["care", 5]], "text": "I am Grandma Rosa, and every Sunday I teach my grandson Leo chess at the kitchen table."}
+{"id": "h006", "turn": 2, "segment": 0, "labels": [], "text": "Last week Leo trapped my queen with a pawn."}
+{"id": "h006", "turn": 2, "segment": 1, "labels": [["warmth", 4]], "text": "I pretended to be angry."}
+{"id": "h006", "turn": 3, "segment": 0, "labels": [], "text": "Then he beat me."}
+{"id": "h007", "turn": 0, "segment": 0, "labels": [], "text": "I'm Sam and I'm eleven."}
+{"id": "h007", "turn": 0, "segment": 1, "labels": [["execute", 4]], "text": "I deliver papers on Birch Lane before school."}
+{"id": "h007", "turn": 2, "segment": 0, "labels": [["resource", 4], ["adaptive", 4]], "text": "So now I hide the paper in the milk box."}
+{"id": "h008", "turn": 0, "segment": 0, "labels": [["practical", 5], ["creative", 5]], "text": "My name is Yuki, I make pots in small studio near the river."}
+{"id": "h008", "turn": 2, "segment": 0, "labels": [], "text": "My teacher Haruto lend me his old kiln."}
+{"id": "h008", "turn": 2, "segment": 1, "labels": [["resource", 4], ["movement", 4]], "text": "I carry the bowls there by bicycle."}
+{"id": "h008", "turn": 3, "segment": 0, "labels": [["persist", 4], ["steady", 4]], "text": "It was very far, but okay."}
+{"id": "h009", "turn": 0, "segment": 0, "labels": [["arts", 5], ["team", 4]], "text": "I sing alto in a community choir in Leeds."}
+{"id": "h009", "turn": 0, "segment": 1, "labels": [["community", 4]], "text": "We meet in a church hall every Thursday."}
+{"id": "h009", "turn": 1, "segment": 0, "labels": [], "text": "Before our spring concert, our conductor Margaret fell and broke her wrist."}
+{"id": "h009", "turn": 3, "segment": 1, "labels": [["optimism", 4]], "text": "We were brilliant, if I say so myself."}
+{"id": "h010", "turn": 0, "segment": 0, "labels": [["practical", 5], ["initiative", 4]], "text": "Saturdays I run a bike repair stall outside the station."}
+{"id": "h010", "turn": 1, "segment": 0, "labels": [], "text": "A student brought me a bike with a bent wheel."}
+{"id": "h010", "turn": 2, "segment": 0, "labels": [["practical", 5]], "text": "I trued the wheel on my stand."}
+{"id": "h010", "turn": 2, "segment": 1, "labels": [["community", 4]], "text": "She paid me in homemade flapjacks."}
+{"id": "h011", "turn": 0, "segment": 0, "labels": [], "text": "My father kept the lighthouse on Carrick Point,"}
+{"id": "h011", "turn": 0, "segment": 1, "labels": [], "text": "and I grew up in the cottage under it."}
+{"id": "h011", "turn": 2, "segment": 1, "labels": [], "text": "My mother wound the old clockwork by hand all night."}
+{"id": "h011", "turn": 3, "segment": 0, "labels": [["steady", 2]], "text": "I still dream about that sound."}
+{"id": "h012", "turn": 0, "segment": 0, "labels": [], "text": "My sister Hana married Tom in a barn last September."}
+{"id": "h012", "turn": 0, "segment": 1, "labels": [["care", 4]], "text": "I held the rings."}
+{"id": "h012", "turn": 3, "segment": 0, "labels": [["care", 4]], "text": "Hana laughed so hard she cried. Best wedding I've ever been to."}
+{"id": "h013", "turn": 0, "segment": 0, "labels": [], "text": "Our dog Pepper slipped her lead in the park on Sunday."}
+{"id": "h013", "turn": 1, "segment": 0, "labels": [], "text": "My son Ali searched the woods until dark."}
+{"id": "h013", "turn": 1, "segment": 1, "labels": [["initiative", 4], ["persist", 4]], "text": "I put posters on every lamp post."}
+{"id": "h014", "turn": 0, "segment": 0, "labels": [["science", 5], ["practical", 4]], "text": "I'm Maya and I built a water filter for the science fair."}
+{"id": "h014", "turn": 1, "segment": 0, "labels": [["resource", 5], ["practical", 4]], "text": "I used sand, charcoal and an old bottle."}
+{"id": "h014", "turn": 1, "segment": 1, "labels": [], "text": "My dad cut the bottle for me."}
+{"id": "h014", "turn": 3, "segment": 0, "labels": [["achievement", 4]], "text": "I got second place."}
+{"id": "h015", "turn": 0, "segment": 0, "labels": [], "text": "At sixteen I got a job at a chip shop in Margate."}
+{"id": "h015", "turn": 1, "segment": 1, "labels": [["learning", 4]], "text": "He taught me to fry cod."}
+{"id": "h015", "turn": 2, "segment": 0, "labels": [], "text": "On my first night I dropped a whole basket of chips on the floor."}
+{"id": "h015", "turn": 2, "segment": 1, "labels": [["steady", 1]], "text": "I wanted to vanish."}
+{"id": "h015", "turn": 3, "segment": 0, "labels": [], "text": "Stavros just handed me a broom."}
+{"id": "h016", "turn": 0, "segment": 0, "labels": [["nature", 4], ["practical", 4]], "text": "When I was young like you, I had an allotment by the railway."}
+{"id": "h016", "turn": 1, "segment": 0, "labels": [["practical", 4], ["achievement", 4]], "text": "I grew marrows there, huge ones."}
+{"id": "h016", "turn": 1, "segment": 1, "labels": [], "text": "A fox lived under my shed."}
+{"id": "h016", "turn": 2, "segment": 0, "labels": [], "text": "Every night that fox dug up my onions."}
+{"id": "h016", "turn": 3, "segment": 0, "labels": [["mediate", 4], ["resource", 4]], "text": "So I left him the fish heads instead."}
+{"id": "h016", "turn": 3, "segment": 1, "labels": [["warmth", 4]], "text": "We got along fine after that."}
+{"id": "h017", "turn": 0, "segment": 0, "labels": [], "text": "I drive a black cab in Glasgow."}
+{"id": "h017", "turn": 1, "segment": 0, "labels": [], "text": "Last week a tourist left a wallet on my back seat."}
+{"id": "h017", "turn": 2, "segment": 0, "labels": [["helping", 4], ["trust", 4]], "text": "I drove it to the Grand Central Hotel."}
+{"id": "h017", "turn": 3, "segment": 0, "labels": [], "text": "He gave me a box of Swiss chocolates."}
+{"id": "h018", "turn": 0, "segment": 0, "labels": [["practical", 5], ["order", 4]], "text": "I bake bread for our village shop at four in the morning."}
+{"id": "h018", "turn": 1, "segment": 0, "labels": [["mentor", 4]], "text": "My apprentice Jonas forgot the salt one day."}
+{"id": "h019", "turn": 0, "segment": 0, "labels": [["mentor", 5], ["movement", 4]], "text": "I teach swimming to adults at the leisure centre on Tuesday evenings."}
+{"id": "h019", "turn": 3, "segment": 0, "labels": [["steady", 2]], "text": "The whole class clapped. I nearly cried."}
+{"id": "h020", "turn": 0, "segment": 0, "labels": [], "text": "So, we moved flats last weekend."}
+{"id": "h020", "turn": 1, "segment": 0, "labels": [], "text": "My brother Felix borrowed a van from his work."}
+{"id": "h020", "turn": 2, "segment": 1, "labels": [["team", 4]], "text": "and we carried everything down to the new place."}
+{"id": "h020", "turn": 3, "segment": 0, "labels": [], "text": "The sofa took four of us. My back still hurts."}
+{"id": "h021", "turn": 0, "segment": 0, "labels": [["nature", 5], ["practical", 5]], "text": "I'm Callum. I farm mussels on ropes in Loch Fyne."}
+{"id": "h021", "turn": 1, "segment": 1, "labels": [], "text": "He ate half my crop."}
+{"id": "h021", "turn": 2, "segment": 0, "labels": [], "text": "I named him Gordon."}
+{"id": "h021", "turn": 3, "segment": 0, "labels": [["steady", 4]], "text": "I've given up being angry."}
+{"id": "h022", "turn": 0, "segment": 0, "labels": [["reading", 4], ["helping", 4]], "text": "I work at the front desk of a small library in Cork."}
+{"id": "h022", "turn": 2, "segment": 1, "labels": [["warmth", 4], ["fairness", 4]], "text": "We waived the fine, obviously."}
+{"id": "h022", "turn": 3, "segment": 0, "labels": [["initiative", 4], ["marketing", 4]], "text": "I put the book on display by the window."}
+{"id": "h023", "turn": 0, "segment": 0, "labels": [["initiative", 4], ["operations", 4]], "text": "Right, so I've got a little salon on Market Street."}
+{"id": "h023", "turn": 3, "segment": 0, "labels": [["creative", 4], ["practical", 4]], "text": "I dyed it violet,"}
+{"id": "h024", "turn": 0, "segment": 0, "labels": [["movement", 5], ["achievement", 5]], "text": "I ran my first marathon in Berlin this spring."}
+{"id": "h024", "turn": 1, "segment": 0, "labels": [], "text": "At kilometre thirty my legs gave up."}
+{"id": "h024", "turn": 1, "segment": 1, "labels": [], "text": "A stranger handed me a banana."}
+{"id": "h024", "turn": 2, "segment": 0, "labels": [], "text": "Then my friend Aisha jogged beside me for the last ten."}
+{"id": "h024", "turn": 3, "segment": 0, "labels": [["persist", 4], ["team", 4]], "text": "We crossed the line together."}
+{"id": "h024", "turn": 3, "segment": 1, "labels": [["achievement", 4]], "text": "Five hours and four minutes, not that anyone's counting."}
+{"id": "h025", "turn": 0, "segment": 0, "labels": [], "text": "I am Petra."}
+{"id": "h025", "turn": 0, "segment": 1, "labels": [["nature", 5], ["practical", 4]], "text": "With my husband we keep sheep in the hills."}
+{"id": "h025", "turn": 2, "segment": 0, "labels": [["care", 4]], "text": "I fed the lamb from a bottle in our kitchen."}
+{"id": "h025", "turn": 2, "segment": 1, "labels": [], "text": "Our cat slept next to him."}
+{"id": "h025", "turn": 3, "segment": 0, "labels": [], "text": "Now the lamb follows me everywhere."}
+{"id": "h025", "turn": 3, "segment": 1, "labels": [], "text": "It is a bit embarrassing."}
+{"id": "h026", "turn": 0, "segment": 0, "labels": [["humanities", 4], ["security", 4]], "text": "I'm a guard at the city museum, mostly in the Egyptian rooms."}
+{"id": "h026", "turn": 3, "segment": 0, "labels": [], "text": "I tried not to laugh."}
+{"id": "h027", "turn": 0, "segment": 0, "labels": [["persist", 4], ["security", 4]], "text": "I've driven the number 12 bus for nine years."}
+{"id": "h027", "turn": 2, "segment": 0, "labels": [], "text": "One day she left the cello on my bus."}
+{"id": "h027", "turn": 2, "segment": 1, "labels": [["helping", 4]], "text": "I took it to the depot."}
+{"id": "h027", "turn": 3, "segment": 1, "labels": [], "text": "She sent me a thank-you card with a drawing of the bus."}
+{"id": "h028", "turn": 0, "segment": 0, "labels": [["nature", 4]], "text": "I deliver post in the Cairngorms, mostly to farms."}
+{"id": "h028", "turn": 1, "segment": 1, "labels": [], "text": "I left the van at the bottom of the glen."}
+{"id": "h028", "turn": 2, "segment": 0, "labels": [], "text": "Mr Fraser met me halfway with his tractor."}
+{"id": "h028", "turn": 2, "segment": 1, "labels": [], "text": "He towed me up to his farm."}
+{"id": "h028", "turn": 3, "segment": 0, "labels": [], "text": "His wife gave me soup."}
+{"id": "h028", "turn": 3, "segment": 1, "labels": [["optimism", 4]], "text": "Nicest round I ever did."}
+{"id": "h029", "turn": 0, "segment": 1, "labels": [], "text": "Your dad drove me to the hospital in his pyjamas."}
+{"id": "h029", "turn": 2, "segment": 1, "labels": [["care", 4]], "text": "The midwife put you in my arms."}
+{"id": "h030", "turn": 0, "segment": 0, "labels": [["science", 4], ["helping", 4]], "text": "IT support at a law firm."}
+{"id": "h030", "turn": 0, "segment": 1, "labels": [["practical", 4]], "text": "I fix printers mostly."}
+{"id": "h030", "turn": 2, "segment": 0, "labels": [["systems", 4]], "text": "I moved the files to the backup drive."}
+{"id": "h030", "turn": 2, "segment": 1, "labels": [], "text": "Clara brought me pizza at midnight."}
+{"id": "h031", "turn": 0, "segment": 0, "labels": [["community", 4]], "text": "Our street planted twelve cherry trees last autumn."}
+{"id": "h031", "turn": 1, "segment": 0, "labels": [["community", 4], ["nature", 4]], "text": "I dug the holes with my neighbour Bilal."}
+{"id": "h032", "turn": 0, "segment": 0, "labels": [["craft", 5], ["practical", 5]], "text": "I tune pianos for a living."}
+{"id": "h032", "turn": 0, "segment": 1, "labels": [], "text": "Mostly old uprights in people's front rooms."}
+{"id": "h032", "turn": 1, "segment": 0, "labels": [], "text": "A widow called me about her late husband's piano."}
+{"id": "h032", "turn": 2, "segment": 0, "labels": [], "text": "Inside I found a stack of love letters."}
+{"id": "h032", "turn": 3, "segment": 0, "labels": [], "text": "She read them at the kitchen table while I worked."}
+{"id": "h032", "turn": 3, "segment": 1, "labels": [["warmth", 5], ["care", 4]], "text": "I didn't charge her."}
+{"id": "h033", "turn": 0, "segment": 0, "labels": [["sales", 4]], "text": "I sell ice cream from a van along the seafront in Brighton."}
+{"id": "h033", "turn": 2, "segment": 0, "labels": [["retention", 4], ["warmth", 4]], "text": "I gave him a new one for free."}
+{"id": "h034", "turn": 0, "segment": 0, "labels": [["social", 2]], "text": "Um, I'm not good at stories."}
+{"id": "h034", "turn": 0, "segment": 1, "labels": [["helping", 5], ["practical", 4]], "text": "I knit hats for the hospital."}
+{"id": "h034", "turn": 1, "segment": 0, "labels": [["helping", 4], ["persist", 4]], "text": "Last winter I made forty tiny hats."}
+{"id": "h034", "turn": 1, "segment": 1, "labels": [], "text": "A nurse sent me a photo of a baby in one."}
+{"id": "h035", "turn": 0, "segment": 0, "labels": [["practical", 5], ["team", 4]], "text": "Me and my dad restored a 1972 Beetle in his garage."}
+{"id": "h035", "turn": 1, "segment": 1, "labels": [["persist", 5], ["craft", 4]], "text": "I sanded the body for three months."}
+{"id": "h035", "turn": 2, "segment": 0, "labels": [["creative", 4]], "text": "We painted it orange."}
+{"id": "h035", "turn": 3, "segment": 0, "labels": [["travel", 4]], "text": "We drove it to Cornwall in July."}
+{"id": "h036", "turn": 0, "segment": 0, "labels": [], "text": "I am Amal, I come from Aleppo."}
+{"id": "h036", "turn": 0, "segment": 1, "labels": [["community", 5], ["helping", 4]], "text": "Now I cook in a community kitchen in Bristol."}
+{"id": "h036", "turn": 1, "segment": 0, "labels": [["mentor", 5], ["community", 4]], "text": "On Wednesdays I teach my neighbours to make kibbeh."}
+{"id": "h036", "turn": 1, "segment": 1, "labels": [], "text": "My son translates the recipes."}
+{"id": "h037", "turn": 0, "segment": 0, "labels": [["practical", 5], ["open", 2]], "text": "I clean windows on the high street, ladder and bucket, the old way."}
+{"id": "h037", "turn": 1, "segment": 0, "labels": [], "text": "One morning I saw smoke in the flat above the bakery."}
+{"id": "h037", "turn": 2, "segment": 0, "labels": [["initiative", 4], ["steady", 4]], "text": "I banged on the glass."}
+{"id": "h037", "turn": 3, "segment": 1, "labels": [], "text": "The fire brigade sent me a certificate."}
+{"id": "h038", "turn": 0, "segment": 0, "labels": [["arts", 5], ["mentor", 5]], "text": "I'm a drama teacher,"}
+{"id": "h038", "turn": 0, "segment": 1, "labels": [["lead", 4], ["creative", 4]], "text": "and this year my Year 7s put on Robin Hood."}
+{"id": "h039", "turn": 0, "segment": 0, "labels": [["initiative", 4], ["operations", 4]], "text": "I run a tiny café by the canal in Utrecht."}
+{"id": "h039", "turn": 1, "segment": 0, "labels": [], "text": "A grey cat started sleeping on my terrace chairs."}
+{"id": "h039", "turn": 2, "segment": 1, "labels": [], "text": "I named him Mr Biscotti."}
+{"id": "h040", "turn": 0, "segment": 0, "labels": [["achievement", 4]], "text": "I race pigeons."}
+{"id": "h040", "turn": 0, "segment": 1, "labels": [["craft", 4], ["care", 4]], "text": "Forty-two birds in a loft behind my house."}
+{"id": "h040", "turn": 1, "segment": 0, "labels": [["travel", 4]], "text": "In May I drove the birds to France for a race."}
+{"id": "h040", "turn": 2, "segment": 1, "labels": [], "text": "My wife waited in the garden with a stopwatch."}
+{"id": "h041", "turn": 0, "segment": 0, "labels": [], "text": "Our river burst its banks in February."}
+{"id": "h041", "turn": 1, "segment": 0, "labels": [], "text": "The water reached our kitchen."}
+{"id": "h041", "turn": 1, "segment": 1, "labels": [["steady", 1]], "text": "I was in pieces."}
+{"id": "h041", "turn": 2, "segment": 1, "labels": [], "text": "My neighbour Gwen made tea for everyone."}
+{"id": "h041", "turn": 3, "segment": 0, "labels": [["community", 4]], "text": "We dried the carpets in the church hall."}
+{"id": "h042", "turn": 0, "segment": 0, "labels": [["science", 5], ["practical", 4]], "text": "I'm fifteen and I built my own telescope from a kit."}
+{"id": "h042", "turn": 1, "segment": 0, "labels": [], "text": "My mum drove me out to the moors at night."}
+{"id": "h042", "turn": 2, "segment": 0, "labels": [["science", 4]], "text": "I found Saturn on the first try."}
+{"id": "h042", "turn": 3, "segment": 0, "labels": [], "text": "Best night ever."}
+{"id": "h043", "turn": 0, "segment": 0, "labels": [], "text": "At eighty-one I took the wrong train to Edinburgh."}
+{"id": "h043", "turn": 1, "segment": 0, "labels": [["care", 4]], "text": "I meant to visit my daughter in York."}
+{"id": "h043", "turn": 1, "segment": 1, "labels": [], "text": "A young conductor sat with me all the way."}
+{"id": "h043", "turn": 2, "segment": 0, "labels": [], "text": "He phoned my daughter from his own mobile."}
+{"id": "h043", "turn": 2, "segment": 1, "labels": [], "text": "She met me at Waverley station the next morning."}
+{"id": "h043", "turn": 3, "segment": 0, "labels": [["optimism", 4], ["steady", 4]], "text": "I had a lovely time, to be honest."}
+{"id": "h044", "turn": 0, "segment": 0, "labels": [["practical", 5], ["craft", 4]], "text": "I'm a tailor."}
+{"id": "h044", "turn": 0, "segment": 1, "labels": [], "text": "Mostly I take up trousers and let out waistcoats."}
+{"id": "h044", "turn": 1, "segment": 0, "labels": [], "text": "A groom brought me his suit an hour before his wedding."}
+{"id": "h044", "turn": 2, "segment": 0, "labels": [["resource", 5], ["helping", 4]], "text": "I swapped it for my own jacket from the back room."}
+{"id": "h045", "turn": 0, "segment": 0, "labels": [], "text": "When I was your age, my grandpa took me fishing on the lake."}
+{"id": "h045", "turn": 1, "segment": 0, "labels": [["nature", 4]], "text": "I caught a pike as long as my arm."}
+{"id": "h045", "turn": 2, "segment": 1, "labels": [["care", 4]], "text": "We let the pike go."}
+{"id": "h046", "turn": 0, "segment": 0, "labels": [["helping", 5], ["purpose", 5]], "text": "I volunteer at a hedgehog hospital in my garage."}
+{"id": "h046", "turn": 2, "segment": 0, "labels": [["care", 4]], "text": "I fed her cat food with a syringe."}
+{"id": "h047", "turn": 0, "segment": 0, "labels": [["arts", 5], ["persist", 4]], "text": "I play accordion on the Charles Bridge every morning."}
+{"id": "h047", "turn": 1, "segment": 0, "labels": [], "text": "A Japanese couple asked me for a waltz."}
+{"id": "h047", "turn": 1, "segment": 1, "labels": [["warmth", 4]], "text": "Sweetest thing I ever saw."}
+{"id": "h047", "turn": 2, "segment": 0, "labels": [], "text": "Later he proposed to her by my feet."}
+{"id": "h047", "turn": 2, "segment": 1, "labels": [["adaptive", 4], ["arts", 4]], "text": "I played them the wedding march."}
+{"id": "h048", "turn": 0, "segment": 0, "labels": [["practical", 5], ["craft", 5]], "text": "I'm a roofer, twenty years on slate."}
+{"id": "h048", "turn": 0, "segment": 1, "labels": [], "text": "Last spring I fell off a garage roof."}
+{"id": "h048", "turn": 1, "segment": 0, "labels": [], "text": "My mate Dougie called the ambulance."}
+{"id": "h048", "turn": 1, "segment": 1, "labels": [], "text": "Broke my wrist in two places."}
+{"id": "h048", "turn": 2, "segment": 0, "labels": [], "text": "My daughter signed my cast with a marker."}
+{"id": "h048", "turn": 3, "segment": 0, "labels": [["persist", 5], ["steady", 4]], "text": "I'm back up the ladders now."}
+{"id": "h049", "turn": 0, "segment": 0, "labels": [["operations", 4], ["sales", 4]], "text": "I own the corner shop on Dale Street."}
+{"id": "h049", "turn": 1, "segment": 1, "labels": [["steady", 4], ["warmth", 4]], "text": "I didn't shout."}
+{"id": "h049", "turn": 2, "segment": 0, "labels": [["people", 4], ["trust", 4]], "text": "I offered him a job stacking shelves instead."}
+{"id": "h050", "turn": 0, "segment": 1, "labels": [["humanities", 4], ["community", 4]], "text": "I'm Ines, and I help restore an old windmill near Delft."}
+{"id": "h050", "turn": 1, "segment": 1, "labels": [["steady", 2]], "text": "We were devastated."}
+{"id": "h102", "turn": 2, "segment": 0, "labels": [], "text": "We lost two to one."}
+{"id": "h110", "turn": 0, "segment": 0, "labels": [], "text": "I was standing at the bus stop around eight."}
+{"id": "h110", "turn": 2, "segment": 0, "labels": [], "text": "That is all I saw."}
+{"id": "h114", "turn": 0, "segment": 0, "labels": [], "text": "My sister moved to Lisbon in May."}
+{"id": "h114", "turn": 1, "segment": 0, "labels": [], "text": "My brother-in-law found a job at the port."}
+{"id": "h116", "turn": 0, "segment": 0, "labels": [], "text": "My uncle keeps three beehives behind the shed."}
+{"id": "h116", "turn": 1, "segment": 1, "labels": [], "text": "My uncle climbed a ladder with a box."}
+{"id": "h125", "turn": 0, "segment": 0, "labels": [], "text": "Here's the story I told Noor tonight."}
+{"id": "h129", "turn": 0, "segment": 0, "labels": [], "text": "Dmitri opened the bonnet of my car."}
+{"id": "h137", "turn": 0, "segment": 1, "labels": [], "text": "The cat stole a sausage from our barbecue."}
+{"id": "h139", "turn": 2, "segment": 0, "labels": [], "text": "We've all heard it twenty times."}
+{"id": "h144", "turn": 0, "segment": 1, "labels": [], "text": "The airline moved our gate three times."}
+{"id": "h144", "turn": 1, "segment": 1, "labels": [], "text": "A child slept on my coat the whole flight."}
+{"id": "h150", "turn": 2, "segment": 0, "labels": [["steady", 2]], "text": "I cried a little, watching it."}
+{"id": "h201", "turn": 0, "segment": 0, "labels": [], "text": "My aunt Rosa keeps bees behind her house."}
+{"id": "h201", "turn": 1, "segment": 0, "labels": [], "text": "Rosa handed me the smoker."}
+{"id": "h201", "turn": 1, "segment": 1, "labels": [["steady", 2]], "text": "I was nervous, honestly."}
+{"id": "h203", "turn": 0, "segment": 1, "labels": [], "text": "My brother Tomasz bakes bread every night."}
+{"id": "h204", "turn": 0, "segment": 0, "labels": [], "text": "Priya borrowed my ladder last spring."}
+{"id": "h206", "turn": 0, "segment": 0, "labels": [], "text": "So my uncle Dev owns a garage in Leeds."}
+{"id": "h207", "turn": 1, "segment": 0, "labels": [], "text": "Mr Okafor taught us chemistry."}
+{"id": "h207", "turn": 1, "segment": 2, "labels": [], "text": "We all laughed."}
+{"id": "h217", "turn": 0, "segment": 1, "labels": [], "text": "My grandmother sewed quilts for the whole village."}
+{"id": "h219", "turn": 2, "segment": 0, "labels": [], "text": "She taught me to toast cumin."}
+{"id": "h221", "turn": 1, "segment": 0, "labels": [], "text": "My boss Gary rewrote my report."}
+{"id": "h223", "turn": 0, "segment": 1, "labels": [], "text": "I couldn't believe it."}
+{"id": "h227", "turn": 1, "segment": 0, "labels": [], "text": "My flatmate Ola stole my bike."}
+{"id": "h231", "turn": 0, "segment": 1, "labels": [], "text": "Rahim crashed my car."}
+{"id": "h233", "turn": 0, "segment": 1, "labels": [], "text": "In my village, Bogdan repairs every roof."}
+{"id": "h234", "turn": 0, "segment": 0, "labels": [], "text": "Esi drew the map for us."}
+{"id": "h234", "turn": 0, "segment": 1, "labels": [], "text": "We got lost anyway."}
+{"id": "h242", "turn": 0, "segment": 0, "labels": [], "text": "My cousin Farah climbed the old water tower."}
+{"id": "h248", "turn": 2, "segment": 0, "labels": [], "text": "Our foreman Brendan poured the foundation."}
+{"id": "h249", "turn": 2, "segment": 0, "labels": [], "text": "She restored my grandfather's fiddle."}
+{"id": "h301", "turn": 1, "segment": 0, "labels": [["optimism", 1]], "text": "Honestly, I don't know why we bother."}
+{"id": "h302", "turn": 0, "segment": 1, "labels": [], "text": "Anyway, my grandfather built a boat in his shed."}
+{"id": "h303", "turn": 0, "segment": 0, "labels": [["steady", 1]], "text": "I am furious."}
+{"id": "h303", "turn": 0, "segment": 1, "labels": [], "text": "Tomasz took my parking space again."}
+{"id": "h303", "turn": 2, "segment": 0, "labels": [], "text": "Sorry, just venting."}
+{"id": "h304", "turn": 0, "segment": 0, "labels": [["initiative", 4]], "text": "I wanted to open a bakery once."}
+{"id": "h304", "turn": 1, "segment": 0, "labels": [], "text": "Instead my sister bought the corner shop."}
+{"id": "h306", "turn": 0, "segment": 1, "labels": [], "text": "So my cat knocked the fishbowl off the shelf."}
+{"id": "h307", "turn": 0, "segment": 0, "labels": [], "text": "I was so tired that week."}
+{"id": "h307", "turn": 1, "segment": 2, "labels": [], "text": "I just lay there."}
+{"id": "h308", "turn": 0, "segment": 2, "labels": [], "text": "Kofi dug up my potatoes by mistake."}
+{"id": "h308", "turn": 2, "segment": 0, "labels": [["practical", 4], ["nature", 4]], "text": "Then I planted beans along the fence."}
+{"id": "h310", "turn": 0, "segment": 0, "labels": [], "text": "We didn't take the boat."}
+{"id": "h310", "turn": 1, "segment": 0, "labels": [], "text": "We drove to the lighthouse instead."}
+{"id": "h311", "turn": 1, "segment": 0, "labels": [], "text": "My uncle sold his old tractor to a neighbour."}
+{"id": "h313", "turn": 0, "segment": 1, "labels": [], "text": "My neighbour painted his fence orange."}
+{"id": "h313", "turn": 1, "segment": 1, "labels": [["warmth", 4]], "text": "I didn't say anything to him."}
+{"id": "h314", "turn": 2, "segment": 0, "labels": [], "text": "I sound like my father."}
+{"id": "h315", "turn": 0, "segment": 1, "labels": [], "text": "Lena borrowed my bike for one afternoon."}
+{"id": "h315", "turn": 2, "segment": 0, "labels": [["warmth", 4]], "text": "Still friends, though."}
+{"id": "h316", "turn": 1, "segment": 0, "labels": [["community", 4], ["helping", 4]], "text": "I baked bread for the whole street this weekend."}
+{"id": "h318", "turn": 0, "segment": 0, "labels": [["steady", 1]], "text": "I was terrified."}
+{"id": "h319", "turn": 0, "segment": 0, "labels": [], "text": "My son found a hedgehog in the garden."}
+{"id": "h319", "turn": 1, "segment": 0, "labels": [], "text": "We gave it a saucer of water."}
+{"id": "h320", "turn": 1, "segment": 0, "labels": [], "text": "The landlord raised our rent again."}
+{"id": "h323", "turn": 2, "segment": 0, "labels": [["optimism", 5]], "text": "We remain hopeful."}
+{"id": "h324", "turn": 0, "segment": 0, "labels": [], "text": "I've been thinking a lot lately."}
+{"id": "h326", "turn": 1, "segment": 0, "labels": [], "text": "A stranger lent me a charger."}
+{"id": "h326", "turn": 1, "segment": 1, "labels": [], "text": "I didn't even get her name."}
+{"id": "h327", "turn": 2, "segment": 0, "labels": [], "text": "I never asked him why."}
+{"id": "h328", "turn": 0, "segment": 0, "labels": [], "text": "Third night shift in a row."}
+{"id": "h328", "turn": 2, "segment": 1, "labels": [], "text": "I just want to sleep."}
+{"id": "h329", "turn": 0, "segment": 0, "labels": [["arts", 4]], "text": "I wanted to learn the violin."}
+{"id": "h329", "turn": 0, "segment": 1, "labels": [], "text": "Never did."}
+{"id": "h329", "turn": 1, "segment": 0, "labels": [], "text": "My daughter plays the cello now."}
+{"id": "h330", "turn": 1, "segment": 0, "labels": [], "text": "I carried the plants downstairs."}
+{"id": "h330", "turn": 2, "segment": 0, "labels": [], "text": "We were exhausted."}
+{"id": "h331", "turn": 1, "segment": 2, "labels": [], "text": "Then my boss cancelled the meeting anyway."}
+{"id": "h334", "turn": 0, "segment": 1, "labels": [], "text": "Someone stole the tools from my shed."}
+{"id": "h335", "turn": 0, "segment": 0, "labels": [["order", 4]], "text": "I keep a diary, did I tell you?"}
+{"id": "h335", "turn": 1, "segment": 0, "labels": [], "text": "Yesterday Clara visited my mother in hospital."}
+{"id": "h336", "turn": 0, "segment": 1, "labels": [], "text": "I am new in this city."}
+{"id": "h336", "turn": 1, "segment": 0, "labels": [], "text": "Last week I rent a small room near the harbour."}
+{"id": "h336", "turn": 2, "segment": 1, "labels": [["optimism", 4], ["adaptive", 4]], "text": "But I like it."}
+{"id": "h337", "turn": 1, "segment": 0, "labels": [], "text": "My brother sold the van."}
+{"id": "h337", "turn": 2, "segment": 0, "labels": [["steady", 2]], "text": "Actually, I think I was sadder."}
+{"id": "h339", "turn": 1, "segment": 0, "labels": [["steady", 2]], "text": "I was nervous before the interview."}
+{"id": "h339", "turn": 1, "segment": 1, "labels": [["inquiry", 4]], "text": "The panel asked me about my thesis."}
+{"id": "h339", "turn": 2, "segment": 0, "labels": [], "text": "I didn't get the job."}
+{"id": "h342", "turn": 0, "segment": 0, "labels": [["steady", 1]], "text": "I get nervous in hospitals."}
+{"id": "h342", "turn": 1, "segment": 0, "labels": [], "text": "Last month a nurse held my hand during the scan."}
+{"id": "h342", "turn": 1, "segment": 1, "labels": [["steady", 2]], "text": "I almost cried."}
+{"id": "h344", "turn": 0, "segment": 1, "labels": [], "text": "I broke the vase."}
+{"id": "h344", "turn": 1, "segment": 1, "labels": [], "text": "Me."}
+{"id": "h346", "turn": 1, "segment": 1, "labels": [], "text": "My tutor sent me a long email afterwards."}
+{"id": "h346", "turn": 2, "segment": 0, "labels": [["steady", 2]], "text": "I haven't opened it yet."}
+{"id": "h347", "turn": 1, "segment": 0, "labels": [], "text": "Tonight I can't sleep."}
+{"id": "h350", "turn": 1, "segment": 0, "labels": [], "text": "We never won a single match."}
+{"id": "h350", "turn": 1, "segment": 1, "labels": [], "text": "Still, Coach Bell bought us all dinner."}
+{"id": "i101", "turn": 0, "segment": 0, "labels": [], "text": "My neighbour Dana fixed the fence."}
+{"id": "i104", "turn": 0, "segment": 1, "labels": [], "text": "My partner Joaquín painted the hallway."}
+{"id": "i106", "turn": 0, "segment": 1, "labels": [], "text": "My grandmother Ines planted tomatoes behind the barn."}
+{"id": "i107", "turn": 0, "segment": 0, "labels": [], "text": "Our landlord raised the rent again."}
+{"id": "i108", "turn": 0, "segment": 1, "labels": [], "text": "The electrician replaced our fuse box."}
+{"id": "i109", "turn": 0, "segment": 0, "labels": [["mentor", 5], ["science", 5]], "text": "I teach chemistry at a night school."}
+{"id": "i110", "turn": 0, "segment": 1, "labels": [], "text": "My cousin Tariq lent me a van."}
+{"id": "i112", "turn": 0, "segment": 2, "labels": [["care", 4]], "text": "We adopted a stray cat."}
+{"id": "i116", "turn": 0, "segment": 1, "labels": [], "text": "So, my brother Felix sold his old motorbike to a student."}
+{"id": "i118", "turn": 0, "segment": 1, "labels": [], "text": "My boss Kemal calls the client every morning."}
+{"id": "i121", "turn": 0, "segment": 0, "labels": [], "text": "My nephew Bruno just won a chess tournament!"}
+{"id": "i123", "turn": 0, "segment": 0, "labels": [], "text": "Context: the auditor requested our ledgers."}
+{"id": "i124", "turn": 0, "segment": 2, "labels": [["practical", 5], ["craft", 4]], "text": "I repair old radios."}
+{"id": "i126", "turn": 0, "segment": 1, "labels": [], "text": "Our neighbour's dog dug up the tulips."}
+{"id": "i127", "turn": 0, "segment": 0, "labels": [], "text": "My aunt Odile wrote a cookbook."}
+{"id": "i130", "turn": 0, "segment": 2, "labels": [], "text": "Two students borrowed my ladder."}
+{"id": "i131", "turn": 0, "segment": 0, "labels": [], "text": "The mechanic towed my car to the garage."}
+{"id": "i134", "turn": 0, "segment": 1, "labels": [], "text": "My sister Agnes painted the garage door green last week."}
+{"id": "i135", "turn": 0, "segment": 0, "labels": [], "text": "The courier lost our package."}
+{"id": "i137", "turn": 0, "segment": 0, "labels": [], "text": "The tailor shortened my trousers."}
+{"id": "i138", "turn": 0, "segment": 2, "labels": [["helping", 4]], "text": "I walked my neighbour's dog to the park."}
+{"id": "i143", "turn": 0, "segment": 0, "labels": [], "text": "My roommate ate my leftovers again."}
+{"id": "i146", "turn": 0, "segment": 2, "labels": [], "text": "Our team lead booked a room for Friday."}
+{"id": "i149", "turn": 0, "segment": 0, "labels": [], "text": "My father drove the truck to Lisbon."}
+{"id": "2c002", "turn": 1, "segment": 0, "labels": [], "text": "My grandmother bakes bread for the whole street."}
+{"id": "2c003", "turn": 0, "segment": 0, "labels": [], "text": "Our cat chases the pigeons off the balcony."}
+{"id": "2c013", "turn": 0, "segment": 0, "labels": [], "text": "My brother fixes old radios in the garage."}
+{"id": "2c020", "turn": 0, "segment": 0, "labels": [], "text": "My uncle drives a taxi through the old town."}
+{"id": "2c035", "turn": 1, "segment": 0, "labels": [["execute", 4], ["product", 4]], "text": "Our team ships a release every Friday."}
+{"id": "2c041", "turn": 1, "segment": 0, "labels": [], "text": "My daughter sends postcards to her pen pal."}
+{"id": "2c047", "turn": 0, "segment": 0, "labels": [], "text": "My aunt grows tomatoes on the balcony."}
+{"id": "2c058", "turn": 1, "segment": 0, "labels": [], "text": "My roommate borrows my headphones."}
+{"id": "l201", "turn": 1, "segment": 0, "labels": [], "text": "Anyway, my brother rebuilt the old tractor engine over the winter."}
+{"id": "l204", "turn": 1, "segment": 0, "labels": [], "text": "My grandmother grew tomatoes behind the church."}
+{"id": "l206", "turn": 1, "segment": 0, "labels": [], "text": "My manager rejected my holiday request again."}
+{"id": "l211", "turn": 1, "segment": 0, "labels": [], "text": "So last night our cat dragged a whole sausage off the counter."}
+{"id": "l211", "turn": 1, "segment": 1, "labels": [], "text": "My daughter chased her through the garden."}
+{"id": "l216", "turn": 1, "segment": 0, "labels": [], "text": "My uncle has a shop for bicycles in Porto."}
+{"id": "l218", "turn": 1, "segment": 0, "labels": [], "text": "Jonas borrowed my ladder in June."}
+{"id": "l223", "turn": 1, "segment": 1, "labels": [], "text": "My son built a raft from old pallets."}
+{"id": "l227", "turn": 1, "segment": 0, "labels": [], "text": "Our landlord raised the rent in January."}
+{"id": "l227", "turn": 1, "segment": 1, "labels": [], "text": "So we moved to a smaller flat near the station."}
+{"id": "l232", "turn": 1, "segment": 0, "labels": [], "text": "Well, my sister lent {A} her car,"}
+{"id": "l243", "turn": 1, "segment": 0, "labels": [], "text": "My dad repaired the church clock."}
+{"id": "l247", "turn": 1, "segment": 0, "labels": [], "text": "My cousin married a pilot from Lisbon."}
+{"id": "l254", "turn": 1, "segment": 0, "labels": [], "text": "My landlady painted the hallway green."}
+{"id": "l258", "turn": 1, "segment": 0, "labels": [["operations", 4], ["team", 4]], "text": "Our team migrated the billing service last week."}
+{"id": "l260", "turn": 1, "segment": 0, "labels": [], "text": "My grandfather carved a chess set for {B}."}
