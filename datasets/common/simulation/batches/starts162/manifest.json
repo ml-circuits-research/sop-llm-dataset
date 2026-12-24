@@ -4,6 +4,18 @@
  "writer": "claude-opus agents",
  "source": "fictional",
  "files": {
+  "authored/conv-2a.jsonl": {
+   "sha256": "fccadcadf92ab717006016fc034eca2e0a51925d898500dd741a1c5f82eeecc2",
+   "rows": 130
+  },
+  "authored/conv-2b.jsonl": {
+   "sha256": "69cfdae764816fbab6abb9ee412bfaf4a7d31022f7ea76b8e953888e2912c21e",
+   "rows": 80
+  },
+  "authored/conv-2c.jsonl": {
+   "sha256": "891ea9d77b4acc4230ffa46ebc37ada7c06fd372aa114ca33e557a05972e3e5c",
+   "rows": 77
+  },
   "authored/conv-a.jsonl": {
    "sha256": "39421027c3f7c1bd4f5c55df51dc7a6c7a2d3a25e2339658ba494ebe7ac8ced3",
    "rows": 600

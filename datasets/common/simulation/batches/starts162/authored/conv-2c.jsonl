@@ -1,0 +1,77 @@
+{"id":"2c002","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Auto-draw on, please.","do":[["discussion","on"]]}],[{"text":"My grandmother bakes bread for the whole street.","do":[["sketch","My grandmother"]]}]]}
+{"id":"2c003","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Our cat chases the pigeons off the balcony.","do":[["sketch","Our cat"]]}],[{"text":"Stop drawing what I tell you, I just want to talk for a bit.","do":[["discussion","off"]]}]]}
+{"id":"2c004","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say from now on.","do":[["discussion","on"]]}]]}
+{"id":"2c005","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Autodraw off.","do":[["discussion","off"]]}]]}
+{"id":"2c006","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Could you enable auto-draw for me?","do":[["discussion","on"]]}]]}
+{"id":"2c007","kind":"auto","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make {A} red.","do":[["colour","A","red"]]}],[{"text":"And please don't turn my chatter into diagrams.","do":[["discussion","off"]]}]]}
+{"id":"2c008","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Go ahead and sketch what I tell you again.","do":[["discussion","on"]]}],[{"text":"Ines rents a bike from the station.","do":[["sketch","Ines"]]}]]}
+{"id":"2c009","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Please uncheck the auto-draw box.","do":[["discussion","off"]]}]]}
+{"id":"2c010","kind":"auto","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Add {B} next to {A} ","do":[["node","B"]]},{"text":"and link them.","do":[["arrow","A","B"]]}],[{"text":"Switch automatic drawing back on.","do":[["discussion","on"]]}]]}
+{"id":"2c011","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hold on, pause the sketching for a moment.","do":[["discussion","off"]]}]]}
+{"id":"2c012","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"You can draw my stories again.","do":[["discussion","on"]]}]]}
+{"id":"2c013","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"My brother fixes old radios in the garage.","do":[["sketch","My brother"]]}],[{"text":"ok auto draw off now","do":[["discussion","off"]]}]]}
+{"id":"2c014","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Auto-Draw: on.","do":[["discussion","on"]]}]]}
+{"id":"2c015","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Don't sketch anything I say for a while.","do":[["discussion","off"]]}],[{"text":"The baker delivers rolls to the hotel.","do":[["sketch","The baker"]]}]]}
+{"id":"2c016","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Resume sketching.","do":[["discussion","on"]]}]]}
+{"id":"2c017","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Disable auto-draw, it is getting messy.","do":[["discussion","off"]]}]]}
+{"id":"2c018","kind":"auto","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Turn automatic drawing on again.","do":[["discussion","on"]]}],[{"text":"Paint {B} green.","do":[["colour","B","green"]]}]]}
+{"id":"2c019","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Quit drawing while I talk, please.","do":[["discussion","off"]]}]]}
+{"id":"2c020","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"My uncle drives a taxi through the old town.","do":[["sketch","My uncle"]]}],[{"text":"Draw what I tell you again, please.","do":[["discussion","on"]]}]]}
+{"id":"2c022","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Check auto-draw again.","do":[["discussion","on"]]}]]}
+{"id":"2c023","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"No more diagrams out of my rambling, thanks.","do":[["discussion","off"]]}]]}
+{"id":"2c024","kind":"auto","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make {C} a diamond.","do":[["shape","C","diamond"]]}],[{"text":"Now draw what I say again.","do":[["discussion","on"]]}]]}
+{"id":"2c025","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Auto-draw off. Seriously, right now.","do":[["discussion","off"]]}]]}
+{"id":"2c026","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Please tick the auto-draw box.","do":[["discussion","on"]]}],[{"text":"Sara teaches chess to the kids at the library.","do":[["sketch","Sara"]]}]]}
+{"id":"2c027","kind":"auto","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Halt the story drawing.","do":[["discussion","off"]]}],[{"text":"Add {B} below {A}.","do":[["node","B"]]}]]}
+{"id":"2c028","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make diagrams from my text again.","do":[["discussion","on"]]}]]}
+{"id":"2c029","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"The landlord raised the rent.","do":[["sketch","The landlord"]]}],[{"text":"Hmm, auto draw is catching too much. Switch it off.","do":[["discussion","off"]]}]]}
+{"id":"2c030","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Switch on autodraw.","do":[["discussion","on"]]}]]}
+{"id":"2c031","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I only want to chat now, stop drawing.","do":[["discussion","off"]]}]]}
+{"id":"2c032","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Go on drawing what I tell you.","do":[["discussion","on"]]}],[{"text":"The river feeds the mill.","do":[["sketch","The river"]]}]]}
+{"id":"2c033","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Mute the auto-draw thing for a minute.","do":[["discussion","off"]]}]]}
+{"id":"2c034","kind":"auto","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Delete {A}.","do":[["delete","A"]]}],[{"text":"Auto draw back on.","do":[["discussion","on"]]}]]}
+{"id":"2c035","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Never mind the pictures, cease drawing for now.","do":[["discussion","off"]]}],[{"text":"Our team ships a release every Friday.","do":[["sketch","Our team"]]}]]}
+{"id":"2c036","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Pick up the sketching again where you left it.","do":[["discussion","on"]]}]]}
+{"id":"2c037","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I'd like automatic drawing deactivated, if that's possible.","do":[["discussion","off"]]}]]}
+{"id":"2c038","kind":"auto","board":{"nodes":["A","B"],"edges":[["B","A"]]},"turns":[[{"text":"Enable the Auto-Draw box.","do":[["discussion","on"]]}],[{"text":"Oh, and make {A} bigger.","do":[["grow","A"]]}]]}
+{"id":"2c039","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Keep the diagram as it is while I talk; no drawing.","do":[["discussion","off"]]}]]}
+{"id":"2c040","kind":"auto","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Link {A} to {B}.","do":[["node","B"],["arrow","A","B"]]}],[{"text":"Alright, sketch along as I speak.","do":[["discussion","on"]]}]]}
+{"id":"2c041","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Auto-draw: disable.","do":[["discussion","off"]]}],[{"text":"My daughter sends postcards to her pen pal.","do":[["sketch","My daughter"]]}]]}
+{"id":"2c042","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Auto draw, please.","do":[["discussion","on"]]}]]}
+{"id":"2c043","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Without drawing, please, I'll just think aloud for a while.","do":[["discussion","off"]]}]]}
+{"id":"2c044","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Mario sells olives at the harbour.","do":[["sketch","Mario"]]}],[{"text":"Start turning what I say into pictures again.","do":[["discussion","on"]]}]]}
+{"id":"2c045","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Uncheck autodraw.","do":[["discussion","off"]]}]]}
+{"id":"2c046","kind":"auto","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make {B} a circle.","do":[["shape","B","circle"]]}],[{"text":"And auto-draw on again.","do":[["discussion","on"]]}]]}
+{"id":"2c047","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"My aunt grows tomatoes on the balcony.","do":[["sketch","My aunt"]]}],[{"text":"End the sketching here, thanks.","do":[["discussion","off"]]}]]}
+{"id":"2c048","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw my story as I tell it.","do":[["discussion","on"]]}]]}
+{"id":"2c049","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can we have auto-draw turned off for a bit?","do":[["discussion","off"]]}]]}
+{"id":"2c050","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Automatic drawing on.","do":[["discussion","on"]]}],[{"text":"The council closed the old bridge.","do":[["sketch","The council"]]}]]}
+{"id":"2c051","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Stop making diagrams from what I type.","do":[["discussion","off"]]}]]}
+{"id":"2c052","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"You may sketch my words again.","do":[["discussion","on"]]}]]}
+{"id":"2c053","kind":"auto","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make {A} purple.","do":[["colour","A","purple"]]}],[{"text":"Turn the auto draw box off please.","do":[["discussion","off"]]}]]}
+{"id":"2c054","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Reactivate auto-draw.","do":[["discussion","on"]]}]]}
+{"id":"2c055","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Pause the drawing of my story.","do":[["discussion","off"]]}]]}
+{"id":"2c056","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Add {A}.","do":[["node","A"]]}],[{"text":"Then carry on illustrating what I tell you.","do":[["discussion","on"]]}]]}
+{"id":"2c057","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Auto-draw? Off, please.","do":[["discussion","off"]]}]]}
+{"id":"2c058","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Autodraw back on, thx.","do":[["discussion","on"]]}],[{"text":"My roommate borrows my headphones.","do":[["sketch","My roommate"]]}]]}
+{"id":"2c059","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"don't draw what i tell you, only when i ask","do":[["discussion","off"]]}]]}
+{"id":"2c060","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Please illustrate what I say again.","do":[["discussion","on"]]}]]}
+{"id":"2c061","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Lena walks the dog to the park.","do":[["sketch","Lena"]]}],[{"text":"Disable automatic drawing.","do":[["discussion","off"]]}]]}
+{"id":"2c062","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Turn auto-draw on.","do":[["discussion","on"]]}]]}
+{"id":"2c063","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"No diagrams from my talk any more, okay?","do":[["discussion","off"]]}]]}
+{"id":"2c065","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Switch off the auto-draw box.","do":[["discussion","off"]]}]]}
+{"id":"2c066","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can auto draw be on again?","do":[["discussion","on"]]}]]}
+{"id":"2c067","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Deactivate the story sketching.","do":[["discussion","off"]]}]]}
+{"id":"2c068","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Sketch what I say.","do":[["discussion","on"]]}]]}
+{"id":"2c069","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"auto draw off pls","do":[["discussion","off"]]}]]}
+{"id":"2c070","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put automatic drawing back on, please.","do":[["discussion","on"]]}]]}
+{"id":"2c071","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Enough pictures. Halt the drawing of what I say.","do":[["discussion","off"]]}]]}
+{"id":"2c072","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Go ahead and diagram my words again.","do":[["discussion","on"]]}]]}
+{"id":"2c073","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I want the Auto-Draw box unchecked.","do":[["discussion","off"]]}]]}
+{"id":"2c074","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Activate auto-draw.","do":[["discussion","on"]]}]]}
+{"id":"2c075","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"From here on, never turn my talk into diagrams.","do":[["discussion","off"]]}]]}
+{"id":"2c076","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Turn my talk into diagrams again.","do":[["discussion","on"]]}]]}
+{"id":"2c077","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Auto-draw, turn yourself off.","do":[["discussion","off"]]}]]}
+{"id":"2c078","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Tick auto-draw.","do":[["discussion","on"]]}]]}
+{"id":"2c079","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Cease sketching my words.","do":[["discussion","off"]]}]]}
+{"id":"2c080","kind":"auto","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let the sketching continue.","do":[["discussion","on"]]}]]}

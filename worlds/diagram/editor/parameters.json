@@ -73,7 +73,7 @@
   "copula": ["am", "'m", "’m", "is", "'s", "’s", "are", "'re", "’re", "was", "were", "be", "been", "being"],
   "subordinator": ["while", "when", "because", "if", "although", "though", "since", "until", "after", "before", "as", "that", "so", "than", "whether", "unless", "once", "where"],
   "possessive": ["'s", "’s"],
-  "discussionOff": ["stop", "off", "pause", "quit", "cease", "disable", "halt", "end", "mute"],
+  "discussionOff": ["stop", "off", "pause", "quit", "cease", "disable", "disabled", "halt", "end", "mute", "no", "uncheck", "unchecked", "untick", "unticked", "deactivate", "deactivated", "suspend", "cancel"],
   "rangeWord": ["to", "through", "thru", "until", "till", "-", "–", "..", "...", "…"],
   "rangeOnly": ["through", "thru"],
   "seriesStem": "L",
