@@ -57,6 +57,7 @@
   "stayWord": ["stay", "stays", "remain", "remains"],
   "againWord": ["second", "another", "more", "extra", "additional"],
   "speaker": ["you", "we", "i"],
+  "clearWord": ["clear", "wipe", "empty", "erase", "blank", "reset", "restart", "scratch", "fresh", "replace", "over", "off"],
   "rangeWord": ["to", "through", "thru", "until", "till", "-", "–", "..", "...", "…"],
   "rangeOnly": ["through", "thru"],
   "seriesStem": "L",
