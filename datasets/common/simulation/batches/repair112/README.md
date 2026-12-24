@@ -55,7 +55,7 @@ These rows get the format of this folder when all packs are rebuilt for the next
 | `converted/conversationPlans38-neutral.jsonl.gz` | 1,720 | `conversationPlans38/neutral` | 1,720 |
 | `converted/conversationPlans38-observe.jsonl.gz` | 1,989 | `conversationPlans38/observeFast` | 1,989 |
 | `converted/conversationPlans38-refusal.jsonl.gz` | 432 | `conversationPlans38/refusal` | 432 |
-| `converted/conversationPlans38-returns.jsonl.gz` | 1,588 | not a pack of the page model | 746 |
+| `converted/conversationPlans38-returns.jsonl.gz` | 1,588 | not a pack of the page model | 1,588 |
 | `converted/conversationPlans38-supplement.jsonl.gz` | 140 | `conversationPlans38/supplement` | 140 |
 | `converted/factsPlans38.jsonl.gz` | 328 | `trunk59/s1/mass38-factsPlans38` | 328 |
 | `converted/interrupted39.jsonl.gz` | 4,270 | `interrupted39` | 4,270 |
@@ -64,7 +64,7 @@ These rows get the format of this folder when all packs are rebuilt for the next
 | `converted/response48-neutral.jsonl.gz` | 534 | `live50/neutral` | 534 |
 | `converted/response48-refusal.jsonl.gz` | 539 | `live50/refusal` | 539 |
 
-19,711 rows in 17 files, converted on 24 December 2026. The rows of `interrupted39` are put together from the recorded conversations by the assignment file of that batch, as its own pipeline did. Of `conversationPlans38-returns`, 842 rows do not replay: the order of the questions of those conversations was fixed by a table this conversion does not read yet.
+19,711 rows in 17 files, converted on 24 December 2026. The rows of `interrupted39` are put together from the recorded conversations by the assignment file of that batch, as its own pipeline did. The rows of `conversationPlans38-returns` carry the order of the questions of their conversation, which a table fixed.
 
 Not converted yet: `exchanges-v1` (9,150) and the drawing packs by name and rename (2,755).
 
