@@ -646,3 +646,83 @@
 {"id":"g0646","kind":"gesture-label","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["B","D"],["D","E"]]},"turns":[[{"text":"Label the arrow from {A} to {B} as {F}.","do":[["label","A","B","F"]]}]]}
 {"id":"g0647","kind":"gesture-label","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","B"],["C","D"],["A","E"],["E","G"]]},"turns":[[{"text":"Label the arrow from {A} to {E} as {H}.","do":[["label","A","E","H"]]}]]}
 {"id":"g0648","kind":"gesture-label","writer":"page","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["C","D"]]},"turns":[[{"text":"Label the arrow from {C} to {D} as {E}.","do":[["label","C","D","E"]]}]]}
+{"id":"g0649","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0650","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["A","D"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0651","kind":"gesture-links","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0652","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","D"],["D","E"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0653","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["B","C"],["C","D"],["C","E"],["B","G"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0654","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","B"],["C","D"],["C","E"],["E","F"],["C","G"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0655","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"],["C","D"],["B","E"],["B","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0656","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","C"],["C","D"],["C","E"],["A","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0657","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["A","D"],["D","E"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0658","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["B","C"],["C","D"],["D","E"],["C","G"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0659","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","C"],["A","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0660","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","B"],["A","C"],["B","D"],["E","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0661","kind":"gesture-links","writer":"page","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0662","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0663","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","C"],["A","D"],["C","E"],["C","G"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0664","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["B","D"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0665","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","B"],["A","C"],["A","D"],["B","E"],["A","G"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0666","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["C","E"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0667","kind":"gesture-links","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0668","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["A","D"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0669","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["C","D"],["D","E"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0670","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","D"],["D","E"],["A","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0671","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","D"],["B","E"],["A","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0672","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0673","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["A","E"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0674","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","D"],["C","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0675","kind":"gesture-links","writer":"page","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0676","kind":"gesture-links","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0677","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","C"],["B","E"],["D","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0678","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","C"],["B","E"],["B","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0679","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0680","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"],["B","D"],["C","E"],["D","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0681","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0682","kind":"gesture-links","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0683","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0684","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0685","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["B","C"],["B","D"],["B","E"],["B","F"],["C","G"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0686","kind":"gesture-links","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0687","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","C"],["B","D"],["A","E"],["B","F"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0688","kind":"gesture-links","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["B","C"],["C","E"]]},"turns":[[{"text":"Connect all the nodes.","do":[["links"]]}]]}
+{"id":"g0689","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0690","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"],["B","D"],["C","E"],["C","F"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0691","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0692","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0693","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0694","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D"],"edges":[["C","D"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0695","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0696","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["B","C"],["A","E"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0697","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0698","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["A","D"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0699","kind":"gesture-discussion","writer":"page","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0700","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"],["C","D"],["B","E"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0701","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0702","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0703","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","C"],["B","D"],["C","F"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0704","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["A","D"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0705","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0706","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0707","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","E"],["D","F"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0708","kind":"gesture-discussion","writer":"page","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0709","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0710","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0711","kind":"gesture-discussion","writer":"page","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0712","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["C","E"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0713","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0714","kind":"gesture-discussion","writer":"page","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0715","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["D","E"],["A","F"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0716","kind":"gesture-discussion","writer":"page","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0717","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0718","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0719","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0720","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0721","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0722","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["D","E"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0723","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0724","kind":"gesture-discussion","writer":"page","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0725","kind":"gesture-discussion","writer":"page","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0726","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D"],"edges":[["A","C"],["C","D"]]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
+{"id":"g0727","kind":"gesture-discussion","writer":"page","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","C"],["A","F"]]},"turns":[[{"text":"Draw what I say.","do":[["discussion","on"]]}]]}
+{"id":"g0728","kind":"gesture-discussion","writer":"page","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}]]}
