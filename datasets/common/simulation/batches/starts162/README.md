@@ -8,7 +8,8 @@ Training only. Fictional requests written by Claude Opus agents for the wireVSS 
 | `authored/conv-a.jsonl`, `conv-b`, `conv-c` | Conversations of 1 to 4 messages, drawing mixed with editing | 1,560 |
 | `authored/conv-d.jsonl` | Arrows typed on a keyboard, `->` `-->` `=>` `<-` and others | 350 |
 | `authored/conv-e.jsonl` | The same edit with existing, partly existing and new names. Complete lists. | 350 |
-| `authored/conv-g.jsonl` | A node referred to without its name: it, both, the first and the last, the other one, the new one, a node described through an arrow, there. Written by an Opus agent on 23 December. Not yet in a fit. | 300 |
+| `authored/conv-g.jsonl` | A node referred to without its name: it, both, the first and the last, the other one, the new one, a node described through an arrow, there. Written by an Opus agent on 23 December. In the fits of 24 December. | 300 |
+| `authored/conv-k.jsonl` | Six kinds of request the fits of 24 December failed on, 60 each: talk about a node that asks for nothing (`remark`); arrows typed with signs that point left (`leftarrow`); names listed one on a line (`lines`); several arrows said with one phrase such as "an arrow to each" or "fed by" (`each`); ordinary nouns that are no elements next to the names (`ordinary`); two names joined by a word of place or path (`beside`). Written by Claude Opus 5.5 on 24 December from a description of each kind, without sight of any evaluation case. Not yet in a fit. | 360 |
 | `names.jsonl` | The names put in place of the letters | 230 families |
 | `episodes/round3-*.jsonl.gz` | The rows of round three: reading, board, calls, result. Files d and e came later and are not in it. | 28,415 |
 | `BRIEF.md` | What the writers were told, and the meaning of each operation | |
