@@ -64,6 +64,8 @@
   "leaveWord": ["keep", "keeps", "leave", "leaves", "spare", "preserve", "retain", "skip"],
   "universal": ["all", "every", "each", "everything", "everyone", "everybody", "whole", "entire"],
   "wantVerb": ["need", "needs", "needed", "want", "wants", "wanted", "require", "requires", "use", "uses", "like", "likes", "have", "has", "got", "see", "care"],
+  "negativePronoun": ["nothing", "none", "nobody", "no one", "neither"],
+  "elided": ["do", "does", "did"],
   "arrowStem": "E",
   "speakerName": "Me",
   "firstPerson": ["i", "me", "we", "us", "myself", "ourselves"],
