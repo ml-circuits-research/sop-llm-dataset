@@ -32,6 +32,7 @@
   "nameOrder": ["first", "second", "third", "last", "next", "other", "another", "only", "each", "every", "all", "namely",
     "one", "two", "three", "four", "same", "suppose", "afterwards", "someone", "whatever", "mark"],
   "nodeWord": ["box", "boxes", "node", "nodes", "arrow", "arrows"],
+  "nodeNoun": ["box", "boxes", "node", "nodes"],
   "nameJoin": ["of", "for", "in", "at", "on", "near", "from", "by", "before", "after", "with", "the"],
   "nameOpen": ["to", "as", "called", "named", "titled", "labelled", "labeled", "read", "reads", "say", "says", "into", "become", "becomes", "name", "label", "node", "box"],
   "nameBoundary": [
