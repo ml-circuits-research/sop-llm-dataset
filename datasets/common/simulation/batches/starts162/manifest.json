@@ -111,6 +111,14 @@
   "names.jsonl": {
    "sha256": "4c3a539d6b97ecf4c9d6c216afb1f882fe2b7202f3f06c0c1e3e9b8ec83aa682",
    "rows": 230
+  },
+  "authored/conv-o.jsonl": {
+   "sha256": "8e279a014a1c92b6ecc854c69af483240ef55c5dac3170ab1f70225173fc61d5",
+   "rows": 357
+  },
+  "authored/gestures.jsonl": {
+   "sha256": "ff16d41e07b4358e7ccab5979e7f9fccdc2c8fde92bc4456881b3edf30e12e10",
+   "rows": 648
   }
  }
 }
