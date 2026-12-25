@@ -1,0 +1,78 @@
+{"id":"4h001","kind":"arrange","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Line them up in a row.","do":[["layout","row"]]}]]}
+{"id":"4h002","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Grid, please.","do":[["layout","grid"]]}]]}
+{"id":"4h003","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["A","D"],["A","E"]]},"turns":[[{"text":"Arrange everything around {A} as a hub.","do":[["layout","hub"]]}]]}
+{"id":"4h004","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","C"],["B","D"],["B","E"],["C","F"]]},"turns":[[{"text":"Top to bottom as a tree, thanks.","do":[["layout","tree"]]}]]}
+{"id":"4h006","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Put the lot in a ring.","do":[["layout","ring"]]}]]}
+{"id":"4h007","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Left to right as a flow, ","do":[["layout","flow"]]},{"text":"then make {D} gold.","do":[["colour","D","gold"]]}]]}
+{"id":"4h008","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Stack all of it in one column.","do":[["layout","column"]]}]]}
+{"id":"4h009","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Shape it as a pentagon.","do":[["layout","pentagon"]]}]]}
+{"id":"4h010","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Spread the nodes out in a hexagon.","do":[["layout","hexagon"]]}]]}
+{"id":"4h011","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Octagon layout for the whole thing.","do":[["layout","octagon"]]}]]}
+{"id":"4h012","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Tidy it into an oval.","do":[["layout","oval"]]}]]}
+{"id":"4h013","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Could you place everything in a heart shape?","do":[["layout","heart"]]}]]}
+{"id":"4h014","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[["A","B"],["E","F"]]},"turns":[[{"text":"Lay all of them out as a figure eight.","do":[["layout","eight"]]}]]}
+{"id":"4h015","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Bend the whole drawing into an arc.","do":[["layout","arc"]]}]]}
+{"id":"4h016","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"All nodes in a horseshoe, please.","do":[["layout","horseshoe"]]}]]}
+{"id":"4h017","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Arrange it all as a vee.","do":[["layout","vee"]]}]]}
+{"id":"4h018","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[]},"turns":[[{"text":"Set the nodes along a wave.","do":[["layout","wave"]]}]]}
+{"id":"4h019","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[["A","B"]]},"turns":[[{"text":"Spiral them out from the middle.","do":[["layout","spiral"]]}]]}
+{"id":"4h020","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Zigzag the whole thing.","do":[["layout","zigzag"]]}]]}
+{"id":"4h021","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["B","C"],["C","D"],["D","E"]]},"turns":[[{"text":"Arrange it as stairs going down to the right.","do":[["layout","stairs"]]}]]}
+{"id":"4h022","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"All of it on a diagonal, corner to corner.","do":[["layout","diagonal"]]}]]}
+{"id":"4h023","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Snake them across the page.","do":[["layout","snake"]]}]]}
+{"id":"4h024","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["C","D"],["E","F"]]},"turns":[[{"text":"Order the nodes as a ladder.","do":[["layout","ladder"]]}]]}
+{"id":"4h025","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[]},"turns":[[{"text":"Pack everything into a honeycomb.","do":[["layout","honeycomb"]]}]]}
+{"id":"4h026","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Build a pyramid out of all the nodes.","do":[["layout","pyramid"]]}]]}
+{"id":"4h027","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","D"],["B","D"],["C","D"],["D","E"],["E","F"]]},"turns":[[{"text":"Organise the drawing as a funnel.","do":[["layout","funnel"]]}]]}
+{"id":"4h028","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["A","D"],["A","E"]]},"turns":[[{"text":"Cross shape, {A} in the centre.","do":[["layout","cross"]]}]]}
+{"id":"4h029","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Lay everything out as a fan.","do":[["layout","fan"]]}]]}
+{"id":"4h030","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"I'd like the whole drawing as a sunflower.","do":[["layout","sunflower"]]}]]}
+{"id":"4h031","kind":"arrange","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Three nodes, three corners: make a triangle of them.","do":[["layout","triangle"]]}]]}
+{"id":"4h032","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["B","D"],["C","D"]]},"turns":[[{"text":"Diamond formation for all four.","do":[["layout","diamond"]]}]]}
+{"id":"4h033","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Everything in one row, left to right.","do":[["layout","row"]]}],[{"text":"Connect them all.","do":[["links"]]}]]}
+{"id":"4h034","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Grid it. ","do":[["layout","grid"]]},{"text":"Then link everything together.","do":[["links"]]}]]}
+{"id":"4h035","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Place them in a ring, ","do":[["layout","ring"]]},{"text":"then join them round the ring.","do":[["links","ring"]]}]]}
+{"id":"4h036","kind":"arrange","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make 6 nodes.","do":[["count",6]]}],[{"text":"Hexagon, please.","do":[["layout","hexagon"]]}]]}
+{"id":"4h037","kind":"arrange","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Add Step 1 to Step 5.","do":[["series","Step ",1,5]]}],[{"text":"Stack them as stairs.","do":[["layout","stairs"]]}]]}
+{"id":"4h038","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["C","D"]]},"turns":[[{"text":"Arrange as a tree. ","do":[["layout","tree"]]},{"text":"Make {A} a hexagon.","do":[["shape","A","hexagon"]]}]]}
+{"id":"4h039","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Lay it out in a column.","do":[["layout","column"]]}],[{"text":"No, a row works better.","do":[["layout","row"]]}]]}
+{"id":"4h040","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Square layout, ","do":[["layout","square"]]},{"text":"and {C} red.","do":[["colour","C","red"]]}]]}
+{"id":"4h041","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","B"],["A","C"],["A","D"],["A","E"],["A","F"],["A","G"]]},"turns":[[{"text":"Hub and spoke around {A}; ","do":[["layout","hub"]]},{"text":"paint {A} purple.","do":[["colour","A","purple"]]}]]}
+{"id":"4h042","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Wrap them in a circle, I mean a ring.","do":[["layout","ring"]]}]]}
+{"id":"4h043","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Spread everything as a wave.","do":[["layout","wave"]]}],[{"text":"Hm, try spiral instead.","do":[["layout","spiral"]]}]]}
+{"id":"4h044","kind":"arrange","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Triangle, ","do":[["layout","triangle"]]},{"text":"then connect the lot.","do":[["links"]]}]]}
+{"id":"4h045","kind":"arrange","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create N1 through N8.","do":[["series","N",1,8]]}],[{"text":"Put them in an octagon ","do":[["layout","octagon"]]},{"text":"and link them up.","do":[["links"]]}]]}
+{"id":"4h046","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Pentagon, ","do":[["layout","pentagon"]]},{"text":"and turn {E} into a database.","do":[["shape","E","database"]]}]]}
+{"id":"4h047","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Flow, left to right.","do":[["layout","flow"]]}],[{"text":"Make {B} bigger.","do":[["grow","B"]]}]]}
+{"id":"4h048","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Lay out as a pyramid.","do":[["layout","pyramid"]]}],[{"text":"{A} in green, please.","do":[["colour","A","green"]]}]]}
+{"id":"4h049","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Wire everything together in order, ","do":[["links"]]},{"text":"then arrange it as a snake.","do":[["layout","snake"]]}]]}
+{"id":"4h050","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Honeycomb layout.","do":[["layout","honeycomb"]]}],[{"text":"Actually, grid.","do":[["layout","grid"]]}]]}
+{"id":"4h051","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Arc them, ","do":[["layout","arc"]]},{"text":"then {C} as a circle.","do":[["shape","C","circle"]]}]]}
+{"id":"4h052","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[]},"turns":[[{"text":"Put all seven nodes in a fan.","do":[["layout","fan"]]}],[{"text":"Join them up in the fan shape.","do":[["links","fan"]]}]]}
+{"id":"4h053","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Order them in a diamond ","do":[["layout","diamond"]]},{"text":"and connect them all around the diamond.","do":[["links","diamond"]]}]]}
+{"id":"4h054","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Cross layout.","do":[["layout","cross"]]}],[{"text":"{A} orange.","do":[["colour","A","orange"]]}]]}
+{"id":"4h055","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["D","E"]]},"turns":[[{"text":"Zigzag, ","do":[["layout","zigzag"]]},{"text":"then shrink {F}.","do":[["shrink","F"]]}]]}
+{"id":"4h056","kind":"arrange","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Vee for these three, ","do":[["layout","vee"]]},{"text":"and {B} as a diamond.","do":[["shape","B","diamond"]]}]]}
+{"id":"4h058","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Heart, ","do":[["layout","heart"]]},{"text":"and colour {A} pink.","do":[["colour","A","pink"]]}]]}
+{"id":"4h059","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[["A","B"],["B","C"],["C","D"],["D","E"],["E","F"],["F","G"],["G","H"],["H","A"]]},"turns":[[{"text":"Ring layout please. ","do":[["layout","ring"]]},{"text":"Then teal for {H}.","do":[["colour","H","teal"]]}]]}
+{"id":"4h060","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Make the drawing an eight.","do":[["layout","eight"]]}],[{"text":"Then link them along the eight.","do":[["links","eight"]]}]]}
+{"id":"4h061","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Layout: column.","do":[["layout","column"]]}]]}
+{"id":"4h062","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Everything into a horseshoe, open side up.","do":[["layout","horseshoe"]]}]]}
+{"id":"4h063","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["A","C"],["B","D"],["C","E"],["C","F"]]},"turns":[[{"text":"Can you tidy this up as a tree, root at top?","do":[["layout","tree"]]}]]}
+{"id":"4h064","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[]},"turns":[[{"text":"Seven nodes, so go for a honeycomb.","do":[["layout","honeycomb"]]}]]}
+{"id":"4h065","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Ladder, two by two.","do":[["layout","ladder"]]}]]}
+{"id":"4h066","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["B","C"],["C","D"],["D","E"]]},"turns":[[{"text":"Straight row, nothing fancy.","do":[["layout","row"]]}]]}
+{"id":"4h067","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"- tidy\n- grid","do":[["layout","grid"]]}]]}
+{"id":"4h068","kind":"arrange","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put the three of them on a diagonal.","do":[["layout","diagonal"]]}]]}
+{"id":"4h069","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[["A","E"]]},"turns":[[{"text":"Oval, please, the whole board.","do":[["layout","oval"]]}]]}
+{"id":"4h070","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["A","C"],["B","D"],["C","D"],["D","E"]]},"turns":[[{"text":"Arrange them as a flow following the arrows.","do":[["layout","flow"]]}]]}
+{"id":"4h071","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Could the whole diagram go into a hexagon?","do":[["layout","hexagon"]]}]]}
+{"id":"4h072","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","B"]]},"turns":[[{"text":"Stack everything vertically, one column.","do":[["layout","column"]]}]]}
+{"id":"4h073","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Give me a square.","do":[["layout","square"]]}]]}
+{"id":"4h074","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Wave them across the page.","do":[["layout","wave"]]}]]}
+{"id":"4h075","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Ring, please — whole drawing.","do":[["layout","ring"]]}]]}
+{"id":"4h076","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Set out all eight as a pyramid.","do":[["layout","pyramid"]]}]]}
+{"id":"4h077","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Stairs going up, all nodes.","do":[["layout","stairs"]]}]]}
+{"id":"4h078","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Brief: put everything in a zigzag, ta.","do":[["layout","zigzag"]]}]]}
+{"id":"4h079","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[["A","B"],["A","C"],["B","D"],["B","E"],["C","F"],["C","G"]]},"turns":[[{"text":"Lay it out as a tree from {A} downward.","do":[["layout","tree"]]}]]}
+{"id":"4h080","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Arrange them in a cross.","do":[["layout","cross"]]}]]}
