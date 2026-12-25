@@ -95,3 +95,7 @@ Two calls; the full text given to each is in `briefs/` (`round9-*`): two files o
 ## Kinds added on 25 December, tenth round
 
 Thirty calls; the full text given to each is in `briefs/` (`round10-*`): the paragraph of an earlier kind (plain, refer, follow, every, arrange, mix, list, look, change, arrowwork, numbers, build, wish, graph, other, ordinal, several) and 36 real requests to assistants as models of voice.
+
+## Kinds added on 25 December, eleventh round
+
+Thirty calls; the full text given to each is in `briefs/` (`round11-*`): as the tenth round, with other voice lines and the kinds refer, other, ordinal, both, new, several, follow, look, some, change, list, boxtalk, remark, mix, graph, wish, arrowwork, kinds.
