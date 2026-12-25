@@ -1,0 +1,68 @@
+{"id":"5f001","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Do not delete {A}.","do":[]}]]}
+{"id":"5f002","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Delete {A}.","do":[["delete","A"]]}]]}
+{"id":"5f003","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Colour {A} red ","do":[["colour","A","red"]]},{"text":"but leave {B} alone.","do":[]}]]}
+{"id":"5f004","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Colour {A} red ","do":[["colour","A","red"]]},{"text":"and {B} too.","do":[["colour","B","red"]]}]]}
+{"id":"5f005","kind":"not","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{A} blue, ","do":[["colour","A","blue"]]},{"text":"not {B}.","do":[]}]]}
+{"id":"5f006","kind":"not","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{A} blue, ","do":[["colour","A","blue"]]},{"text":"{B} purple.","do":[["colour","B","purple"]]}]]}
+{"id":"5f007","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Remove {B} instead of {A}.","do":[["delete","B"]]}]]}
+{"id":"5f009","kind":"not","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Link {A} to {B} ","do":[["arrow","A","B"]]},{"text":"but not to {C}.","do":[]}]]}
+{"id":"5f011","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Only {A} gets bigger.","do":[["grow","A"]]}]]}
+{"id":"5f012","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"{A} and {C} get bigger.","do":[["grow","A"],["grow","C"]]}]]}
+{"id":"5f013","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"{C} is no longer needed.","do":[["delete","C"]]}]]}
+{"id":"5f014","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"Do not touch {C} any more.","do":[]}]]}
+{"id":"5f015","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Delete {A} ","do":[["delete","A"]]},{"text":"and {B}, no wait, keep {B}.","do":[]}]]}
+{"id":"5f016","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Delete {A} ","do":[["delete","A"]]},{"text":"and {B}, no need to keep {B}.","do":[["delete","B"]]}]]}
+{"id":"5f017","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Turn {C} into a circle rather than {A}.","do":[["shape","C","circle"]]}]]}
+{"id":"5f018","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Turn {C} into a circle, ","do":[["shape","C","circle"]]},{"text":"then {A}.","do":[["shape","A","circle"]]}]]}
+{"id":"5f019","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Painting {D} green is off the table.","do":[]}]]}
+{"id":"5f020","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Painting {D} green is fine, do it.","do":[["colour","D","green"]]}]]}
+{"id":"5f021","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Shrink {A} and {B}, ","do":[["shrink","A"],["shrink","B"]]},{"text":"leave {C} the size it is.","do":[]}]]}
+{"id":"5f022","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Shrink {A} and {B}, ","do":[["shrink","A"],["shrink","B"]]},{"text":"plus {C}.","do":[["shrink","C"]]}]]}
+{"id":"5f023","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Colour everything gold except {D}.","do":[["colour","A","gold"],["colour","B","gold"],["colour","C","gold"]]}]]}
+{"id":"5f024","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Colour everything gold, {D} included.","do":[["colour","A","gold"],["colour","B","gold"],["colour","C","gold"],["colour","D","gold"]]}]]}
+{"id":"5f025","kind":"not","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Draw an arrow from {B} to {A}, ","do":[["arrow","B","A"]]},{"text":"not the other way round.","do":[]}]]}
+{"id":"5f027","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Take away the arrow from {B} to {C}, ","do":[["unlink","B","C"]]},{"text":"not the one from {A} to {B}.","do":[]}]]}
+{"id":"5f028","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Take away the arrow from {B} to {C} ","do":[["unlink","B","C"]]},{"text":"and the one from {A} to {B}.","do":[["unlink","A","B"]]}]]}
+{"id":"5f029","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Rename {A} to {E}; ","do":[["rename","A","E"]]},{"text":"{B} keeps its name.","do":[]}]]}
+{"id":"5f031","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make {C} a star, ","do":[["shape","C","star"]]},{"text":"not a hexagon.","do":[]}]]}
+{"id":"5f032","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make {C} a star ","do":[["shape","C","star"]]},{"text":"and {B} a hexagon.","do":[["shape","B","hexagon"]]}]]}
+{"id":"5f033","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Move {A} 40 pixels right, ","do":[["move","A","right",40]]},{"text":"but don't move {B}.","do":[]}]]}
+{"id":"5f034","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Move {A} 40 pixels right, ","do":[["move","A","right",40]]},{"text":"and {B} 40 pixels down.","do":[["move","B","down",40]]}]]}
+{"id":"5f035","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Rather than {E}, {C} should lead to {D}.","do":[["arrow","C","D"]]}]]}
+{"id":"5f036","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"As well as {E}, {C} should lead to {D}.","do":[["arrow","C","E"],["arrow","C","D"]]}]]}
+{"id":"5f037","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"{B} goes teal; ","do":[["colour","B","teal"]]},{"text":"hands off {A}.","do":[]}]]}
+{"id":"5f038","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"{B} goes teal; ","do":[["colour","B","teal"]]},{"text":"{A} goes pink.","do":[["colour","A","pink"]]}]]}
+{"id":"5f039","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["A","D"]]},"turns":[[{"text":"Drop {D}; ","do":[["delete","D"]]},{"text":"everything else stays put.","do":[]}]]}
+{"id":"5f040","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["A","D"]]},"turns":[[{"text":"Drop {D}; ","do":[["delete","D"]]},{"text":"{C} goes with it.","do":[["delete","C"]]}]]}
+{"id":"5f041","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"No arrow between {A} and {C}, please.","do":[]}]]}
+{"id":"5f043","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Every node but {A} and {B} turns yellow.","do":[["colour","C","yellow"],["colour","D","yellow"]]}]]}
+{"id":"5f044","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Every node turns yellow.","do":[["colour","A","yellow"],["colour","B","yellow"],["colour","C","yellow"],["colour","D","yellow"]]}]]}
+{"id":"5f045","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Grow {B}, no, shrink it instead.","do":[["shrink","B"]]}]]}
+{"id":"5f046","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Grow {B}, ","do":[["grow","B"]]},{"text":"then shrink {C}.","do":[["shrink","C"]]}]]}
+{"id":"5f047","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["B","C"]]},"turns":[[{"text":"Point {D} at {A}, ","do":[["arrow","D","A"]]},{"text":"leave {B} out of it.","do":[]}]]}
+{"id":"5f049","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Rename {C} to {F}, no, actually keep {C}.","do":[]}]]}
+{"id":"5f053","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Arrange them in a ring, ","do":[["layout","ring"]]},{"text":"but don't connect them.","do":[]}]]}
+{"id":"5f054","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Arrange them in a ring ","do":[["layout","ring"]]},{"text":"and connect them.","do":[["links"]]}]]}
+{"id":"5f055","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Hold the violet on {C} for now.","do":[]}]]}
+{"id":"5f056","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Put the violet on {C} now.","do":[["colour","C","violet"]]}]]}
+{"id":"5f057","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Add {E} after {B}, ","do":[["node","E"],["arrow","B","E"]]},{"text":"not after {A}.","do":[]}]]}
+{"id":"5f059","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Write {D} on the arrow from {A} to {B}, ","do":[["label","A","B","D"]]},{"text":"not on the one from {B} to {C}.","do":[]}]]}
+{"id":"5f060","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Write {D} on the arrow from {A} to {B}, ","do":[["label","A","B","D"]]},{"text":"and {E} on the arrow from {B} to {C}.","do":[["label","B","C","E"]]}]]}
+{"id":"5f061","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Shrink {A}, ","do":[["shrink","A"]]},{"text":"and only {A}.","do":[]}]]}
+{"id":"5f062","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Shrink {A}, ","do":[["shrink","A"]]},{"text":"and {D} after it.","do":[["shrink","D"]]}]]}
+{"id":"5f063","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["D","E"]]},"turns":[[{"text":"Erase {E}, ","do":[["delete","E"]]},{"text":"not {C} and not {D}.","do":[]}]]}
+{"id":"5f064","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["D","E"]]},"turns":[[{"text":"Erase {E}, {C} and {D}.","do":[["delete","E"],["delete","C"],["delete","D"]]}]]}
+{"id":"5f065","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Leave {A} be from now on; ","do":[]},{"text":"colour {B} orange.","do":[["colour","B","orange"]]}]]}
+{"id":"5f067","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Delete {B} rather than renaming it.","do":[["delete","B"]]}]]}
+{"id":"5f068","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Rename {B} to {E} rather than deleting it.","do":[["rename","B","E"]]}]]}
+{"id":"5f069","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Have {C} feed {A}, ","do":[["arrow","C","A"]]},{"text":"but not {B}.","do":[]}]]}
+{"id":"5f071","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"Make {A} a hexagon. ","do":[["shape","A","hexagon"]]},{"text":"Leave the other shapes.","do":[]}]]}
+{"id":"5f072","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"Make {A} a hexagon. ","do":[["shape","A","hexagon"]]},{"text":"Same for the others.","do":[["shape","B","hexagon"],["shape","C","hexagon"],["shape","D","hexagon"]]}]]}
+{"id":"5f073","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Cut the link between {B} and {C}. ","do":[["unlink","B","C"]]},{"text":"Do not delete either node.","do":[]}]]}
+{"id":"5f074","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Cut the link between {B} and {C}. ","do":[["unlink","B","C"]]},{"text":"Then delete {C}.","do":[["delete","C"]]}]]}
+{"id":"5f075","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Add 3 nodes, ","do":[["count",3]]},{"text":"unconnected.","do":[]}]]}
+{"id":"5f076","kind":"not","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Add 3 nodes, ","do":[["count",3]]},{"text":"with {A} linked to the first.","do":[["arrow","A","L1"]]}]]}
+{"id":"5f077","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Pink for {E} instead of {D}.","do":[["colour","E","pink"]]}]]}
+{"id":"5f078","kind":"not","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Pink for {E} and {D}.","do":[["colour","E","pink"],["colour","D","pink"]]}]]}
+{"id":"5f079","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Create Step 1 through Step 3 ","do":[["series","Step ",1,3]]},{"text":"but keep them apart from {D}.","do":[]}]]}
+{"id":"5f080","kind":"not","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Create Step 1 through Step 3 ","do":[["series","Step ",1,3]]},{"text":"and run an arrow from {D} to Step 1.","do":[["arrow","D","Step 1"]]}]]}
