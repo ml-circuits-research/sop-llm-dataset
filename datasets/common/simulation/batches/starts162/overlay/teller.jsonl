@@ -328,3 +328,475 @@
 {"id": "l254", "turn": 1, "segment": 0, "labels": [], "text": "My landlady painted the hallway green."}
 {"id": "l258", "turn": 1, "segment": 0, "labels": [["operations", 4], ["team", 4]], "text": "Our team migrated the billing service last week."}
 {"id": "l260", "turn": 1, "segment": 0, "labels": [], "text": "My grandfather carved a chess set for {B}."}
+{"id": "11a001", "turn": 0, "segment": 0, "labels": [["persist", 4], ["helping", 4]], "text": "I spent thirty years with the fire brigade in Leeds."}
+{"id": "11a001", "turn": 0, "segment": 1, "labels": [["nature", 4], ["practical", 4]], "text": "These days I mostly tend my allotment."}
+{"id": "11a001", "turn": 0, "segment": 4, "labels": [["care", 4]], "text": "My granddaughter brings me her homework on Sundays."}
+{"id": "11a001", "turn": 0, "segment": 5, "labels": [["achievement", 2]], "text": "Retirement suits me fine."}
+{"id": "11a002", "turn": 0, "segment": 0, "labels": [["helping", 5], ["travel", 4]], "text": "Hello, I am nurse from Manila, now working in Dublin."}
+{"id": "11a002", "turn": 0, "segment": 1, "labels": [["helping", 4]], "text": "Before, I worked in big hospital with many children."}
+{"id": "11a002", "turn": 0, "segment": 4, "labels": [["languages", 5]], "text": "I can speak three languages but Irish accent is still difficult for me."}
+{"id": "11a002", "turn": 0, "segment": 5, "labels": [["optimism", 4]], "text": "Maybe one day I will understand everything."}
+{"id": "11a003", "turn": 0, "segment": 0, "labels": [["movement", 5]], "text": "ok so I'm sixteen and I basically live on my bike."}
+{"id": "11a003", "turn": 0, "segment": 1, "labels": [["movement", 5], ["nature", 4]], "text": "I ride to the skatepark after school most days."}
+{"id": "11a003", "turn": 0, "segment": 2, "labels": [["risk", 4]], "text": "My mum thinks it's dangerous lol."}
+{"id": "11a003", "turn": 0, "segment": 3, "labels": [["science", 2]], "text": "I'm rubbish at maths but whatever."}
+{"id": "11a003", "turn": 1, "segment": 0, "labels": [["team", 4]], "text": "Oh and my best mate Kofi films all our tricks."}
+{"id": "11a003", "turn": 1, "segment": 2, "labels": [["creative", 4], ["initiative", 4]], "text": "We post the videos on a little channel."}
+{"id": "11a004", "turn": 0, "segment": 0, "labels": [["mentor", 5], ["languages", 5]], "text": "I taught Latin at a grammar school for nearly four decades."}
+{"id": "11a004", "turn": 0, "segment": 2, "labels": [["humanities", 5], ["languages", 4]], "text": "Nowadays I translate old letters for the local history society."}
+{"id": "11a004", "turn": 0, "segment": 3, "labels": [["social", 2], ["steady", 4]], "text": "It is quiet, careful work, and I find it restful."}
+{"id": "11a004", "turn": 0, "segment": 5, "labels": [["resource", 4], ["optimism", 4]], "text": "Still, a good dictionary can solve most problems."}
+{"id": "11a005", "turn": 0, "segment": 0, "labels": [["practical", 4], ["persist", 4]], "text": "Line cook, twelve years."}
+{"id": "11a005", "turn": 0, "segment": 1, "labels": [["initiative", 4], ["operations", 4]], "text": "Now I run a food truck near the harbour."}
+{"id": "11a005", "turn": 0, "segment": 3, "labels": [["money", 2]], "text": "My brother handles the money."}
+{"id": "11a005", "turn": 0, "segment": 4, "labels": [["systems", 1]], "text": "Paperwork is not my thing."}
+{"id": "11a005", "turn": 0, "segment": 5, "labels": [["achievement", 4]], "text": "Long days, good money."}
+{"id": "11a006", "turn": 0, "segment": 3, "labels": [["sales", 5], ["enterprise", 4]], "text": "These days I sell insurance in Madison, of all things."}
+{"id": "11a006", "turn": 0, "segment": 5, "labels": [["order", 4]], "text": "Some mornings I still wake up at four for no reason."}
+{"id": "11a007", "turn": 0, "segment": 0, "labels": [["arts", 5], ["creative", 4]], "text": "I played bass in a punk band through most of the nineties."}
+{"id": "11a007", "turn": 0, "segment": 1, "labels": [["travel", 5], ["security", 2]], "text": "We toured Germany in a van with no heating."}
+{"id": "11a007", "turn": 0, "segment": 2, "labels": [["security", 2]], "text": "Those were wild years."}
+{"id": "11a007", "turn": 0, "segment": 3, "labels": [["mentor", 5], ["arts", 4]], "text": "Now I give guitar lessons to kids in my front room."}
+{"id": "11a007", "turn": 1, "segment": 0, "labels": [["mentor", 5]], "text": "Honestly, teaching is more fun than touring ever was."}
+{"id": "11a007", "turn": 1, "segment": 2, "labels": [["arts", 4], ["social", 4]], "text": "Sometimes we jam there on a Thursday."}
+{"id": "11a007", "turn": 1, "segment": 3, "labels": [["steady", 4]], "text": "My fingers are slower, but I don't mind."}
+{"id": "11a008", "turn": 0, "segment": 1, "labels": [["systems", 4], ["money", 4]], "text": "I do tax returns for small businesses, which sounds dull, and honestly it sort of is."}
+{"id": "11a008", "turn": 0, "segment": 2, "labels": [["movement", 5]], "text": "On weekends I climb at an indoor wall in Croydon."}
+{"id": "11a008", "turn": 0, "segment": 4, "labels": [["initiative", 2]], "text": "My girlfriend dragged me there the first time."}
+{"id": "11a008", "turn": 0, "segment": 5, "labels": [["movement", 5], ["open", 4]], "text": "Now I'm hooked."}
+{"id": "11a009", "turn": 0, "segment": 0, "labels": [["practical", 5], ["creative", 4]], "text": "My mother taught me to quilt when I was nine."}
+{"id": "11a009", "turn": 0, "segment": 1, "labels": [["care", 5], ["persist", 4]], "text": "I have made a quilt for every grandchild since."}
+{"id": "11a009", "turn": 0, "segment": 2, "labels": [["care", 4]], "text": "There are eleven of them now, so my fingers are busy!"}
+{"id": "11a009", "turn": 0, "segment": 4, "labels": [["social", 2]], "text": "I could sit by that window all afternoon."}
+{"id": "11a009", "turn": 0, "segment": 5, "labels": [["persist", 4], ["steady", 4]], "text": "Arthritis slows me down some, but I manage."}
+{"id": "11a010", "turn": 0, "segment": 0, "labels": [["science", 4]], "text": "I write code for a bank, mostly fixing other people's code."}
+{"id": "11a010", "turn": 0, "segment": 1, "labels": [["adaptive", 4], ["travel", 4]], "text": "Before that I was a barista in Melbourne for six years."}
+{"id": "11a010", "turn": 0, "segment": 4, "labels": [["social", 2], ["team", 2]], "text": "I'm good at debugging and bad at meetings."}
+{"id": "11a010", "turn": 0, "segment": 5, "labels": [["achievement", 2]], "text": "Pretty normal life, really."}
+{"id": "11a011", "turn": 0, "segment": 0, "labels": [["movement", 5], ["achievement", 5]], "text": "I used to run the 400 metres for my country."}
+{"id": "11a011", "turn": 0, "segment": 2, "labels": [["steady", 4]], "text": "My coach cried more than I did."}
+{"id": "11a011", "turn": 0, "segment": 3, "labels": [["steady", 2]], "text": "For a while I was pretty lost."}
+{"id": "11a011", "turn": 1, "segment": 0, "labels": [["mentor", 5], ["movement", 4]], "text": "These days I coach a junior squad at the university track."}
+{"id": "11a011", "turn": 1, "segment": 1, "labels": [["mentor", 5]], "text": "Three of my runners made the national team last spring."}
+{"id": "11a011", "turn": 1, "segment": 2, "labels": [["mentor", 5], ["helping", 4]], "text": "Watching them race is better than racing myself ever was."}
+{"id": "11a012", "turn": 0, "segment": 0, "labels": [["travel", 4], ["retention", 4]], "text": "I come from Valencia and I work as waiter in a hotel in Brighton."}
+{"id": "11a012", "turn": 0, "segment": 1, "labels": [["arts", 4]], "text": "In Spain I studied architecture but there was no job."}
+{"id": "11a012", "turn": 0, "segment": 2, "labels": [["adaptive", 4]], "text": "So I take orders and carry plates all day, is okay."}
+{"id": "11a012", "turn": 0, "segment": 4, "labels": [["social", 4], ["trust", 4]], "text": "I miss the sun but I like the people here."}
+{"id": "11a013", "turn": 0, "segment": 0, "labels": [["reading", 5], ["security", 4]], "text": "I've been a librarian in the same small town for twenty-two years."}
+{"id": "11a013", "turn": 0, "segment": 3, "labels": [["reading", 5]], "text": "I read about a book a day, more in winter."}
+{"id": "11a013", "turn": 0, "segment": 4, "labels": [["achievement", 2]], "text": "It's not glamorous."}
+{"id": "11a013", "turn": 0, "segment": 5, "labels": [["achievement", 2], ["security", 4]], "text": "I wouldn't trade it."}
+{"id": "11a014", "turn": 0, "segment": 0, "labels": [["persist", 4]], "text": "Army, nine years."}
+{"id": "11a014", "turn": 0, "segment": 1, "labels": [["risk", 4]], "text": "Two tours."}
+{"id": "11a014", "turn": 0, "segment": 2, "labels": [["operations", 4]], "text": "I drive a delivery van in Glasgow now."}
+{"id": "11a014", "turn": 0, "segment": 5, "labels": [["achievement", 2]], "text": "Suits us both."}
+{"id": "11a015", "turn": 0, "segment": 0, "labels": [["science", 5], ["learning", 5]], "text": "I study medicine in Kraków, second year now."}
+{"id": "11a015", "turn": 0, "segment": 1, "labels": [["steady", 2]], "text": "Anatomy nearly broke me last term."}
+{"id": "11a015", "turn": 1, "segment": 0, "labels": [["helping", 5], ["purpose", 4]], "text": "On weekends I volunteer at a hospice."}
+{"id": "11a015", "turn": 1, "segment": 1, "labels": [["craft", 2]], "text": "I'm not sure yet what I want to specialise in."}
+{"id": "11a015", "turn": 1, "segment": 2, "labels": [["care", 4]], "text": "Maybe paediatrics."}
+{"id": "11a015", "turn": 1, "segment": 3, "labels": [["order", 2]], "text": "We'll see."}
+{"id": "11a016", "turn": 0, "segment": 1, "labels": [["fairness", 4], ["persist", 4]], "text": "I sat on the county bench for nineteen years."}
+{"id": "11a016", "turn": 0, "segment": 2, "labels": [["lead", 5], ["community", 4]], "text": "I now chair the parish council, which is far more contentious."}
+{"id": "11a016", "turn": 0, "segment": 4, "labels": [["warmth", 2]], "text": "I tolerate the dogs."}
+{"id": "11a016", "turn": 0, "segment": 5, "labels": [["social", 2]], "text": "That is all you need to know."}
+{"id": "11a017", "turn": 0, "segment": 0, "labels": [["social", 2]], "text": "I'm not great at talking about myself — sorry."}
+{"id": "11a017", "turn": 0, "segment": 1, "labels": [["creative", 5], ["reading", 4]], "text": "I write children's books, the kind with talking hedgehogs."}
+{"id": "11a017", "turn": 0, "segment": 2, "labels": [["team", 4]], "text": "My illustrator lives in Lisbon and we've never met in person."}
+{"id": "11a017", "turn": 0, "segment": 4, "labels": [["creative", 4]], "text": "Ideas come to me on long bus rides."}
+{"id": "11a017", "turn": 0, "segment": 5, "labels": [["social", 1]], "text": "I'm happiest when nobody is watching."}
+{"id": "11a018", "turn": 0, "segment": 0, "labels": [["practical", 5], ["persist", 4]], "text": "Right, so, I've been fixing pipes since I left school."}
+{"id": "11a018", "turn": 0, "segment": 2, "labels": [["security", 4], ["operations", 4]], "text": "I took it over when he retired."}
+{"id": "11a018", "turn": 0, "segment": 3, "labels": [["mentor", 5], ["people", 4]], "text": "Now my lad does the apprenticeship with me."}
+{"id": "11a018", "turn": 0, "segment": 4, "labels": [["movement", 4], ["social", 4]], "text": "Weekends, I'm at the football with a pie."}
+{"id": "11a018", "turn": 0, "segment": 5, "labels": [["optimism", 4], ["achievement", 2]], "text": "Can't complain, really."}
+{"id": "11a019", "turn": 0, "segment": 0, "labels": [["practical", 5], ["creative", 5]], "text": "I throw pots for a living, which still surprises my parents."}
+{"id": "11a019", "turn": 0, "segment": 1, "labels": [["autonomy", 4]], "text": "They wanted me to be a dentist."}
+{"id": "11a019", "turn": 1, "segment": 0, "labels": [["craft", 4]], "text": "I'm good with glazes."}
+{"id": "11a019", "turn": 1, "segment": 1, "labels": [["sales", 1], ["enterprise", 1]], "text": "I'm hopeless at selling."}
+{"id": "11a019", "turn": 1, "segment": 3, "labels": [["optimism", 4]], "text": "It works out."}
+{"id": "11a020", "turn": 0, "segment": 0, "labels": [["travel", 5], ["persist", 4]], "text": "I've hauled freight across forty-eight states."}
+{"id": "11a020", "turn": 0, "segment": 1, "labels": [["operations", 4]], "text": "Coast to coast, mostly produce out of California."}
+{"id": "11a020", "turn": 0, "segment": 4, "labels": [["steady", 4]], "text": "I sleep fine on the road."}
+{"id": "11a021", "turn": 0, "segment": 0, "labels": [["travel", 5], ["mentor", 4]], "text": "I moved to Osaka eight years ago to teach English."}
+{"id": "11a021", "turn": 0, "segment": 1, "labels": [["adaptive", 4]], "text": "I meant to stay one year."}
+{"id": "11a021", "turn": 0, "segment": 3, "labels": [["helping", 4], ["care", 4]], "text": "I help out on Saturdays and mostly wash bowls."}
+{"id": "11a021", "turn": 0, "segment": 4, "labels": [["languages", 4]], "text": "My Japanese is decent but my kanji is awful."}
+{"id": "11a021", "turn": 0, "segment": 5, "labels": [["achievement", 2]], "text": "Life here is gentle."}
+{"id": "11a022", "turn": 0, "segment": 1, "labels": [["risk", 4]], "text": "As a boy I delivered newspapers on a bicycle with no brakes."}
+{"id": "11a022", "turn": 0, "segment": 2, "labels": [["practical", 5], ["craft", 4]], "text": "Later I repaired clocks in a shop on Mill Street."}
+{"id": "11a022", "turn": 0, "segment": 5, "labels": [["open", 2]], "text": "I nod along."}
+{"id": "11a023", "turn": 0, "segment": 1, "labels": [["science", 4], ["helping", 4]], "text": "I put people to sleep for surgery, safely, I promise."}
+{"id": "11a023", "turn": 0, "segment": 3, "labels": [["security", 4], ["persist", 4]], "text": "I've worked at the same hospital since 2009."}
+{"id": "11a023", "turn": 1, "segment": 0, "labels": [["arts", 5], ["team", 4]], "text": "Outside work I sing in a choir."}
+{"id": "11a023", "turn": 1, "segment": 1, "labels": [["arts", 4]], "text": "We perform at the cathedral twice a year."}
+{"id": "11a023", "turn": 1, "segment": 2, "labels": [["learning", 4]], "text": "I can't read music very well, so I learn by ear."}
+{"id": "11a023", "turn": 1, "segment": 3, "labels": [["arts", 5]], "text": "It's the best part of my week."}
+{"id": "11a024", "turn": 0, "segment": 0, "labels": [["persist", 4], ["security", 4]], "text": "Twenty years cutting hair on the same corner."}
+{"id": "11a024", "turn": 0, "segment": 2, "labels": [["social", 4]], "text": "Half my customers come to the shop just to talk."}
+{"id": "11a024", "turn": 0, "segment": 3, "labels": [["social", 4]], "text": "I know everyone's business."}
+{"id": "11a024", "turn": 0, "segment": 5, "labels": [["practical", 4]], "text": "Good trade, honest trade."}
+{"id": "11a025", "turn": 0, "segment": 0, "labels": [["craft", 4]], "text": "I'm fourteen and I play chess way too much."}
+{"id": "11a025", "turn": 0, "segment": 2, "labels": [["achievement", 4]], "text": "Now I beat him every time and he pretends to be annoyed."}
+{"id": "11a025", "turn": 0, "segment": 3, "labels": [["arts", 4], ["learning", 4]], "text": "I'm also learning the piano, slowly."}
+{"id": "11a025", "turn": 1, "segment": 0, "labels": [["team", 4]], "text": "I'm in the school chess club too."}
+{"id": "11a025", "turn": 1, "segment": 1, "labels": [["team", 4], ["achievement", 4]], "text": "Our team won the regional cup in March!"}
+{"id": "11a025", "turn": 1, "segment": 2, "labels": [["steady", 2]], "text": "Online I'm less good because I panic."}
+{"id": "11a026", "turn": 0, "segment": 0, "labels": [["lead", 4], ["operations", 4]], "text": "I captain a car ferry between two islands in the Hebrides."}
+{"id": "11a026", "turn": 0, "segment": 2, "labels": [["persist", 5], ["security", 4]], "text": "I've made that crossing maybe fifteen thousand times."}
+{"id": "11a026", "turn": 0, "segment": 4, "labels": [["open", 2]], "text": "I never get bored of it."}
+{"id": "11a027", "turn": 0, "segment": 0, "labels": [["arts", 5], ["movement", 5]], "text": "Dancing has been my whole life since I was four."}
+{"id": "11a027", "turn": 0, "segment": 1, "labels": [["craft", 5], ["arts", 4]], "text": "I trained at a ballet school in Moscow."}
+{"id": "11a027", "turn": 0, "segment": 2, "labels": [["adaptive", 4]], "text": "An injury pushed me toward teaching."}
+{"id": "11a027", "turn": 0, "segment": 3, "labels": [["mentor", 5], ["initiative", 4]], "text": "Now I run a small studio for adults who never danced before."}
+{"id": "11a027", "turn": 0, "segment": 5, "labels": [["mentor", 5]], "text": "I'm prouder of them than of anything I did on stage."}
+{"id": "11a028", "turn": 0, "segment": 1, "labels": [["craft", 5], ["science", 4]], "text": "I design brakes for cars since fifteen years."}
+{"id": "11a028", "turn": 0, "segment": 2, "labels": [["travel", 4]], "text": "My company sends me to China two times every year."}
+{"id": "11a028", "turn": 0, "segment": 3, "labels": [["open", 4]], "text": "I like the food there very much."}
+{"id": "11a028", "turn": 1, "segment": 0, "labels": [["practical", 5]], "text": "In free time I build model railways in my cellar."}
+{"id": "11a028", "turn": 1, "segment": 1, "labels": [["persist", 4]], "text": "The railway goes through three rooms already."}
+{"id": "11a028", "turn": 1, "segment": 3, "labels": [["steady", 4]], "text": "But I am very patient man."}
+{"id": "11a029", "turn": 0, "segment": 0, "labels": [["care", 5]], "text": "Honestly, my life right now is twins, twins, and more twins."}
+{"id": "11a029", "turn": 0, "segment": 2, "labels": [["operations", 5], ["people", 4]], "text": "Before them I managed a hotel in Cork."}
+{"id": "11a029", "turn": 0, "segment": 3, "labels": [["social", 4]], "text": "Adult conversation is a luxury now."}
+{"id": "11a030", "turn": 0, "segment": 0, "labels": [["creative", 5], ["reading", 4]], "text": "I write poems nobody buys."}
+{"id": "11a030", "turn": 0, "segment": 1, "labels": [["achievement", 2]], "text": "That's fine."}
+{"id": "11a030", "turn": 0, "segment": 3, "labels": [["creative", 4]], "text": "The rhythm of the machines finds its way into the lines."}
+{"id": "11a030", "turn": 0, "segment": 4, "labels": [["creative", 4], ["order", 2]], "text": "My best ideas arrive at about three in the morning."}
+{"id": "11a031", "turn": 0, "segment": 0, "labels": [["money", 5], ["sales", 4]], "text": "I spent fifteen years trading bonds in the City."}
+{"id": "11a031", "turn": 0, "segment": 2, "labels": [["risk", 5], ["autonomy", 4]], "text": "At forty I quit and bought a smallholding in Devon."}
+{"id": "11a031", "turn": 0, "segment": 3, "labels": [["risk", 4]], "text": "Everyone thought I'd lost my mind."}
+{"id": "11a031", "turn": 1, "segment": 0, "labels": [["nature", 5], ["practical", 4]], "text": "Now I keep about thirty hives."}
+{"id": "11a031", "turn": 1, "segment": 2, "labels": [["sales", 4]], "text": "A farm shop in Totnes stocks our honey."}
+{"id": "11a031", "turn": 1, "segment": 4, "labels": [["agency", 4]], "text": "No regrets."}
+{"id": "11a032", "turn": 0, "segment": 0, "labels": [["retention", 4]], "text": "IT support."}
+{"id": "11a032", "turn": 0, "segment": 1, "labels": [["retention", 5], ["helping", 4]], "text": "Help desk, nights."}
+{"id": "11a032", "turn": 0, "segment": 4, "labels": [["arts", 4]], "text": "I play guitar badly on breaks."}
+{"id": "11a032", "turn": 0, "segment": 5, "labels": [["social", 2]], "text": "Quiet job."}
+{"id": "11a032", "turn": 0, "segment": 6, "labels": [["achievement", 2]], "text": "Fine by me."}
+{"id": "11a033", "turn": 0, "segment": 0, "labels": [["helping", 5], ["community", 4]], "text": "I've looked after a rural parish for eleven years."}
+{"id": "11a033", "turn": 0, "segment": 2, "labels": [["helping", 4]], "text": "On Sundays I drive between all four."}
+{"id": "11a033", "turn": 0, "segment": 5, "labels": [["practical", 2]], "text": "I'm terrible at fixing roofs, which is a problem."}
+{"id": "11a034", "turn": 0, "segment": 0, "labels": [["nature", 5], ["practical", 5]], "text": "I garden for a few rich families in Surrey."}
+{"id": "11a034", "turn": 0, "segment": 3, "labels": [["nature", 5], ["movement", 4]], "text": "I'm out in all weathers, which keeps me fit."}
+{"id": "11a034", "turn": 1, "segment": 0, "labels": [["practical", 4], ["nature", 4]], "text": "At home I grow vegetables in raised beds."}
+{"id": "11a034", "turn": 1, "segment": 2, "labels": [["steady", 4]], "text": "I've made my peace with that."}
+{"id": "11a035", "turn": 0, "segment": 0, "labels": [["creative", 4], ["persist", 4]], "text": "I do stand-up, which mostly means I drive to small towns and tell jokes to bored people."}
+{"id": "11a035", "turn": 0, "segment": 3, "labels": [["creative", 4]], "text": "I'm better at writing than performing, if I'm honest."}
+{"id": "11a035", "turn": 0, "segment": 4, "labels": [["marketing", 4], ["creative", 4]], "text": "In the day I write copy for a pet food brand."}
+{"id": "11a036", "turn": 0, "segment": 0, "labels": [["persist", 4]], "text": "I am driving taxi in Dubai since seven years."}
+{"id": "11a036", "turn": 0, "segment": 1, "labels": [["operations", 4]], "text": "Before I was working in my father's shop in Kerala."}
+{"id": "11a036", "turn": 0, "segment": 2, "labels": [["care", 5]], "text": "My family stays in Kerala, I send money every month."}
+{"id": "11a036", "turn": 0, "segment": 3, "labels": [["care", 5]], "text": "Every evening I am calling my daughter on video."}
+{"id": "11a036", "turn": 0, "segment": 5, "labels": [["adaptive", 4]], "text": "Hot weather is hard but I am used to it."}
+{"id": "11a037", "turn": 0, "segment": 0, "labels": [["nature", 4], ["practical", 4]], "text": "I look after the big cats at a zoo outside Prague."}
+{"id": "11a037", "turn": 0, "segment": 3, "labels": [["social", 2]], "text": "Honestly, the feeling is mutual."}
+{"id": "11a037", "turn": 1, "segment": 0, "labels": [["retention", 4]], "text": "Before the zoo I worked in a pet shop."}
+{"id": "11a037", "turn": 1, "segment": 1, "labels": [["sales", 2], ["enterprise", 2]], "text": "I wasn't very good at selling hamsters."}
+{"id": "11a037", "turn": 1, "segment": 2, "labels": [["practical", 4]], "text": "Cleaning enclosures is most of the job, honestly."}
+{"id": "11a038", "turn": 0, "segment": 0, "labels": [["enterprise", 4]], "text": "Former diplomat."}
+{"id": "11a038", "turn": 0, "segment": 1, "labels": [["travel", 5]], "text": "Postings in Nairobi, Lima and Hanoi."}
+{"id": "11a038", "turn": 0, "segment": 2, "labels": [["mentor", 4], ["humanities", 4]], "text": "I now lecture part-time on international law."}
+{"id": "11a038", "turn": 0, "segment": 4, "labels": [["nature", 4], ["arts", 4]], "text": "Hobbies: birdwatching, bad piano."}
+{"id": "11a038", "turn": 0, "segment": 5, "labels": [["languages", 5], ["movement", 4]], "text": "Good at languages, poor at sitting still."}
+{"id": "11a039", "turn": 0, "segment": 0, "labels": [["order", 4], ["adaptive", 2]], "text": "My alarm goes off at three every morning, and I wouldn't change it."}
+{"id": "11a039", "turn": 0, "segment": 1, "labels": [["practical", 5], ["initiative", 4]], "text": "I bake bread for a little shop I own with my sister."}
+{"id": "11a039", "turn": 0, "segment": 2, "labels": [["team", 4]], "text": "She does the cakes, I do the loaves."}
+{"id": "11a039", "turn": 0, "segment": 3, "labels": [["persist", 4], ["adaptive", 2]], "text": "The sourdough starter is older than my son."}
+{"id": "11a039", "turn": 0, "segment": 5, "labels": [["craft", 5]], "text": "I'm hopeless at anything that isn't flour and water."}
+{"id": "11a040", "turn": 0, "segment": 0, "labels": [["risk", 4], ["autonomy", 4]], "text": "I stream video games for a living, which my grandmother does not understand at all."}
+{"id": "11a040", "turn": 0, "segment": 2, "labels": [["retention", 4]], "text": "I used to work in a call centre."}
+{"id": "11a040", "turn": 1, "segment": 0, "labels": [["social", 4]], "text": "Talking for six hours straight is harder than it looks."}
+{"id": "11a040", "turn": 1, "segment": 2, "labels": [["enterprise", 4], ["marketing", 4]], "text": "I'm awful at the hard games, and that's sort of my brand."}
+{"id": "11a040", "turn": 1, "segment": 3, "labels": [["autonomy", 4]], "text": "Weird job, but it's mine."}
+{"id": "11a041", "turn": 0, "segment": 0, "labels": [["science", 4], ["helping", 4]], "text": "By day I'm a pharmacist."}
+{"id": "11a041", "turn": 0, "segment": 1, "labels": [["science", 5], ["nature", 4]], "text": "By night I point a telescope at the sky from my back garden."}
+{"id": "11a041", "turn": 0, "segment": 2, "labels": [["science", 4]], "text": "Saturn is my favourite, those rings still get me."}
+{"id": "11a041", "turn": 0, "segment": 4, "labels": [["arts", 4]], "text": "Light from the streetlamps ruins half my photos."}
+{"id": "11a041", "turn": 0, "segment": 5, "labels": [["persist", 4], ["steady", 4]], "text": "Patience is the main skill, really."}
+{"id": "11a042", "turn": 0, "segment": 0, "labels": [["practical", 5], ["learning", 4]], "text": "I learned tailoring from my uncle in Lagos."}
+{"id": "11a042", "turn": 0, "segment": 1, "labels": [["practical", 5]], "text": "Now I alter suits in a tiny shop in Peckham."}
+{"id": "11a042", "turn": 0, "segment": 3, "labels": [["team", 4]], "text": "My wife sews the beadwork for the bridal dresses."}
+{"id": "11a042", "turn": 0, "segment": 4, "labels": [["execute", 5], ["craft", 4]], "text": "I can make a jacket in two days if I must."}
+{"id": "11a043", "turn": 0, "segment": 0, "labels": [["social", 2]], "text": "Not much to tell, honestly."}
+{"id": "11a043", "turn": 0, "segment": 2, "labels": [["care", 5], ["helping", 4]], "text": "Since then I've been looking after my mum."}
+{"id": "11a043", "turn": 1, "segment": 0, "labels": [["steady", 2]], "text": "It's hard."}
+{"id": "11a043", "turn": 1, "segment": 2, "labels": [["nature", 4], ["movement", 4]], "text": "I walk the dog along the canal when I can."}
+{"id": "11a044", "turn": 0, "segment": 0, "labels": [["movement", 5], ["nature", 4]], "text": "I swim in the sea every morning, all year round."}
+{"id": "11a044", "turn": 0, "segment": 1, "labels": [["open", 4], ["adaptive", 4]], "text": "I started at seventy, after my husband died."}
+{"id": "11a044", "turn": 0, "segment": 2, "labels": [["social", 4]], "text": "A group of us meet at the jetty at seven."}
+{"id": "11a044", "turn": 0, "segment": 4, "labels": [["movement", 4]], "text": "Cold water clears my head like nothing else."}
+{"id": "11a044", "turn": 0, "segment": 5, "labels": [["optimism", 4]], "text": "I've never felt better."}
+{"id": "11a045", "turn": 0, "segment": 0, "labels": [["inquiry", 5], ["science", 4]], "text": "I build forecasting models for a supermarket chain."}
+{"id": "11a045", "turn": 0, "segment": 1, "labels": [["inquiry", 4]], "text": "Essentially I predict how many bananas Leeds will buy next Tuesday."}
+{"id": "11a045", "turn": 0, "segment": 2, "labels": [["inquiry", 4]], "text": "It's more interesting than it sounds."}
+{"id": "11a045", "turn": 0, "segment": 4, "labels": [["practical", 4]], "text": "I bake bread badly on weekends."}
+{"id": "11a046", "turn": 0, "segment": 0, "labels": [["nature", 5], ["persist", 4]], "text": "I am mountain guide in the Dolomites, since twenty years."}
+{"id": "11a046", "turn": 0, "segment": 1, "labels": [["nature", 5], ["movement", 4]], "text": "In summer I take tourists up the via ferrata."}
+{"id": "11a046", "turn": 0, "segment": 2, "labels": [["mentor", 4], ["movement", 4]], "text": "In winter I teach skiing to children."}
+{"id": "11a046", "turn": 0, "segment": 3, "labels": [["achievement", 2], ["optimism", 4]], "text": "It is a good life, with cold hands."}
+{"id": "11a046", "turn": 1, "segment": 0, "labels": [["adaptive", 2]], "text": "My father also was guide, and his father too."}
+{"id": "11a046", "turn": 1, "segment": 1, "labels": [["horizon", 4]], "text": "The mountain is changing, the glaciers are smaller every year."}
+{"id": "11a047", "turn": 0, "segment": 0, "labels": [["humanities", 5], ["learning", 4]], "text": "So I'm doing a degree in history and working at a coffee place to pay rent."}
+{"id": "11a047", "turn": 0, "segment": 2, "labels": [["execute", 4]], "text": "I make maybe three hundred flat whites a shift."}
+{"id": "11a047", "turn": 0, "segment": 4, "labels": [["creative", 4], ["craft", 4]], "text": "I'm good at latte art now, at least."}
+{"id": "11a048", "turn": 0, "segment": 0, "labels": [["languages", 4]], "text": "I was born deaf and I grew up signing with my parents."}
+{"id": "11a048", "turn": 0, "segment": 1, "labels": [["creative", 5], ["arts", 5]], "text": "I paint big murals on the sides of buildings."}
+{"id": "11a048", "turn": 0, "segment": 2, "labels": [["sales", 4]], "text": "The council paid me to cover the old bus depot last year."}
+{"id": "11a048", "turn": 0, "segment": 4, "labels": [["craft", 4]], "text": "I don't hear the traffic, which helps me focus."}
+{"id": "11a048", "turn": 0, "segment": 5, "labels": [["creative", 5], ["arts", 4]], "text": "Painting is my way of talking loudly."}
+{"id": "11a049", "turn": 0, "segment": 0, "labels": [["persist", 4], ["security", 4]], "text": "I've worked in a men's prison for fourteen years."}
+{"id": "11a049", "turn": 0, "segment": 1, "labels": [["security", 5], ["steady", 4]], "text": "Most days are boring, and boring is good."}
+{"id": "11a049", "turn": 0, "segment": 2, "labels": [["mentor", 5], ["lead", 4]], "text": "I run the kitchen workshop for inmates."}
+{"id": "11a049", "turn": 0, "segment": 3, "labels": [["security", 4], ["order", 4]], "text": "Safety comes first, always."}
+{"id": "11a049", "turn": 1, "segment": 0, "labels": [["mentor", 5]], "text": "A few of my old trainees cook in restaurants now."}
+{"id": "11a049", "turn": 1, "segment": 1, "labels": [["helping", 5], ["purpose", 4]], "text": "That makes the job worth it."}
+{"id": "11a049", "turn": 1, "segment": 2, "labels": [["arts", 5], ["systems", 4]], "text": "At home I collect vinyl records."}
+{"id": "11a050", "turn": 0, "segment": 3, "labels": [["creative", 5], ["arts", 4]], "text": "I'm really good at drawing dragons."}
+{"id": "11a050", "turn": 0, "segment": 5, "labels": [["helping", 4], ["science", 4]], "text": "I want to be a vet."}
+{"id": "11a051", "turn": 0, "segment": 0, "labels": [["practical", 4]], "text": "I went down the pit at sixteen, same as my father."}
+{"id": "11a051", "turn": 0, "segment": 2, "labels": [["adaptive", 4]], "text": "After that I drove a bus around the valleys."}
+{"id": "11a051", "turn": 0, "segment": 4, "labels": [["arts", 5], ["team", 4]], "text": "I sing tenor in the male voice choir."}
+{"id": "11a051", "turn": 0, "segment": 5, "labels": [["community", 4], ["social", 4]], "text": "Best thing I ever did, that choir."}
+{"id": "11a052", "turn": 0, "segment": 0, "labels": [["creative", 5], ["initiative", 4]], "text": "I design board games in my spare bedroom."}
+{"id": "11a052", "turn": 0, "segment": 1, "labels": [["product", 5], ["persist", 4]], "text": "Three of them have been published, which still feels unreal."}
+{"id": "11a052", "turn": 0, "segment": 2, "labels": [["experiment", 5], ["team", 4]], "text": "My friends test every prototype on Thursday nights."}
+{"id": "11a052", "turn": 1, "segment": 0, "labels": [["mentor", 5], ["science", 4]], "text": "During the day I teach maths at a secondary school."}
+{"id": "11a052", "turn": 1, "segment": 2, "labels": [["warmth", 5]], "text": "I'm bad at saying no."}
+{"id": "11a052", "turn": 1, "segment": 3, "labels": [["travel", 4], ["achievement", 4]], "text": "Next year I want to go to the big fair in Essen."}
+{"id": "11a053", "turn": 0, "segment": 0, "labels": [["persist", 5], ["craft", 4]], "text": "Flowers, every day, since I was twenty."}
+{"id": "11a053", "turn": 0, "segment": 1, "labels": [["operations", 4], ["initiative", 4]], "text": "I own a shop by the station."}
+{"id": "11a053", "turn": 0, "segment": 2, "labels": [["operations", 4]], "text": "The tulips arrive from Holland on Tuesdays."}
+{"id": "11a053", "turn": 0, "segment": 3, "labels": [["steady", 2]], "text": "Funerals are the hardest orders."}
+{"id": "11a053", "turn": 0, "segment": 5, "labels": [["practical", 4]], "text": "My hands always smell green."}
+{"id": "11a054", "turn": 0, "segment": 0, "labels": [["science", 4], ["nature", 4]], "text": "I work as a country vet out past Dubbo."}
+{"id": "11a054", "turn": 0, "segment": 2, "labels": [["travel", 4]], "text": "I drive about four hundred kilometres a week between farms."}
+{"id": "11a054", "turn": 0, "segment": 4, "labels": [["community", 4]], "text": "The farmers pay me in lamb chops sometimes, no joke."}
+{"id": "11a054", "turn": 0, "segment": 5, "labels": [["nature", 4], ["achievement", 2]], "text": "Wouldn't swap it for a city clinic."}
+{"id": "11a055", "turn": 0, "segment": 1, "labels": [["science", 4], ["practical", 2]], "text": "1. I write firmware for washing machines."}
+{"id": "11a055", "turn": 0, "segment": 2, "labels": [["social", 2]], "text": "2. I live alone with two tortoises."}
+{"id": "11a055", "turn": 1, "segment": 0, "labels": [["craft", 4]], "text": "4. I can solve a Rubik's cube in under a minute."}
+{"id": "11a055", "turn": 1, "segment": 1, "labels": [["social", 1]], "text": "5. I'm bad at parties."}
+{"id": "11a055", "turn": 1, "segment": 2, "labels": [["steady", 4]], "text": "6. I'm fine with that."}
+{"id": "11a055", "turn": 1, "segment": 3, "labels": [["adaptive", 2]], "text": "7. Tea, never coffee."}
+{"id": "11a056", "turn": 0, "segment": 0, "labels": [["risk", 5], ["agency", 4]], "text": "I came to Toronto in 1985 with nothing."}
+{"id": "11a056", "turn": 0, "segment": 1, "labels": [["persist", 4]], "text": "First I washed dishes in Chinatown."}
+{"id": "11a056", "turn": 0, "segment": 2, "labels": [["initiative", 5], ["operations", 4]], "text": "Then I opened my own restaurant with my wife."}
+{"id": "11a056", "turn": 0, "segment": 3, "labels": [["care", 4]], "text": "Now my son runs it and I just watch."}
+{"id": "11a056", "turn": 0, "segment": 4, "labels": [["care", 4]], "text": "Sometimes I still cook dumplings for the regulars."}
+{"id": "11a056", "turn": 0, "segment": 5, "labels": [["achievement", 4]], "text": "I am retired, but not really."}
+{"id": "11a057", "turn": 0, "segment": 0, "labels": [["helping", 5], ["craft", 4]], "text": "I've delivered over two thousand babies."}
+{"id": "11a057", "turn": 0, "segment": 1, "labels": [["adaptive", 4]], "text": "Every birth is different."}
+{"id": "11a057", "turn": 0, "segment": 4, "labels": [["nature", 5], ["movement", 4]], "text": "On my days off I walk the coast path near Falmouth."}
+{"id": "11a057", "turn": 0, "segment": 5, "labels": [["steady", 5], ["social", 2]], "text": "I'm good in a crisis and useless at small talk."}
+{"id": "11a058", "turn": 0, "segment": 0, "labels": [["languages", 5], ["reading", 5]], "text": "I translate novels from French into English."}
+{"id": "11a058", "turn": 0, "segment": 2, "labels": [["languages", 5]], "text": "Both languages feel like home, which is lucky for my job."}
+{"id": "11a058", "turn": 0, "segment": 3, "labels": [["craft", 4]], "text": "Translation is mostly listening, I think."}
+{"id": "11a058", "turn": 1, "segment": 0, "labels": [["reading", 4]], "text": "Last year I translated a crime novel set in Marseille."}
+{"id": "11a058", "turn": 1, "segment": 2, "labels": [["craft", 5], ["reasoning", 4]], "text": "I'm slow, but I'm careful."}
+{"id": "11a059", "turn": 0, "segment": 0, "labels": [["social", 2]], "text": "I guard an empty office building at night."}
+{"id": "11a059", "turn": 0, "segment": 2, "labels": [["humanities", 5], ["reading", 5]], "text": "I read philosophy at the front desk."}
+{"id": "11a059", "turn": 0, "segment": 4, "labels": [["humanities", 5]], "text": "I studied philosophy, actually, before this."}
+{"id": "11a060", "turn": 0, "segment": 0, "labels": [["movement", 5], ["open", 4]], "text": "I started doing triathlons at forty-five, mostly out of a midlife crisis."}
+{"id": "11a060", "turn": 0, "segment": 2, "labels": [["movement", 5], ["order", 4]], "text": "I swim before work at the leisure centre."}
+{"id": "11a060", "turn": 0, "segment": 3, "labels": [["movement", 4]], "text": "Cycling is my strongest bit."}
+{"id": "11a060", "turn": 1, "segment": 2, "labels": [["achievement", 5], ["persist", 5]], "text": "Last year I finished an Ironman in Wales."}
+{"id": "11a061", "turn": 0, "segment": 0, "labels": [["humanities", 5], ["inquiry", 4]], "text": "I dig up Roman rubbish, basically."}
+{"id": "11a061", "turn": 0, "segment": 1, "labels": [["craft", 5], ["persist", 4]], "text": "I've spent most of my career on one site in Northumberland."}
+{"id": "11a061", "turn": 0, "segment": 2, "labels": [["lead", 4]], "text": "The students do the heavy digging these days."}
+{"id": "11a061", "turn": 0, "segment": 3, "labels": [["systems", 5]], "text": "I catalogue the finds in a portakabin."}
+{"id": "11a061", "turn": 0, "segment": 5, "labels": [["humanities", 4], ["steady", 2]], "text": "It still gives me shivers."}
+{"id": "11a062", "turn": 0, "segment": 0, "labels": [["social", 2]], "text": "idk what to say tbh."}
+{"id": "11a062", "turn": 0, "segment": 1, "labels": [["practical", 4]], "text": "I work weekends at my uncle's car wash."}
+{"id": "11a062", "turn": 0, "segment": 2, "labels": [["practical", 5]], "text": "I want to be a mechanic."}
+{"id": "11a062", "turn": 0, "segment": 3, "labels": [["practical", 5], ["learning", 4]], "text": "my uncle lets me help with oil changes sometimes."}
+{"id": "11a062", "turn": 1, "segment": 1, "labels": [["movement", 4]], "text": "I'm decent at football."}
+{"id": "11a063", "turn": 0, "segment": 0, "labels": [["creative", 4], ["craft", 4]], "text": "I designed schools for most of my career."}
+{"id": "11a063", "turn": 0, "segment": 2, "labels": [["arts", 5], ["creative", 5]], "text": "Now I sketch buildings around the city for fun."}
+{"id": "11a063", "turn": 0, "segment": 5, "labels": [["adaptive", 4], ["optimism", 4]], "text": "The lines are looser, and maybe better for it."}
+{"id": "11a064", "turn": 0, "segment": 0, "labels": [["arts", 4], ["travel", 5]], "text": "I photograph weddings, mostly in Portugal and Brazil."}
+{"id": "11a064", "turn": 0, "segment": 1, "labels": [["adaptive", 5]], "text": "I fell into it by accident when a friend's photographer cancelled."}
+{"id": "11a064", "turn": 0, "segment": 2, "labels": [["marketing", 4]], "text": "Couples find me through Instagram."}
+{"id": "11a064", "turn": 0, "segment": 3, "labels": [["persist", 4]], "text": "It's been nine years now."}
+{"id": "11a064", "turn": 1, "segment": 1, "labels": [["team", 4]], "text": "My boyfriend comes along as my second shooter."}
+{"id": "11a064", "turn": 1, "segment": 2, "labels": [["warmth", 4]], "text": "Dancing grandmothers are my favourite thing to photograph."}
+{"id": "11a064", "turn": 1, "segment": 3, "labels": [["steady", 1]], "text": "I cry at almost every ceremony."}
+{"id": "11a065", "turn": 0, "segment": 0, "labels": [["practical", 5], ["craft", 5]], "text": "I make furniture by hand, slowly."}
+{"id": "11a065", "turn": 0, "segment": 3, "labels": [["craft", 4]], "text": "I can make a dining table in about a month."}
+{"id": "11a065", "turn": 0, "segment": 5, "labels": [["persist", 4], ["horizon", 4]], "text": "Good wood is worth waiting for."}
+{"id": "11a066", "turn": 0, "segment": 0, "labels": [["mentor", 5], ["arts", 5]], "text": "I teach music at a primary school in Leicester."}
+{"id": "11a066", "turn": 0, "segment": 3, "labels": [["steady", 2]], "text": "It was a frightening time."}
+{"id": "11a066", "turn": 1, "segment": 1, "labels": [["optimism", 4]], "text": "Now I'm back and the kids sing louder than ever."}
+{"id": "11a066", "turn": 1, "segment": 2, "labels": [["optimism", 4]], "text": "I don't take ordinary days for granted any more."}
+{"id": "11a066", "turn": 1, "segment": 3, "labels": [["optimism", 5]], "text": "Life is good."}
+{"id": "11a067", "turn": 0, "segment": 0, "labels": [["movement", 5], ["persist", 4]], "text": "Bike messenger, Manhattan, six years and counting."}
+{"id": "11a067", "turn": 0, "segment": 1, "labels": [["movement", 5]], "text": "I ride through Midtown about forty times a day."}
+{"id": "11a067", "turn": 0, "segment": 4, "labels": [["risk", 5]], "text": "I've broken my wrist twice."}
+{"id": "11a067", "turn": 0, "segment": 5, "labels": [["autonomy", 4]], "text": "Still the best job in the city."}
+{"id": "11a068", "turn": 0, "segment": 0, "labels": [["arts", 5]], "text": "I sang at La Scala once, a long time ago."}
+{"id": "11a068", "turn": 0, "segment": 1, "labels": [["arts", 5], ["team", 4]], "text": "Mostly I sang in the chorus of a regional company in Lyon."}
+{"id": "11a068", "turn": 0, "segment": 2, "labels": [["steady", 4]], "text": "My voice was never famous, but it was steady."}
+{"id": "11a068", "turn": 0, "segment": 3, "labels": [["achievement", 2]], "text": "That was enough for me."}
+{"id": "11a068", "turn": 1, "segment": 0, "labels": [["mentor", 5], ["arts", 4]], "text": "Now I teach singing to teenagers who mostly want to be pop stars."}
+{"id": "11a068", "turn": 1, "segment": 2, "labels": [["arts", 5], ["order", 4]], "text": "I listen to old recordings every evening."}
+{"id": "11a068", "turn": 1, "segment": 3, "labels": [["steady", 2]], "text": "Some days I feel very old."}
+{"id": "11a069", "turn": 0, "segment": 0, "labels": [["helping", 5], ["steady", 4]], "text": "Emergency medicine, fifteen years."}
+{"id": "11a069", "turn": 0, "segment": 2, "labels": [["steady", 4]], "text": "I've seen everything twice."}
+{"id": "11a069", "turn": 0, "segment": 4, "labels": [["movement", 5]], "text": "I run to work to clear my head."}
+{"id": "11a070", "turn": 0, "segment": 1, "labels": [["travel", 4], ["learning", 4]], "text": "I came to Boston from Busan two years ago for graduate school."}
+{"id": "11a070", "turn": 0, "segment": 2, "labels": [["science", 5], ["inquiry", 4]], "text": "I study materials science at a university here."}
+{"id": "11a070", "turn": 0, "segment": 3, "labels": [["open", 4]], "text": "Everything was new for me."}
+{"id": "11a070", "turn": 1, "segment": 0, "labels": [["science", 4], ["inquiry", 4]], "text": "My lab makes tiny batteries for medical devices."}
+{"id": "11a070", "turn": 1, "segment": 1, "labels": [["social", 1]], "text": "I am shy, so making friends was difficult at first."}
+{"id": "11a070", "turn": 1, "segment": 2, "labels": [["social", 4], ["open", 4]], "text": "Now my roommate and I cook Korean food for our classmates every Sunday."}
+{"id": "11a071", "turn": 0, "segment": 0, "labels": [["nature", 4]], "text": "I deliver the post around a peninsula in County Kerry."}
+{"id": "11a071", "turn": 0, "segment": 5, "labels": [["autonomy", 5], ["nature", 4]], "text": "I wouldn't work in an office for any money."}
+{"id": "11a072", "turn": 0, "segment": 1, "labels": [["achievement", 4]], "text": "I billed hours, I slept badly, I earned a lot."}
+{"id": "11a072", "turn": 0, "segment": 2, "labels": [["steady", 2]], "text": "One morning I simply couldn't get out of bed."}
+{"id": "11a072", "turn": 0, "segment": 3, "labels": [["steady", 2]], "text": "Burnout, the doctor called it."}
+{"id": "11a072", "turn": 1, "segment": 0, "labels": [["movement", 4], ["mentor", 4]], "text": "Now I teach yoga in a converted church."}
+{"id": "11a072", "turn": 1, "segment": 3, "labels": [["achievement", 2], ["security", 2]], "text": "Strangely, I feel richer."}
+{"id": "11a073", "turn": 0, "segment": 0, "labels": [["practical", 5], ["craft", 4]], "text": "I shoe horses for a living, mostly racehorses near Newmarket."}
+{"id": "11a073", "turn": 0, "segment": 3, "labels": [["mentor", 4], ["care", 4]], "text": "My daughter is learning the trade with me now."}
+{"id": "11a073", "turn": 0, "segment": 5, "labels": [["care", 4]], "text": "Proud dad, I suppose."}
+{"id": "11a074", "turn": 0, "segment": 0, "labels": [["initiative", 4], ["operations", 4]], "text": "In Aleppo I ran my own dental clinic."}
+{"id": "11a074", "turn": 1, "segment": 0, "labels": [["learning", 5], ["persist", 4]], "text": "So I study again, at forty-eight, to pass the Swedish exams."}
+{"id": "11a074", "turn": 1, "segment": 1, "labels": [["languages", 2]], "text": "My children translate the difficult words for me."}
+{"id": "11a074", "turn": 1, "segment": 3, "labels": [["persist", 5]], "text": "But I am not giving up."}
+{"id": "11a075", "turn": 0, "segment": 0, "labels": [["helping", 4]], "text": "I look after other people's pets for a living."}
+{"id": "11a075", "turn": 0, "segment": 4, "labels": [["social", 1]], "text": "I'm better with animals than with people, honestly."}
+{"id": "11a076", "turn": 0, "segment": 0, "labels": [["nature", 5], ["practical", 4]], "text": "I fish for cod off the Lofoten islands."}
+{"id": "11a076", "turn": 0, "segment": 1, "labels": [["security", 4]], "text": "My father fished the same waters for forty years."}
+{"id": "11a076", "turn": 0, "segment": 3, "labels": [["steady", 4]], "text": "Cold work, but honest."}
+{"id": "11a076", "turn": 1, "segment": 0, "labels": [["sales", 4]], "text": "My boat is small, only me and one deckhand."}
+{"id": "11a076", "turn": 1, "segment": 1, "labels": [["sales", 4]], "text": "We sell the catch to a fish house in Henningsvær."}
+{"id": "11a077", "turn": 0, "segment": 0, "labels": [["practical", 4], ["creative", 4]], "text": "I knit most evenings now."}
+{"id": "11a077", "turn": 0, "segment": 1, "labels": [["helping", 5], ["persist", 4]], "text": "For thirty years I nursed on a children's ward."}
+{"id": "11a077", "turn": 0, "segment": 2, "labels": [["helping", 5], ["purpose", 4]], "text": "My scarves go to a homeless shelter in town."}
+{"id": "11a077", "turn": 0, "segment": 3, "labels": [["practical", 4]], "text": "I can finish one in a couple of nights."}
+{"id": "11a077", "turn": 0, "segment": 5, "labels": [["practical", 4]], "text": "It keeps my hands busy and my mind calm."}
+{"id": "11a078", "turn": 0, "segment": 0, "labels": [["risk", 5], ["travel", 5]], "text": "I sailed around the world alone when I was thirty-two."}
+{"id": "11a078", "turn": 0, "segment": 1, "labels": [["persist", 4]], "text": "It took me eleven months."}
+{"id": "11a078", "turn": 1, "segment": 0, "labels": [["mentor", 5], ["nature", 4]], "text": "These days I teach sailing at a club on Lake Geneva."}
+{"id": "11a078", "turn": 1, "segment": 3, "labels": [["persist", 5]], "text": "I'm not, I'm just stubborn."}
+{"id": "11a079", "turn": 0, "segment": 0, "labels": [["arts", 4]], "text": "I stand in a room full of Rembrandts for eight hours a day."}
+{"id": "11a079", "turn": 0, "segment": 2, "labels": [["arts", 5], ["craft", 4]], "text": "I've learned every brushstroke on that wall."}
+{"id": "11a079", "turn": 0, "segment": 3, "labels": [["practical", 4]], "text": "Before this I drove a forklift."}
+{"id": "11a079", "turn": 0, "segment": 4, "labels": [["steady", 4]], "text": "This job is calmer."}
+{"id": "11a079", "turn": 0, "segment": 5, "labels": [["creative", 4], ["arts", 4]], "text": "Some evenings I sketch at home, badly."}
+{"id": "11a080", "turn": 0, "segment": 0, "labels": [["operations", 5], ["retention", 4]], "text": "My husband and I ran a guesthouse in Cornwall for thirty years."}
+{"id": "11a080", "turn": 0, "segment": 2, "labels": [["care", 4]], "text": "Now we live in a bungalow near our daughter."}
+{"id": "11a080", "turn": 0, "segment": 3, "labels": [["adaptive", 2]], "text": "It was hard to let it go."}
+{"id": "11a080", "turn": 1, "segment": 2, "labels": [["arts", 5], ["creative", 5]], "text": "I paint watercolours of the harbour."}
+{"id": "11a080", "turn": 1, "segment": 3, "labels": [["achievement", 1]], "text": "We're slower now, but we're happy."}
+{"id": "11b001", "turn": 0, "segment": 0, "labels": [["operations", 5], ["initiative", 4]], "text": "I run a small bakery on the corner."}
+{"id": "11b001", "turn": 0, "segment": 2, "labels": [["practical", 4]], "text": "It's hot work."}
+{"id": "11b001", "turn": 1, "segment": 0, "labels": [["people", 4]], "text": "My nephew delivers the bread to two cafés."}
+{"id": "11b002", "turn": 0, "segment": 0, "labels": [["helping", 5]], "text": "So I work nights on a cardiac ward."}
+{"id": "11b002", "turn": 0, "segment": 2, "labels": [["steady", 4], ["adaptive", 4]], "text": "You get used to it."}
+{"id": "11b003", "turn": 1, "segment": 1, "labels": [["sales", 4]], "text": "We sell it at the market in town."}
+{"id": "11b004", "turn": 0, "segment": 0, "labels": [["product", 4]], "text": "Our build server deploys to staging every hour."}
+{"id": "11b005", "turn": 0, "segment": 0, "labels": [["nature", 4], ["practical", 4]], "text": "My bees have taken over half the garden this summer!"}
+{"id": "11b005", "turn": 0, "segment": 1, "labels": [["science", 4]], "text": "The queen lays something like a thousand eggs a day."}
+{"id": "11b005", "turn": 0, "segment": 2, "labels": [["science", 4]], "text": "It's mad when you think about it."}
+{"id": "11b006", "turn": 0, "segment": 0, "labels": [["mentor", 5], ["helping", 4]], "text": "On Thursdays I teach chess at the library."}
+{"id": "11b009", "turn": 0, "segment": 0, "labels": [["arts", 5], ["team", 4]], "text": "I sing tenor in a community choir."}
+{"id": "11b009", "turn": 1, "segment": 1, "labels": [["optimism", 4]], "text": "Still, we sound decent in the end."}
+{"id": "11b010", "turn": 0, "segment": 1, "labels": [["practical", 5]], "text": "I fix vans for a living."}
+{"id": "11b010", "turn": 1, "segment": 0, "labels": [["mentor", 4], ["people", 4]], "text": "My apprentice changes the oil and the filters."}
+{"id": "11b011", "turn": 0, "segment": 1, "labels": [["nature", 4], ["practical", 4]], "text": "The tomatoes climb up the shed wall every year."}
+{"id": "11b011", "turn": 1, "segment": 0, "labels": [["community", 4]], "text": "My neighbour swaps her courgettes for my beans."}
+{"id": "11b011", "turn": 1, "segment": 1, "labels": [["fairness", 4]], "text": "Fair trade, I think."}
+{"id": "11b012", "turn": 0, "segment": 0, "labels": [["mentor", 5], ["science", 4]], "text": "I teach maths to fifteen-year-olds."}
+{"id": "11b012", "turn": 1, "segment": 1, "labels": [["helping", 4], ["optimism", 4]], "text": "Honestly, they're the most fun."}
+{"id": "11b013", "turn": 1, "segment": 0, "labels": [["fairness", 4]], "text": "The dispatcher gives the long trips to her favourites."}
+{"id": "11b015", "turn": 0, "segment": 0, "labels": [["reading", 5], ["systems", 4]], "text": "I look after the library in a small town."}
+{"id": "11b016", "turn": 0, "segment": 0, "labels": [["retention", 5]], "text": "I am working in support for a bank since two years."}
+{"id": "11b017", "turn": 0, "segment": 0, "labels": [["nature", 4], ["care", 4]], "text": "Every Saturday my brother and I fish off the pier."}
+{"id": "11b017", "turn": 1, "segment": 1, "labels": [["nature", 4]], "text": "We grilled it on the beach."}
+{"id": "11b018", "turn": 0, "segment": 0, "labels": [["mentor", 4]], "text": "For your first week, here's how it goes."}
+{"id": "11b018", "turn": 1, "segment": 1, "labels": [["steady", 4]], "text": "Don't panic."}
+{"id": "11b019", "turn": 0, "segment": 0, "labels": [["learning", 5], ["arts", 5]], "text": "I picked up the violin at forty."}
+{"id": "11b020", "turn": 0, "segment": 0, "labels": [["systems", 4]], "text": "Site notes, week 12:"}
+{"id": "11b021", "turn": 0, "segment": 0, "labels": [["practical", 5], ["craft", 4]], "text": "Since I retired I build model railways in the attic."}
+{"id": "11b022", "turn": 0, "segment": 0, "labels": [["people", 5], ["operations", 5]], "text": "I used to manage the night shift at a bottling plant."}
+{"id": "11b023", "turn": 0, "segment": 1, "labels": [["retention", 4]], "text": "I work at the front desk of a dental practice."}
+{"id": "11b023", "turn": 1, "segment": 2, "labels": [["warmth", 4]], "text": "It is rather sweet."}
+{"id": "11b024", "turn": 0, "segment": 0, "labels": [["arts", 5], ["initiative", 4]], "text": "We started a band in my garage!"}
+{"id": "11b024", "turn": 1, "segment": 1, "labels": [["risk", 4]], "text": "Totally worth it."}
+{"id": "11b025", "turn": 0, "segment": 0, "labels": [["practical", 4]], "text": "I clean rooms at a seaside hotel."}
+{"id": "11b026", "turn": 0, "segment": 0, "labels": [["movement", 5]], "text": "Run club."}
+{"id": "11b026", "turn": 1, "segment": 0, "labels": [["movement", 4], ["nature", 4]], "text": "I follow the river path to the old bridge."}
+{"id": "11b027", "turn": 1, "segment": 0, "labels": [["practical", 4]], "text": "Me, I am cutting the vegetables all day."}
+{"id": "11b028", "turn": 0, "segment": 0, "labels": [["care", 5]], "text": "My mum moved in with us in March."}
+{"id": "11b029", "turn": 0, "segment": 0, "labels": [["operations", 4]], "text": "Our print shop takes orders from three schools."}
+{"id": "11b030", "turn": 0, "segment": 0, "labels": [["nature", 4], ["systems", 4]], "text": "I keep a notebook of every bird in our garden."}
+{"id": "11b031", "turn": 0, "segment": 1, "labels": [["care", 4], ["helping", 4]], "text": "I drive four of the girls there."}
+{"id": "11b032", "turn": 0, "segment": 1, "labels": [["money", 4], ["systems", 4]], "text": "My clients send me shoeboxes full of receipts."}
+{"id": "11b032", "turn": 0, "segment": 2, "labels": [["people", 4]], "text": "Um, and my assistant types the faded ones in by hand."}
+{"id": "11b032", "turn": 1, "segment": 0, "labels": [["steady", 2]], "text": "By April I barely sleep."}
+{"id": "11b033", "turn": 0, "segment": 0, "labels": [["operations", 4]], "text": "I check tickets on the coastal line."}
+{"id": "11b034", "turn": 0, "segment": 0, "labels": [["practical", 5], ["creative", 4]], "text": "Pottery is my Wednesday escape."}
+{"id": "11b035", "turn": 0, "segment": 0, "labels": [["practical", 4]], "text": "The milking robot milks a hundred and twenty cows."}
+{"id": "11b036", "turn": 0, "segment": 0, "labels": [["science", 5], ["travel", 4]], "text": "I am studying chemistry in Munich now."}
+{"id": "11b037", "turn": 0, "segment": 0, "labels": [["operations", 4], ["order", 4]], "text": "I plan weddings, mostly in barns these days."}
+{"id": "11b037", "turn": 1, "segment": 2, "labels": [["optimism", 4], ["adaptive", 4]], "text": "Somehow it always works out."}
+{"id": "11b038", "turn": 0, "segment": 0, "labels": [["travel", 5], ["nature", 4]], "text": "We take our camper to the Alps every August."}
+{"id": "11b039", "turn": 0, "segment": 1, "labels": [["operations", 4]], "text": "Calls come in, I route them to the cars."}
+{"id": "11b040", "turn": 0, "segment": 0, "labels": [["practical", 4], ["social", 4]], "text": "My knitting circle meets in a café by the canal."}
+{"id": "11b041", "turn": 0, "segment": 0, "labels": [["inquiry", 5], ["science", 5]], "text": "Our lab studies how plants talk to fungi."}
+{"id": "11b041", "turn": 1, "segment": 0, "labels": [["travel", 4], ["nature", 4]], "text": "My supervisor might send me to Sweden for the field season."}
+{"id": "11b041", "turn": 1, "segment": 1, "labels": [["travel", 4]], "text": "I hope so."}
+{"id": "11b042", "turn": 0, "segment": 0, "labels": [["movement", 4], ["nature", 4]], "text": "I deliver post in a hilly part of town."}
+{"id": "11b042", "turn": 1, "segment": 1, "labels": [["warmth", 4]], "text": "I give it to the dog, obviously."}
+{"id": "11b044", "turn": 0, "segment": 0, "labels": [["creative", 5], ["initiative", 4]], "text": "I design board games in my spare time."}
+{"id": "11b044", "turn": 0, "segment": 1, "labels": [["experiment", 5]], "text": "My friends test them on Sunday nights."}
+{"id": "11b044", "turn": 1, "segment": 1, "labels": [["mediate", 1]], "text": "Then we argue until midnight."}
+{"id": "11b045", "turn": 0, "segment": 0, "labels": [["practical", 5], ["persist", 4]], "text": "For twenty years I worked in the engine room of a cargo ship."}
+{"id": "11b045", "turn": 2, "segment": 0, "labels": [["practical", 5]], "text": "Now I repair outboard motors for the local fishermen."}
+{"id": "11b046", "turn": 0, "segment": 0, "labels": [["team", 4]], "text": "I am working in the school kitchen with three other ladies."}
+{"id": "11b046", "turn": 1, "segment": 1, "labels": [["steady", 4]], "text": "Is no problem."}
+{"id": "11b047", "turn": 0, "segment": 0, "labels": [["nature", 4], ["practical", 4]], "text": "I look after the penguins at the city zoo."}
+{"id": "11b048", "turn": 0, "segment": 0, "labels": [["autonomy", 4], ["creative", 4]], "text": "Freelance video editor."}
+{"id": "11b048", "turn": 0, "segment": 2, "labels": [["marketing", 4], ["creative", 4]], "text": "I cut it into ads."}
+{"id": "11b050", "turn": 1, "segment": 1, "labels": [["persist", 2]], "text": "I've given up."}
+{"id": "11b051", "turn": 0, "segment": 0, "labels": [["product", 5], ["purpose", 4]], "text": "We're building delivery drones for mountain villages."}
+{"id": "11b053", "turn": 0, "segment": 1, "labels": [["mentor", 5], ["movement", 5]], "text": "I coach the county swim squad."}
+{"id": "11b053", "turn": 1, "segment": 1, "labels": [["warmth", 1]], "text": "Tough."}
+{"id": "11b054", "turn": 0, "segment": 0, "labels": [["science", 4]], "text": "In the hospital pharmacy we prepare chemo doses."}
+{"id": "11b054", "turn": 1, "segment": 1, "labels": [["craft", 4], ["order", 4]], "text": "It's careful, careful work."}
+{"id": "11b055", "turn": 0, "segment": 0, "labels": [["humanities", 5], ["social", 4]], "text": "I give tours at a maritime museum."}
+{"id": "11b056", "turn": 0, "segment": 2, "labels": [["practical", 5], ["risk", 4]], "text": "I climb them when something breaks."}
+{"id": "11b058", "turn": 0, "segment": 0, "labels": [["travel", 4], ["practical", 4]], "text": "I come from Romania to work here on the roads."}
+{"id": "11b059", "turn": 0, "segment": 1, "labels": [["sales", 4]], "text": "I drive it round three estates every evening."}
+{"id": "11b060", "turn": 0, "segment": 0, "labels": [["arts", 4], ["social", 4]], "text": "I host a late-night radio show."}
+{"id": "11b061", "turn": 0, "segment": 2, "labels": [["practical", 5]], "text": "I sharpen the skates in the back room."}
+{"id": "11b061", "turn": 1, "segment": 0, "labels": [["movement", 4]], "text": "My boss lets me skate after closing."}
+{"id": "11b061", "turn": 1, "segment": 1, "labels": [["movement", 4]], "text": "Best perk ever."}
+{"id": "11b062", "turn": 0, "segment": 2, "labels": [["sales", 4]], "text": "I handle the eggs."}
+{"id": "11b062", "turn": 1, "segment": 1, "labels": [["resource", 4]], "text": "We never say no."}
+{"id": "11b063", "turn": 0, "segment": 0, "labels": [["retention", 4], ["systems", 4]], "text": "I process car insurance claims."}
+{"id": "11b064", "turn": 0, "segment": 0, "labels": [["nature", 2]], "text": "I keep tropical fish in a tank in the hallway."}
+{"id": "11b065", "turn": 0, "segment": 0, "labels": [["helping", 5], ["community", 5]], "text": "I volunteer at the fire station in our farming area."}
+{"id": "11b067", "turn": 0, "segment": 1, "labels": [["humanities", 5], ["media", 5]], "text": "My friend and I record a history podcast."}
+{"id": "11b067", "turn": 1, "segment": 1, "labels": [["creative", 4]], "text": "I edit the audio and write the intros."}
+{"id": "11b067", "turn": 1, "segment": 2, "labels": [["team", 5]], "text": "It's a lovely partnership."}
+{"id": "11b068", "turn": 0, "segment": 1, "labels": [["craft", 4], ["practical", 4]], "text": "I inspect the seams with a lamp."}
+{"id": "11b069", "turn": 0, "segment": 0, "labels": [["care", 4], ["helping", 4]], "text": "I take care of two small boys for a family in London."}
+{"id": "11b070", "turn": 0, "segment": 0, "labels": [["science", 4]], "text": "My telescope lives on the balcony."}
+{"id": "11b070", "turn": 0, "segment": 1, "labels": [["science", 5], ["inquiry", 4]], "text": "On clear nights I track Jupiter's moons."}
+{"id": "11b072", "turn": 0, "segment": 0, "labels": [["craft", 5], ["practical", 5]], "text": "I restore old books in a converted stable."}
+{"id": "11b073", "turn": 0, "segment": 0, "labels": [["community", 4]], "text": "I drive the only bus that serves our valley."}
+{"id": "11b074", "turn": 0, "segment": 0, "labels": [["order", 4], ["systems", 4]], "text": "So in our house the chores rotate."}
+{"id": "11b074", "turn": 1, "segment": 1, "labels": [["community", 4]], "text": "Everyone contributes."}
+{"id": "11b075", "turn": 0, "segment": 0, "labels": [["science", 5], ["nature", 5]], "text": "I study whales off the coast of Norway."}
+{"id": "11b075", "turn": 0, "segment": 2, "labels": [["persist", 4], ["steady", 4]], "text": "So we wait."}
+{"id": "11b076", "turn": 0, "segment": 1, "labels": [["care", 4], ["sales", 4]], "text": "I help them on Saturdays."}
+{"id": "11b077", "turn": 0, "segment": 0, "labels": [["science", 4]], "text": "SOC analyst, nights."}
+{"id": "11b077", "turn": 0, "segment": 2, "labels": [["reasoning", 4], ["systems", 4]], "text": "I triage the alerts."}
+{"id": "11b078", "turn": 0, "segment": 0, "labels": [["care", 4]], "text": "We adopted two cats from the shelter."}
+{"id": "11b079", "turn": 0, "segment": 0, "labels": [["operations", 5], ["lead", 4]], "text": "Every July I stage-manage a folk festival."}
+{"id": "11b079", "turn": 1, "segment": 2, "labels": [["adaptive", 4], ["steady", 4]], "text": "Chaos, but happy chaos."}
+{"id": "11b080", "turn": 0, "segment": 0, "labels": [["languages", 5]], "text": "I translate legal documents from Portuguese into English."}
+{"id": "11b080", "turn": 1, "segment": 2, "labels": [["team", 4]], "text": "We make a good team."}
