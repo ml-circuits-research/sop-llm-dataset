@@ -16,6 +16,22 @@
    "sha256": "891ea9d77b4acc4230ffa46ebc37ada7c06fd372aa114ca33e557a05972e3e5c",
    "rows": 77
   },
+  "authored/conv-3a.jsonl": {
+   "sha256": "045a81720def1ecb76eaf935e7c6675f5f1de9242c07bc1549a17459a7f93eb4",
+   "rows": 55
+  },
+  "authored/conv-3b.jsonl": {
+   "sha256": "1638974ee0bc306911c0f501a03d17ee495ba9083077c2ec6f16d70da820cdf5",
+   "rows": 60
+  },
+  "authored/conv-3c.jsonl": {
+   "sha256": "1e23a3a44d5d23ca9d481de47fcb3c8858e05c17e17fca6ae35c14abcd6b6fed",
+   "rows": 58
+  },
+  "authored/conv-3d.jsonl": {
+   "sha256": "a616966ebd929ea13907256caa1c567f577c7688fcc8e0b11b1a90f20f484462",
+   "rows": 49
+  },
   "authored/conv-a.jsonl": {
    "sha256": "39421027c3f7c1bd4f5c55df51dc7a6c7a2d3a25e2339658ba494ebe7ac8ced3",
    "rows": 600

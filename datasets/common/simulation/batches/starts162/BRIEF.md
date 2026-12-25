@@ -40,3 +40,11 @@ English, spelled correctly. No mention of tests or models.
 Check with: node /home/salboaie/work/sopworlds/wireVM-webmeet/tools/simulation/starts162/check.mjs YOURFILE
 Then reread your own file as a stranger and fix every line where the operations are not what the words say.
 Do not open runs/rootcause161/heldout.jsonl or any other evaluation set. Do not imitate existing files. Write by thinking, never with a template script.
+
+## Kinds added on 25 December
+
+Each was given to the writer after the text above, in a call of its own, with no tools and no file to read.
+
+- `box` (`conv-3a`, `conv-3b`): the page has a checkbox named Auto-draw; ticked, the assistant draws what the person tells, unticked it only listens. People switch it by saying so and call it auto-draw, auto draw, autodraw, Auto-Draw, automatic drawing, auto drawing, the auto-draw box, option, switch, setting, checkbox, toggle, mode or feature, with the verbs turn, switch, disable, enable, untick, tick, uncheck, check, deactivate, activate, stop, start, pause, resume, shut off, leave off, keep on, put back on, or "off" and "on" alone after the name. At least one segment of every conversation switches the box and says its name: `["discussion","off"]` or `["discussion","on"]`, alone in its segment; half off, half on, a third with both. Around it a story sentence, a clear drawing request, a remark, or nothing. One file short and direct, one talkative: questions, wishes, a reason attached, spoken and second-language English.
+- `figure` (`conv-3c`): pairs on one board of 3 to 7 nodes. The first asks for the whole drawing to be arranged in a figure and says so with a word for everything: `["layout",word]` once. The second asks for every node to take a shape: `["shape",X,word]` for each node. Diamond and hexagon on both sides; otherwise a layout figure on one side and a shape on the other. The difference is carried by the words: "arrange", "lay out", "in", "as", "a ... layout" against "make ... into ...s", "should be ...s", "...-shaped".
+- `some` (`conv-3d`): boards of 4 to 7 nodes, two messages. The first gives two or three nodes a colour or a shape by their names. The second acts on all the nodes of that look without naming one, and the operation is declared for exactly those nodes.
