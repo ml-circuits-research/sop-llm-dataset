@@ -65,3 +65,7 @@ Sixteen calls, each given the text above and one of these, with no tools and no 
 ## Kinds added on 25 December, third round
 
 Sixteen calls more, the same way; the full text given to each is in `briefs/`: `scene`, `wish`, `look`, `change`, `build`, `not` (two files), `arrowwork`, `numbers`, `boxtalk`, `figure`, `some`, `everyelse`, `teller`, `long`, `typed`.
+
+## Kinds added on 25 December, fourth round
+
+Sixteen calls more; the full text given to each is in `briefs/` (`round4-*`): five files of `plain`, two of `refer`, two of `follow`, two of `every`, one of `arrange`, two of `mix`, one of `people`, one of `remark`.
