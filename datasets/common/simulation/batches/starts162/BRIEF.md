@@ -87,3 +87,7 @@ Six calls; the full text given to each is in `briefs/` (`round7-*`): one file of
 ## Kinds added on 25 December, eighth round
 
 Three calls; the full text given to each is in `briefs/` (`round8-*`): three files of `ask`, with the two operations `describe` and `list`, which are in the list of operations above since then.
+
+## Kinds added on 25 December, ninth round
+
+Two calls; the full text given to each is in `briefs/` (`round9-*`): two files of `teller`, a person telling about themselves in long messages.
