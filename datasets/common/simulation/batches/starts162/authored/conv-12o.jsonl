@@ -1,5 +1,4 @@
 {"id":"12o001","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Set the whole thing out left to right as a flow.","do":[["layout","flow"]]}]]}
-{"id":"12o002","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"am i able to put all the boxes in a ring","do":[["layout","ring"]]}]]}
 {"id":"12o003","kind":"arrange","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hi assistant, ","do":[]},{"text":"make {A}, ","do":[["node","A"]]},{"text":"{B} ","do":[["node","B"]]},{"text":"and {C} on the board","do":[["node","C"]]}],[{"text":"now a triangle with them","do":[["layout","triangle"]]}]]}
 {"id":"12o004","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Octagon, all eight of them.","do":[["layout","octagon"]]}]]}
 {"id":"12o005","kind":"arrange","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["A","D"]]},"turns":[[{"text":"Can you put {A} in the middle as a hub with the rest around it?","do":[["layout","hub"]]}]]}
@@ -56,7 +55,6 @@
 {"id":"12o057","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Cross shape, {C} in the middle, all five.","do":[["layout","cross"]]}]]}
 {"id":"12o058","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Fan out everything, then ","do":[["layout","fan"]]},{"text":"make {B} a hexagon.","do":[["shape","B","hexagon"]]}]]}
 {"id":"12o059","kind":"arrange","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Eight nodes, eight corners: ","do":[]},{"text":"octagon for the lot.","do":[["layout","octagon"]]}]]}
-{"id":"12o060","kind":"arrange","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Yeah, that one sounds good, ","do":[]},{"text":"the vee, let's do the vee for all three.","do":[["layout","vee"]]}]]}
 {"id":"12o061","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[["A","B"],["B","C"],["C","D"],["D","E"],["E","F"]]},"turns":[[{"text":"Stairs. Every node one step down.","do":[["layout","stairs"]]}]]}
 {"id":"12o062","kind":"arrange","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Put all of them on one diagonal line.","do":[["layout","diagonal"]]}],[{"text":"Hmm, connect everything.","do":[["links"]]}]]}
 {"id":"12o063","kind":"arrange","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Arrange the whole thing in a heart shape, ","do":[["layout","heart"]]},{"text":"it's for a card.","do":[]}]]}

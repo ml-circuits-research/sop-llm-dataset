@@ -3,7 +3,6 @@
 {"id":"14a003","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Put {D} under {C} with an arrow from {C}.","do":[["node","D"],["arrow","C","D"]]}],[{"text":"let's change that to {E}","do":[["rename","D","E"]]}]]}
 {"id":"14a004","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Wait, can the first one be a diamond?","do":[["shape","A","diamond"]]}]]}
 {"id":"14a005","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Add {E}.","do":[["node","E"]]}],[{"text":"I want it bigger now now.","do":[["grow","E"]]}]]}
-{"id":"14a006","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Oh ok, I will have the middle one as a hexagon then.","do":[["shape","B","hexagon"]]}]]}
 {"id":"14a009","kind":"refer","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Connect um the last one to {A}.","do":[["arrow","D","A"]]}]]}
 {"id":"14a010","kind":"refer","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Shrink the one before {D}.","do":[["shrink","C"]]}]]}
 {"id":"14a011","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Colour {B} teal.","do":[["colour","B","teal"]]}],[{"text":"That works. ","do":[]},{"text":"Do the same teal for the other two.","do":[["colour","A","teal"],["colour","C","teal"]]}]]}
@@ -18,7 +17,6 @@
 {"id":"14a021","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Grow {C}.","do":[["grow","C"]]}],[{"text":"Hm, too much. ","do":[]},{"text":"Shrink it again.","do":[["shrink","C"]]}]]}
 {"id":"14a022","kind":"refer","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"add a star shape to the last one in the chain","do":[["shape","D","star"]]}]]}
 {"id":"14a023","kind":"refer","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["D","A"]]},"turns":[[{"text":"Can you set the one that {B} feeds to yellow, please?","do":[["colour","C","yellow"]]}]]}
-{"id":"14a024","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Create {E}.","do":[["node","E"]]}],[{"text":"I want to send an arrow from it to {A}.","do":[["arrow","E","A"]]}]]}
 {"id":"14a025","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"how about the first one goes violet","do":[["colour","A","violet"]]}]]}
 {"id":"14a026","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"add {D} under {B}","do":[["node","D"]]}],[{"text":"and the new one a document","do":[["shape","D","document"]]}]]}
 {"id":"14a027","kind":"refer","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"],["C","A"]]},"turns":[[{"text":"{A} red","do":[["colour","A","red"]]}],[{"text":"Set the rest to blue","do":[["colour","B","blue"],["colour","C","blue"]]}]]}

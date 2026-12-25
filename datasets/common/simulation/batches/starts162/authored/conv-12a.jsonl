@@ -13,7 +13,6 @@
 {"id":"12a015","kind":"plain","board":{"nodes":[],"edges":[]},"turns":[[{"text":"{A} then {B}","do":[["node","A"],["node","B"],["arrow","A","B"]]}],[{"text":"thanks so much. ","do":[]},{"text":"now i want {C} after {B}.","do":[["node","C"],["arrow","B","C"]]}]]}
 {"id":"12a016","kind":"plain","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"i made {A} and {B} but there's no arrow between them, that's unfair, ","do":[]},{"text":"{A} goes to {B}","do":[["arrow","A","B"]]}]]}
 {"id":"12a017","kind":"plain","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"stick {C} on the end after {B}","do":[["node","C"],["arrow","B","C"]]}]]}
-{"id":"12a018","kind":"plain","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I have a plan to draw a process for which I need {A}, {B} and {C} one after other, can you make it for me?","do":[["node","A"],["node","B"],["node","C"],["arrow","A","B"],["arrow","B","C"]]}]]}
 {"id":"12a019","kind":"plain","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"i'm at {B} now, it sits between {A} and {C}, so ","do":[]},{"text":"{A} to {B} ","do":[["arrow","A","B"]]},{"text":"and {B} to {C}","do":[["arrow","B","C"]]}]]}
 {"id":"12a020","kind":"plain","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"link {A} to {B}, i mean {C}.","do":[["arrow","A","C"]]}]]}
 {"id":"12a021","kind":"plain","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"drop in {D}, ","do":[["node","D"]]},{"text":"everything else flows into it.","do":[["arrow","A","D"],["arrow","B","D"],["arrow","C","D"]]}]]}
@@ -36,7 +35,6 @@
 {"id":"12a040","kind":"plain","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} results in {C}, ","do":[["node","C"],["arrow","A","C"]]},{"text":"{B} results in {C} too","do":[["arrow","B","C"]]}]]}
 {"id":"12a041","kind":"plain","board":{"nodes":[],"edges":[]},"turns":[[{"text":"{A} links to {B}","do":[["node","A"],["node","B"],["arrow","A","B"]]}],[{"text":"no, {B} links to {C}, ","do":[["node","C"],["arrow","B","C"]]},{"text":"not {A} again.","do":[]}]]}
 {"id":"12a042","kind":"plain","board":{"nodes":[],"edges":[]},"turns":[[{"text":"{A} isn't on here yet, ","do":[]},{"text":"so make it, ","do":[["node","A"]]},{"text":"then {B} after it","do":[["node","B"],["arrow","A","B"]]}]]}
-{"id":"12a043","kind":"plain","board":{"nodes":[],"edges":[]},"turns":[[{"text":"can you give me {A} and {B}, ","do":[["node","A"],["node","B"]]},{"text":"{B} pointing to {A}","do":[["arrow","B","A"]]}]]}
 {"id":"12a044","kind":"plain","board":{"nodes":[],"edges":[]},"turns":[[{"text":"can i get {A} sending to {B} and {C}?","do":[["node","A"],["node","B"],["node","C"],["arrow","A","B"],["arrow","A","C"]]}]]}
 {"id":"12a045","kind":"plain","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"{A} kicks off {B}, ","do":[["arrow","A","B"]]},{"text":"simple","do":[]}]]}
 {"id":"12a046","kind":"plain","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I want an arrow from {A} to {B}, ","do":[["node","A"],["node","B"],["arrow","A","B"]]},{"text":"with {B} then going to {C}.","do":[["node","C"],["arrow","B","C"]]}]]}

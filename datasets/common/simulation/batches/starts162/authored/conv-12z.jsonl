@@ -3,14 +3,12 @@
 {"id":"12z003","kind":"wish","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can I have {A} ","do":[["node","A"]]},{"text":"and {B} on here?","do":[["node","B"]]}]]}
 {"id":"12z004","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"I put {A} and {B} on earlier but there's no line between them yet. ","do":[]},{"text":"could we get one from {A} to {B}?","do":[["arrow","A","B"]]}]]}
 {"id":"12z005","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{C} should go between {A} and {B} i think","do":[["node","C"],["arrow","A","C"],["arrow","C","B"]]}]]}
-{"id":"12z006","kind":"wish","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I have a plan to draw a flow for which I need some boxes, ","do":[]},{"text":"can you put {A}, {B} and {C} for me ","do":[["node","A"],["node","B"],["node","C"]]},{"text":"and join them one after other?","do":[["arrow","A","B"],["arrow","B","C"]]}]]}
 {"id":"12z007","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"We usually go from {A} to {B}, so there should be an arrow for that.","do":[["arrow","A","B"]]}]]}
 {"id":"12z008","kind":"wish","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Would be good to link {A} to {B}, actually to {C}.","do":[["arrow","A","C"]]}]]}
 {"id":"12z009","kind":"wish","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Is {C} going on here? It belongs right after {B}.","do":[["node","C"],["arrow","B","C"]]}]]}
 {"id":"12z010","kind":"wish","board":{"nodes":[],"edges":[]},"turns":[[{"text":"a box for {A} please, shaped like a database","do":[["node","A"],["shape","A","database"]]}]]}
 {"id":"12z011","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"please help me in connecting {A} with {B}, the arrow going from {A}","do":[["arrow","A","B"]]}]]}
 {"id":"12z012","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Hmm, maybe {C} could come out of {A}?","do":[["node","C"],["arrow","A","C"]]}],[{"text":"Yes, and can you have it go into {B} as well?","do":[["arrow","C","B"]]}]]}
-{"id":"12z013","kind":"wish","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I do not have a preference about the place, ","do":[]},{"text":"but make sure {D} is fed by all three of them.","do":[["node","D"],["arrow","A","D"],["arrow","B","D"],["arrow","C","D"]]}]]}
 {"id":"12z014","kind":"wish","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I don't have the full picture yet ","do":[]},{"text":"so I hope it's fine to just have {A} pointing at {B} for now.","do":[["node","A"],["node","B"],["arrow","A","B"]]}]]}
 {"id":"12z015","kind":"wish","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Maybe this {C} from the old sketch could go on here, feeding into {A}?","do":[["node","C"],["arrow","C","A"]]}]]}
 {"id":"12z016","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"The arrow needs to be from {B} to {A}.","do":[["arrow","B","A"]]}]]}
@@ -21,7 +19,6 @@
 {"id":"12z021","kind":"wish","board":{"nodes":["A","C"],"edges":[]},"turns":[[{"text":"i have no {B} on here, it should go after {A}","do":[["node","B"],["arrow","A","B"]]}]]}
 {"id":"12z022","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"No, not like that. ","do":[]},{"text":"Would you link {B} to {A} for me instead, please.","do":[["arrow","B","A"]]}]]}
 {"id":"12z023","kind":"wish","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Then I'd want {D} later than {C} in the flow","do":[["node","D"],["arrow","C","D"]]}]]}
-{"id":"12z024","kind":"wish","board":{"nodes":["A","C"],"edges":[]},"turns":[[{"text":"i want to have another box like {A}, call it {B}, ","do":[["node","B"]]},{"text":"with an arrow from {A} to it","do":[["arrow","A","B"]]}]]}
 {"id":"12z025","kind":"wish","board":{"nodes":["A","C","D"],"edges":[["C","D"]]},"turns":[[{"text":"{B} hanging off the end of {A} would be nice","do":[["node","B"],["arrow","A","B"]]}]]}
 {"id":"12z026","kind":"wish","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Do we have a {D} at all? ","do":[]},{"text":"What about one under {C}, pointing up to it?","do":[["node","D"],["arrow","D","C"]]}]]}
 {"id":"12z027","kind":"wish","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"One of the links is missing. ","do":[]},{"text":"I need {B} to go to {C}.","do":[["arrow","B","C"]]}]]}
@@ -30,7 +27,6 @@
 {"id":"12z030","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Arrow {A} to {B}, if possible.","do":[["arrow","A","B"]]}]]}
 {"id":"12z031","kind":"wish","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"can i safely add {C} between {A} and {B} or will it mess things up","do":[["node","C"],["arrow","A","C"],["arrow","C","B"]]}]]}
 {"id":"12z032","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can {D} come in at the bottom?","do":[["node","D"]]}],[{"text":"Does that one have a link to {A} yet? It should.","do":[["arrow","D","A"]]}]]}
-{"id":"12z033","kind":"wish","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"How much would it take to get {A} pointing to {B} and {C}?","do":[["arrow","A","B"],["arrow","A","C"]]}]]}
 {"id":"12z034","kind":"wish","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"I linked {A} to {B} but it was gone after, so we still need that arrow","do":[["arrow","A","B"]]}]]}
 {"id":"12z035","kind":"wish","board":{"nodes":["A","C"],"edges":[]},"turns":[[{"text":"{B} into {A} would be good, ","do":[["node","B"],["arrow","B","A"]]},{"text":"nothing else","do":[]}]]}
 {"id":"12z037","kind":"wish","board":{"nodes":[],"edges":[]},"turns":[[{"text":"ideas for the chart:\n","do":[]},{"text":"- {A} at the top\n","do":[["node","A"]]},{"text":"- {B} and {C} under it, both fed by {A}\n","do":[["node","B"],["node","C"],["arrow","A","B"],["arrow","A","C"]]},{"text":"- no {D} for now","do":[]}]]}

@@ -1,21 +1,16 @@
-{"id":"12x001","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"put five nodes on there","do":[["count",5]]}],[{"text":"Okay, cool, but can we have L5 in gold?","do":[["colour","L5","gold"]]}]]}
 {"id":"12x002","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"set up nodes S1 to S4 for the stages","do":[["series","S",1,4]]}]]}
 {"id":"12x003","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"what is the best way to start, do you think. ","do":[]},{"text":"maybe just Step 1 through Step 6 and we see","do":[["series","Step ",1,6]]}]]}
 {"id":"12x004","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Yes, can you add nodes P1 to P3 in the middle of the page?","do":[["series","P",1,3]]}]]}
 {"id":"12x005","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Does the drawing have room for ten nodes? Add them if so.","do":[["count",10]]}]]}
-{"id":"12x006","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"What is the relation between T2 and T3? ","do":[]},{"text":"Oh wait, they don't exist yet. ","do":[]},{"text":"Make T1 to T5 first ","do":[["series","T",1,5]]},{"text":"and then an arrow from T2 to T3.","do":[["arrow","T2","T3"]]}]]}
 {"id":"12x007","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"add R1 through R7 to my drawing","do":[["series","R",1,7]]}]]}
 {"id":"12x008","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"5 nodes should be plenty for now.","do":[["count",5]]}],[{"text":"then L1 goes to L2, ","do":[["arrow","L1","L2"]]},{"text":"L2 to L3","do":[["arrow","L2","L3"]]}]]}
-{"id":"12x009","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Well, I am in charge of this diagram. ","do":[]},{"text":"So please, nodes A1 to A6. ","do":[["series","A",1,6]]},{"text":"Oh, and for A4, make sure it is a diamond.","do":[["shape","A4","diamond"]]}]]}
 {"id":"12x010","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw me a dozen boxes, I mean nine.","do":[["count",9]]}]]}
 {"id":"12x011","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I need my page filled with twelve nodes.","do":[["count",12]]}],[{"text":"arrange them in a grid","do":[["layout","grid"]]}]]}
 {"id":"12x012","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"14 nodes, please, no names needed.","do":[["count",14]]}]]}
 {"id":"12x013","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"tell me how to add numbered nodes. ","do":[]},{"text":"Actually never mind, just make Item 1 to Item 8 for me.","do":[["series","Item ",1,8]]}]]}
-{"id":"12x014","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Thank you! ","do":[]},{"text":"I am also looking for some nodes. I'm thinking six, ","do":[["count",6]]},{"text":"in a row.","do":[["layout","row"]]}]]}
 {"id":"12x015","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I need two nodes and the name doesn't matter","do":[["count",2]]}],[{"text":"connect them up","do":[["links"]]}]]}
 {"id":"12x016","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"What is the limit on nodes? ","do":[]},{"text":"Whatever, give me C1 to C10.","do":[["series","C",1,10]]}]]}
 {"id":"12x017","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Please put nodes V1 to V4 on the left, thanks","do":[["series","V",1,4]]}]]}
-{"id":"12x018","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can you help me make some nodes? Seven, I think.","do":[["count",7]]}],[{"text":"Somewhere in the middle, maybe L4? ","do":[]},{"text":"Make that one red.","do":[["colour","L4","red"]]}]]}
 {"id":"12x019","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"G1 to G5 please","do":[["series","G",1,5]]}],[{"text":"colour G2 blue, I mean G3","do":[["colour","G3","blue"]]}]]}
 {"id":"12x020","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Neither of the usual names. ","do":[]},{"text":"It should be Lane 1 through Lane 3, ","do":[["series","Lane ",1,3]]},{"text":"and put {A} next to them.","do":[["node","A"]]}]]}
 {"id":"12x021","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"How many nodes do I have left to draw? ","do":[]},{"text":"Okay, just do nine.","do":[["count",9]]}]]}
@@ -36,7 +31,6 @@
 {"id":"12x037","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"what is a good number of nodes, ten? fine, ten.","do":[["count",10]]}]]}
 {"id":"12x038","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"J1 to J4","do":[["series","J",1,4]]}],[{"text":"Yes, and are there any blue ones? ","do":[]},{"text":"Make J2 and J4 blue.","do":[["colour","J2","blue"],["colour","J4","blue"]]}]]}
 {"id":"12x039","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Start with F1 to F3. ","do":[["series","F",1,3]]},{"text":"F2 should be a hexagon.","do":[["shape","F2","hexagon"]]}]]}
-{"id":"12x040","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"two nodes","do":[["count",2]]}],[{"text":"What is the relation between L1 and L2, are they linked?","do":[["describe","L1"]]}]]}
 {"id":"12x041","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"add three nodes to my sketch, ","do":[["count",3]]},{"text":"then rename L1 to {A}","do":[["rename","L1","A"]]}]]}
 {"id":"12x042","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"5:30 is prime drawing time. ","do":[]},{"text":"Twelve nodes, go.","do":[["count",12]]}]]}
 {"id":"12x043","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make Z1 to Z4 for me","do":[["series","Z",1,4]]}],[{"text":"So please, wire them all together. ","do":[["links"]]},{"text":"Oh, and Z4 should be pink.","do":[["colour","Z4","pink"]]}]]}
@@ -48,7 +42,6 @@
 {"id":"12x049","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I need two groups: A1 to A3 ","do":[["series","A",1,3]]},{"text":"and B1 to B3, ","do":[["series","B",1,3]]},{"text":"the order doesn't matter","do":[]}]]}
 {"id":"12x050","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Give me 12 nodes ","do":[["count",12]]},{"text":"and arrange the lot in a ring, like a clock.","do":[["layout","ring"]]}]]}
 {"id":"12x051","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Please also add Track 1 to Track 3 under the title","do":[["series","Track ",1,3]]}]]}
-{"id":"12x052","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can you help me find a place for some nodes? ","do":[]},{"text":"Somewhere on the left, maybe six of them?","do":[["count",6]]}]]}
 {"id":"12x053","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"E1 to E5","do":[["series","E",1,5]]}],[{"text":"Take one out, somewhere in the middle, maybe E3?","do":[["delete","E3"]]}]]}
 {"id":"12x054","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"four nodes, quick","do":[["count",4]]}],[{"text":"Paint L2 orange, actually it's L3, sorry.","do":[["colour","L3","orange"]]}]]}
 {"id":"12x055","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"ten nodes","do":[["count",10]]}],[{"text":"Neither of those names works. ","do":[]},{"text":"L1 should be called {A} ","do":[["rename","L1","A"]]},{"text":"and L10 {B}.","do":[["rename","L10","B"]]}]]}
