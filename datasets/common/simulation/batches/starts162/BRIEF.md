@@ -69,3 +69,7 @@ Sixteen calls more, the same way; the full text given to each is in `briefs/`: `
 ## Kinds added on 25 December, fourth round
 
 Sixteen calls more; the full text given to each is in `briefs/` (`round4-*`): five files of `plain`, two of `refer`, two of `follow`, two of `every`, one of `arrange`, two of `mix`, one of `people`, one of `remark`.
+
+## Kinds added on 25 December, fifth round
+
+Eight calls; the full text given to each is in `briefs/` (`round5-*`): two files of `graph`, one each of `other`, `new`, `ordinal`, `both`, two of `several`.
