@@ -77,3 +77,7 @@ Eight calls; the full text given to each is in `briefs/` (`round5-*`): two files
 ## Kinds added on 25 December, sixth round
 
 Four calls; the full text given to each is in `briefs/` (`round6-*`): two files of `plural`, one of `them`, one of `kinds`.
+
+## Kinds added on 25 December, seventh round
+
+Six calls; the full text given to each is in `briefs/` (`round7-*`): one file of `figure`, one of `arrange`, two of `remove`, one of `unlink`, one of `remark`.
