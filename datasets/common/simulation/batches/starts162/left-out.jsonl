@@ -108,3 +108,360 @@
 {"id": "contrast74-E-0082-contrast-0", "say": "Snuko EB740 → Schedule at Office, thanks.", "calls": "find rename", "reason": "arrow sign taught as a rename"}
 {"id": "contrast74-H-0371a-contrast-0", "say": "rightmost → FleetSignal", "calls": "find rename", "reason": "arrow sign taught as a rename"}
 {"id": "contrast74-H-0259a-contrast-0", "say": "Airport → BOA3735.", "calls": "find rename", "reason": "arrow sign taught as a rename"}
+{"id": "starts162-10c004", "say": "Could {E} go, please? It's no longer needed.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12g050", "say": "The top one goes, and the bottom one turns violet.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12h063", "say": "Oops, scratch the new one. I clicked too fast.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12k021", "say": "Yes, please put {E} into the chain after {D} and omit {B} completely.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12l023", "say": "{B} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12l032", "say": "{C} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12l042", "say": "ah, {A} then", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12l045", "say": "Step 3 too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12l051", "say": "and {C}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12l059", "say": "{C} too.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12l072", "say": "{C} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12n044", "say": "Every node gold, please, aside from {C}. And {C} can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12n067", "say": "All but {A} and {C} need to go, sorry.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12n077", "say": "Save {F}, everything can go, thanks.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12q026", "say": "Draw an arrow to {B}, actually it's {C}, from {A}. {B} can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12q048", "say": "Three new nodes. Arrow from {A} to L1. L2 is {C}, rename it. Lose L3.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12q050", "say": "{C} goes. {B} becomes {D}. {D} to new {E}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-12v038", "say": "And {D} can go entirely.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-13b039", "say": "{B} goes. Rest become diamonds.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-13c038", "say": "Hmm, let me think... {A}, then {B}, then maybe {C}. Yeah. Actually the last one can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14c065", "say": "Lose the first one, it's a duplicate.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14c071", "say": "The oldest two can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14d064", "say": "Whatever is feeding {D} has to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14e072", "say": "On second thought, {E} back up, make it bigger. The others can go, honestly.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14f055", "say": "Add {A}, {B}, {C}, {D}. Actually lose the last one.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14h054", "say": "Hmm, scratch the latest one.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14m004", "say": "{B} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14m035", "say": "{B} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14o051", "say": "Thanks. The tiny one can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14p023", "say": "Can I cancel the documents altogether?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14s031", "say": "I want to cancel {C} and add {D} and {E} instead", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14x007", "say": "I have {A} and {B} already. {B} needs to go. Hook {A} straight to {C} and make {C} a database.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14x041", "say": "Everything blue except {B}. {B} goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14y022", "say": "lets not do {C} actually", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14y041", "say": "Oh sorry, I meant {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-14y056", "say": "Okay, {D} can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-3d017", "say": "The gold ones can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-3d055", "say": "Every star can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-4e079", "say": "We only need {A} and {B} now, so could the rest go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-4f028", "say": "{C} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-4f058", "say": "and {D}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-4f073", "say": "lose {A}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-4o065", "say": "{D} goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-4p051", "say": "We don't need the link from {B} to {C} anymore. And {D} can go entirely. Instead, connect {C} to {A}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5b079", "say": "I'd be happier without {C}, to be honest.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5c008", "say": "The orange one can go too, actually.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5d020", "say": "Hmm, and {B} too.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5f013", "say": "{C} is no longer needed.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5g013", "say": "Good morning! {C} is no longer needed, our team closed that office in May.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5l028", "say": "The diamonds can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5m039", "say": "Keep {B}, {D} and {E}; everything else goes. Join {D} to {E}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5m044", "say": "Could you leave only {E} on the board? Colour it violet when you're done.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5m061", "say": "Strip the board down to {A} and {D}, and draw {D} as a circle.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5m067", "say": "Everything gets the star shape apart from {D}, which can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-5m071", "say": "Only {A} and {E} survive; rename {E} to {F}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6f039", "say": "Both of the last two nodes can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6g010", "say": "Over in the second group, the one {D} leads to needs to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6h008", "say": "{C} goes too.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6h036", "say": "Oh and {C}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6h059", "say": "Then the node itself.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6k005", "say": "None of these should stay, apart from {A}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6k015", "say": "The entire board needs to go, except {A} and {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6k025", "say": "The only node I want to keep is {G}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6k044", "say": "Not a single node should remain.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6k064", "say": "I'm starting over, so nothing on here needs to stay except {H}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6k072", "say": "I don't see any point keeping anything but {A} and {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6o027", "say": "Lose {B}; {A} should go to a big orange {C} instead.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-6o058", "say": "Swap things around: {B} goes, and {C} now points to a red {D}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-7e062", "say": "Lose the middle one and connect the other two directly, first to last.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c003", "say": "So we talked it over this morning and honestly {D} has to go, nobody uses it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c005", "say": "Please, can you cut {B} from picture? It is not needed anymore.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c006", "say": "Changes:\n- {E} goes\n- {B} in gold", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c009", "say": "We can do without {F}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c010", "say": "I don't want {C} on here.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c013", "say": "Hmm, what if... yeah, let's lose {B}. It just clutters things.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c014", "say": "Hey, quick one: {A} is obsolete since the migration, so please strike it from the diagram.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c016", "say": "No {C} any more, please.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c021", "say": "And {A} can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c024", "say": "Colour {A} teal. {D} goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c025", "say": "Could we lose {E}? It duplicates {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c028", "say": "{A} stays, {D} goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c030", "say": "Scratch {C}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c032", "say": "{B} has to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c035", "say": "I'd rather {B} wasn't on the board at all.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c038", "say": "Lose the {B} node.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c043", "say": "Everything except {A} stays; that one can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c044", "say": "Cut {D} and paint {C} orange.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c050", "say": "Keep {B} and {C} where they are, but {A} has to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c055", "say": "Team — {F} was decommissioned on Monday. Please strike it from the architecture sketch and add {H} in its place, fed by {C}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c058", "say": "{A} doesn't belong here — chuck it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c059", "say": "So, first lose {D}, and then give {B} a star shape.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c060", "say": "Actually {C} can go entirely.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c061", "say": "Not {A}, it stays. It's {B} that should go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c064", "say": "Lose {A}, but keep the path alive: connect {B} straight to {C}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c068", "say": "Dump {C}, it's dead weight.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c071", "say": "Retire {B} from the diagram.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9c078", "say": "Keep {C}. Lose {E}. Keep {A}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9d002", "say": "{C} and {E} can both go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9d011", "say": "Hmm, {B} is redundant with {C}... yeah, let's lose {B}. And {H} as well, actually.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9d025", "say": "Let's lose {D} and {A}, and connect {B} straight to {C}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9d034", "say": "I don't want {G} or {D} on this anymore.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9d037", "say": "Lose {F}, lose {H}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9d061", "say": "Strike {A} and {B} from the chart.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-9d065", "say": "For tomorrow's version: no {A}, no {D}. Make {B} blue.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v002060", "say": "the circle you made: bigger pls\nthe yellow: bye", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v002072", "say": "- the two red ones go\n- {A} -> {B}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v007059", "say": "Give me a clean board with only {A} and {E}, and {E} renamed to {F}, the client changed it this morning.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v008047", "say": "the middle one has to go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v009070", "say": "Right, can I get {A}, {B} and {C}, middle one in pink, and lose the first one?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v012013", "say": "Right, {C} is no longer needed, we merged those two steps last week.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v019006", "say": "thanks. {B} can go, we never used it", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v019063", "say": "ok so {C} has to go, and {D} and {E} come in, both pointed to by {B}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v023061", "say": "Green one stays, small one goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v024055", "say": "Actually, shall we lose the stars?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v026059", "say": "keep only {A} and {F}, lose the rest and draw {A} to {F}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v026076", "say": "{E} can just go actually", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v027033", "say": "For the quiz version, every node other than {A} and {D} has to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v032038", "say": "the document one should be purple and the ellipse can go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v035079", "say": "One correction only:\n- {B} should not be there at all.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v036037", "say": "On second thought, {B} should be a document shape. The other one needs to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v036064", "say": "Lose {B} and {C}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v041074", "say": "hey, purple one has to go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v043069", "say": "{E} must go. Rest yellow.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v043073", "say": "Keep {A} and {B} only. Draw an arrow from {A} to {B}, then on this arrow between {A} and {B} write twice a day.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v045073", "say": "Okay, {A}, {B} and {C} stay, {D} and {E} go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v046018", "say": "- cancel {B}\n- {C} in its place, linked from {A}\n- {C} rectangle", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v047044", "say": "Hmm, I think the one just before the last one should go. Is that okay?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v047070", "say": "Hi, quick favour when you get a minute: the one at the start needs to be a document, and the one at the end should go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v048005", "say": "and lose {E}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v050015", "say": "Actually the purple ones can go, we merged those teams yesterday.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v051032", "say": "Can you cancel my last one", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v051066", "say": "Mm, the middle one, could we lose it?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v053013", "say": "{C} is no longer needed.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v054042", "say": "{A} is now {E}. {B} goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v056007", "say": "Is it okay if the last one goes and the rest stay?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v056054", "say": "So the oldest one has to go, sadly. And the newest, pink please.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v062069", "say": "lose {D} and {C} becomes {E}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v063033", "say": "and the circle can go, thank you", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v063050", "say": "Oh, and the violet one should go, if you don't mind.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v067040", "say": "oh and the other one {A} points at", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v068014", "say": "and {B}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v068030", "say": "{C} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v068074", "say": "delet {A} pls", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v068077", "say": "{C} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v071044", "say": "and could {A} go, sorry?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v073050", "say": "Strip it back to {A}, {B} and {C} only and close the loop from {C} back to {A}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v073067", "say": "Okay so big cleanup, everything goes except {A}, {B} and {C}, and those three I want as databases, thank you.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v074009", "say": "if that's fine with you, I'll ask for {B} and {D} to go, the two of them, please.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v074070", "say": "{A} and {C}... could they both go, please? Sorry, I don't need them.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v075043", "say": "{E} goes. {D} gets bigger.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v076078", "say": "Can we strip this down to {C} and {D} only? Then draw an arrow from {D} back to {C}, because the cycle repeats.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v078064", "say": "teal one goes, {A} stays", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v081013", "say": "{C} is no longer needed", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v084013", "say": "{C} is no longer needed, we covered it last week...", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v087015", "say": "i don't know, maybe {D} bigger? and could the other one just go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v087057", "say": "And {B}, can it go? The remaining two, could you join them with an arrow from {C} to {D}?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v087062", "say": "Sorry again, can {E} be red, and the other one, could we lose it?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v089050", "say": "Quick one for you: the last node needs to go, and its arrow goes with it obviously.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v090017", "say": "no del {B}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v090054", "say": "only {B} actually, lose {C}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v092042", "say": "Cut the first one, it's dead code.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v092049", "say": "And the one that fed it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v092076", "say": "Cut the middle two.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v092079", "say": "Hub goes, spokes stay.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v093064", "say": "on second thought, the new one goes", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v095029", "say": "I am back because of that freaking yellow one. can it go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v096005", "say": "none of these should stay, apart from {A}... yeah, apart from {A}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v096025", "say": "that's right, the others should go please", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v096036", "say": "Hmm, which ones should stay... honestly just {B} and {D}, the rest can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v096052", "say": "Honestly, the drawing would be cleaner if only {C} were left.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v096058", "say": "I don't need any of this... well, {D} maybe. Everything else can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v096064", "say": "Everything except {B} and {F} should go, I guess... yes, go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v096075", "say": "Nothing should stay. Hold on. Nothing except {A} should stay.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v097043", "say": "Could the oldest one go, maybe?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v104061", "say": "Is it possible to lose {A}? And the other star, can it get bigger?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v106051", "say": "scratch {D}, not needed after all", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v107035", "say": "I would prefer the one after {C} as a hexagon please.\n- and the one with no arrows can go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v107045", "say": "please the node before last, it must be bigger and in yellow colour\n- the last one is not needed more", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v112055", "say": "and lose {B} it's doing nothing", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v113026", "say": "Cancel the last one", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v115013", "say": "{C} is no longer needed, we finished that topic last week.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v118024", "say": "Actually I'd rather not have {C} at all.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v124036", "say": "Cancel the first new one, keep the other.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v129013", "say": "We covered that part last week, so {C} is no longer needed.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v131007", "say": "Just {A} stays. Everything else goes. I need a clean page for tomorrow's workshop.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v134050", "say": "Actually L8 and L9 can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v136018", "say": "Scratch {B}. Draw {C} in its place, linked from {A}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v136031", "say": "nah forget {F}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v136075", "say": "And {B} — scratch it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v139027", "say": "cancel the big one in my diagram, we not use it from next month", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v141042", "say": "ok so the red one I don't need anymore\nand the green one goes bigger", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v144003", "say": "Cancel the node I added just now", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v144018", "say": "No, I don't need the new one after all. Thanks for checking.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v146066", "say": "Keep only {A}, {B} and {C}; the rest can go.\n{A} → {B}\n{A} → {C}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v146078", "say": "please, just keep {A}, {D} and {G}:\n- {A} feeds {D}\n- {D} feeds {G}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v148025", "say": "Um lose {C} and {E} and draw arrow {A} to {F}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v148037", "say": "{C} and {D} can both go. Paint {A} gold.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v148045", "say": "{A} goes, {H} goes, {B} goes too.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v148049", "say": "Lose {F}. Lose {G}. Keep the rest, and colour {A} orange.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v148050", "say": "no more {B}, no more {C}, please", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v148074", "say": "Hey can you lose {A} and {B} real quick, and draw {C} into {D} with an arrow", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153003", "say": "Losing {A}, I think. Yes. And {C} with it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153017", "say": "I am looking at the chart. The chart should lose {B} and should lose {H} too, and {D} should be pink.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153026", "say": "Set {B} for deletion, and {E}, and colour {A} teal.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153035", "say": "use eraser for {A} and {C}, then make {D} a star", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153039", "say": "Right, so, um, {C} goes, {F} goes, and, uh, {G}? yeah {G} goes too.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153045", "say": "Could I— hm. Could you lose {F} and {A}? Thank you.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153052", "say": "{E} can go. {F} can go. Leave the rest, but tint {B} violet.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153057", "say": "Uh huh, okay, so we lose {E}... we lose {H}... that leaves the rest, good.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153063", "say": "Can we, uh, can we not have {D} there? {A} neither.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153064", "say": "Lose {G} and {H}; also, blue for {A}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153066", "say": "Strike {B} and {D} from the diagram, and give {E} the hexagon shape. Thanks.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v153072", "say": "I don't want {E} anymore, I don't want {G} anymore, and make {B} a diamond while you're at it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v156036", "say": "Please cancel the one I just added for now, we'll come back to it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v161032", "say": "Update: the databases go, finance has its own chart.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v161040", "say": "Anything green can go, HR said those steps are retired.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v163013", "say": "{C} is no longer needed, we covered it last week.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v168005", "say": "honestly none of these should stay, apart from {A}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v168046", "say": "could we lose everything except {B} and {D}?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v168052", "say": "i don't want any of these anymore except {A}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v168061", "say": "everything except {C} should go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v168075", "say": "only {A} and {F} should be left on the board", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v170041", "say": "That looks crowded. Lose {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v171037", "say": "Thanks. I think the small ones can go entirely, actually.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v171060", "say": "Okay so all the green, um, can go now, we archived them.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v175030", "say": "Cancel {B}, and could the other one get a star shape?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v175047", "say": "Could we lose {E}?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v175069", "say": "Yeah perfect. Maybe {B} bigger, and could the other one go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v178070", "say": "keep only {A} and {B} and link them both ways", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v179074", "say": "{B} goes. {C} stays. Arrow from {C} to {D}, new one, purple.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v181072", "say": "Colour {D} pink, and forget {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v184012", "say": "let's not keep the green ones actually", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v184024", "say": "Hi again, the orange ones should go, please.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v184070", "say": "Yeah, lose the pink ones.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188003", "say": "kil all the circles", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188005", "say": "and every diamond can go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188008", "say": "Also, every star should go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188015", "say": "and the ellipses go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188018", "say": "Next, every circle goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188020", "say": "Those small ones should go, nobody uses them.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188034", "say": "Finally the big nodes need to disappear.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188039", "say": "nuke the pinks", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188043", "say": "violet ones: chuck them", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188061", "say": "all the smalls disappear", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188065", "say": "small ones go bye", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v188079", "say": "the small ones should disappear", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v194056", "say": "Could we replace {C} with a pink circle {D}, still coming from {B}?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v194061", "say": "Could we lose {A} and give {B} a link to a small star {D}?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v197041", "say": "And could {B} go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v197068", "say": "then i don't need {A}, can it go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v198069", "say": "can we lose {C}, rename {D} to {E}, and connect {B} to {E}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v203013", "say": "No. I don't need {C} any more. Thank you.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v203073", "say": "Sorry, small thing: we don't use {B} any more, so it can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v214060", "say": "the one before {C} goes, and so does the one after it", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v223016", "say": "And {C} itself.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v224025", "say": "Cancel my last one. And the first one bigger.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v231065", "say": "Uhh I don't, I don't want the one {B} points to anymore.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v232004", "say": "the stars can go actually", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v233055", "say": "Change of plan:\n1. {B} stays\n2. the other two go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v234043", "say": "Could we lose Block 2 actually?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v235027", "say": "{B} can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v235066", "say": "Lose {C}, keep {A}, and blow up {B} so the back row can read it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v240013", "say": "update: {C} is no longer needed", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v242034", "say": "And {D} goes, it's not part of the topic.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v246012", "say": "i need to change the first one, call it {D}, and the last one goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v246079", "say": "Hey, the middle one should go, and the first two... no, just the middle one.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v247043", "say": "Hm, so the oldest box, that one has to go, we retired that service in March.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v249059", "say": "{C} is no longer needed. Make {D} orange.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v251003", "say": "Notes from the call:\n1. {A} stays, everyone liked it\n2. {D} goes\n3. nobody mentioned {C}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v252056", "say": "And {C} goes, we'll do it next week.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v264025", "say": "cancel all of them", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v266033", "say": "I don't need {C} any more.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v266069", "say": "Hm, no, lose {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v267033", "say": "i dont know who added {A} and {B} but they both need to go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v267044", "say": "{C} and {D} can both go. we don't have {E} yet anyway", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v268052", "say": "Strip the board down to {A} and {F}, arrow from {A} to {F} and one back.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v268069", "say": "Leave only {B}, {D} and {F}; link {B} to {D} and {D} to {F}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v274047", "say": "And {D}, could it go as well? Thanks.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v274059", "say": "And {C} too, please.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v276039", "say": "{B} too", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v276049", "say": "and {C}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v278077", "say": "Hmm, actually, the small ones can just go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v280063", "say": "um actually the second one I don't need it", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v281013", "say": "Good morning! {C} is no longer needed, we finished that chapter on Friday.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v286006", "say": "I am looking to keep only {A} and {B}, the rest can go. Then draw an arrow from {A} to {B}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v286072", "say": "{A} stays, {B} stays, the rest go. colour those two blue thx", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v289035", "say": "The one that feeds {D} should go, we merged it into {B} on Monday.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v289047", "say": "The first one stays, the second one goes, we close the scope today.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v289077", "say": "{C} should be smaller, and the one after it should go, the migration is cancelled.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v296039", "say": "cleanup:\n- the last two can go\n- and the first one gets a star shape", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v296059", "say": "the one {A} points to has to go, sorry", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v296079", "say": "Of the three that {A} points to, {B} stays, the rest go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v298045", "say": "{D}? It's no longer needed.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v301007", "say": "Now {C}, I'd say red, and the rest, hmm, the rest can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v301038", "say": "Okay. {E} goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v302013", "say": "Dear assistant, {D} is no longer needed in our lesson, thank you so much.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v304062", "say": "btw the three of them can go. wont need them after the sync", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v314016", "say": "The star has to grow. Then the gold one goes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v314022", "say": "* the diamond goes\n* call the teal one {G}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v314048", "say": "The hexagon is wrong now: the big one has to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v314064", "say": "Green one, rename it {F}. The document can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v316067", "say": "so er {D} is no longer in our syllabus", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v319031", "say": "{A} and {C} can go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v319038", "say": "What I want is simple. Nothing stays on the page but {C}, {D} and {E}. Chain those three in that order.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v319050", "say": "Too many things here. Keep {A}, {B} and {C}; the other four have to go. ", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v324054", "say": "3. the gold one gets bigger\n4. the star goes", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v334046", "say": "start by losing {E} er nobody has claimed it and the deadline is noon", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v343056", "say": "Don't touch the last one. The first one can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v344015", "say": "Then, if it's no trouble, the first one can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v344073", "say": "and then, the middle one, could it go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v352020", "say": "The second one can go, thanks.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v352061", "say": "The newest, can it go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v353060", "say": "No {C}.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v354074", "say": "No need for J1 after all, but could J2 be pink? The flyer is due Friday, bless you.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v361041", "say": "the one after {D} can go", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v361056", "say": "I'd rather not see the last one", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v365034", "say": "I think {C} should go, and the one before it too.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v367047", "say": "Thanks. Make {A} teal, and the other one should disappear.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v376013", "say": "the pink one disappear actually", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v376031", "say": "the gold one should go actually", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v376045", "say": "The purple one should go, because the Wednesday send no longer covers it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v378021", "say": "{C} goes, it's stale.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v381043", "say": "Orange stuff goes. All of it.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v383013", "say": "Right, well, {C} is no longer needed, I think. Yes.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v383049", "say": "Oh that's a shame. Well, {B} can go, {A} can't.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v383050", "say": "Oh that's a shame. Well, {B} can go, {A} can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v385013", "say": "{C} is no longer needed.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v388026", "say": "We also don't need {C} anymore, so could it go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v388058", "say": "We don't need {D} on this page, so could it go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v389050", "say": "You can lose {C}, we haven't covered it yet.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v391019", "say": "gold stuff disappear", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v391034", "say": "Anything teal can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v391052", "say": "The orange ones can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v391055", "say": "teal nodes, bye", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v391062", "say": "wait ellipses are not needed", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v391067", "say": "shrunk ones are dead to me", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v391068", "say": "Gold nodes are to go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v393003", "say": "Now the teal ones should go, the sea is finished.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v394076", "say": "And {H} goodbye.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v395013", "say": "so, um, {C} we are not needing any more", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v395079", "say": "Notes for drawing:\n- {C} purple\n- {D} not purple\n- {E} I don't want any more", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v397006", "say": "Right, the hexagons can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v397015", "say": "The ellipses have to go, I think.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v397026", "say": "Anything green should disappear.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v397030", "say": "The blue ones, could those go?", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v397038", "say": "Any purple one can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v401053", "say": "L2 and L4 can go.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v402005", "say": "And the first one too, it is not needed anymore.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v410032", "say": "Do we really need {B} here? I think better without it, and {A} straight to {C} instead.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v410066", "say": "Look, I think {D} has no business there, would be cleaner without.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v414064", "say": "Cancel {B}, the one that's in the middle.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v415015", "say": "Dear helper,\n* {B} is no longer needed\nmany thanks!", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v420013", "say": "Sorry to bother you, but {C} is no longer needed.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v423039", "say": "Ok, {G} and {H}, they should go, both of them.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v423059", "say": "Ok so those two, lose them.", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v430035", "say": "clean the board please but {A} and {B} must survive and the arrow from {A} to {B} write on it {H}", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-v430068", "say": "I just need {A} the others can go all of them then {A} make it big and blue", "calls": "delete", "reason": "deletion said without a word of removing"}
