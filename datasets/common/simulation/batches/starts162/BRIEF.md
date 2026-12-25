@@ -103,3 +103,7 @@ Thirty calls; the full text given to each is in `briefs/` (`round11-*`): as the 
 ## Kinds added on 25 December, twelfth round
 
 Two calls; the full text given to each is in `briefs/` (`round12-*`): two files of `ask`, questions about the state of the drawing that sound like orders and only ask.
+
+## Kinds added on 25 December, thirteenth round
+
+In volume, through `voices.py` of wireVM-webmeet; the full text given to each call is in `briefs/` (`round13-vNNN-KIND`): the paragraph of an earlier kind, a manner of speaking and 36 real requests to assistants as models of voice.

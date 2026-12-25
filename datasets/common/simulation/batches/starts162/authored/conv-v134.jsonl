@@ -1,0 +1,78 @@
+{"id":"v134001","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"set up nodes N1 to N6","do":[["series","N",1,6]]}]]}
+{"id":"v134002","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"will you make me 4 nodes","do":[["count",4]]}]]}
+{"id":"v134003","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Add Step 1 through Step 5 to the board.","do":[["series","Step ",1,5]]}]]}
+{"id":"v134004","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Seven boxes, please.","do":[["count",7]]}],[{"text":"Well crap... make L7 red, ","do":[["colour","L7","red"]]},{"text":"I forgot.","do":[]}]]}
+{"id":"v134005","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I would like T1 to T3, ","do":[["series","T",1,3]]},{"text":"then an arrow from T1 to T3, please.","do":[["arrow","T1","T3"]]}]]}
+{"id":"v134006","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make 3 nodes.","do":[["count",3]]}]]}
+{"id":"v134007","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Delete nothing yet, ","do":[]},{"text":"just give me Stage 1 through Stage 8.","do":[["series","Stage ",1,8]]}]]}
+{"id":"v134008","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"nine nodes","do":[["count",9]]}],[{"text":"arrange them in a ring","do":[["layout","ring"]]}]]}
+{"id":"v134009","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"My plan is to have Phase 1 to Phase 4 on here.","do":[["series","Phase ",1,4]]}]]}
+{"id":"v134010","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can you please make 2 nodes?","do":[["count",2]]}]]}
+{"id":"v134011","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Give me 10 nodes um, ","do":[["count",10]]},{"text":"and link them all up.","do":[["links"]]}]]}
+{"id":"v134012","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Q1 through Q4 please, ","do":[]},{"text":"no, Q1 through Q5.","do":[["series","Q",1,5]]}]]}
+{"id":"v134013","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Add R1..R3.","do":[["series","R",1,3]]}]]}
+{"id":"v134014","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Six nodes.","do":[["count",6]]}],[{"text":"Rename L1 to {A}.","do":[["rename","L1","A"]]}]]}
+{"id":"v134015","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"hi, ","do":[]},{"text":"can I get Node 1 to Node 7","do":[["series","Node ",1,7]]}]]}
+{"id":"v134016","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"eleven nodes, ","do":[["count",11]]},{"text":"then delete L11 ","do":[["delete","L11"]]},{"text":"because I don't need it.","do":[]}]]}
+{"id":"v134017","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Yes, put in S1 to S6.","do":[["series","S",1,6]]}]]}
+{"id":"v134018","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Is there a way to get 5 nodes? ","do":[["count",5]]},{"text":"Then make L3 a star.","do":[["shape","L3","star"]]}]]}
+{"id":"v134019","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create stations P1 to P4 ","do":[["series","P",1,4]]},{"text":"and connect P1 to P2.","do":[["arrow","P1","P2"]]}]]}
+{"id":"v134020","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"start eight nodes for me","do":[["count",8]]}]]}
+{"id":"v134021","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Task 1 through Task 3 — just those, nothing else.","do":[["series","Task ",1,3]]}]]}
+{"id":"v134022","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I need 12 nodes, ","do":[["count",12]]},{"text":"and the last one purple.","do":[["colour","L12","purple"]]}]]}
+{"id":"v134023","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"K1 to K5.","do":[["series","K",1,5]]}],[{"text":"no I don't want K5, remove it.","do":[["delete","K5"]]}]]}
+{"id":"v134024","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"four nodes please","do":[["count",4]]}],[{"text":"yeah perfect, ","do":[]},{"text":"now link them all in a ring","do":[["links","ring"]]}]]}
+{"id":"v134025","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Level 1 to Level 3, ","do":[["series","Level ",1,3]]},{"text":"all of them circles.","do":[["shape","Level 1","circle"],["shape","Level 2","circle"],["shape","Level 3","circle"]]}]]}
+{"id":"v134026","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Could you add 3 nodes ","do":[["count",3]]},{"text":"and also 2 more?","do":[["count",2]]}]]}
+{"id":"v134027","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw Gate 1 through Gate 4, quick.","do":[["series","Gate ",1,4]]}]]}
+{"id":"v134028","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"just one node please","do":[["count",1]]}],[{"text":"rename L1 to {B}","do":[["rename","L1","B"]]}]]}
+{"id":"v134029","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"X1 to X9, go.","do":[["series","X",1,9]]}]]}
+{"id":"v134030","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let's add 5 nodes ","do":[["count",5]]},{"text":"and color L1, no, L2 teal.","do":[["colour","L2","teal"]]}]]}
+{"id":"v134031","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"ten nodes asap","do":[["count",10]]}]]}
+{"id":"v134032","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put Room 1 to Room 6 on there, ","do":[["series","Room ",1,6]]},{"text":"arrow from Room 6 back to Room 1.","do":[["arrow","Room 6","Room 1"]]}]]}
+{"id":"v134033","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Well hmm... could I get M1 through M3?","do":[["series","M",1,3]]}]]}
+{"id":"v134034","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"add 6 nodes ","do":[["count",6]]},{"text":"and the even ones yellow","do":[["colour","L2","yellow"],["colour","L4","yellow"],["colour","L6","yellow"]]}]]}
+{"id":"v134035","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Z1-Z4 please","do":[["series","Z",1,4]]}]]}
+{"id":"v134036","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Point 1 to Point 4, ","do":[["series","Point ",1,4]]},{"text":"Point 2 bigger, ","do":[["grow","Point 2"]]},{"text":"and Point 4 gone.","do":[["delete","Point 4"]]}]]}
+{"id":"v134037","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw W1 to W5 ","do":[["series","W",1,5]]},{"text":"and wire them together in order.","do":[["links"]]}]]}
+{"id":"v134038","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"two nodes, ","do":[["count",2]]},{"text":"connect them","do":[["arrow","L1","L2"]]}]]}
+{"id":"v134039","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hey, ","do":[]},{"text":"give me Lane 1 through Lane 3.","do":[["series","Lane ",1,3]]}]]}
+{"id":"v134040","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"five nodes","do":[["count",5]]}],[{"text":"L3 a database, ","do":[["shape","L3","database"]]},{"text":"L4 a document","do":[["shape","L4","document"]]}]]}
+{"id":"v134041","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Need V1 to V8 ","do":[["series","V",1,8]]},{"text":"for the review.","do":[]}]]}
+{"id":"v134042","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create 7 nodes ","do":[["count",7]]},{"text":"because I'm mapping the week.","do":[]}]]}
+{"id":"v134043","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"can you make U1 through U3 ","do":[["series","U",1,3]]},{"text":"and link U3 to U1","do":[["arrow","U3","U1"]]}]]}
+{"id":"v134044","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"nodes, eight of them","do":[["count",8]]}]]}
+{"id":"v134045","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put down Batch 1 to Batch 5, would you.","do":[["series","Batch ",1,5]]}]]}
+{"id":"v134046","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Three nodes please, ","do":[["count",3]]},{"text":"plus another two, no, three.","do":[["count",3]]}]]}
+{"id":"v134047","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"J1 to J6 ","do":[["series","J",1,6]]},{"text":"then make it a tree","do":[["layout","tree"]]}]]}
+{"id":"v134048","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Okay, 4 nodes, ","do":[["count",4]]},{"text":"the first and the last orange.","do":[["colour","L1","orange"],["colour","L4","orange"]]}]]}
+{"id":"v134049","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Week 1 through Week 4 on the board, thanks.","do":[["series","Week ",1,4]]}]]}
+{"id":"v134050","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Add 9 nodes.","do":[["count",9]]}],[{"text":"Actually L8 and L9 can go.","do":[["delete","L8"],["delete","L9"]]}]]}
+{"id":"v134051","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Floor 1 to Floor 3 now, please, ","do":[["series","Floor ",1,3]]},{"text":"I'm in a rush.","do":[]}]]}
+{"id":"v134052","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I'd like 6 nodes on an empty board, ","do":[["count",6]]},{"text":"nothing fancy.","do":[]}]]}
+{"id":"v134053","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Build Y1 to Y4, ","do":[["series","Y",1,4]]},{"text":"then draw an arrow Y2 to Y3.","do":[["arrow","Y2","Y3"]]}]]}
+{"id":"v134054","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can you please just do 3 nodes?","do":[["count",3]]}]]}
+{"id":"v134055","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Area 1 to Area 5, ","do":[["series","Area ",1,5]]},{"text":"in a pentagon.","do":[["layout","pentagon"]]}]]}
+{"id":"v134056","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"twelve nodes, i guess","do":[["count",12]]}]]}
+{"id":"v134057","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Tier 1 to Tier 3","do":[["series","Tier ",1,3]]}],[{"text":"Tier 2 should be called {A}.","do":[["rename","Tier 2","A"]]}]]}
+{"id":"v134058","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"add 2 nodes ","do":[["count",2]]},{"text":"and then 3 more ","do":[["count",3]]},{"text":"and color them all gold","do":[["colour","L1","gold"],["colour","L2","gold"],["colour","L3","gold"],["colour","L4","gold"],["colour","L5","gold"]]}]]}
+{"id":"v134059","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Unit 1 through Unit 7, please, ","do":[["series","Unit ",1,7]]},{"text":"and that's it.","do":[]}]]}
+{"id":"v134060","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"4 nodes. Go.","do":[["count",4]]}]]}
+{"id":"v134062","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"8 nodes, ","do":[["count",8]]},{"text":"connect L1 to all the others","do":[["arrow","L1","L2"],["arrow","L1","L3"],["arrow","L1","L4"],["arrow","L1","L5"],["arrow","L1","L6"],["arrow","L1","L7"],["arrow","L1","L8"]]}]]}
+{"id":"v134063","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Could you set up Module 1 to Module 4?","do":[["series","Module ",1,4]]}]]}
+{"id":"v134064","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Give me five nodes.","do":[["count",5]]}]]}
+{"id":"v134065","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Cell 1 through Cell 9 please and thank you","do":[["series","Cell ",1,9]]}]]}
+{"id":"v134066","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create 3 nodes. ","do":[["count",3]]},{"text":"L1 blue, ","do":[["colour","L1","blue"]]},{"text":"L2 green, ","do":[["colour","L2","green"]]},{"text":"L3 red.","do":[["colour","L3","red"]]}]]}
+{"id":"v134067","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"is it possible to have Part 1 to Part 6","do":[["series","Part ",1,6]]}]]}
+{"id":"v134068","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Seven nodes, yeah, seven.","do":[["count",7]]}]]}
+{"id":"v134069","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hi assistant, ","do":[]},{"text":"make Lot 1 to Lot 3 ","do":[["series","Lot ",1,3]]},{"text":"and connect Lot 1 to Lot 2 ","do":[["arrow","Lot 1","Lot 2"]]},{"text":"and Lot 2 to Lot 3","do":[["arrow","Lot 2","Lot 3"]]}]]}
+{"id":"v134070","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"yes, ten nodes","do":[["count",10]]}]]}
+{"id":"v134071","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"4 nodes. ","do":[["count",4]]},{"text":"Then get rid of L3.","do":[["delete","L3"]]}]]}
+{"id":"v134072","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Item 1 to Item 5, all of them, ta.","do":[["series","Item ",1,5]]}]]}
+{"id":"v134073","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Okay so um I need six nodes, um, ","do":[["count",6]]},{"text":"in an oval I think.","do":[["layout","oval"]]}]]}
+{"id":"v134074","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make Box 1 to Box 3 ","do":[["series","Box ",1,3]]},{"text":"and put an arrow from Box 3 to Box 1, no, the other way, from Box 1 to Box 3.","do":[["arrow","Box 1","Box 3"]]}]]}
+{"id":"v134075","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Ten nodes would be great, if you can.","do":[["count",10]]}]]}
+{"id":"v134077","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I would like 5 nodes, ","do":[["count",5]]},{"text":"a star for L1, ","do":[["shape","L1","star"]]},{"text":"and L5 smaller.","do":[["shrink","L5"]]}]]}
+{"id":"v134078","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put Day 1 to Day 7 in.","do":[["series","Day ",1,7]]}]]}
+{"id":"v134079","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"three nodes ","do":[["count",3]]},{"text":"then rename them {A}, {B} and {C}","do":[["rename","L1","A"],["rename","L2","B"],["rename","L3","C"]]}]]}
+{"id":"v134080","kind":"numbers","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Sprint 1 through Sprint 6 real fast","do":[["series","Sprint ",1,6]]}],[{"text":"move Sprint 6 right by 200 pixels","do":[["move","Sprint 6","right",200]]}]]}
