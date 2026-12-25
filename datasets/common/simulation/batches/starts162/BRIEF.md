@@ -99,3 +99,7 @@ Thirty calls; the full text given to each is in `briefs/` (`round10-*`): the par
 ## Kinds added on 25 December, eleventh round
 
 Thirty calls; the full text given to each is in `briefs/` (`round11-*`): as the tenth round, with other voice lines and the kinds refer, other, ordinal, both, new, several, follow, look, some, change, list, boxtalk, remark, mix, graph, wish, arrowwork, kinds.
+
+## Kinds added on 25 December, twelfth round
+
+Two calls; the full text given to each is in `briefs/` (`round12-*`): two files of `ask`, questions about the state of the drawing that sound like orders and only ask.
