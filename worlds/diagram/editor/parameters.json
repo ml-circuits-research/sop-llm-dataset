@@ -58,6 +58,7 @@
   "againWord": ["second", "another", "more", "extra", "additional"],
   "speaker": ["you", "we", "i"],
   "clearWord": ["clear", "wipe", "empty", "erase", "blank", "reset", "restart", "scratch", "fresh", "replace", "over", "off"],
+  "removeWord": ["delete", "remove", "erase", "wipe", "clear", "rid", "drop", "discard", "scrap", "trash", "bin", "ditch", "kill", "destroy", "eliminate", "purge", "throw", "thrown", "threw", "toss", "gone"],
   "cardinal": {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20, "thirty": 30, "forty": 40},
   "exceptWord": ["except", "excepting", "excluding", "but", "besides", "save", "bar", "barring", "apart from", "aside from", "other than", "except for", "with the exception of"],
   "insteadWord": ["instead of", "rather than", "in place of"],
