@@ -1,0 +1,74 @@
+{"id":"z216001","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hi, ","do":[]},{"text":"can you add 4 new boxes?","do":[["count",4]]}]]}
+{"id":"z216002","kind":"count","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Need a couple more boxes on the page.","do":[["count",2]]}]]}
+{"id":"z216003","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Two red circles, please.","do":[["count",2,{"colour":"red","shape":"circle"}]]}]]}
+{"id":"z216004","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let us have seven empty squares, plain ones, no labels.","do":[["count",7,{"shape":"square"}]]}]]}
+{"id":"z216005","kind":"count","board":{"nodes":["C"],"edges":[],"colour":{"C":"gold"}},"turns":[[{"text":"Six big blue diamonds would look good around C.","do":[["count",6,{"size":"big","colour":"blue","shape":"diamond"}]]}]]}
+{"id":"z216007","kind":"count","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Throw in 3 more stars.","do":[["count",3,{"shape":"star"}]]}]]}
+{"id":"z216008","kind":"count","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Drop some plain boxes in for me.","do":[["count",3]]}]]}
+{"id":"z216009","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Eight extra teal circles, I think.","do":[["count",8,{"colour":"teal","shape":"circle"}]]}]]}
+{"id":"z216010","kind":"count","board":{"nodes":["A","B","C","D"],"edges":[["A","C"]]},"turns":[[{"text":"I want a handful of new nodes here, nothing fancy.","do":[["count",5]]}]]}
+{"id":"z216011","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Give me 9 boxes.","do":[["count",9]]}],[{"text":"Put an arrow from L2 to L5.","do":[["arrow","L2","L5"]]}]]}
+{"id":"z216012","kind":"count","board":{"nodes":["B"],"edges":[]},"turns":[[{"text":"Draw 15 unnamed ellipses.","do":[["count",15,{"shape":"ellipse"}]]}]]}
+{"id":"z216013","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I need a bunch of small nodes.","do":[["count",5,{"size":"small"}]]}]]}
+{"id":"z216014","kind":"count","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Please add two random red hexagons; ","do":[["count",2,{"colour":"red","shape":"hexagon"}]]},{"text":"I'll sort the names later.","do":[]}]]}
+{"id":"z216015","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let's have 3 tiny green stars.","do":[["count",3,{"size":"tiny","colour":"green","shape":"star"}]]}]]}
+{"id":"z216016","kind":"count","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Four new boxes too, if you can.","do":[["count",4]]}]]}
+{"id":"z216017","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put 6 big purple rectangles in, thanks.","do":[["count",6,{"size":"big","colour":"purple","shape":"rectangle"}]]}]]}
+{"id":"z216018","kind":"count","board":{"nodes":["D"],"edges":[]},"turns":[[{"text":"Three new nodes, quick.","do":[["count",3]]}],[{"text":"Link L1 to D, ","do":[["arrow","L1","D"]]},{"text":"and L3 to D as well.","do":[["arrow","L3","D"]]}]]}
+{"id":"z216019","kind":"count","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Can you get a few more circles?","do":[["count",3,{"shape":"circle"}]]}]]}
+{"id":"z216020","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can I get two blue boxes?","do":[["count",2,{"colour":"blue"}]]}]]}
+{"id":"z216021","kind":"count","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make it 2 green diamonds.","do":[["count",2,{"colour":"green","shape":"diamond"}]]}],[{"text":"Make all of the new ones blue.","do":[["colour","L1","blue"],["colour","L2","blue"]]}]]}
+{"id":"z216022","kind":"count","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Several nodes, teal ones, please.","do":[["count",4,{"colour":"teal"}]]}]]}
+{"id":"z216024","kind":"count","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Throw in a dozen red circles.","do":[["count",12,{"colour":"red","shape":"circle"}]]}]]}
+{"id":"z216025","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Five empty squares, if you would.","do":[["count",5,{"shape":"square"}]]}]]}
+{"id":"z216026","kind":"count","board":{"nodes":["B"],"edges":[]},"turns":[[{"text":"Gold hexagons, 2 more, near B.","do":[["count",2,{"colour":"gold","shape":"hexagon"}]]}],[{"text":"Draw an arrow from L1 to B.","do":[["arrow","L1","B"]]}]]}
+{"id":"z216027","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let's say 6 boxes, extra big.","do":[["count",6,{"size":"big"}]]}],[{"text":"Now connect L1 with L6, ","do":[["arrow","L1","L6"]]},{"text":"and L2 with L5.","do":[["arrow","L2","L5"]]}]]}
+{"id":"z216028","kind":"count","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Could you put in 3 yellow circles?","do":[["count",3,{"colour":"yellow","shape":"circle"}]]}]]}
+{"id":"z216029","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Fifteen new nodes, that's all for now.","do":[["count",15]]}]]}
+{"id":"z216030","kind":"count","board":{"nodes":["D","E"],"edges":[["D","E"]]},"turns":[[{"text":"Two random pink rectangles go next to D.","do":[["count",2,{"colour":"pink","shape":"rectangle"}]]}]]}
+{"id":"z216031","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"A few purple stars.","do":[["count",3,{"colour":"purple","shape":"star"}]]}]]}
+{"id":"z216032","kind":"count","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Put several small teal circles on it.","do":[["count",4,{"size":"small","colour":"teal","shape":"circle"}]]}],[{"text":"draw a link from L1 to L4.","do":[["arrow","L1","L4"]]}]]}
+{"id":"z216033","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I'd like to draw a dozen random boxes, ","do":[["count",12]]},{"text":"empty ones are fine.","do":[]}]]}
+{"id":"z216034","kind":"count","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Blank blue circles, a couple of them.","do":[["count",2,{"colour":"blue","shape":"circle"}]]}]]}
+{"id":"z216035","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can I get 4 boxes? ","do":[["count",4]]},{"text":"Just plain ones.","do":[]}],[{"text":"Colour every one of the new boxes green.","do":[["colour","L1","green"],["colour","L2","green"],["colour","L3","green"],["colour","L4","green"]]}]]}
+{"id":"z216036","kind":"count","board":{"nodes":["B"],"edges":[]},"turns":[[{"text":"Draw 2 circles ","do":[["count",2,{"shape":"circle"}]]},{"text":"and 2 squares.","do":[["count",2,{"shape":"square"}]]}]]}
+{"id":"z216037","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Some boxes, nothing special.","do":[["count",3]]}],[{"text":"Make the first one a diamond.","do":[["shape","L1","diamond"]]}]]}
+{"id":"z216038","kind":"count","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"A couple more star nodes on the board would be nice.","do":[["count",2,{"shape":"star"}]]}]]}
+{"id":"z216039","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"8 tiny red circles, I guess.","do":[["count",8,{"size":"tiny","colour":"red","shape":"circle"}]]}]]}
+{"id":"z216040","kind":"count","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Throw in a handful of extra squares.","do":[["count",5,{"shape":"square"}]]}]]}
+{"id":"z216041","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hand me 3 circles.","do":[["count",3,{"shape":"circle"}]]}],[{"text":"Move L2 right by 40 pixels.","do":[["move","L2","right",40]]}]]}
+{"id":"z216042","kind":"count","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Please drop in 6 extra boxes.","do":[["count",6]]}]]}
+{"id":"z216043","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Could you add 2 more green diamonds?","do":[["count",2,{"colour":"green","shape":"diamond"}]]}],[{"text":"Okay, L2 should be a circle.","do":[["shape","L2","circle"]]}]]}
+{"id":"z216044","kind":"count","board":{"nodes":["C"],"edges":[]},"turns":[[{"text":"Add 7 random nodes around C, all in red.","do":[["count",7,{"colour":"red"}]]}]]}
+{"id":"z216045","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"A pair of boxes please.","do":[["count",2]]}],[{"text":"Lay out the whole drawing in a ring.","do":[["layout","ring"]]}]]}
+{"id":"z216046","kind":"count","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Three big purple nodes, I think.","do":[["count",3,{"size":"big","colour":"purple"}]]}]]}
+{"id":"z216047","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"You know what, add 4 yellow boxes.","do":[["count",4,{"colour":"yellow"}]]}]]}
+{"id":"z216048","kind":"count","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Draw a bunch of stars, ","do":[["count",5,{"shape":"star"}]]},{"text":"I'll name them later.","do":[]}]]}
+{"id":"z216049","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Dozen blue boxes, please.","do":[["count",12,{"colour":"blue"}]]}]]}
+{"id":"z216051","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Can you draw 6 new squares? Thanks!","do":[["count",6,{"shape":"square"}]]}]]}
+{"id":"z216052","kind":"count","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Hm, maybe 4 nodes, all purple.","do":[["count",4,{"colour":"purple"}]]}]]}
+{"id":"z216053","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I'd like five unnamed hexagons.","do":[["count",5,{"shape":"hexagon"}]]}]]}
+{"id":"z216054","kind":"count","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Two more teal stars, yes?","do":[["count",2,{"colour":"teal","shape":"star"}]]}],[{"text":"Now draw an arrow from L1 to L2.","do":[["arrow","L1","L2"]]}]]}
+{"id":"z216055","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"There should be 3 boxes in total.","do":[["count",3]]}]]}
+{"id":"z216056","kind":"count","board":{"nodes":["D"],"edges":[]},"turns":[[{"text":"About a dozen nodes here, I suppose.","do":[["count",12]]}]]}
+{"id":"z216058","kind":"count","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Could we get 2 unnamed stars at the far end?","do":[["count",2,{"shape":"star"}]]}]]}
+{"id":"z216059","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"There should be 6 new nodes, shaped like hexagons, yellow.","do":[["count",6,{"colour":"yellow","shape":"hexagon"}]]}],[{"text":"Make L4 red.","do":[["colour","L4","red"]]}]]}
+{"id":"z216060","kind":"count","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Draw me a couple of small blue squares.","do":[["count",2,{"size":"small","colour":"blue","shape":"square"}]]}]]}
+{"id":"z216061","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let's go with 8 boxes.","do":[["count",8]]}],[{"text":"Oh and 3 extra circles too.","do":[["count",3,{"shape":"circle"}]]}]]}
+{"id":"z216062","kind":"count","board":{"nodes":["B","C"],"edges":[]},"turns":[[{"text":"Throw in 5 new boxes, nothing special.","do":[["count",5]]}]]}
+{"id":"z216063","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put 10 tiny diamonds down.","do":[["count",10,{"size":"tiny","shape":"diamond"}]]}]]}
+{"id":"z216064","kind":"count","board":{"nodes":["A","D"],"edges":[["A","D"]]},"turns":[[{"text":"give me a pair of empty circles","do":[["count",2,{"shape":"circle"}]]}],[{"text":"Make both of them red.","do":[["colour","L1","red"],["colour","L2","red"]]}]]}
+{"id":"z216065","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let's get 15 random new boxes.","do":[["count",15]]}]]}
+{"id":"z216066","kind":"count","board":{"nodes":["C"],"edges":[]},"turns":[[{"text":"Hey, can you add a few stars too?","do":[["count",3,{"shape":"star"}]]}]]}
+{"id":"z216067","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Blue ellipses, four of them.","do":[["count",4,{"colour":"blue","shape":"ellipse"}]]}],[{"text":"Drop an arrow from L1 to L3.","do":[["arrow","L1","L3"]]}]]}
+{"id":"z216068","kind":"count","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["B","C"],["C","D"],["D","E"]]},"turns":[[{"text":"Put in a few blank squares.","do":[["count",3,{"shape":"square"}]]}]]}
+{"id":"z216069","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Could I possibly get, say, 7 diamonds?","do":[["count",7,{"shape":"diamond"}]]}]]}
+{"id":"z216070","kind":"count","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"I want several nodes, gold.","do":[["count",4,{"colour":"gold"}]]}]]}
+{"id":"z216072","kind":"count","board":{"nodes":["B"],"edges":[]},"turns":[[{"text":"Two extra large stars, nothing else.","do":[["count",2,{"size":"large","shape":"star"}]]}]]}
+{"id":"z216073","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Oh, and throw in a dozen red boxes too.","do":[["count",12,{"colour":"red"}]]}]]}
+{"id":"z216074","kind":"count","board":{"nodes":["D","E"],"edges":[]},"turns":[[{"text":"Put 3 new circles under D.","do":[["count",3,{"shape":"circle"}]]}],[{"text":"Make L2 gold ","do":[["colour","L2","gold"]]},{"text":"and link L2 to E.","do":[["arrow","L2","E"]]}]]}
+{"id":"z216076","kind":"count","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Would 3 teal boxes next to B be possible? Thanks.","do":[["count",3,{"colour":"teal"}]]}]]}
+{"id":"z216077","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Two more hexagons ","do":[["count",2,{"shape":"hexagon"}]]},{"text":"and 2 gold stars.","do":[["count",2,{"colour":"gold","shape":"star"}]]}]]}
+{"id":"z216078","kind":"count","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"],["D","E"]]},"turns":[[{"text":"Three more boxes, let's go.","do":[["count",3]]}],[{"text":"Okay, now do a layout of the whole thing in a grid.","do":[["layout","grid"]]}]]}
+{"id":"z216079","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make me 3 green squares.","do":[["count",3,{"colour":"green","shape":"square"}]]}],[{"text":"Colour all of it blue.","do":[["colour","L1","blue"],["colour","L2","blue"],["colour","L3","blue"]]}]]}
+{"id":"z216080","kind":"count","board":{"nodes":["B"],"edges":[]},"turns":[[{"text":"I need a dozen stars.","do":[["count",12,{"shape":"star"}]]}],[{"text":"Arrow from L1 to B, ","do":[["arrow","L1","B"]]},{"text":"and also from L12 to B.","do":[["arrow","L12","B"]]}]]}

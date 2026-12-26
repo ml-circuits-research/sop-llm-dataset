@@ -1,0 +1,80 @@
+{"id":"z204001","kind":"count_rename","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Need a quick stage map for the batch job, five nodes, no names yet, I will label them later.","do":[["count",5]]}],[{"text":"Good. Call the middle one {A}.","do":[["rename","L3","A"]]}]]}
+{"id":"z204002","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hello, six new random nodes for the match bracket, blank for now.","do":[["count",6]]}]]}
+{"id":"z204003","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Route planner. Three stops, plain ones, names come later.","do":[["count",3]]}]]}
+{"id":"z204004","kind":"count_name","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put 4 supplier nodes on the board, I'll name them after the meeting.","do":[["count",4,{"name":"supplier"}]]}]]}
+{"id":"z204005","kind":"count_thanks","board":{"nodes":[],"edges":[]},"turns":[[{"text":"hi, 7 new nodes please, random, no labels yet. ","do":[["count",7]]},{"text":"Thanks.","do":[]}]]}
+{"id":"z204006","kind":"count_style","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Plant two small nodes in the bed, a dozen would be too much.","do":[["count",2,{"size":"small"}]]}]]}
+{"id":"z204007","kind":"count_rename","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Scaffold 3 queue stages, I'll fix the names in review.","do":[["count",3]]}],[{"text":"Name the last one {B}.","do":[["rename","L3","B"]]}]]}
+{"id":"z204008","kind":"count","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Add a couple of nodes, anywhere, names don't matter.","do":[["count",2]]}]]}
+{"id":"z204009","kind":"count_link","board":{"nodes":[],"edges":[]},"turns":[[{"text":"For the legs of the route I need eight nodes, names left open.","do":[["count",8]]}],[{"text":"Connect the first leg to the second.","do":[["arrow","L1","L2"]]}]]}
+{"id":"z204010","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Our class has 5 groups for the project, the names are not decided yet.","do":[["count",5]]}]]}
+{"id":"z204011","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Yo, 3 red squares for the board game, call them whatever.","do":[["count",3,{"colour":"red","shape":"square"}]]}]]}
+{"id":"z204012","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Four tiny nodes for the playlist graph. Names don't matter, random ones are fine.","do":[["count",4,{"size":"tiny"}]]}]]}
+{"id":"z204013","kind":"count_link","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Two nodes into the bed, names open.","do":[["count",2]]}],[{"text":"Link the first of the new ones to {C}.","do":[["arrow","L1","C"]]}]]}
+{"id":"z204014","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Six circles, no names, I'll sort the labels in the sprint review.","do":[["count",6,{"shape":"circle"}]]}]]}
+{"id":"z204015","kind":"count_rename","board":{"nodes":["D"],"edges":[]},"turns":[[{"text":"Can you make another node, unnamed? We'll rename it later.","do":[["count",1]]}],[{"text":"Rename it {E}.","do":[["rename","L1","E"]]}]]}
+{"id":"z204016","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Prep steps on the board: 4 nodes, labels decided later on.","do":[["count",4]]}]]}
+{"id":"z204017","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Ferry timetable, a dozen plain nodes, call them anything you like.","do":[["count",12]]}]]}
+{"id":"z204018","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create ten, untitled.","do":[["count",10]]}]]}
+{"id":"z204019","kind":"count_style","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Maybe two more red diamonds, nothing written on them.","do":[["count",2,{"colour":"red","shape":"diamond"}]]}]]}
+{"id":"z204020","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"For the set list I want 9 nodes, the names don't matter to me.","do":[["count",9]]}]]}
+{"id":"z204021","kind":"count_list","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Scaffold 3 nodes, short words only.","do":[["count",3]]}],[{"text":"Which nodes are on the drawing now?","do":[["list"]]}]]}
+{"id":"z204022","kind":"count_style","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"The sauce stages need drawing too, so 2 more, shaped as hexagons.","do":[["count",2,{"shape":"hexagon"}]]}]]}
+{"id":"z204023","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Five small stars. That's the whole request.","do":[["count",5,{"size":"small","shape":"star"}]]}]]}
+{"id":"z204024","kind":"count_thanks","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Need stops for the bus, 4 nodes, names later. ","do":[["count",4]]},{"text":"Thanks, that's enough for now.","do":[]}]]}
+{"id":"z204025","kind":"count_link","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Add 3 more nodes to the class map, labels not needed.","do":[["count",3]]}],[{"text":"Join {A} to the second new one.","do":[["arrow","A","L2"]]}]]}
+{"id":"z204026","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"3 blue hexagons, unnamed.","do":[["count",3,{"colour":"blue","shape":"hexagon"}]]}]]}
+{"id":"z204027","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"A dozen nodes for the chord chart, leave the labels empty.","do":[["count",12]]}]]}
+{"id":"z204028","kind":"count_link","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"I need 2 nodes for the plants, random names are fine.","do":[["count",2]]}],[{"text":"Connect each of them to {A}.","do":[["arrow","L1","A"],["arrow","L2","A"]]}]]}
+{"id":"z204029","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"We need 10 unnamed nodes for the API hops. Pls.","do":[["count",10]]}]]}
+{"id":"z204030","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Four small circles on the chart, no names yet.","do":[["count",4,{"size":"small","shape":"circle"}]]}]]}
+{"id":"z204031","kind":"count_rename_link","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make 3 nodes for the timeline.","do":[["count",3]]}],[{"text":"Name the middle one {C}.","do":[["rename","L2","C"]]}],[{"text":"Then link the first and the last.","do":[["arrow","L1","L3"]]}]]}
+{"id":"z204032","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Drop 6 nodes in the planning space, names optional, random is fine.","do":[["count",6]]}]]}
+{"id":"z204033","kind":"count_style","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Could you add eight nodes? They should be big.","do":[["count",8,{"size":"big"}]]}]]}
+{"id":"z204034","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Sprint board. Five database nodes, untitled.","do":[["count",5,{"shape":"database"}]]}]]}
+{"id":"z204035","kind":"count_list","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"More nodes please, 2, unlabelled.","do":[["count",2]]}],[{"text":"What's on the board right now?","do":[["list"]]}]]}
+{"id":"z204036","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Tiny nodes for the pots, 5 of them. Names no matter.","do":[["count",5,{"size":"tiny"}]]}]]}
+{"id":"z204037","kind":"count_rename","board":{"nodes":["B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Create another pair of nodes, no names needed.","do":[["count",2]]}],[{"text":"The first new one becomes {D}.","do":[["rename","L1","D"]]}]]}
+{"id":"z204038","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Ten blank nodes, no sizes, no colours, just placeholders.","do":[["count",10]]}]]}
+{"id":"z204039","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"A handful of nodes for the quiz, names later.","do":[["count",5]]}]]}
+{"id":"z204040","kind":"count_link","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Could you add one more node? Unnamed.","do":[["count",1]]}],[{"text":"Connect it to {C}.","do":[["arrow","L1","C"]]}]]}
+{"id":"z204041","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I want some red nodes, 3 of them, plain otherwise.","do":[["count",3,{"colour":"red"}]]}]]}
+{"id":"z204042","kind":"count_name","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Need 2 terminal nodes and 3 gate nodes.","do":[["count",2,{"name":"terminal"}],["count",3,{"name":"gate"}]]}]]}
+{"id":"z204043","kind":"count_rename","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Scale out: add 4 nodes, names don't matter.","do":[["count",4]]}],[{"text":"Call the fourth one {E}.","do":[["rename","L4","E"]]}]]}
+{"id":"z204044","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"3 green stars.","do":[["count",3,{"colour":"green","shape":"star"}]]}]]}
+{"id":"z204045","kind":"count_style","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Right, 2 new ones, unnamed, sized large.","do":[["count",2,{"size":"large"}]]}]]}
+{"id":"z204046","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hotels on the map: four of them, nothing written on them.","do":[["count",4]]}]]}
+{"id":"z204047","kind":"count_colour_all","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create 5 nodes. ","do":[["count",5]]},{"text":"Make all of them blue.","do":[["colour","L1","blue"],["colour","L2","blue"],["colour","L3","blue"],["colour","L4","blue"],["colour","L5","blue"]]}]]}
+{"id":"z204048","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"For the reading chain I need 8, no names, I'll name them myself.","do":[["count",8]]}]]}
+{"id":"z204049","kind":"count_link","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"A quick pair of nodes on the staff, unnamed.","do":[["count",2]]}],[{"text":"Link both of them to {B}.","do":[["arrow","L1","B"],["arrow","L2","B"]]}]]}
+{"id":"z204050","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Two round nodes, names open, drawn as circles.","do":[["count",2,{"shape":"circle"}]]}]]}
+{"id":"z204051","kind":"count_list","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Just 3 nodes, no names.","do":[["count",3]]}],[{"text":"What is connected to what, right now?","do":[["list"]]}]]}
+{"id":"z204052","kind":"count_describe","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create 6 nodes, random names.","do":[["count",6]]}],[{"text":"What colour is the second one?","do":[["describe","L2"]]}]]}
+{"id":"z204053","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I need seven plates on the chart, tiny ones.","do":[["count",7,{"size":"tiny"}]]}]]}
+{"id":"z204054","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Not decided yet what they are called: four nodes for the rota.","do":[["count",4]]}]]}
+{"id":"z204055","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Tiny dots, 9 of them, route points, names random.","do":[["count",9,{"size":"tiny"}]]}]]}
+{"id":"z204056","kind":"count_link","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Add 2 nodes, big ones.","do":[["count",2,{"size":"big"}]]}],[{"text":"Link the first new one to {A}.","do":[["arrow","L1","A"]]}]]}
+{"id":"z204057","kind":"count_rename","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Set 5 nodes on the timeline. Names later.","do":[["count",5]]}],[{"text":"Rename the fifth one {H}.","do":[["rename","L5","H"]]}]]}
+{"id":"z204058","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"We'll need a dozen gold circles.","do":[["count",12,{"colour":"gold","shape":"circle"}]]}]]}
+{"id":"z204059","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Two purple squares for the shed.","do":[["count",2,{"colour":"purple","shape":"square"}]]}]]}
+{"id":"z204060","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"My service diagram needs 8 nodes, labels to come, not needed now.","do":[["count",8]]}]]}
+{"id":"z204061","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Drop a few nodes, names never mind.","do":[["count",3]]}]]}
+{"id":"z204062","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Need 3 nodes for the recipe steps, call them whatever.","do":[["count",3]]}]]}
+{"id":"z204063","kind":"count_link","board":{"nodes":["D"],"edges":[]},"turns":[[{"text":"Make 2 nodes, unnamed, pink.","do":[["count",2,{"colour":"pink"}]]}],[{"text":"Connect {D} to the first new one.","do":[["arrow","D","L1"]]}]]}
+{"id":"z204064","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Please create a couple of nodes, no names.","do":[["count",2]]}]]}
+{"id":"z204065","kind":"count_thanks","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let's do 4 nodes for the rehearsal schedule. ","do":[["count",4]]},{"text":"Nothing to connect yet.","do":[]}]]}
+{"id":"z204066","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"A bunch of nodes, 5, yellow, names skipped.","do":[["count",5,{"colour":"yellow"}]]}]]}
+{"id":"z204067","kind":"count_list","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Seed 3 nodes for the herbs.","do":[["count",3]]}],[{"text":"Show me what is on the board.","do":[["list"]]}]]}
+{"id":"z204068","kind":"count_link","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create 2 nodes with the names pending. ","do":[["count",2]]},{"text":"Draw an arrow from the first one to the second.","do":[["arrow","L1","L2"]]}]]}
+{"id":"z204069","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"The exam has 5 questions, each one a node, names not yet.","do":[["count",5]]}]]}
+{"id":"z204070","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Rail stops: a few nodes, names later.","do":[["count",3]]}]]}
+{"id":"z204071","kind":"count","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Create 2 more, plain, no names.","do":[["count",2]]}]]}
+{"id":"z204072","kind":"count_shape_rename","board":{"nodes":[],"edges":[]},"turns":[[{"text":"5 nodes, one per track, unlabelled.","do":[["count",5]]}],[{"text":"Make the third one a star.","do":[["shape","L3","star"]]}]]}
+{"id":"z204073","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Eight big nodes, untitled.","do":[["count",8,{"size":"big"}]]}]]}
+{"id":"z204074","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hey, 6 more nodes, names later.","do":[["count",6]]}]]}
+{"id":"z204075","kind":"count_colour","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Plant 2 nodes, unnamed, and make both green.","do":[["count",2],["colour","L1","green"],["colour","L2","green"]]}]]}
+{"id":"z204076","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"No labels on the nine nodes of the build chart.","do":[["count",9]]}]]}
+{"id":"z204077","kind":"count_style","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make a few hexagons, random names.","do":[["count",3,{"shape":"hexagon"}]]}]]}
+{"id":"z204078","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Eleven nodes, names open, plain.","do":[["count",11]]}]]}
+{"id":"z204079","kind":"count_style","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Quick one, 2 nodes, tiny and red.","do":[["count",2,{"size":"tiny","colour":"red"}]]}]]}
+{"id":"z204080","kind":"count_rename","board":{"nodes":["B"],"edges":[]},"turns":[[{"text":"Add another stop node, no name needed.","do":[["count",1]]}],[{"text":"Rename the new one {G}.","do":[["rename","L1","G"]]}]]}
