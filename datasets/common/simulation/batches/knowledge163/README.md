@@ -1,6 +1,6 @@
 # knowledge163: questions of fact
 
-Training only. Questions that the knowledge tool answers, for the wireVSS policy. Made on 26 December 2026 after the owner asked the page "What do you know about Rome?" and was told "Hmm, okay.": none of the 844,934 rows of the model on the page calls the knowledge tool.
+Training only. Questions that the knowledge tool answers, for the wireVSS policy. Made on 26 December 2026 after the owner asked the page "What do you know about Rome?" and was told "Hmm, okay.": of the 844,934 rows of the model on the page, 6,604 call the knowledge tool, all in a set of earlier days, and none of the 645,694 written since.
 
 | File | What it holds | Rows |
 | --- | --- | ---: |
