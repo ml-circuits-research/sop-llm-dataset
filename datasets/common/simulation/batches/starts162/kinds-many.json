@@ -42,5 +42,13 @@
  "onestep": [
   3,
   "This file holds requests that change the size of a node by a step: one size up, the next size down, a notch, a step, a level, a size back, up or down by one. The verb is seldom make: take, bring, put, go, move, bump, scale, size, cut, set, need, want, have, or none at all, and the word for the step carries the meaning. Half of the messages shrink and half grow. In one message of three another node gets a plain operation in the same message. In one message of six a word for a step or a level stands there for something else (the next step of a plan, a floor of a house) and the operation is another one. The operation is grow or shrink on that one node, once for one step and twice where the message says two steps."
+ ],
+ "joinup": [
+  4,
+  "This file holds requests that join nodes which all stand on the board already, three to five of them, in a row or in pairs, with other verbs than connect and link in most messages: to chain, string, tie, hook, wire, thread, line, couple, join up, put in sequence, one after the other. In half of the messages the nodes are only listed after the verb and the order of the list is the order of the arrows. In the other half they are told in pairs with the word with between the two (this one with that one, that one with a third), and the arrow runs from the first of a pair to the second. Nothing is added, renamed or removed: the board holds the same nodes afterwards, and every arrow has a segment of its own where the wording allows it. In one message of four a plain operation on one of the nodes follows."
+ ],
+ "fanall": [
+  4,
+  "This file holds requests for arrows between one node of the board and all the others, or all those of a colour or a shape. The boards hold five to seven nodes, and only few arrows. The one node is named; the others are never named, only told together (all the others, the rest, every other box, each of the green ones, everything else, everybody). In half of the messages the arrows leave the one node, in the other half they all lead to it. Every arrow is declared, one for each node that is meant, none to the node itself and none that stands already: count the nodes of the board before you write the operations down. In one message of four one node is left out by name."
  ]
 }
