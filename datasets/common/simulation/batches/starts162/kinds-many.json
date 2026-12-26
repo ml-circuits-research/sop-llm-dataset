@@ -26,5 +26,9 @@
  "overand": [
   3,
   "This file holds changes to what the message before did, on boards of three to six nodes with some arrows: redo after undo, undo of one step and then something else, copying a node under a new name, setting a node to a size in numbers, stretching it wider or taller, putting nodes in a named group and taking them out. Each operation in very different words, another wording in every conversation, short in half of them and wrapped in talk in the others. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "howmuch": [
+  3,
+  "This file holds requests that say how much larger or smaller a node becomes, by a factor or a share, never by a step or in pixels: twice, double, three times, half, a third larger, and every other way people say such a thing, with the factor as a verb, as an adjective before the word for the size, or as a comparison with the size it has now or with another node of the board. The operation is grow or shrink on that one node. In one conversation of four the same message also holds a plain operation on another node. In one conversation of four the factor stands in the text for something else (a thing that happens twice, half of a group of people, a double name) and the operation asked is another one, or none. In one conversation of four a request for a copy of a node (a second one, a duplicate, the same again beside it) stands in another message, so that doubling a size and doubling a node are both seen. Count the nodes that change before you write the operation down: one node asked for is one node changed, whatever else the board holds."
  ]
 }
