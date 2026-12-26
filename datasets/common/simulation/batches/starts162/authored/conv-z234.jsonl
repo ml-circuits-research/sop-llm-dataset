@@ -1,0 +1,79 @@
+{"id":"z234001","kind":"shrink","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Oh shoot, {A} is way too big next to {B}. ","do":[]},{"text":"Take one size off it.","do":[["shrink","A"]]}]]}
+{"id":"z234002","kind":"stretch","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Buddy, {B} is too wide for the slide. ","do":[]},{"text":"Knock 60 pixels off its width.","do":[["stretch","B","narrower",60]]}]]}
+{"id":"z234003","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"I would like {B} a bit further away from {A}, ","do":[]},{"text":"so push it right by 80.","do":[["move","B","right",80]]}]]}
+{"id":"z234004","kind":"shrink","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Can you drop {C} down two levels? ","do":[["shrink","C"],["shrink","C"]]},{"text":"Thanks.","do":[]}]]}
+{"id":"z234005","kind":"contrast","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Hey, pull {B} out of the drawing completely.","do":[["delete","B"]]}]]}
+{"id":"z234006","kind":"stretch","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} looks squashed, it is too short. ","do":[]},{"text":"Give it 35 more in height.","do":[["stretch","A","taller",35]]}]]}
+{"id":"z234007","kind":"shrink","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"Quick one, shave {C} down a notch.","do":[["shrink","C"]]}]]}
+{"id":"z234008","kind":"contrast","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Eh, {B} is in the way. ","do":[]},{"text":"Get it off the board, and keep {A} and {C} where they are.","do":[["delete","B"]]}]]}
+{"id":"z234009","kind":"move","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} sits too high for the rest. ","do":[]},{"text":"Drop it down 120 pixels.","do":[["move","A","down",120]]}]]}
+{"id":"z234010","kind":"shrink","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Both of them are huge, my screen is small. ","do":[]},{"text":"Take a level off both of them.","do":[["shrink","A"],["shrink","B"]]}]]}
+{"id":"z234011","kind":"stretch","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Thinking aloud here, {C} could be wider, ","do":[]},{"text":"maybe 45 more.","do":[["stretch","C","wider",45]]}]]}
+{"id":"z234012","kind":"move","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Please move {A} to the left by 15. ","do":[["move","A","left",15]]},{"text":"Thanks.","do":[]}]]}
+{"id":"z234013","kind":"contrast","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Out with {A}, we don't need it on this page.","do":[["delete","A"]]}]]}
+{"id":"z234014","kind":"shrink","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"{C} crowds {B} too much. ","do":[]},{"text":"Reduce {C} by one size.","do":[["shrink","C"]]}]]}
+{"id":"z234015","kind":"stretch","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Shave 20 off the width of {B}.","do":[["stretch","B","narrower",20]]}]]}
+{"id":"z234016","kind":"move","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Hi there. ","do":[]},{"text":"Up with {C} by 70 pixels, it sits on the arrow.","do":[["move","C","up",70]]}]]}
+{"id":"z234017","kind":"mixed","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Shrink {D} a little. ","do":[["shrink","D"]]},{"text":"Also, {B} needs to lose some height, 25 px.","do":[["stretch","B","shorter",25]]}]]}
+{"id":"z234018","kind":"mixed","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"We have no use for {C} now, take it off the board. ","do":[["delete","C"]]},{"text":"But {A} just needs a notch smaller.","do":[["shrink","A"]]}]]}
+{"id":"z234019","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Move {A} right by 40.","do":[["move","A","right",40]]}],[{"text":"Then push {B} up by 30 as well.","do":[["move","B","up",30]]}]]}
+{"id":"z234020","kind":"contrast","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"I cannot stand {C} sitting there, get it out of the picture for good.","do":[["delete","C"]]}]]}
+{"id":"z234021","kind":"stretch","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Could you make {B} narrower by 30? ","do":[["stretch","B","narrower",30]]},{"text":"It is hogging the row.","do":[]}]]}
+{"id":"z234022","kind":"shrink","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Cut {A} back two levels.","do":[["shrink","A"],["shrink","A"]]}]]}
+{"id":"z234023","kind":"move","board":{"nodes":["A","D"],"edges":[["A","D"]]},"turns":[[{"text":"Shift {D} down 15 and left 10, the box is on the title.","do":[["move","D","down",15],["move","D","left",10]]}]]}
+{"id":"z234024","kind":"shrink","board":{"nodes":["E","F"],"edges":[["E","F"]]},"turns":[[{"text":"Trim {E} a bit, it is a little too heavy.","do":[["shrink","E"]]}]]}
+{"id":"z234025","kind":"stretch","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Shorter by 18 for {C}, please.","do":[["stretch","C","shorter",18]]}]]}
+{"id":"z234026","kind":"contrast","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Take {A} out of the drawing, no need for it. ","do":[["delete","A"]]},{"text":"Keep the rest.","do":[]}]]}
+{"id":"z234027","kind":"shrink","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"{B} is a bit big. ","do":[]},{"text":"Half a size off would do it.","do":[["shrink","B"]]}]]}
+{"id":"z234028","kind":"mixed","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Push {A} out to the right by 50, ","do":[["move","A","right",50]]},{"text":"and get {C} off the board altogether.","do":[["delete","C"]]}]]}
+{"id":"z234029","kind":"stretch","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Take 25 back off the width of {D}.","do":[["stretch","D","narrower",25]]}]]}
+{"id":"z234030","kind":"shrink","board":{"nodes":["A","B","E"],"edges":[["B","E"]]},"turns":[[{"text":"Good morning. ","do":[]},{"text":"{E} feels heavy against the others, drop a size.","do":[["shrink","E"]]}]]}
+{"id":"z234031","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Push {B} up 90.","do":[["move","B","up",90]]}]]}
+{"id":"z234032","kind":"contrast","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Our diagram does not need {C}, pull it off.","do":[["delete","C"]]}],[{"text":"Then also shave {A} down one size.","do":[["shrink","A"]]}]]}
+{"id":"z234033","kind":"stretch","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Cut the height of {A} by 40, it looks like a tower.","do":[["stretch","A","shorter",40]]}]]}
+{"id":"z234034","kind":"shrink","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make {B} smaller, a notch and then another notch.","do":[["shrink","B"],["shrink","B"]]}]]}
+{"id":"z234035","kind":"move","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"{C} is sitting under {A}. ","do":[]},{"text":"Shift it 60 to the right.","do":[["move","C","right",60]]}]]}
+{"id":"z234036","kind":"contrast","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Lose {D}, the diagram was fine before it came.","do":[["delete","D"]]}]]}
+{"id":"z234037","kind":"stretch","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Widen {A} by 80 please, a note clip will not fit.","do":[["stretch","A","wider",80]]}]]}
+{"id":"z234038","kind":"mixed","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Shave {A} a notch.","do":[["shrink","A"]]}],[{"text":"Also get {B} off the board.","do":[["delete","B"]]}]]}
+{"id":"z234039","kind":"move","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} is too close to the top edge, ","do":[]},{"text":"drop it down 45.","do":[["move","A","down",45]]}]]}
+{"id":"z234040","kind":"shrink","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Just a touch smaller for {C}.","do":[["shrink","C"]]}]]}
+{"id":"z234041","kind":"stretch","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Trim 90 off the width of {A}.","do":[["stretch","A","narrower",90]]}]]}
+{"id":"z234042","kind":"contrast","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"How about we take {D} out of the drawing? We are redoing that part anyway.","do":[["delete","D"]]}]]}
+{"id":"z234043","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Pull {B} away from {A} by 35 to the left.","do":[["move","B","left",35]]}]]}
+{"id":"z234044","kind":"shrink","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Hey assistant, {B} needs to lose a level.","do":[["shrink","B"]]}]]}
+{"id":"z234045","kind":"stretch","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Knock 22 off the height of {C}.","do":[["stretch","C","shorter",22]]}]]}
+{"id":"z234046","kind":"mixed","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"{A} is too big. Drop one size.","do":[["shrink","A"]]}],[{"text":"Also throw {D} out, it is an extra.","do":[["delete","D"]]}]]}
+{"id":"z234047","kind":"shrink","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Two levels off {B} please.","do":[["shrink","B"],["shrink","B"]]}]]}
+{"id":"z234048","kind":"move","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Could you move {A} up 30?","do":[["move","A","up",30]]}]]}
+{"id":"z234049","kind":"contrast","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"{C} is useless, take it off the board.","do":[["delete","C"]]}]]}
+{"id":"z234050","kind":"stretch","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Shave 15 from the width of {A} and 10 from its height.","do":[["stretch","A","narrower",15],["stretch","A","shorter",10]]}]]}
+{"id":"z234051","kind":"move","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Hello! ","do":[]},{"text":"Nudge {A} right 10, please.","do":[["move","A","right",10]]}]]}
+{"id":"z234052","kind":"shrink","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"{D} is one size too much. ","do":[]},{"text":"Take a size away.","do":[["shrink","D"]]}]]}
+{"id":"z234053","kind":"contrast","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Pull {A} out of the drawing, we are redoing this part.","do":[["delete","A"]]}]]}
+{"id":"z234054","kind":"stretch","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} is too tall for its label, ","do":[]},{"text":"cut 50 off its height.","do":[["stretch","B","shorter",50]]}]]}
+{"id":"z234055","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Lower {A} by 20, and then 20 more.","do":[["move","A","down",20],["move","A","down",20]]}]]}
+{"id":"z234056","kind":"mixed","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Shave {A} down a notch, and get {C} out of the picture.","do":[["shrink","A"],["delete","C"]]}]]}
+{"id":"z234057","kind":"shrink","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Sorry, {B} is looking too big for the rest. ","do":[]},{"text":"Knock it down a notch.","do":[["shrink","B"]]}]]}
+{"id":"z234058","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Not like that, I meant {B} up 55, not down.","do":[["move","B","up",55]]}]]}
+{"id":"z234059","kind":"stretch","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"{C} is too narrow for its text. ","do":[]},{"text":"Add 30 to its width.","do":[["stretch","C","wider",30]]}]]}
+{"id":"z234060","kind":"contrast","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Get {A} out of the drawing and keep {B}.","do":[["delete","A"]]}]]}
+{"id":"z234061","kind":"shrink","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Trim {A}, {B} and {C} each by a level.","do":[["shrink","A"],["shrink","B"],["shrink","C"]]}]]}
+{"id":"z234062","kind":"move","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"{C} blocks the arrow. ","do":[]},{"text":"Push it left 30.","do":[["move","C","left",30]]}]]}
+{"id":"z234063","kind":"contrast","board":{"nodes":["A","B","C","D"],"edges":[["A","D"]]},"turns":[[{"text":"Give up on {D}, drop it off the board.","do":[["delete","D"]]}]]}
+{"id":"z234064","kind":"shrink","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Morning! {A} looks heavy, take off a size.","do":[["shrink","A"]]}]]}
+{"id":"z234065","kind":"stretch","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Cut 40 from the width of {B}. ","do":[["stretch","B","narrower",40]]},{"text":"Then tidy the page.","do":[]}]]}
+{"id":"z234066","kind":"move","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} is too far left for the layout, shift it 100 right.","do":[["move","A","right",100]]}]]}
+{"id":"z234067","kind":"mixed","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"So I was thinking {A} could lose a bit of its width, maybe 25.","do":[["stretch","A","narrower",25]]}],[{"text":"Oh and {B} can go, I do not need it.","do":[["delete","B"]]}]]}
+{"id":"z234068","kind":"shrink","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put {C} two levels smaller.","do":[["shrink","C"],["shrink","C"]]}]]}
+{"id":"z234069","kind":"stretch","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Afternoon. Shorten {B} by 12 pixels in height.","do":[["stretch","B","shorter",12]]}]]}
+{"id":"z234070","kind":"contrast","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"I want {A} gone from the drawing, not just hidden.","do":[["delete","A"]]}]]}
+{"id":"z234071","kind":"move","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"Move {C} up 20 and right 20.","do":[["move","C","up",20],["move","C","right",20]]}]]}
+{"id":"z234072","kind":"shrink","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} needs half a size off.","do":[["shrink","B"]]}]]}
+{"id":"z234073","kind":"stretch","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Take 50 pixels off the width of {A}, now.","do":[["stretch","A","narrower",50]]}]]}
+{"id":"z234074","kind":"contrast","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Pull {A} out and cut {C} off too.","do":[["delete","A"],["delete","C"]]}]]}
+{"id":"z234075","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Push {B} away, down 70.","do":[["move","B","down",70]]}]]}
+{"id":"z234076","kind":"mixed","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} needs a notch off. ","do":[["shrink","A"]]},{"text":"Also trim 15 off the height of {B}.","do":[["stretch","B","shorter",15]]}]]}
+{"id":"z234077","kind":"contrast","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"We do not need {C} at all, take it off the board entirely.","do":[["delete","C"]]}]]}
+{"id":"z234078","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Move {B} up 40, I think.","do":[["move","B","up",40]]}]]}
+{"id":"z234079","kind":"shrink","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Notes:\n- {A} down one level\n- {B} keep as is","do":[["shrink","A"]]}]]}
