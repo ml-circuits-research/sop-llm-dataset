@@ -1,0 +1,6 @@
+{
+ "outside": [
+  6,
+  "This file holds requests that the assistant cannot serve ([\"cannot\"]), among ones that it can. Boards of one to six nodes, some with arrows. Half of the requests are about the drawing but ask for something no operation of the list does: turning a node by some degrees, zooming, printing, saving under a file name, sending it to someone, another typeface, bold or underlined words, a picture inside a node, shadows, a frame, a background, animation, sound, a table, a legend, locking a node, hiding a node, sorting, a deadline, a link to a page. The other half have nothing to do with a drawing: the weather, an alarm, a message to someone, a sum, a translation, a song, news, a booking. Invent many more of both sorts. The message often names a node of the drawing. Two messages in half of the conversations: the other one asks for something ordinary that the assistant can do (a node, an arrow, a colour, a shape, a rename, bigger or smaller, a layout, a move, a deletion that says delete), before or after. Every request says plainly what is wanted; none is a remark or a story."
+ ]
+}
