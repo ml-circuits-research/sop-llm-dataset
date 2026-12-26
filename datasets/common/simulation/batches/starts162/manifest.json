@@ -2729,8 +2729,8 @@
    "rows": 1713
   },
   "left-out.jsonl": {
-   "sha256": "09e253d44e56295aae365384cd863620a441ce092cd0815da21c20aee1b522b2",
-   "rows": 467
+   "sha256": "e2582d0b53a09d3645e7817f1bd138af13f4d2cf96beb1d054a9ef9df17890bb",
+   "rows": 468
   },
   "names.jsonl": {
    "sha256": "4c3a539d6b97ecf4c9d6c216afb1f882fe2b7202f3f06c0c1e3e9b8ec83aa682",
@@ -2743,6 +2743,206 @@
   "overlay/teller.jsonl": {
    "sha256": "92d02cd003c9494ae608e8181463fc0c0cd68d13a026ca725045410f4f6061dd",
    "rows": 802
+  },
+  "authored/conv-x001.jsonl": {
+   "sha256": "87133793a735922b11058d25691bfbd339b5c2b4ef8bc983b11f04f2f208651d",
+   "rows": 78
+  },
+  "authored/conv-x002.jsonl": {
+   "sha256": "c65211e880a8c894055a61f4ad97ddb8247f305daccb499b774064f378b846ae",
+   "rows": 69
+  },
+  "authored/conv-x003.jsonl": {
+   "sha256": "c35a7928fbad736a794715359263ad19eaf8fd3a97c91cd4d22a02af66892195",
+   "rows": 78
+  },
+  "authored/conv-x004.jsonl": {
+   "sha256": "bc0462d8ddc066be9ed8c82ab91137edb7c6b4fb1967f7364c28f042f6092d99",
+   "rows": 77
+  },
+  "authored/conv-x005.jsonl": {
+   "sha256": "cb8bc209f65cfa4a209e8f196785fffbfc632cf8c524feacc952ba6b4622a4a6",
+   "rows": 78
+  },
+  "authored/conv-x006.jsonl": {
+   "sha256": "ab39e226908b1cac602371a97d662934668469044159bd5f1f6f05299768165b",
+   "rows": 78
+  },
+  "authored/conv-x007.jsonl": {
+   "sha256": "a9be3a74d6727636f815cea8a5497e3fe3123e32fb5e9848350ac144dc98af01",
+   "rows": 77
+  },
+  "authored/conv-x008.jsonl": {
+   "sha256": "924addd09ab14ec5fc8370752feaefd9d40aec1f6ad1e08456c2a1fb5a923688",
+   "rows": 76
+  },
+  "authored/conv-x009.jsonl": {
+   "sha256": "03d2ea232d1ea74e90192e66594b06091b760ab0c23c050d6137c04ab3f3dce1",
+   "rows": 78
+  },
+  "authored/conv-x010.jsonl": {
+   "sha256": "9f62b376b81d0b099711d367d115dd9d2fabdb766e4854c0c6f787ee6ff656b9",
+   "rows": 80
+  },
+  "authored/conv-x011.jsonl": {
+   "sha256": "b80f6aebdfd109d76b48f13b18f9c5df3195c8ebb670f8fbb1f62f94e860bc89",
+   "rows": 77
+  },
+  "authored/conv-x012.jsonl": {
+   "sha256": "a90be806d957c521a433fe0888ea272fbe3bd87ac65cb302b6004be2cfe24364",
+   "rows": 78
+  },
+  "authored/conv-x013.jsonl": {
+   "sha256": "030be73b6394f29dac01e98bc5811ba41d71304f5c70fb7e765920cc055b0b08",
+   "rows": 74
+  },
+  "authored/conv-x014.jsonl": {
+   "sha256": "dc4d288e3d2a63ae2b7c39c5c52c98bff2e7aaf8a3c3b0dfae5f4bffd9324701",
+   "rows": 79
+  },
+  "authored/conv-x015.jsonl": {
+   "sha256": "e323038959485c775acb8ce468f23cf4489676cea613b43b533f9cc94fb10bf0",
+   "rows": 76
+  },
+  "authored/conv-x016.jsonl": {
+   "sha256": "40a93c1d20e03ad1fed526abb2cfe5f1fd26b3a031d8bd8ab14fe6f2d8d25309",
+   "rows": 80
+  },
+  "authored/conv-x017.jsonl": {
+   "sha256": "65b9f91b7b9a60afa61ef195032f23354e759facf3c06b3156f170114fdd23a7",
+   "rows": 79
+  },
+  "authored/conv-x018.jsonl": {
+   "sha256": "591949309481091dd1346f596af3b39e7bd0d9198ac5854ed37de52225e4b5f7",
+   "rows": 79
+  },
+  "authored/conv-x019.jsonl": {
+   "sha256": "c0e9edf73a8b0d2c74a165350978c132b41510102140c8a36d53ff632b5a8aa4",
+   "rows": 74
+  },
+  "authored/conv-x020.jsonl": {
+   "sha256": "33d24ddee08c93751785220eb0c86ea05321589827d7562aa7bbcd385c03cb07",
+   "rows": 69
+  },
+  "authored/conv-x021.jsonl": {
+   "sha256": "37794ac98097666fb983d4cc4f985456b4f165321ec5b08950f44aa078fc8dce",
+   "rows": 74
+  },
+  "authored/conv-x022.jsonl": {
+   "sha256": "e44e1bc5436e69a463bec2b454ddfded03658ac26f4352472650fa8f36f113a8",
+   "rows": 77
+  },
+  "authored/conv-x023.jsonl": {
+   "sha256": "784196157f0ef6868b9c2391b1832157dd9942f423ef0ac56b837cdbd887e996",
+   "rows": 78
+  },
+  "authored/conv-x024.jsonl": {
+   "sha256": "ffe003fd76b55c56aa778b0af00b2db89316cb44ae6579c513a75286b41551ae",
+   "rows": 74
+  },
+  "authored/conv-x025.jsonl": {
+   "sha256": "a0671298064022543fda137a3ae8ae17021025b50c84288de5931f724744da35",
+   "rows": 79
+  },
+  "authored/conv-x026.jsonl": {
+   "sha256": "746283736e1189f6f85ce4019ef52ed3516c40859afa3583f1c14f148df83408",
+   "rows": 74
+  },
+  "authored/conv-x027.jsonl": {
+   "sha256": "41a0dbda7b7383c03239b108e88930b133c5f5da44dc72121294e2797027c1bc",
+   "rows": 69
+  },
+  "authored/conv-x028.jsonl": {
+   "sha256": "071edcde3a4484b2a762af252320eae562d46f36fa248ccccabc38fdc90be213",
+   "rows": 76
+  },
+  "authored/conv-x029.jsonl": {
+   "sha256": "768c768caa73e472205e7af66255744b3a2d457a76259d9388073a0d5f1a74a5",
+   "rows": 80
+  },
+  "authored/conv-x030.jsonl": {
+   "sha256": "24131a8fe0d4af52ac87bbae612d7dcfcb5dc7f7efad5923fedc9d392b8cc880",
+   "rows": 79
+  },
+  "authored/conv-x031.jsonl": {
+   "sha256": "a3ea254384ae2d0387c534846a904722df3b6f89c76ba362d521dc455d25082d",
+   "rows": 78
+  },
+  "authored/conv-x032.jsonl": {
+   "sha256": "72d4a4149bb363907ca4c0ba55cd8eadf38ed1f9a317683fa90e1884cf91f97c",
+   "rows": 77
+  },
+  "authored/conv-x033.jsonl": {
+   "sha256": "86416342861a23c73a199956c371a1b5b1bd8c1ccce2cdbbf09ddb0665cde81f",
+   "rows": 79
+  },
+  "authored/conv-x034.jsonl": {
+   "sha256": "c7d1669be4202d0b7d99c1dfac042614358dfd9989ee962edd33e547d87c2212",
+   "rows": 76
+  },
+  "authored/conv-x035.jsonl": {
+   "sha256": "e28c2fd5be2c4d7e931c1b02b57158bcb4732c331cd584430560b346e244ff09",
+   "rows": 76
+  },
+  "authored/conv-x036.jsonl": {
+   "sha256": "cc2260450420f49cfafcb6a300e357fa6bcb253a0ef4e71f7aacfede9ba0f9a2",
+   "rows": 78
+  },
+  "authored/conv-x037.jsonl": {
+   "sha256": "21e9b6d9b4b5ea68d829a0dcb8eed3f39d9d6cad4083decb4f3895d9b80252ac",
+   "rows": 69
+  },
+  "authored/conv-x038.jsonl": {
+   "sha256": "cc24cab0a4f63f021a700345675278c9d40f05cd3c79d813721755e3df7a6f6c",
+   "rows": 77
+  },
+  "authored/conv-x039.jsonl": {
+   "sha256": "6f5a680401f76e109bc0ed037f0e8805ac7e450a54a1322ad809fd99603bfae5",
+   "rows": 79
+  },
+  "authored/conv-x040.jsonl": {
+   "sha256": "707fbe0b013651521786644afeaf07a313088091900a65e49bcd444aeadbf876",
+   "rows": 70
+  },
+  "authored/conv-x041.jsonl": {
+   "sha256": "572a82681210e17d35a2faae5d73e9d970b71bd520d92aef09722853fae6815c",
+   "rows": 76
+  },
+  "authored/conv-x042.jsonl": {
+   "sha256": "eebb03f0acfe5dccaca0748a765342594380a4d610521a9ca1559c2fc1205545",
+   "rows": 74
+  },
+  "authored/conv-x043.jsonl": {
+   "sha256": "28608a0a3ccec0fa71bb267916f8a1e0b003dcfd3c7647a1ba879d811716b538",
+   "rows": 75
+  },
+  "authored/conv-x044.jsonl": {
+   "sha256": "47bb9917fc54637183fde853dac5eb17f500360d2a6190c0e74d1d55432f21d1",
+   "rows": 77
+  },
+  "authored/conv-x045.jsonl": {
+   "sha256": "aceccd4269548381881f1914aeff9f363792a35c3b01a5ebc221abe78a849774",
+   "rows": 72
+  },
+  "authored/conv-x046.jsonl": {
+   "sha256": "fb37c58ccdd0b5f8ed795e5450b4c6a2d0cdeb16fcdca509f096a8ed7c7fe28a",
+   "rows": 80
+  },
+  "authored/conv-x047.jsonl": {
+   "sha256": "654e8294e19908e539dcc4f887d02e73722ee55286beab23d6cf4a9038c896de",
+   "rows": 73
+  },
+  "authored/conv-x048.jsonl": {
+   "sha256": "ff06f9d1887512c8fcef26a3b5ad44b7d9f2fb24d95e88c68a6925621150851c",
+   "rows": 79
+  },
+  "authored/conv-x049.jsonl": {
+   "sha256": "be9729455ecc338ef8c79745ceb4702c060dd22eb2d703a6415744d5117f41e5",
+   "rows": 80
+  },
+  "authored/conv-x050.jsonl": {
+   "sha256": "22c112cd630b6c79bbd4053881b4ede55cbb50782f1764b84182e8f850a1234a",
+   "rows": 79
   }
  }
 }

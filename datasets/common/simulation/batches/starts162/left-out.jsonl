@@ -465,3 +465,4 @@
 {"id": "starts162-v423059", "say": "Ok so those two, lose them.", "calls": "delete", "reason": "deletion said without a word of removing"}
 {"id": "starts162-v430035", "say": "clean the board please but {A} and {B} must survive and the arrow from {A} to {B} write on it {H}", "calls": "delete", "reason": "deletion said without a word of removing"}
 {"id": "starts162-v430068", "say": "I just need {A} the others can go all of them then {A} make it big and blue", "calls": "delete", "reason": "deletion said without a word of removing"}
+{"id": "starts162-w042", "say": "Delete {D}, we dropped it last week.", "calls": "delete", "reason": "the same sentence, names aside, as evaluation case othertools/outside u009"}
