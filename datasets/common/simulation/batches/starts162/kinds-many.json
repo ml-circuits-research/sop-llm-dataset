@@ -50,5 +50,9 @@
  "fanall": [
   4,
   "This file holds requests for arrows between one node of the board and all the others, or all those of a colour or a shape. The boards hold five to seven nodes, and only few arrows. The one node is named; the others are never named, only told together (all the others, the rest, every other box, each of the green ones, everything else, everybody). In half of the messages the arrows leave the one node, in the other half they all lead to it. Every arrow is declared, one for each node that is meant, none to the node itself and none that stands already: count the nodes of the board before you write the operations down. In one message of four one node is left out by name."
+ ],
+ "takeup": [
+  5,
+  "This file holds requests that first single out a node of the board and then say what is to become of it, and nothing is ever deleted. The node is taken up with words that elsewhere can mean a removal or that ask for nothing by themselves: to take it, pick it, grab it, get it, go to it, look at it, back to it, now it, about it, regarding it, as for it, concerning it. What follows, in the same sentence or the next one, is an ordinary operation on that node: a colour, a shape, a size, another name, an arrow to or from another node, a place beside another node. In one message of three two or three nodes are singled out together, or the nodes stand in a dictated list with only a look behind each name. In one message of five the later part changes another node than the first. No node and no arrow is removed anywhere in this file, and no message holds a word of deleting."
  ]
 }

@@ -1,0 +1,77 @@
+{"id":"z022001","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"i want a line that starts at {B} and ends at {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022002","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Make one arrow. It ends at {C}. It starts at {A}.","do":[["arrow","A","C"]]}],[{"text":"Then one more, leaving {C} and landing on {B}.","do":[["arrow","C","B"]]}]]}
+{"id":"z022003","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"link it: {A} sends, {B} receives.","do":[["arrow","A","B"]]}]]}
+{"id":"z022004","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Looks good but also a connection between {D} and {C}, {D} is the tail.","do":[["arrow","D","C"]]}]]}
+{"id":"z022005","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"make an arrow whose tip is {B} and whose tail is {A}","do":[["arrow","A","B"]]}]]}
+{"id":"z022006","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"thanks, the arrow should finish at {A}, starting from {B}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022008","kind":"direction","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Set up the link. Destination {B}. Origin {A}.","do":[["node","A"],["node","B"],["arrow","A","B"]]}]]}
+{"id":"z022009","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"I will have a line that stops at {D} please, it comes out of {B}.","do":[["arrow","B","D"]]}]]}
+{"id":"z022010","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can I get an arrow ending at {A} and beginning at {B}?","do":[["arrow","B","A"]]}]]}
+{"id":"z022011","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"i wanna connect them; {A} is the head, {B} the start.","do":[["arrow","B","A"]]}]]}
+{"id":"z022012","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Connect {C} and {D}. Between them the arrow starts at {D} and finishes at {C}.","do":[["arrow","D","C"]]}]]}
+{"id":"z022013","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"The arrow lands on {B}. It leaves {A}.","do":[["arrow","A","B"]]}]]}
+{"id":"z022014","kind":"direction","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Draw one. Start: {E}. End: {F}.","do":[["node","E"],["node","F"],["arrow","E","F"]]}]]}
+{"id":"z022015","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"the one between {B} and {C}: {C} stops it, {B} sends it.","do":[["arrow","B","C"]]}]]}
+{"id":"z022016","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Politely: could you make it so the arrow leaves {B} and comes to a stop at {A}?","do":[["arrow","B","A"]]}]]}
+{"id":"z022017","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"we have no {E} yet, skip that. ","do":[]},{"text":"Now the link: its target is {B}, its origin is {A}.","do":[["arrow","A","B"]]}]]}
+{"id":"z022018","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Make {D} the end of an arrow whose beginning is {C}.","do":[["arrow","C","D"]]}],[{"text":"Also, the arrow that stops at {A} begins at {D}.","do":[["arrow","D","A"]]}]]}
+{"id":"z022019","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"set a line starting at {A} and finishing at {B} please.","do":[["arrow","A","B"]]}]]}
+{"id":"z022020","kind":"direction","board":{"nodes":["B","C","D"],"edges":[]},"turns":[[{"text":"Thinking aloud, {C} gets an arrow that starts at {B}. ","do":[["arrow","B","C"]]},{"text":"Then one ends at {D} and starts at {C}.","do":[["arrow","C","D"]]}]]}
+{"id":"z022021","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"I think the first arrow, leaving {B}, lands on {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022022","kind":"direction","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"thanks, also {C} is the target of an arrow coming from {B}.","do":[["arrow","B","C"]]}]]}
+{"id":"z022023","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Hi! Could you run an arrow whose head is {A} and whose start is {C}?","do":[["arrow","C","A"]]}]]}
+{"id":"z022024","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Att: {A} sending, {B} receiving. Draw it.","do":[["arrow","A","B"]]}]]}
+{"id":"z022025","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Could you push the arrow so it arrives at {D} and not at {C}, it leaves {A}?","do":[["arrow","A","D"]]}]]}
+{"id":"z022027","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Finish at {A}, start at {C}: that's the arrow, go.","do":[["arrow","C","A"]]}]]}
+{"id":"z022028","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Make {A} the destination of a new arrow. Its source is {B}.","do":[["arrow","B","A"]]}],[{"text":"then {C} stops, and comes from {D} as the start.","do":[["arrow","D","C"]]}]]}
+{"id":"z022029","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"quick, the arrow finishes at {B}, and it was sent by {A}.","do":[["arrow","A","B"]]}]]}
+{"id":"z022030","kind":"direction","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"rename nothing, just: an arrow between {E} and {D}, {E} is the origin.","do":[["arrow","E","D"]]}]]}
+{"id":"z022031","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can you please draw from the origin {B} to the target {A}?","do":[["arrow","B","A"]]}]]}
+{"id":"z022032","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"it is a line. {C} is the tip. The tail is {A}.","do":[["arrow","A","C"]]}]]}
+{"id":"z022033","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"thanks, I'll be quick: {A} stops the line, {B} starts it.","do":[["arrow","B","A"]]}]]}
+{"id":"z022034","kind":"direction","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Is it possible to add an arrow that lands on {A} and leaves {C}?","do":[["arrow","C","A"]]}]]}
+{"id":"z022035","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Add {D} after {C}, starting at {C}, ending at {D}.","do":[["node","D"],["arrow","C","D"]]}]]}
+{"id":"z022036","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make it: landing on {A}, leaving {B}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022037","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Give me a line ending at {B} and beginning at {A}!","do":[["arrow","A","B"]]}]]}
+{"id":"z022038","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"create arrow: stops at {C}, starts at {A}","do":[["arrow","A","C"]]}],[{"text":"now same for {B}: starts at {C}","do":[["arrow","C","B"]]}]]}
+{"id":"z022039","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Could you do: the arrow ends at {C}; it begins where the other one ends, at {B}.","do":[["arrow","B","C"]]}]]}
+{"id":"z022040","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Hmm, what if the arrow stops at {A}? It starts at {B}. Yes do that.","do":[["arrow","B","A"]]}]]}
+{"id":"z022041","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I would like the arrow to finish on {A}, but start it at {C}.","do":[["arrow","C","A"]]}]]}
+{"id":"z022042","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"a connection: {B} receives, {D} sends.","do":[["arrow","D","B"]]}]]}
+{"id":"z022043","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"the tip of the arrow sits on {A} and its tail is {B}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022044","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Notes:\n- ends at {A}\n- starts at {C}","do":[["arrow","C","A"]]}]]}
+{"id":"z022045","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Please draw a connection. {B} is the source, {C} is the destination.","do":[["arrow","B","C"]]}]]}
+{"id":"z022046","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Point an arrow at {A}, its starting point is {D}.","do":[["arrow","D","A"]]}],[{"text":"also one more, leaving {D} and landing on {C}.","do":[["arrow","D","C"]]}]]}
+{"id":"z022047","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"lol ok so the arrow ends at {A} and starts at {B}","do":[["arrow","B","A"]]}]]}
+{"id":"z022048","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"draw an arrow that starts at {C} and arrives at {A}. ","do":[["arrow","C","A"]]},{"text":"then {B} is where one begins and {C} is where it arrives.","do":[["arrow","B","C"]]}]]}
+{"id":"z022049","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"the link sets off from {B} and stops at {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"z022050","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Stop. Could you do this: the arrow whose target is {A} takes its origin from {D}.","do":[["arrow","D","A"]]}]]}
+{"id":"z022051","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Ok but make the head {B} and tail {A}, not the other way.","do":[["arrow","A","B"]]}]]}
+{"id":"z022052","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Thanks, also the new arrow ends at {B}, it is sent by {C}.","do":[["arrow","C","B"]]}]]}
+{"id":"z022053","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"i want two lines. first one starts at {A} and lands on {B}. ","do":[["arrow","A","B"]]},{"text":"second: it leaves {B} and stops at {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"z022054","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Sorry, the one between {D} and {B}: {B} is where it stops, {D} where it starts.","do":[["arrow","D","B"]]}]]}
+{"id":"z022055","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"arrow, ends at {B}, starts at {A}","do":[["arrow","A","B"]]}]]}
+{"id":"z022056","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"hey can u add the arrow whose end is {C} and whose start is {A}","do":[["arrow","A","C"]]}]]}
+{"id":"z022057","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Make an arrow, with {D} at the end and {C} at the beginning.","do":[["arrow","C","D"]]}],[{"text":"Then a second one, beginning at {B}, finishing at {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022058","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"make {B} the one that gets the arrow, sent from {A}.","do":[["arrow","A","B"]]}]]}
+{"id":"z022059","kind":"direction","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Could you do an arrow starting at {E}, whose target is {C}. Is that OK?","do":[["arrow","E","C"]]}]]}
+{"id":"z022060","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"i'm not sure what you call it but the one that stops at {A} leaves {B}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022061","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"add a link starting at {A}, ending at {B}; ","do":[["arrow","A","B"]]},{"text":"then the next, starting at {B} and landing at {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"z022063","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Thanks, it's late. ","do":[]},{"text":"Arrow ends at {A}, begins at {B}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022064","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"I want the one whose origin is {D}, which lands on {A}.","do":[["arrow","D","A"]]}]]}
+{"id":"z022065","kind":"direction","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"the existing one is good. Add one more: it leaves {B} and finishes at {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022066","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Good, next: the head of an arrow is {C}, the tail is {B}.","do":[["arrow","B","C"]]}]]}
+{"id":"z022067","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Draw an arrow between {A} and {B}. The end is {B}, start {A}.","do":[["arrow","A","B"]]}]]}
+{"id":"z022068","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Can you please make an arrow. Setting off from {C}, landing on {A}.","do":[["arrow","C","A"]]}]]}
+{"id":"z022069","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"I want to say: connect {D} and {B}; {D} sends, {B} receives.","do":[["arrow","D","B"]]}]]}
+{"id":"z022070","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Thinking about the layout: an arrow whose destination is {B} and whose source is {A}.","do":[["arrow","A","B"]]}]]}
+{"id":"z022071","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Stop: don't join {A} and {C}. ","do":[]},{"text":"Just the arrow from {B} that finishes at {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022072","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Yes, that's right. ","do":[]},{"text":"Add the line between {A} and {B}, origin {B}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022073","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"could you put in an arrow pointing to {D} and coming out of {A}?","do":[["arrow","A","D"]]}]]}
+{"id":"z022074","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"i want an arrow between {A} and {B}. the one that lands on {B} starts at {A}.","do":[["arrow","A","B"]]}]]}
+{"id":"z022075","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Please make a connection: its beginning is {B}; its ending is {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"z022076","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"yo, arrow that stops on {A} and leaves {B}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022077","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Okay! Start at {C}, end at {B}. ","do":[["arrow","C","B"]]},{"text":"Also a second arrow: {A} stops it, {C} starts it.","do":[["arrow","C","A"]]}]]}
+{"id":"z022078","kind":"direction","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"i think the next arrow will be the one that finishes at {D} and has {C} as start.","do":[["arrow","C","D"]]}]]}
+{"id":"z022079","kind":"direction","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make an arrow with the source {A} and the target {B}.","do":[["arrow","A","B"]]}],[{"text":"Good. Now the other way round: {B} is the source of one that ends at {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z022080","kind":"direction","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"could you make the arrow start at {C} and finish at {A}","do":[["arrow","C","A"]]}]]}

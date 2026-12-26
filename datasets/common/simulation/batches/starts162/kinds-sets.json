@@ -1,0 +1,22 @@
+{
+ "arrowset": [
+  6,
+  "This file holds requests about many arrows of the board at once, none of them told by its two ends. The boards hold four to seven nodes and three to seven arrows. In half of the messages all the arrows are turned round, so that each of them starts where it ended; in the other half all of them are taken off, and the nodes stay. The arrows are told together: all the arrows, every line, the links, each connection, them all, the whole lot of them. In one message of four one arrow is left as it is, told by its two ends (except the one from this node to that one), and in one of six only the arrows into or out of one named node are meant. Every arrow that changes has an operation of its own, in the order of the board: read the arrows of the board before you write the operations down, and turn no arrow round where one already runs the other way between the same two nodes. In one message of four a plain operation on a node follows."
+ ],
+ "manyback": [
+  1,
+  "This file holds messages with five to seven arrows, never fewer than five, where at least half of the arrows are told from the end that receives (is fed by, gets from, comes out of, waits for, is supplied by, and many others) and the rest the usual way round, so the direction changes several times inside a message. Another mix in every conversation. The board is empty in two thirds of them. Count the arrows of each message before you write it down: a message with fewer than five arrows does not belong in this file. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "endstold": [
+  2,
+  "This file holds requests for one or two arrows where the direction is told by the two ends and never by a plain from A to B alone. The ends are told by nouns (source, origin, start, tail; target, destination, head, tip, end), by verbs of leaving, beginning and setting off, and of arriving, ending, finishing, landing and stopping, or by saying which node sends and which one receives. In half of the messages the node where the arrow ends is named before the node where it begins. In one message of four the two ends stand in two sentences. Sometimes both nodes are first named as a pair, with and or between, and the direction comes afterwards. Half of the boards hold a node whose name shares a word with one of the two ends. The arrow is declared from the node where it begins to the node where it ends, whatever the order of the words, and every message has one reading only: leave out wordings where people could disagree about the direction."
+ ],
+ "dictated": [
+  1,
+  "This file holds messages as a phone writes down speech: no punctuation at all, no capitals, fillers, a word said twice, a restart. Each tells three to six arrows between nodes, and the name of a node is often the last word of one link and at once the first word of the next, so that the same name stands twice side by side. Vary the verbs in every conversation. A third of the messages also name a node that has no arrow. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "takeup": [
+  1,
+  "This file holds requests that first single out a node of the board and then say what is to become of it, and nothing is ever deleted. The node is taken up with words that elsewhere can mean a removal or that ask for nothing by themselves: to take it, pick it, grab it, get it, go to it, look at it, back to it, now it, about it, regarding it, as for it, concerning it. What follows, in the same sentence or the next one, is an ordinary operation on that node: a colour, a shape, a size, another name, an arrow to or from another node, a place beside another node. In one message of three two or three nodes are singled out together, or the nodes stand in a dictated list with only a look behind each name. In one message of five the later part changes another node than the first. No node and no arrow is removed anywhere in this file, and no message holds a word of deleting."
+ ]
+}
