@@ -1,0 +1,1007 @@
+{"id": "j0001", "text": "About how many people call Australia home?", "kind": "population", "term": "Australia", "writer": "joint-v1"}
+{"id": "j0002", "text": "If you count everyone living in Costa Rica, how many people is that?", "kind": "population", "term": "Costa Rica", "writer": "joint-v1"}
+{"id": "j0003", "text": "Could you tell me what a baby goat is called?", "kind": "baby", "term": "goat", "writer": "joint-v1"}
+{"id": "j0005", "text": "How would you describe the diet of a goose?", "kind": "eats", "term": "goose", "writer": "joint-v1"}
+{"id": "j0006", "text": "Can you share a few facts about Senegal for my project?", "kind": "about", "thing": "country", "term": "Senegal", "writer": "joint-v1"}
+{"id": "j0007", "text": "What's the capital of Belgium called?", "kind": "capital", "term": "Belgium", "writer": "joint-v1"}
+{"id": "j0008", "text": "Where do horses make their homes?", "kind": "habitat", "term": "horses", "writer": "joint-v1"}
+{"id": "j0009", "text": "Which foods do dolphins eat most often?", "kind": "eats", "term": "dolphins", "writer": "joint-v1"}
+{"id": "j0010", "text": "What's the capital of Uganda again?", "kind": "capital", "term": "Uganda", "writer": "joint-v1"}
+{"id": "j0012", "text": "What sorts of things do donkeys eat?", "kind": "eats", "term": "donkeys", "writer": "joint-v1"}
+{"id": "j0013", "text": "Is there a figure for the number of people living in Kazakhstan?", "kind": "population", "term": "Kazakhstan", "writer": "joint-v1"}
+{"id": "j0014", "text": "What city is the capital of Jordan?", "kind": "capital", "term": "Jordan", "writer": "joint-v1"}
+{"id": "j0015", "text": "How would you describe the call of a donkey?", "kind": "sound", "term": "donkey", "writer": "joint-v1"}
+{"id": "j0016", "text": "What does a tiger say?", "kind": "sound", "term": "tiger", "writer": "joint-v1"}
+{"id": "j0017", "text": "Could you tell me what a baby duck is called?", "kind": "baby", "term": "duck", "writer": "joint-v1"}
+{"id": "j0018", "text": "Do you know how many people live in Vietnam?", "kind": "population", "term": "Vietnam", "writer": "joint-v1"}
+{"id": "j0019", "text": "What's the capital of Guinea called?", "kind": "capital", "term": "Guinea", "writer": "joint-v1"}
+{"id": "j0020", "text": "How many inhabitants does Saudi Arabia have?", "kind": "population", "term": "Saudi Arabia", "writer": "joint-v1"}
+{"id": "j0021", "text": "Could you tell me the number of legs a dog has?", "kind": "legs", "term": "dog", "writer": "joint-v1"}
+{"id": "j0022", "text": "When you count the legs of a lion, what number do you get?", "kind": "legs", "term": "lion", "writer": "joint-v1"}
+{"id": "j0023", "text": "What does a chimpanzee say?", "kind": "sound", "term": "chimpanzee", "writer": "joint-v1"}
+{"id": "j0024", "text": "About how many people call Rwanda home?", "kind": "population", "term": "Rwanda", "writer": "joint-v1"}
+{"id": "j0025", "text": "What's a baby falcon called?", "kind": "baby", "term": "falcon", "writer": "joint-v1"}
+{"id": "j0026", "text": "What does a hawk say?", "kind": "sound", "term": "hawk", "writer": "joint-v1"}
+{"id": "j0027", "text": "Can you help me learn about moose?", "kind": "about", "thing": "animal", "term": "moose", "writer": "joint-v1"}
+{"id": "j0028", "text": "What kind of environment do chimpanzees live in?", "kind": "habitat", "term": "chimpanzees", "writer": "joint-v1"}
+{"id": "j0029", "text": "What's the name of the capital of Norway?", "kind": "capital", "term": "Norway", "writer": "joint-v1"}
+{"id": "j0030", "text": "Is there a figure for the number of people living in Guinea?", "kind": "population", "term": "Guinea", "writer": "joint-v1"}
+{"id": "j0031", "text": "Can you tell me what sparrows eat?", "kind": "eats", "term": "sparrows", "writer": "joint-v1"}
+{"id": "j0032", "text": "What's the capital of Ukraine again?", "kind": "capital", "term": "Ukraine", "writer": "joint-v1"}
+{"id": "j0033", "text": "Can you give me a short description of a camel?", "kind": "about", "thing": "animal", "term": "camel", "writer": "joint-v1"}
+{"id": "j0034", "text": "What noise is a chimpanzee known for?", "kind": "sound", "term": "chimpanzee", "writer": "joint-v1"}
+{"id": "j0035", "text": "Where do gorillas usually live?", "kind": "habitat", "term": "gorillas", "writer": "joint-v1"}
+{"id": "j0036", "text": "How would you describe an otter to a child?", "kind": "about", "thing": "animal", "term": "otter", "writer": "joint-v1"}
+{"id": "j0037", "text": "What is a young turtle called?", "kind": "baby", "term": "turtle", "writer": "joint-v1"}
+{"id": "j0038", "text": "What's the population of Egypt?", "kind": "population", "term": "Egypt", "writer": "joint-v1"}
+{"id": "j0039", "text": "Can you give me a population estimate for Honduras?", "kind": "population", "term": "Honduras", "writer": "joint-v1"}
+{"id": "j0040", "text": "Where do goats usually live?", "kind": "habitat", "term": "goats", "writer": "joint-v1"}
+{"id": "j0041", "text": "When you count the legs of a donkey, what number do you get?", "kind": "legs", "term": "donkey", "writer": "joint-v1"}
+{"id": "j0042", "text": "What sorts of things do camels eat?", "kind": "eats", "term": "camels", "writer": "joint-v1"}
+{"id": "j0043", "text": "How does a goat sound?", "kind": "sound", "term": "goat", "writer": "joint-v1"}
+{"id": "j0044", "text": "How does an owl sound?", "kind": "sound", "term": "owl", "writer": "joint-v1"}
+{"id": "j0045", "text": "How would you explain what a lobster is?", "kind": "about", "thing": "animal", "term": "lobster", "writer": "joint-v1"}
+{"id": "j0046", "text": "What kind of food does a bee like?", "kind": "eats", "term": "bee", "writer": "joint-v1"}
+{"id": "j0047", "text": "Which city would I label as the capital of Azerbaijan?", "kind": "capital", "term": "Azerbaijan", "writer": "joint-v1"}
+{"id": "j0049", "text": "Is there a figure for the number of people living in Paraguay?", "kind": "population", "term": "Paraguay", "writer": "joint-v1"}
+{"id": "j0050", "text": "Could I get a quick summary of Poland?", "kind": "about", "thing": "country", "term": "Poland", "writer": "joint-v1"}
+{"id": "j0051", "text": "What noise do dogs make?", "kind": "sound", "term": "dogs", "writer": "joint-v1"}
+{"id": "j0052", "text": "How many legs are there on a duck?", "kind": "legs", "term": "duck", "writer": "joint-v1"}
+{"id": "j0053", "text": "Roughly how many people are there in Cambodia?", "kind": "population", "term": "Cambodia", "writer": "joint-v1"}
+{"id": "j0055", "text": "What is Lithuania like?", "kind": "about", "thing": "country", "term": "Lithuania", "writer": "joint-v1"}
+{"id": "j0056", "text": "How many inhabitants does Lebanon have?", "kind": "population", "term": "Lebanon", "writer": "joint-v1"}
+{"id": "j0058", "text": "What does a falcon eat?", "kind": "eats", "term": "falcon", "writer": "joint-v1"}
+{"id": "j0059", "text": "Can you introduce me to Oman in a few words?", "kind": "about", "thing": "country", "term": "Oman", "writer": "joint-v1"}
+{"id": "j0060", "text": "Can you help me learn about horses?", "kind": "about", "thing": "animal", "term": "horses", "writer": "joint-v1"}
+{"id": "j0061", "text": "What do people call baby spiders?", "kind": "baby", "term": "spiders", "writer": "joint-v1"}
+{"id": "j0062", "text": "How big is Ireland in terms of population?", "kind": "population", "term": "Ireland", "writer": "joint-v1"}
+{"id": "j0063", "text": "Could you tell me the population of Angola?", "kind": "population", "term": "Angola", "writer": "joint-v1"}
+{"id": "j0065", "text": "In what kind of place do frogs live?", "kind": "habitat", "term": "frogs", "writer": "joint-v1"}
+{"id": "j0066", "text": "For Bolivia, which city is the capital?", "kind": "capital", "term": "Bolivia", "writer": "joint-v1"}
+{"id": "j0067", "text": "What are some interesting facts about Ghana?", "kind": "about", "thing": "country", "term": "Ghana", "writer": "joint-v1"}
+{"id": "j0068", "text": "What does a bee normally feed on?", "kind": "eats", "term": "bee", "writer": "joint-v1"}
+{"id": "j0069", "text": "What's the sound of a frog called?", "kind": "sound", "term": "frog", "writer": "joint-v1"}
+{"id": "j0070", "text": "How would you describe the diet of a zebra?", "kind": "eats", "term": "zebra", "writer": "joint-v1"}
+{"id": "j0072", "text": "Where in the wild do hedgehogs make their homes?", "kind": "habitat", "term": "hedgehogs", "writer": "joint-v1"}
+{"id": "j0074", "text": "How many people reside in Uruguay?", "kind": "population", "term": "Uruguay", "writer": "joint-v1"}
+{"id": "j0075", "text": "Could you give me a short overview of Zimbabwe?", "kind": "about", "thing": "country", "term": "Zimbabwe", "writer": "joint-v1"}
+{"id": "j0076", "text": "What's in the diet of a monkey?", "kind": "eats", "term": "monkey", "writer": "joint-v1"}
+{"id": "j0077", "text": "How would you describe the call of a bear?", "kind": "sound", "term": "bear", "writer": "joint-v1"}
+{"id": "j0078", "text": "How does a goose sound?", "kind": "sound", "term": "goose", "writer": "joint-v1"}
+{"id": "j0079", "text": "What name do we give to the offspring of a tortoise?", "kind": "baby", "term": "tortoise", "writer": "joint-v1"}
+{"id": "j0080", "text": "Could you look up how many inhabitants Peru has?", "kind": "population", "term": "Peru", "writer": "joint-v1"}
+{"id": "j0082", "text": "For Tunisia, which city is the capital?", "kind": "capital", "term": "Tunisia", "writer": "joint-v1"}
+{"id": "j0083", "text": "Which city in Malta is its capital?", "kind": "capital", "term": "Malta", "writer": "joint-v1"}
+{"id": "j0084", "text": "How do you refer to a newborn elephant?", "kind": "baby", "term": "elephant", "writer": "joint-v1"}
+{"id": "j0086", "text": "What might I see a lizard eating?", "kind": "eats", "term": "lizard", "writer": "joint-v1"}
+{"id": "j0088", "text": "What does a parrot eat?", "kind": "eats", "term": "parrot", "writer": "joint-v1"}
+{"id": "j0089", "text": "Can you tell me how many legs a koala has?", "kind": "legs", "term": "koala", "writer": "joint-v1"}
+{"id": "j0090", "text": "What's interesting about sharks?", "kind": "about", "thing": "animal", "term": "sharks", "writer": "joint-v1"}
+{"id": "j0091", "text": "Is there a special name for a baby sparrow?", "kind": "baby", "term": "sparrow", "writer": "joint-v1"}
+{"id": "j0092", "text": "What kind of environment do swans live in?", "kind": "habitat", "term": "swans", "writer": "joint-v1"}
+{"id": "j0093", "text": "What are young leopards called?", "kind": "baby", "term": "leopards", "writer": "joint-v1"}
+{"id": "j0094", "text": "How would you describe the diet of an elephant?", "kind": "eats", "term": "elephant", "writer": "joint-v1"}
+{"id": "j0095", "text": "What do foxes feed on?", "kind": "eats", "term": "foxes", "writer": "joint-v1"}
+{"id": "j0096", "text": "What would a frog eat for dinner?", "kind": "eats", "term": "frog", "writer": "joint-v1"}
+{"id": "j0097", "text": "If you count everyone living in Romania, how many people is that?", "kind": "population", "term": "Romania", "writer": "joint-v1"}
+{"id": "j0098", "text": "What do you call a baby giraffe?", "kind": "baby", "term": "giraffe", "writer": "joint-v1"}
+{"id": "j0099", "text": "Is there a figure for the number of people living in Bolivia?", "kind": "population", "term": "Bolivia", "writer": "joint-v1"}
+{"id": "j0100", "text": "What would a butterfly eat for dinner?", "kind": "eats", "term": "butterfly", "writer": "joint-v1"}
+{"id": "j0101", "text": "How many legs should I draw on an octopus?", "kind": "legs", "term": "octopus", "writer": "joint-v1"}
+{"id": "j0102", "text": "When you count the legs of a hippo, what number do you get?", "kind": "legs", "term": "hippo", "writer": "joint-v1"}
+{"id": "j0104", "text": "What are hyenas like?", "kind": "about", "thing": "animal", "term": "hyenas", "writer": "joint-v1"}
+{"id": "j0105", "text": "What is the national capital of Argentina?", "kind": "capital", "term": "Argentina", "writer": "joint-v1"}
+{"id": "j0106", "text": "What are some interesting facts about Tunisia?", "kind": "about", "thing": "country", "term": "Tunisia", "writer": "joint-v1"}
+{"id": "j0107", "text": "What do mice say?", "kind": "sound", "term": "mice", "writer": "joint-v1"}
+{"id": "j0109", "text": "What noise do whales make?", "kind": "sound", "term": "whales", "writer": "joint-v1"}
+{"id": "j0110", "text": "What do people call baby raccoons?", "kind": "baby", "term": "raccoons", "writer": "joint-v1"}
+{"id": "j0111", "text": "Which city serves as the capital of Ecuador?", "kind": "capital", "term": "Ecuador", "writer": "joint-v1"}
+{"id": "j0113", "text": "What's a baby otter called?", "kind": "baby", "term": "otter", "writer": "joint-v1"}
+{"id": "j0114", "text": "What is the natural habitat of a frog?", "kind": "habitat", "term": "frog", "writer": "joint-v1"}
+{"id": "j0115", "text": "Can you give me a population estimate for Sudan?", "kind": "population", "term": "Sudan", "writer": "joint-v1"}
+{"id": "j0116", "text": "What kind of food does a mouse like?", "kind": "eats", "term": "mouse", "writer": "joint-v1"}
+{"id": "j0117", "text": "Is there a special name for a baby octopus?", "kind": "baby", "term": "octopus", "writer": "joint-v1"}
+{"id": "j0118", "text": "How many residents are there in Malta?", "kind": "population", "term": "Malta", "writer": "joint-v1"}
+{"id": "j0119", "text": "What sound does a bat make?", "kind": "sound", "term": "bat", "writer": "joint-v1"}
+{"id": "j0120", "text": "What is the population size of Algeria?", "kind": "population", "term": "Algeria", "writer": "joint-v1"}
+{"id": "j0121", "text": "Could you share a few facts about mice?", "kind": "about", "thing": "animal", "term": "mice", "writer": "joint-v1"}
+{"id": "j0122", "text": "Roughly how many people are there in Guyana?", "kind": "population", "term": "Guyana", "writer": "joint-v1"}
+{"id": "j0123", "text": "Which city is the capital of Lithuania?", "kind": "capital", "term": "Lithuania", "writer": "joint-v1"}
+{"id": "j0124", "text": "What is the natural habitat of a crow?", "kind": "habitat", "term": "crow", "writer": "joint-v1"}
+{"id": "j0125", "text": "What noise would I hear from a hawk?", "kind": "sound", "term": "hawk", "writer": "joint-v1"}
+{"id": "j0126", "text": "How would you describe the diet of a giraffe?", "kind": "eats", "term": "giraffe", "writer": "joint-v1"}
+{"id": "j0127", "text": "What's a typical meal for a rhinoceros?", "kind": "eats", "term": "rhinoceros", "writer": "joint-v1"}
+{"id": "j0129", "text": "What population figure should I use for North Macedonia?", "kind": "population", "term": "North Macedonia", "writer": "joint-v1"}
+{"id": "j0131", "text": "How do you refer to a newborn otter?", "kind": "baby", "term": "otter", "writer": "joint-v1"}
+{"id": "j0132", "text": "Could you tell me the name of the capital city of Zambia?", "kind": "capital", "term": "Zambia", "writer": "joint-v1"}
+{"id": "j0133", "text": "What do you know about parrots?", "kind": "about", "thing": "animal", "term": "parrots", "writer": "joint-v1"}
+{"id": "j0134", "text": "What noise is a snake known for?", "kind": "sound", "term": "snake", "writer": "joint-v1"}
+{"id": "j0136", "text": "Can you name the capital of Sudan?", "kind": "capital", "term": "Sudan", "writer": "joint-v1"}
+{"id": "j0137", "text": "What's the capital of Guyana called?", "kind": "capital", "term": "Guyana", "writer": "joint-v1"}
+{"id": "j0138", "text": "How many legs should I draw on a lobster?", "kind": "legs", "term": "lobster", "writer": "joint-v1"}
+{"id": "j0140", "text": "Is there a special name for a baby frog?", "kind": "baby", "term": "frog", "writer": "joint-v1"}
+{"id": "j0141", "text": "What is a young lizard called?", "kind": "baby", "term": "lizard", "writer": "joint-v1"}
+{"id": "j0142", "text": "Which city is the capital of Venezuela?", "kind": "capital", "term": "Venezuela", "writer": "joint-v1"}
+{"id": "j0143", "text": "What do people call baby ducks?", "kind": "baby", "term": "ducks", "writer": "joint-v1"}
+{"id": "j0145", "text": "Could you tell me the name of the capital city of Turkey?", "kind": "capital", "term": "Turkey", "writer": "joint-v1"}
+{"id": "j0146", "text": "If I draw a tiger, how many legs should I give it?", "kind": "legs", "term": "tiger", "writer": "joint-v1"}
+{"id": "j0147", "text": "What is the natural habitat of a squirrel?", "kind": "habitat", "term": "squirrel", "writer": "joint-v1"}
+{"id": "j0148", "text": "What's the capital of Israel again?", "kind": "capital", "term": "Israel", "writer": "joint-v1"}
+{"id": "j0149", "text": "Could you tell me the population of Ukraine?", "kind": "population", "term": "Ukraine", "writer": "joint-v1"}
+{"id": "j0150", "text": "In what kind of place do flamingos live?", "kind": "habitat", "term": "flamingos", "writer": "joint-v1"}
+{"id": "j0151", "text": "What's the population of Guatemala?", "kind": "population", "term": "Guatemala", "writer": "joint-v1"}
+{"id": "j0152", "text": "What's the capital of Cambodia called?", "kind": "capital", "term": "Cambodia", "writer": "joint-v1"}
+{"id": "j0153", "text": "What makes bats special?", "kind": "about", "thing": "animal", "term": "bats", "writer": "joint-v1"}
+{"id": "j0154", "text": "How many legs should I draw on an ostrich?", "kind": "legs", "term": "ostrich", "writer": "joint-v1"}
+{"id": "j0155", "text": "How would you explain what a beaver is?", "kind": "about", "thing": "animal", "term": "beaver", "writer": "joint-v1"}
+{"id": "j0156", "text": "Can you help me learn about pigeons?", "kind": "about", "thing": "animal", "term": "pigeons", "writer": "joint-v1"}
+{"id": "j0157", "text": "Could you give me a short overview of Mongolia?", "kind": "about", "thing": "country", "term": "Mongolia", "writer": "joint-v1"}
+{"id": "j0158", "text": "What kind of habitat do hyenas prefer?", "kind": "habitat", "term": "hyenas", "writer": "joint-v1"}
+{"id": "j0159", "text": "What's a baby panda called?", "kind": "baby", "term": "panda", "writer": "joint-v1"}
+{"id": "j0160", "text": "In what kind of place do lobsters live?", "kind": "habitat", "term": "lobsters", "writer": "joint-v1"}
+{"id": "j0161", "text": "What does a seal sound like?", "kind": "sound", "term": "seal", "writer": "joint-v1"}
+{"id": "j0162", "text": "Could you remind me what the capital of Ethiopia is?", "kind": "capital", "term": "Ethiopia", "writer": "joint-v1"}
+{"id": "j0163", "text": "Can you tell me what sound wolves make?", "kind": "sound", "term": "wolves", "writer": "joint-v1"}
+{"id": "j0164", "text": "Can you name the capital of Qatar?", "kind": "capital", "term": "Qatar", "writer": "joint-v1"}
+{"id": "j0165", "text": "How many legs do peacocks have?", "kind": "legs", "term": "peacocks", "writer": "joint-v1"}
+{"id": "j0166", "text": "Where might I see a wolf in nature?", "kind": "habitat", "term": "wolf", "writer": "joint-v1"}
+{"id": "j0167", "text": "When you count the legs of a raccoon, what number do you get?", "kind": "legs", "term": "raccoon", "writer": "joint-v1"}
+{"id": "j0168", "text": "Do you know the capital of Egypt?", "kind": "capital", "term": "Egypt", "writer": "joint-v1"}
+{"id": "j0169", "text": "How many people reside in Poland?", "kind": "population", "term": "Poland", "writer": "joint-v1"}
+{"id": "j0171", "text": "What's Tanzania best known for?", "kind": "about", "thing": "country", "term": "Tanzania", "writer": "joint-v1"}
+{"id": "j0172", "text": "How large is the population of Serbia?", "kind": "population", "term": "Serbia", "writer": "joint-v1"}
+{"id": "j0173", "text": "What kind of food does a crow like?", "kind": "eats", "term": "crow", "writer": "joint-v1"}
+{"id": "j0174", "text": "What is the capital city I should learn for the United Arab Emirates?", "kind": "capital", "term": "United Arab Emirates", "writer": "joint-v1"}
+{"id": "j0175", "text": "What do parrots say?", "kind": "sound", "term": "parrots", "writer": "joint-v1"}
+{"id": "j0176", "text": "What do rats usually eat?", "kind": "eats", "term": "rats", "writer": "joint-v1"}
+{"id": "j0177", "text": "Can you tell me what beavers eat?", "kind": "eats", "term": "beavers", "writer": "joint-v1"}
+{"id": "j0178", "text": "What population figure should I use for Jordan?", "kind": "population", "term": "Jordan", "writer": "joint-v1"}
+{"id": "j0179", "text": "What can you tell me about Mexico?", "kind": "about", "thing": "country", "term": "Mexico", "writer": "joint-v1"}
+{"id": "j0180", "text": "Do you know how many legs jaguars have?", "kind": "legs", "term": "jaguars", "writer": "joint-v1"}
+{"id": "j0181", "text": "Where does a robin live?", "kind": "habitat", "term": "robin", "writer": "joint-v1"}
+{"id": "j0183", "text": "What is the capital of Estonia?", "kind": "capital", "term": "Estonia", "writer": "joint-v1"}
+{"id": "j0184", "text": "What do you call the noise a dog makes?", "kind": "sound", "term": "dog", "writer": "joint-v1"}
+{"id": "j0185", "text": "What noise do elephants make?", "kind": "sound", "term": "elephants", "writer": "joint-v1"}
+{"id": "j0186", "text": "Could I get a quick summary of Moldova?", "kind": "about", "thing": "country", "term": "Moldova", "writer": "joint-v1"}
+{"id": "j0187", "text": "What's a typical meal for a hawk?", "kind": "eats", "term": "hawk", "writer": "joint-v1"}
+{"id": "j0188", "text": "What would I hear if I listened to a sheep?", "kind": "sound", "term": "sheep", "writer": "joint-v1"}
+{"id": "j0190", "text": "How many legs should I draw on a horse?", "kind": "legs", "term": "horse", "writer": "joint-v1"}
+{"id": "j0192", "text": "Can you tell me which city is the capital of Zimbabwe?", "kind": "capital", "term": "Zimbabwe", "writer": "joint-v1"}
+{"id": "j0193", "text": "What is the capital of Kenya?", "kind": "capital", "term": "Kenya", "writer": "joint-v1"}
+{"id": "j0194", "text": "How many legs does a bison have in all?", "kind": "legs", "term": "bison", "writer": "joint-v1"}
+{"id": "j0195", "text": "What's the name of the capital of Serbia?", "kind": "capital", "term": "Serbia", "writer": "joint-v1"}
+{"id": "j0196", "text": "Could you tell me what a baby llama is called?", "kind": "baby", "term": "llama", "writer": "joint-v1"}
+{"id": "j0197", "text": "What habitat would I expect to find a tiger in?", "kind": "habitat", "term": "tiger", "writer": "joint-v1"}
+{"id": "j0198", "text": "Where would I find a dolphin in the wild?", "kind": "habitat", "term": "dolphin", "writer": "joint-v1"}
+{"id": "j0199", "text": "What's the number of legs on a robin?", "kind": "legs", "term": "robin", "writer": "joint-v1"}
+{"id": "j0200", "text": "Do you know how many legs alpacas have?", "kind": "legs", "term": "alpacas", "writer": "joint-v1"}
+{"id": "j0201", "text": "Can you describe the habitat of a raccoon?", "kind": "habitat", "term": "raccoon", "writer": "joint-v1"}
+{"id": "j0202", "text": "What is the national capital of Jamaica?", "kind": "capital", "term": "Jamaica", "writer": "joint-v1"}
+{"id": "j0203", "text": "What's Cuba best known for?", "kind": "about", "thing": "country", "term": "Cuba", "writer": "joint-v1"}
+{"id": "j0204", "text": "Roughly how many people are there in Venezuela?", "kind": "population", "term": "Venezuela", "writer": "joint-v1"}
+{"id": "j0205", "text": "What's the number of legs on a deer?", "kind": "legs", "term": "deer", "writer": "joint-v1"}
+{"id": "j0206", "text": "What's the sound of a chimpanzee called?", "kind": "sound", "term": "chimpanzee", "writer": "joint-v1"}
+{"id": "j0207", "text": "Is there a figure for the number of people living in Egypt?", "kind": "population", "term": "Egypt", "writer": "joint-v1"}
+{"id": "j0209", "text": "What can you tell me about koalas?", "kind": "about", "thing": "animal", "term": "koalas", "writer": "joint-v1"}
+{"id": "j0210", "text": "Can you give me a population estimate for Kuwait?", "kind": "population", "term": "Kuwait", "writer": "joint-v1"}
+{"id": "j0211", "text": "Which city would I label as the capital of Zimbabwe?", "kind": "capital", "term": "Zimbabwe", "writer": "joint-v1"}
+{"id": "j0212", "text": "What are some interesting facts about Qatar?", "kind": "about", "thing": "country", "term": "Qatar", "writer": "joint-v1"}
+{"id": "j0213", "text": "What can you tell me about Morocco?", "kind": "about", "thing": "country", "term": "Morocco", "writer": "joint-v1"}
+{"id": "j0214", "text": "How would you describe a bison to a child?", "kind": "about", "thing": "animal", "term": "bison", "writer": "joint-v1"}
+{"id": "j0215", "text": "What kind of environment do monkeys live in?", "kind": "habitat", "term": "monkeys", "writer": "joint-v1"}
+{"id": "j0216", "text": "What's the sound of a robin called?", "kind": "sound", "term": "robin", "writer": "joint-v1"}
+{"id": "j0217", "text": "What's the capital city of Venezuela?", "kind": "capital", "term": "Venezuela", "writer": "joint-v1"}
+{"id": "j0218", "text": "What can you tell me about peacocks?", "kind": "about", "thing": "animal", "term": "peacocks", "writer": "joint-v1"}
+{"id": "j0219", "text": "How many people reside in Panama?", "kind": "population", "term": "Panama", "writer": "joint-v1"}
+{"id": "j0220", "text": "Which foods do gorillas eat most often?", "kind": "eats", "term": "gorillas", "writer": "joint-v1"}
+{"id": "j0222", "text": "Which city is the capital of Panama?", "kind": "capital", "term": "Panama", "writer": "joint-v1"}
+{"id": "j0223", "text": "Where do geese usually live?", "kind": "habitat", "term": "geese", "writer": "joint-v1"}
+{"id": "j0224", "text": "What do otters usually eat?", "kind": "eats", "term": "otters", "writer": "joint-v1"}
+{"id": "j0225", "text": "Can you help me remember the capital of Romania?", "kind": "capital", "term": "Romania", "writer": "joint-v1"}
+{"id": "j0226", "text": "Which city in Liberia is its capital?", "kind": "capital", "term": "Liberia", "writer": "joint-v1"}
+{"id": "j0227", "text": "What's the usual sound made by a parrot?", "kind": "sound", "term": "parrot", "writer": "joint-v1"}
+{"id": "j0228", "text": "What's a baby dog called?", "kind": "baby", "term": "dog", "writer": "joint-v1"}
+{"id": "j0230", "text": "What does a goat normally feed on?", "kind": "eats", "term": "goat", "writer": "joint-v1"}
+{"id": "j0231", "text": "What is a cheetah?", "kind": "about", "thing": "animal", "term": "cheetah", "writer": "joint-v1"}
+{"id": "j0232", "text": "If I draw a frog, how many legs should I give it?", "kind": "legs", "term": "frog", "writer": "joint-v1"}
+{"id": "j0233", "text": "What can you tell me about Iraq?", "kind": "about", "thing": "country", "term": "Iraq", "writer": "joint-v1"}
+{"id": "j0234", "text": "What might I see an owl eating?", "kind": "eats", "term": "owl", "writer": "joint-v1"}
+{"id": "j0237", "text": "Where would I find a deer in the wild?", "kind": "habitat", "term": "deer", "writer": "joint-v1"}
+{"id": "j0238", "text": "What's the sound of a pigeon called?", "kind": "sound", "term": "pigeon", "writer": "joint-v1"}
+{"id": "j0239", "text": "Is there a figure for the number of people living in Thailand?", "kind": "population", "term": "Thailand", "writer": "joint-v1"}
+{"id": "j0240", "text": "What noise do chickens make?", "kind": "sound", "term": "chickens", "writer": "joint-v1"}
+{"id": "j0241", "text": "Can you introduce me to Nicaragua in a few words?", "kind": "about", "thing": "country", "term": "Nicaragua", "writer": "joint-v1"}
+{"id": "j0242", "text": "How many legs does a kangaroo have?", "kind": "legs", "term": "kangaroo", "writer": "joint-v1"}
+{"id": "j0243", "text": "If a hedgehog has a baby, what do you call it?", "kind": "baby", "term": "hedgehog", "writer": "joint-v1"}
+{"id": "j0244", "text": "How big is Sudan in terms of population?", "kind": "population", "term": "Sudan", "writer": "joint-v1"}
+{"id": "j0245", "text": "What city should I mark as the capital of Croatia on my map?", "kind": "capital", "term": "Croatia", "writer": "joint-v1"}
+{"id": "j0246", "text": "What's the population of Qatar?", "kind": "population", "term": "Qatar", "writer": "joint-v1"}
+{"id": "j0247", "text": "What's the name of the capital of Belgium?", "kind": "capital", "term": "Belgium", "writer": "joint-v1"}
+{"id": "j0248", "text": "Which city would I label as the capital of Cuba?", "kind": "capital", "term": "Cuba", "writer": "joint-v1"}
+{"id": "j0249", "text": "What are young bats called?", "kind": "baby", "term": "bats", "writer": "joint-v1"}
+{"id": "j0250", "text": "How many legs does a mouse normally have?", "kind": "legs", "term": "mouse", "writer": "joint-v1"}
+{"id": "j0251", "text": "Where do lions usually live?", "kind": "habitat", "term": "lions", "writer": "joint-v1"}
+{"id": "j0252", "text": "Can you tell me what alpacas eat?", "kind": "eats", "term": "alpacas", "writer": "joint-v1"}
+{"id": "j0253", "text": "What's the usual sound made by a pig?", "kind": "sound", "term": "pig", "writer": "joint-v1"}
+{"id": "j0254", "text": "Which city in Greece is its capital?", "kind": "capital", "term": "Greece", "writer": "joint-v1"}
+{"id": "j0255", "text": "How many legs do chickens have?", "kind": "legs", "term": "chickens", "writer": "joint-v1"}
+{"id": "j0256", "text": "How does a pig sound?", "kind": "sound", "term": "pig", "writer": "joint-v1"}
+{"id": "j0257", "text": "Could you tell me what a baby ostrich is called?", "kind": "baby", "term": "ostrich", "writer": "joint-v1"}
+{"id": "j0258", "text": "Could you look up how many inhabitants Ecuador has?", "kind": "population", "term": "Ecuador", "writer": "joint-v1"}
+{"id": "j0259", "text": "What would I hear if I listened to a duck?", "kind": "sound", "term": "duck", "writer": "joint-v1"}
+{"id": "j0260", "text": "What do ostriches feed on?", "kind": "eats", "term": "ostriches", "writer": "joint-v1"}
+{"id": "j0262", "text": "What kind of environment do pandas live in?", "kind": "habitat", "term": "pandas", "writer": "joint-v1"}
+{"id": "j0263", "text": "What do we call the young of an ant?", "kind": "baby", "term": "ant", "writer": "joint-v1"}
+{"id": "j0264", "text": "What's the number of legs on a turkey?", "kind": "legs", "term": "turkey", "writer": "joint-v1"}
+{"id": "j0265", "text": "What's the capital of Ireland again?", "kind": "capital", "term": "Ireland", "writer": "joint-v1"}
+{"id": "j0266", "text": "How would you describe the diet of a dog?", "kind": "eats", "term": "dog", "writer": "joint-v1"}
+{"id": "j0268", "text": "Is there a figure for the number of people living in Belize?", "kind": "population", "term": "Belize", "writer": "joint-v1"}
+{"id": "j0269", "text": "What noise would I hear from a hyena?", "kind": "sound", "term": "hyena", "writer": "joint-v1"}
+{"id": "j0270", "text": "What's the total population of Sweden?", "kind": "population", "term": "Sweden", "writer": "joint-v1"}
+{"id": "j0271", "text": "What do you know about ants?", "kind": "about", "thing": "animal", "term": "ants", "writer": "joint-v1"}
+{"id": "j0272", "text": "How many inhabitants does Ecuador have?", "kind": "population", "term": "Ecuador", "writer": "joint-v1"}
+{"id": "j0273", "text": "What's in the diet of an ant?", "kind": "eats", "term": "ant", "writer": "joint-v1"}
+{"id": "j0274", "text": "What is the capital of Benin?", "kind": "capital", "term": "Benin", "writer": "joint-v1"}
+{"id": "j0275", "text": "What are young gorillas called?", "kind": "baby", "term": "gorillas", "writer": "joint-v1"}
+{"id": "j0276", "text": "Can you describe the habitat of a whale?", "kind": "habitat", "term": "whale", "writer": "joint-v1"}
+{"id": "j0277", "text": "What do bears usually eat?", "kind": "eats", "term": "bears", "writer": "joint-v1"}
+{"id": "j0278", "text": "How many legs does a peacock have in all?", "kind": "legs", "term": "peacock", "writer": "joint-v1"}
+{"id": "j0279", "text": "What's the usual sound made by a raven?", "kind": "sound", "term": "raven", "writer": "joint-v1"}
+{"id": "j0280", "text": "What is the word for a newborn giraffe?", "kind": "baby", "term": "giraffe", "writer": "joint-v1"}
+{"id": "j0281", "text": "What do you call the noise a zebra makes?", "kind": "sound", "term": "zebra", "writer": "joint-v1"}
+{"id": "j0282", "text": "What do you know about Rwanda?", "kind": "about", "thing": "country", "term": "Rwanda", "writer": "joint-v1"}
+{"id": "j0283", "text": "What population figure should I use for the United Arab Emirates?", "kind": "population", "term": "United Arab Emirates", "writer": "joint-v1"}
+{"id": "j0284", "text": "Is there a figure for the number of people living in Angola?", "kind": "population", "term": "Angola", "writer": "joint-v1"}
+{"id": "j0285", "text": "Where do goats make their homes?", "kind": "habitat", "term": "goats", "writer": "joint-v1"}
+{"id": "j0286", "text": "When you count the legs of a cheetah, what number do you get?", "kind": "legs", "term": "cheetah", "writer": "joint-v1"}
+{"id": "j0287", "text": "How many people does Italy have?", "kind": "population", "term": "Italy", "writer": "joint-v1"}
+{"id": "j0288", "text": "Roughly how many people are there in Canada?", "kind": "population", "term": "Canada", "writer": "joint-v1"}
+{"id": "j0289", "text": "What is the natural habitat of a rat?", "kind": "habitat", "term": "rat", "writer": "joint-v1"}
+{"id": "j0290", "text": "Could you tell me the population of France?", "kind": "population", "term": "France", "writer": "joint-v1"}
+{"id": "j0291", "text": "Which foods do penguins eat most often?", "kind": "eats", "term": "penguins", "writer": "joint-v1"}
+{"id": "j0292", "text": "What is the main food of a falcon?", "kind": "eats", "term": "falcon", "writer": "joint-v1"}
+{"id": "j0293", "text": "What is the word for a newborn goose?", "kind": "baby", "term": "goose", "writer": "joint-v1"}
+{"id": "j0294", "text": "What population figure should I use for Malaysia?", "kind": "population", "term": "Malaysia", "writer": "joint-v1"}
+{"id": "j0295", "text": "What sort of place does a lobster live in?", "kind": "habitat", "term": "lobster", "writer": "joint-v1"}
+{"id": "j0297", "text": "What's the population of Senegal?", "kind": "population", "term": "Senegal", "writer": "joint-v1"}
+{"id": "j0298", "text": "How many people live in Nepal?", "kind": "population", "term": "Nepal", "writer": "joint-v1"}
+{"id": "j0300", "text": "What's the proper term for a young swan?", "kind": "baby", "term": "swan", "writer": "joint-v1"}
+{"id": "j0301", "text": "Which city in Brazil is its capital?", "kind": "capital", "term": "Brazil", "writer": "joint-v1"}
+{"id": "j0302", "text": "What is the usual leg count for a crow?", "kind": "legs", "term": "crow", "writer": "joint-v1"}
+{"id": "j0303", "text": "Where would I find a crocodile in the wild?", "kind": "habitat", "term": "crocodile", "writer": "joint-v1"}
+{"id": "j0304", "text": "What do people call baby bison?", "kind": "baby", "term": "bison", "writer": "joint-v1"}
+{"id": "j0306", "text": "Do you know the capital of Mali?", "kind": "capital", "term": "Mali", "writer": "joint-v1"}
+{"id": "j0307", "text": "Can you tell me what ants eat?", "kind": "eats", "term": "ants", "writer": "joint-v1"}
+{"id": "j0308", "text": "How many legs should I draw on a cow?", "kind": "legs", "term": "cow", "writer": "joint-v1"}
+{"id": "j0309", "text": "Can you help me remember the capital of Saudi Arabia?", "kind": "capital", "term": "Saudi Arabia", "writer": "joint-v1"}
+{"id": "j0310", "text": "Do you know the name for a young lobster?", "kind": "baby", "term": "lobster", "writer": "joint-v1"}
+{"id": "j0311", "text": "What surroundings are typical for an alpaca?", "kind": "habitat", "term": "alpaca", "writer": "joint-v1"}
+{"id": "j0312", "text": "Can you help me remember the capital of Laos?", "kind": "capital", "term": "Laos", "writer": "joint-v1"}
+{"id": "j0313", "text": "How many legs does an alligator normally have?", "kind": "legs", "term": "alligator", "writer": "joint-v1"}
+{"id": "j0314", "text": "Do you know the capital of Iraq?", "kind": "capital", "term": "Iraq", "writer": "joint-v1"}
+{"id": "j0315", "text": "What kind of habitat do sheep prefer?", "kind": "habitat", "term": "sheep", "writer": "joint-v1"}
+{"id": "j0316", "text": "What would I hear if I listened to a raven?", "kind": "sound", "term": "raven", "writer": "joint-v1"}
+{"id": "j0317", "text": "What does a grasshopper normally feed on?", "kind": "eats", "term": "grasshopper", "writer": "joint-v1"}
+{"id": "j0318", "text": "What's the number of legs on a flamingo?", "kind": "legs", "term": "flamingo", "writer": "joint-v1"}
+{"id": "j0319", "text": "What city should I mark as the capital of Poland on my map?", "kind": "capital", "term": "Poland", "writer": "joint-v1"}
+{"id": "j0320", "text": "Which city in Bangladesh is its capital?", "kind": "capital", "term": "Bangladesh", "writer": "joint-v1"}
+{"id": "j0321", "text": "How many people live in Moldova?", "kind": "population", "term": "Moldova", "writer": "joint-v1"}
+{"id": "j0322", "text": "What should I know about elephants?", "kind": "about", "thing": "animal", "term": "elephants", "writer": "joint-v1"}
+{"id": "j0323", "text": "How many legs would you count on a chimpanzee?", "kind": "legs", "term": "chimpanzee", "writer": "joint-v1"}
+{"id": "j0324", "text": "How many people live in Indonesia?", "kind": "population", "term": "Indonesia", "writer": "joint-v1"}
+{"id": "j0325", "text": "Could you tell me the population of Benin?", "kind": "population", "term": "Benin", "writer": "joint-v1"}
+{"id": "j0326", "text": "What do you know about Algeria?", "kind": "about", "thing": "country", "term": "Algeria", "writer": "joint-v1"}
+{"id": "j0327", "text": "Can you help me remember the capital of Zambia?", "kind": "capital", "term": "Zambia", "writer": "joint-v1"}
+{"id": "j0328", "text": "What's the capital of Somalia again?", "kind": "capital", "term": "Somalia", "writer": "joint-v1"}
+{"id": "j0329", "text": "What is a swan?", "kind": "about", "thing": "animal", "term": "swan", "writer": "joint-v1"}
+{"id": "j0330", "text": "What makes bees special?", "kind": "about", "thing": "animal", "term": "bees", "writer": "joint-v1"}
+{"id": "j0334", "text": "What's the name of the capital of China?", "kind": "capital", "term": "China", "writer": "joint-v1"}
+{"id": "j0335", "text": "What is the capital of Cameroon?", "kind": "capital", "term": "Cameroon", "writer": "joint-v1"}
+{"id": "j0336", "text": "What noise do goats make?", "kind": "sound", "term": "goats", "writer": "joint-v1"}
+{"id": "j0337", "text": "How many legs would you count on an ant?", "kind": "legs", "term": "ant", "writer": "joint-v1"}
+{"id": "j0338", "text": "How big is Somalia in terms of population?", "kind": "population", "term": "Somalia", "writer": "joint-v1"}
+{"id": "j0339", "text": "What does a mouse say?", "kind": "sound", "term": "mouse", "writer": "joint-v1"}
+{"id": "j0340", "text": "Can you introduce me to Venezuela in a few words?", "kind": "about", "thing": "country", "term": "Venezuela", "writer": "joint-v1"}
+{"id": "j0341", "text": "How many legs does a panda have in all?", "kind": "legs", "term": "panda", "writer": "joint-v1"}
+{"id": "j0342", "text": "What is the usual leg count for a bat?", "kind": "legs", "term": "bat", "writer": "joint-v1"}
+{"id": "j0343", "text": "What does a bat normally feed on?", "kind": "eats", "term": "bat", "writer": "joint-v1"}
+{"id": "j0344", "text": "What's a baby alligator called?", "kind": "baby", "term": "alligator", "writer": "joint-v1"}
+{"id": "j0345", "text": "What kind of environment do horses live in?", "kind": "habitat", "term": "horses", "writer": "joint-v1"}
+{"id": "j0346", "text": "Do you know the capital of Germany?", "kind": "capital", "term": "Germany", "writer": "joint-v1"}
+{"id": "j0347", "text": "What's the population of Tanzania?", "kind": "population", "term": "Tanzania", "writer": "joint-v1"}
+{"id": "j0348", "text": "What name do we give to the offspring of a donkey?", "kind": "baby", "term": "donkey", "writer": "joint-v1"}
+{"id": "j0350", "text": "What does a bat say?", "kind": "sound", "term": "bat", "writer": "joint-v1"}
+{"id": "j0351", "text": "What do you know about Luxembourg?", "kind": "about", "thing": "country", "term": "Luxembourg", "writer": "joint-v1"}
+{"id": "j0354", "text": "How many legs does a grasshopper have?", "kind": "legs", "term": "grasshopper", "writer": "joint-v1"}
+{"id": "j0355", "text": "Which city serves as the capital of Indonesia?", "kind": "capital", "term": "Indonesia", "writer": "joint-v1"}
+{"id": "j0356", "text": "What can you tell me about alligators?", "kind": "about", "thing": "animal", "term": "alligators", "writer": "joint-v1"}
+{"id": "j0357", "text": "What is a young monkey called?", "kind": "baby", "term": "monkey", "writer": "joint-v1"}
+{"id": "j0358", "text": "How many residents are there in Madagascar?", "kind": "population", "term": "Madagascar", "writer": "joint-v1"}
+{"id": "j0359", "text": "What's the name of the capital of the Dominican Republic?", "kind": "capital", "term": "Dominican Republic", "writer": "joint-v1"}
+{"id": "j0360", "text": "How large is the population of Italy?", "kind": "population", "term": "Italy", "writer": "joint-v1"}
+{"id": "j0361", "text": "What's the sound of an owl called?", "kind": "sound", "term": "owl", "writer": "joint-v1"}
+{"id": "j0362", "text": "Where do hamsters make their homes?", "kind": "habitat", "term": "hamsters", "writer": "joint-v1"}
+{"id": "j0363", "text": "How would you describe the diet of a deer?", "kind": "eats", "term": "deer", "writer": "joint-v1"}
+{"id": "j0364", "text": "How many people live in Japan?", "kind": "population", "term": "Japan", "writer": "joint-v1"}
+{"id": "j0365", "text": "What's the total population of Luxembourg?", "kind": "population", "term": "Luxembourg", "writer": "joint-v1"}
+{"id": "j0366", "text": "Can you give me a short description of a monkey?", "kind": "about", "thing": "animal", "term": "monkey", "writer": "joint-v1"}
+{"id": "j0367", "text": "Can you tell me what beetles eat?", "kind": "eats", "term": "beetles", "writer": "joint-v1"}
+{"id": "j0368", "text": "What kind of food does a gorilla like?", "kind": "eats", "term": "gorilla", "writer": "joint-v1"}
+{"id": "j0369", "text": "What's the number of legs on a dolphin?", "kind": "legs", "term": "dolphin", "writer": "joint-v1"}
+{"id": "j0370", "text": "What's the capital of Georgia again?", "kind": "capital", "term": "Georgia", "writer": "joint-v1"}
+{"id": "j0372", "text": "How large is the population of Slovenia?", "kind": "population", "term": "Slovenia", "writer": "joint-v1"}
+{"id": "j0373", "text": "For Slovakia, which city is the capital?", "kind": "capital", "term": "Slovakia", "writer": "joint-v1"}
+{"id": "j0375", "text": "What foods make up the diet of a peacock?", "kind": "eats", "term": "peacock", "writer": "joint-v1"}
+{"id": "j0376", "text": "Could you tell me the population of Niger?", "kind": "population", "term": "Niger", "writer": "joint-v1"}
+{"id": "j0377", "text": "What sort of place does a polar bear live in?", "kind": "habitat", "term": "polar bear", "writer": "joint-v1"}
+{"id": "j0378", "text": "Can you name the capital of Namibia?", "kind": "capital", "term": "Namibia", "writer": "joint-v1"}
+{"id": "j0379", "text": "Could you tell me what a baby fox is called?", "kind": "baby", "term": "fox", "writer": "joint-v1"}
+{"id": "j0380", "text": "What do you call the noise a wolf makes?", "kind": "sound", "term": "wolf", "writer": "joint-v1"}
+{"id": "j0381", "text": "How many inhabitants does Laos have?", "kind": "population", "term": "Laos", "writer": "joint-v1"}
+{"id": "j0382", "text": "What noise is a seal known for?", "kind": "sound", "term": "seal", "writer": "joint-v1"}
+{"id": "j0383", "text": "How many legs does a pig normally have?", "kind": "legs", "term": "pig", "writer": "joint-v1"}
+{"id": "j0384", "text": "What's a baby grasshopper called?", "kind": "baby", "term": "grasshopper", "writer": "joint-v1"}
+{"id": "j0386", "text": "What habitat would I expect to find a dolphin in?", "kind": "habitat", "term": "dolphin", "writer": "joint-v1"}
+{"id": "j0387", "text": "What sort of place does a hawk live in?", "kind": "habitat", "term": "hawk", "writer": "joint-v1"}
+{"id": "j0388", "text": "What name do we give to the offspring of a cat?", "kind": "baby", "term": "cat", "writer": "joint-v1"}
+{"id": "j0389", "text": "Do you know the capital of Thailand?", "kind": "capital", "term": "Thailand", "writer": "joint-v1"}
+{"id": "j0390", "text": "How many people does Kazakhstan have?", "kind": "population", "term": "Kazakhstan", "writer": "joint-v1"}
+{"id": "j0391", "text": "What do people call baby octopuses?", "kind": "baby", "term": "octopuses", "writer": "joint-v1"}
+{"id": "j0392", "text": "What city should I mark as the capital of South Korea on my map?", "kind": "capital", "term": "South Korea", "writer": "joint-v1"}
+{"id": "j0394", "text": "What is the main food of a chimpanzee?", "kind": "eats", "term": "chimpanzee", "writer": "joint-v1"}
+{"id": "j0395", "text": "Where do polar bears make their homes?", "kind": "habitat", "term": "polar bears", "writer": "joint-v1"}
+{"id": "j0396", "text": "What city should I mark as the capital of Mongolia on my map?", "kind": "capital", "term": "Mongolia", "writer": "joint-v1"}
+{"id": "j0397", "text": "What's the capital city of Finland?", "kind": "capital", "term": "Finland", "writer": "joint-v1"}
+{"id": "j0398", "text": "When you count the legs of a dog, what number do you get?", "kind": "legs", "term": "dog", "writer": "joint-v1"}
+{"id": "j0399", "text": "What's the capital of Malaysia called?", "kind": "capital", "term": "Malaysia", "writer": "joint-v1"}
+{"id": "j0401", "text": "How many legs are there on a sheep?", "kind": "legs", "term": "sheep", "writer": "joint-v1"}
+{"id": "j0402", "text": "When you count the legs of a swan, what number do you get?", "kind": "legs", "term": "swan", "writer": "joint-v1"}
+{"id": "j0403", "text": "How does a horse sound?", "kind": "sound", "term": "horse", "writer": "joint-v1"}
+{"id": "j0404", "text": "What city is the capital of Ghana?", "kind": "capital", "term": "Ghana", "writer": "joint-v1"}
+{"id": "j0405", "text": "Can you help me remember the capital of Angola?", "kind": "capital", "term": "Angola", "writer": "joint-v1"}
+{"id": "j0406", "text": "How would you describe a chicken to a child?", "kind": "about", "thing": "animal", "term": "chicken", "writer": "joint-v1"}
+{"id": "j0407", "text": "What are young dogs called?", "kind": "baby", "term": "dogs", "writer": "joint-v1"}
+{"id": "j0408", "text": "Could you tell me the name of the capital city of Uzbekistan?", "kind": "capital", "term": "Uzbekistan", "writer": "joint-v1"}
+{"id": "j0410", "text": "What is the approximate population of Tunisia?", "kind": "population", "term": "Tunisia", "writer": "joint-v1"}
+{"id": "j0411", "text": "Can you give me a short description of a dolphin?", "kind": "about", "thing": "animal", "term": "dolphin", "writer": "joint-v1"}
+{"id": "j0412", "text": "Which city is the capital of Uganda?", "kind": "capital", "term": "Uganda", "writer": "joint-v1"}
+{"id": "j0413", "text": "Do you know how many legs parrots have?", "kind": "legs", "term": "parrots", "writer": "joint-v1"}
+{"id": "j0414", "text": "What might I see a flamingo eating?", "kind": "eats", "term": "flamingo", "writer": "joint-v1"}
+{"id": "j0415", "text": "If I draw a llama, how many legs should I give it?", "kind": "legs", "term": "llama", "writer": "joint-v1"}
+{"id": "j0416", "text": "Can you name the capital of Nicaragua?", "kind": "capital", "term": "Nicaragua", "writer": "joint-v1"}
+{"id": "j0417", "text": "Can you tell me what hyenas eat?", "kind": "eats", "term": "hyenas", "writer": "joint-v1"}
+{"id": "j0418", "text": "How many legs does a hamster have?", "kind": "legs", "term": "hamster", "writer": "joint-v1"}
+{"id": "j0419", "text": "Where would I find a rhinoceros in the wild?", "kind": "habitat", "term": "rhinoceros", "writer": "joint-v1"}
+{"id": "j0420", "text": "What's a baby elephant called?", "kind": "baby", "term": "elephant", "writer": "joint-v1"}
+{"id": "j0421", "text": "Where might I see a butterfly in nature?", "kind": "habitat", "term": "butterfly", "writer": "joint-v1"}
+{"id": "j0422", "text": "Could you help me learn a little about El Salvador?", "kind": "about", "thing": "country", "term": "El Salvador", "writer": "joint-v1"}
+{"id": "j0423", "text": "What foods make up the diet of a zebra?", "kind": "eats", "term": "zebra", "writer": "joint-v1"}
+{"id": "j0424", "text": "How would you describe Cameroon?", "kind": "about", "thing": "country", "term": "Cameroon", "writer": "joint-v1"}
+{"id": "j0425", "text": "What might I see a cow eating?", "kind": "eats", "term": "cow", "writer": "joint-v1"}
+{"id": "j0426", "text": "What do dolphins say?", "kind": "sound", "term": "dolphins", "writer": "joint-v1"}
+{"id": "j0427", "text": "Can you share a few facts about Israel for my project?", "kind": "about", "thing": "country", "term": "Israel", "writer": "joint-v1"}
+{"id": "j0428", "text": "What's the name of the capital of Laos?", "kind": "capital", "term": "Laos", "writer": "joint-v1"}
+{"id": "j0429", "text": "What is the word for a newborn crab?", "kind": "baby", "term": "crab", "writer": "joint-v1"}
+{"id": "j0430", "text": "What's the capital of Uzbekistan called?", "kind": "capital", "term": "Uzbekistan", "writer": "joint-v1"}
+{"id": "j0431", "text": "Can you share a few facts about Costa Rica for my project?", "kind": "about", "thing": "country", "term": "Costa Rica", "writer": "joint-v1"}
+{"id": "j0432", "text": "What habitat would I expect to find a parrot in?", "kind": "habitat", "term": "parrot", "writer": "joint-v1"}
+{"id": "j0433", "text": "What city is the capital of Kuwait?", "kind": "capital", "term": "Kuwait", "writer": "joint-v1"}
+{"id": "j0434", "text": "About how many people call South Korea home?", "kind": "population", "term": "South Korea", "writer": "joint-v1"}
+{"id": "j0435", "text": "Can you describe the habitat of a camel?", "kind": "habitat", "term": "camel", "writer": "joint-v1"}
+{"id": "j0436", "text": "Could I get a quick summary of Romania?", "kind": "about", "thing": "country", "term": "Romania", "writer": "joint-v1"}
+{"id": "j0437", "text": "What kind of food does a moose like?", "kind": "eats", "term": "moose", "writer": "joint-v1"}
+{"id": "j0438", "text": "Can you help me remember the capital of Nepal?", "kind": "capital", "term": "Nepal", "writer": "joint-v1"}
+{"id": "j0439", "text": "What do we call the young of an owl?", "kind": "baby", "term": "owl", "writer": "joint-v1"}
+{"id": "j0440", "text": "If a tortoise has a baby, what do you call it?", "kind": "baby", "term": "tortoise", "writer": "joint-v1"}
+{"id": "j0441", "text": "What sorts of things do peacocks eat?", "kind": "eats", "term": "peacocks", "writer": "joint-v1"}
+{"id": "j0443", "text": "What's the total population of Colombia?", "kind": "population", "term": "Colombia", "writer": "joint-v1"}
+{"id": "j0444", "text": "What does a gorilla say?", "kind": "sound", "term": "gorilla", "writer": "joint-v1"}
+{"id": "j0446", "text": "What name do we give to the offspring of a squirrel?", "kind": "baby", "term": "squirrel", "writer": "joint-v1"}
+{"id": "j0447", "text": "Do you know the capital of Kuwait?", "kind": "capital", "term": "Kuwait", "writer": "joint-v1"}
+{"id": "j0449", "text": "Where are tortoises normally found?", "kind": "habitat", "term": "tortoises", "writer": "joint-v1"}
+{"id": "j0450", "text": "About how many people call Brazil home?", "kind": "population", "term": "Brazil", "writer": "joint-v1"}
+{"id": "j0451", "text": "What do we call the young of a horse?", "kind": "baby", "term": "horse", "writer": "joint-v1"}
+{"id": "j0452", "text": "Can you tell me what parrots eat?", "kind": "eats", "term": "parrots", "writer": "joint-v1"}
+{"id": "j0454", "text": "What is the approximate population of Bulgaria?", "kind": "population", "term": "Bulgaria", "writer": "joint-v1"}
+{"id": "j0455", "text": "What do people call baby hawks?", "kind": "baby", "term": "hawks", "writer": "joint-v1"}
+{"id": "j0456", "text": "What do you know about sparrows?", "kind": "about", "thing": "animal", "term": "sparrows", "writer": "joint-v1"}
+{"id": "j0457", "text": "How would you describe Slovenia?", "kind": "about", "thing": "country", "term": "Slovenia", "writer": "joint-v1"}
+{"id": "j0458", "text": "Which city in Cameroon is its capital?", "kind": "capital", "term": "Cameroon", "writer": "joint-v1"}
+{"id": "j0459", "text": "Can you tell me which city is the capital of Portugal?", "kind": "capital", "term": "Portugal", "writer": "joint-v1"}
+{"id": "j0460", "text": "How would you explain what a turkey is?", "kind": "about", "thing": "country", "term": "turkey", "writer": "joint-v1"}
+{"id": "j0461", "text": "Where in the wild do jaguars make their homes?", "kind": "habitat", "term": "jaguars", "writer": "joint-v1"}
+{"id": "j0462", "text": "Could you tell me the number of legs a butterfly has?", "kind": "legs", "term": "butterfly", "writer": "joint-v1"}
+{"id": "j0463", "text": "How many legs are there on a falcon?", "kind": "legs", "term": "falcon", "writer": "joint-v1"}
+{"id": "j0464", "text": "What's a baby bee called?", "kind": "baby", "term": "bee", "writer": "joint-v1"}
+{"id": "j0465", "text": "What is the United States like?", "kind": "about", "thing": "country", "term": "United States", "writer": "joint-v1"}
+{"id": "j0466", "text": "How large is the population of Jordan?", "kind": "population", "term": "Jordan", "writer": "joint-v1"}
+{"id": "j0468", "text": "Where does a bear live?", "kind": "habitat", "term": "bear", "writer": "joint-v1"}
+{"id": "j0469", "text": "What might I see a kangaroo eating?", "kind": "eats", "term": "kangaroo", "writer": "joint-v1"}
+{"id": "j0470", "text": "How many people does Israel have?", "kind": "population", "term": "Israel", "writer": "joint-v1"}
+{"id": "j0471", "text": "How many legs does a jaguar have?", "kind": "legs", "term": "jaguar", "writer": "joint-v1"}
+{"id": "j0472", "text": "For Peru, which city is the capital?", "kind": "capital", "term": "Peru", "writer": "joint-v1"}
+{"id": "j0473", "text": "What do we call the young of an eagle?", "kind": "baby", "term": "eagle", "writer": "joint-v1"}
+{"id": "j0474", "text": "Could you give me a short overview of Guatemala?", "kind": "about", "thing": "country", "term": "Guatemala", "writer": "joint-v1"}
+{"id": "j0475", "text": "If you count everyone living in New Zealand, how many people is that?", "kind": "population", "term": "New Zealand", "writer": "joint-v1"}
+{"id": "j0476", "text": "When you count the legs of a cow, what number do you get?", "kind": "legs", "term": "cow", "writer": "joint-v1"}
+{"id": "j0477", "text": "Do you know the name for a young seal?", "kind": "baby", "term": "seal", "writer": "joint-v1"}
+{"id": "j0479", "text": "What is a zebra?", "kind": "about", "thing": "animal", "term": "zebra", "writer": "joint-v1"}
+{"id": "j0480", "text": "What kind of food does an eagle like?", "kind": "eats", "term": "eagle", "writer": "joint-v1"}
+{"id": "j0481", "text": "What is the usual diet of a swan?", "kind": "eats", "term": "swan", "writer": "joint-v1"}
+{"id": "j0482", "text": "Is there a special name for a baby sheep?", "kind": "baby", "term": "sheep", "writer": "joint-v1"}
+{"id": "j0483", "text": "How many legs do camels have?", "kind": "legs", "term": "camels", "writer": "joint-v1"}
+{"id": "j0484", "text": "What habitat would I expect to find a beetle in?", "kind": "habitat", "term": "beetle", "writer": "joint-v1"}
+{"id": "j0485", "text": "Could you remind me what the capital of Italy is?", "kind": "capital", "term": "Italy", "writer": "joint-v1"}
+{"id": "j0486", "text": "What's the usual sound made by a crow?", "kind": "sound", "term": "crow", "writer": "joint-v1"}
+{"id": "j0488", "text": "How many legs are there on a leopard?", "kind": "legs", "term": "leopard", "writer": "joint-v1"}
+{"id": "j0490", "text": "Could you help me learn a little about Croatia?", "kind": "about", "thing": "country", "term": "Croatia", "writer": "joint-v1"}
+{"id": "j0491", "text": "Can you describe the habitat of an alligator?", "kind": "habitat", "term": "alligator", "writer": "joint-v1"}
+{"id": "j0493", "text": "Could you tell me what a baby beetle is called?", "kind": "baby", "term": "beetle", "writer": "joint-v1"}
+{"id": "j0494", "text": "Which city would I label as the capital of the Netherlands?", "kind": "capital", "term": "Netherlands", "writer": "joint-v1"}
+{"id": "j0495", "text": "Could you remind me what the capital of Lebanon is?", "kind": "capital", "term": "Lebanon", "writer": "joint-v1"}
+{"id": "j0496", "text": "How many inhabitants does Uzbekistan have?", "kind": "population", "term": "Uzbekistan", "writer": "joint-v1"}
+{"id": "j0498", "text": "How do you refer to a newborn dolphin?", "kind": "baby", "term": "dolphin", "writer": "joint-v1"}
+{"id": "j0499", "text": "About how many people call Spain home?", "kind": "population", "term": "Spain", "writer": "joint-v1"}
+{"id": "j0500", "text": "Could you remind me what the capital of France is?", "kind": "capital", "term": "France", "writer": "joint-v1"}
+{"id": "j0501", "text": "For Hungary, which city is the capital?", "kind": "capital", "term": "Hungary", "writer": "joint-v1"}
+{"id": "j0502", "text": "How many people does Somalia have?", "kind": "population", "term": "Somalia", "writer": "joint-v1"}
+{"id": "j0503", "text": "How many legs do elephants have?", "kind": "legs", "term": "elephants", "writer": "joint-v1"}
+{"id": "j0504", "text": "How many people does the United States have?", "kind": "population", "term": "United States", "writer": "joint-v1"}
+{"id": "j0505", "text": "What kind of food does a duck like?", "kind": "eats", "term": "duck", "writer": "joint-v1"}
+{"id": "j0506", "text": "What can you tell me about frogs?", "kind": "about", "thing": "animal", "term": "frogs", "writer": "joint-v1"}
+{"id": "j0507", "text": "What do you know about tigers?", "kind": "about", "thing": "animal", "term": "tigers", "writer": "joint-v1"}
+{"id": "j0508", "text": "Could you help me learn a little about North Macedonia?", "kind": "about", "thing": "country", "term": "North Macedonia", "writer": "joint-v1"}
+{"id": "j0509", "text": "What's in the diet of a seal?", "kind": "eats", "term": "seal", "writer": "joint-v1"}
+{"id": "j0510", "text": "Can you describe the habitat of a pig?", "kind": "habitat", "term": "pig", "writer": "joint-v1"}
+{"id": "j0511", "text": "What is the capital city I should learn for Sri Lanka?", "kind": "capital", "term": "Sri Lanka", "writer": "joint-v1"}
+{"id": "j0512", "text": "What would I hear if I listened to an eagle?", "kind": "sound", "term": "eagle", "writer": "joint-v1"}
+{"id": "j0513", "text": "Can you name the capital of Algeria?", "kind": "capital", "term": "Algeria", "writer": "joint-v1"}
+{"id": "j0514", "text": "Which city serves as the capital of Botswana?", "kind": "capital", "term": "Botswana", "writer": "joint-v1"}
+{"id": "j0516", "text": "Roughly how many people are there in Haiti?", "kind": "population", "term": "Haiti", "writer": "joint-v1"}
+{"id": "j0517", "text": "Could you tell me the name of the capital city of Ukraine?", "kind": "capital", "term": "Ukraine", "writer": "joint-v1"}
+{"id": "j0518", "text": "How would you explain what a leopard is?", "kind": "about", "thing": "animal", "term": "leopard", "writer": "joint-v1"}
+{"id": "j0520", "text": "What's the usual sound made by an elephant?", "kind": "sound", "term": "elephant", "writer": "joint-v1"}
+{"id": "j0521", "text": "What habitat would I expect to find a falcon in?", "kind": "habitat", "term": "falcon", "writer": "joint-v1"}
+{"id": "j0522", "text": "In what kind of place do giraffes live?", "kind": "habitat", "term": "giraffes", "writer": "joint-v1"}
+{"id": "j0523", "text": "What are young alpacas called?", "kind": "baby", "term": "alpacas", "writer": "joint-v1"}
+{"id": "j0524", "text": "If I draw a shark, how many legs should I give it?", "kind": "legs", "term": "shark", "writer": "joint-v1"}
+{"id": "j0525", "text": "Roughly how many people are there in Hungary?", "kind": "population", "term": "Hungary", "writer": "joint-v1"}
+{"id": "j0526", "text": "How many people does Nepal have?", "kind": "population", "term": "Nepal", "writer": "joint-v1"}
+{"id": "j0527", "text": "Could you look up how many inhabitants Portugal has?", "kind": "population", "term": "Portugal", "writer": "joint-v1"}
+{"id": "j0528", "text": "What are spiders like?", "kind": "about", "thing": "animal", "term": "spiders", "writer": "joint-v1"}
+{"id": "j0529", "text": "Could you tell me the population of Austria?", "kind": "population", "term": "Austria", "writer": "joint-v1"}
+{"id": "j0530", "text": "What is the natural habitat of a grasshopper?", "kind": "habitat", "term": "grasshopper", "writer": "joint-v1"}
+{"id": "j0531", "text": "What's the capital of Mexico again?", "kind": "capital", "term": "Mexico", "writer": "joint-v1"}
+{"id": "j0532", "text": "What sound does a duck make?", "kind": "sound", "term": "duck", "writer": "joint-v1"}
+{"id": "j0533", "text": "Can you give me a population estimate for Mexico?", "kind": "population", "term": "Mexico", "writer": "joint-v1"}
+{"id": "j0534", "text": "What does a tiger sound like?", "kind": "sound", "term": "tiger", "writer": "joint-v1"}
+{"id": "j0535", "text": "Could you tell me the number of legs a bee has?", "kind": "legs", "term": "bee", "writer": "joint-v1"}
+{"id": "j0536", "text": "Can you share a few facts about Azerbaijan for my project?", "kind": "about", "thing": "country", "term": "Azerbaijan", "writer": "joint-v1"}
+{"id": "j0537", "text": "What sound does a sheep make?", "kind": "sound", "term": "sheep", "writer": "joint-v1"}
+{"id": "j0540", "text": "Do you know the name for a young rhinoceros?", "kind": "baby", "term": "rhinoceros", "writer": "joint-v1"}
+{"id": "j0541", "text": "What's interesting about chimpanzees?", "kind": "about", "thing": "animal", "term": "chimpanzees", "writer": "joint-v1"}
+{"id": "j0542", "text": "Which city would I label as the capital of Romania?", "kind": "capital", "term": "Romania", "writer": "joint-v1"}
+{"id": "j0543", "text": "Where are owls normally found?", "kind": "habitat", "term": "owls", "writer": "joint-v1"}
+{"id": "j0544", "text": "How big is Bangladesh in terms of population?", "kind": "population", "term": "Bangladesh", "writer": "joint-v1"}
+{"id": "j0545", "text": "How big is Ghana in terms of population?", "kind": "population", "term": "Ghana", "writer": "joint-v1"}
+{"id": "j0546", "text": "If a lion has a baby, what do you call it?", "kind": "baby", "term": "lion", "writer": "joint-v1"}
+{"id": "j0547", "text": "What is a young butterfly called?", "kind": "baby", "term": "butterfly", "writer": "joint-v1"}
+{"id": "j0549", "text": "What kind of food does an owl like?", "kind": "eats", "term": "owl", "writer": "joint-v1"}
+{"id": "j0550", "text": "What is the population size of Bulgaria?", "kind": "population", "term": "Bulgaria", "writer": "joint-v1"}
+{"id": "j0551", "text": "Can you tell me how many legs a crab has?", "kind": "legs", "term": "crab", "writer": "joint-v1"}
+{"id": "j0552", "text": "How do you refer to a newborn robin?", "kind": "baby", "term": "robin", "writer": "joint-v1"}
+{"id": "j0553", "text": "What do polar bears usually eat?", "kind": "eats", "term": "polar bears", "writer": "joint-v1"}
+{"id": "j0554", "text": "Could I get a quick summary of Australia?", "kind": "about", "thing": "country", "term": "Australia", "writer": "joint-v1"}
+{"id": "j0555", "text": "What is a seal?", "kind": "about", "thing": "animal", "term": "seal", "writer": "joint-v1"}
+{"id": "j0556", "text": "What does a monkey say?", "kind": "sound", "term": "monkey", "writer": "joint-v1"}
+{"id": "j0557", "text": "Can you tell me which city is the capital of China?", "kind": "capital", "term": "China", "writer": "joint-v1"}
+{"id": "j0558", "text": "How does a donkey sound?", "kind": "sound", "term": "donkey", "writer": "joint-v1"}
+{"id": "j0559", "text": "Do you know how many people live in Fiji?", "kind": "population", "term": "Fiji", "writer": "joint-v1"}
+{"id": "j0560", "text": "What sound should I make if I'm pretending to be a horse?", "kind": "sound", "term": "horse", "writer": "joint-v1"}
+{"id": "j0561", "text": "What's the capital city of Mali?", "kind": "capital", "term": "Mali", "writer": "joint-v1"}
+{"id": "j0562", "text": "What do you call the noise a hyena makes?", "kind": "sound", "term": "hyena", "writer": "joint-v1"}
+{"id": "j0563", "text": "Where might I see a bee in nature?", "kind": "habitat", "term": "bee", "writer": "joint-v1"}
+{"id": "j0564", "text": "What's the proper term for a young raven?", "kind": "baby", "term": "raven", "writer": "joint-v1"}
+{"id": "j0565", "text": "Which city serves as the capital of the United Arab Emirates?", "kind": "capital", "term": "United Arab Emirates", "writer": "joint-v1"}
+{"id": "j0566", "text": "What is the main food of a bear?", "kind": "eats", "term": "bear", "writer": "joint-v1"}
+{"id": "j0567", "text": "Do you know how many people live in Botswana?", "kind": "population", "term": "Botswana", "writer": "joint-v1"}
+{"id": "j0568", "text": "What do we call the young of a hyena?", "kind": "baby", "term": "hyena", "writer": "joint-v1"}
+{"id": "j0569", "text": "If you count everyone living in Estonia, how many people is that?", "kind": "population", "term": "Estonia", "writer": "joint-v1"}
+{"id": "j0570", "text": "What's the sound of a parrot called?", "kind": "sound", "term": "parrot", "writer": "joint-v1"}
+{"id": "j0571", "text": "What's the name of the capital of Vietnam?", "kind": "capital", "term": "Vietnam", "writer": "joint-v1"}
+{"id": "j0572", "text": "What can you tell me about goats?", "kind": "about", "thing": "animal", "term": "goats", "writer": "joint-v1"}
+{"id": "j0573", "text": "What might I see an alligator eating?", "kind": "eats", "term": "alligator", "writer": "joint-v1"}
+{"id": "j0575", "text": "What is a young mouse called?", "kind": "baby", "term": "mouse", "writer": "joint-v1"}
+{"id": "j0576", "text": "What city is the capital of South Africa?", "kind": "capital", "term": "South Africa", "writer": "joint-v1"}
+{"id": "j0577", "text": "Could you share a few facts about cats?", "kind": "about", "thing": "animal", "term": "cats", "writer": "joint-v1"}
+{"id": "j0578", "text": "What's the number of legs on a leopard?", "kind": "legs", "term": "leopard", "writer": "joint-v1"}
+{"id": "j0579", "text": "What is the Netherlands like?", "kind": "about", "thing": "country", "term": "Netherlands", "writer": "joint-v1"}
+{"id": "j0580", "text": "Do you know how many people live in Mozambique?", "kind": "population", "term": "Mozambique", "writer": "joint-v1"}
+{"id": "j0581", "text": "Which foods do horses eat most often?", "kind": "eats", "term": "horses", "writer": "joint-v1"}
+{"id": "j0582", "text": "What is the population size of the United Kingdom?", "kind": "population", "term": "United Kingdom", "writer": "joint-v1"}
+{"id": "j0583", "text": "Which foods do crabs eat most often?", "kind": "eats", "term": "crabs", "writer": "joint-v1"}
+{"id": "j0584", "text": "Can you name the capital of Botswana?", "kind": "capital", "term": "Botswana", "writer": "joint-v1"}
+{"id": "j0585", "text": "What's the population of Lithuania?", "kind": "population", "term": "Lithuania", "writer": "joint-v1"}
+{"id": "j0586", "text": "How many people live in Oman?", "kind": "population", "term": "Oman", "writer": "joint-v1"}
+{"id": "j0587", "text": "What is the population size of Benin?", "kind": "population", "term": "Benin", "writer": "joint-v1"}
+{"id": "j0588", "text": "Which city would I label as the capital of Singapore?", "kind": "capital", "term": "Singapore", "writer": "joint-v1"}
+{"id": "j0589", "text": "Can you tell me which city is the capital of the United States?", "kind": "capital", "term": "United States", "writer": "joint-v1"}
+{"id": "j0590", "text": "What's a typical meal for a cat?", "kind": "eats", "term": "cat", "writer": "joint-v1"}
+{"id": "j0591", "text": "What is a flamingo?", "kind": "about", "thing": "animal", "term": "flamingo", "writer": "joint-v1"}
+{"id": "j0592", "text": "What is the capital of Lebanon?", "kind": "capital", "term": "Lebanon", "writer": "joint-v1"}
+{"id": "j0593", "text": "How would you describe the call of a frog?", "kind": "sound", "term": "frog", "writer": "joint-v1"}
+{"id": "j0597", "text": "What name do we give to the offspring of a rabbit?", "kind": "baby", "term": "rabbit", "writer": "joint-v1"}
+{"id": "j0598", "text": "What foods make up the diet of a shark?", "kind": "eats", "term": "shark", "writer": "joint-v1"}
+{"id": "j0600", "text": "Could you help me learn a little about Kazakhstan?", "kind": "about", "thing": "country", "term": "Kazakhstan", "writer": "joint-v1"}
+{"id": "j0601", "text": "Where in the wild do leopards make their homes?", "kind": "habitat", "term": "leopards", "writer": "joint-v1"}
+{"id": "j0602", "text": "Is there a figure for the number of people living in Luxembourg?", "kind": "population", "term": "Luxembourg", "writer": "joint-v1"}
+{"id": "j0603", "text": "In what kind of place do cheetahs live?", "kind": "habitat", "term": "cheetahs", "writer": "joint-v1"}
+{"id": "j0604", "text": "What kind of habitat do bison prefer?", "kind": "habitat", "term": "bison", "writer": "joint-v1"}
+{"id": "j0605", "text": "What should I know about Latvia?", "kind": "about", "thing": "country", "term": "Latvia", "writer": "joint-v1"}
+{"id": "j0606", "text": "What are octopuses like?", "kind": "about", "thing": "animal", "term": "octopuses", "writer": "joint-v1"}
+{"id": "j0608", "text": "What would I hear if I listened to a fox?", "kind": "sound", "term": "fox", "writer": "joint-v1"}
+{"id": "j0609", "text": "How many legs does a hedgehog have in all?", "kind": "legs", "term": "hedgehog", "writer": "joint-v1"}
+{"id": "j0610", "text": "How many inhabitants does Zimbabwe have?", "kind": "population", "term": "Zimbabwe", "writer": "joint-v1"}
+{"id": "j0611", "text": "What noise do crows make?", "kind": "sound", "term": "crows", "writer": "joint-v1"}
+{"id": "j0612", "text": "What do frogs say?", "kind": "sound", "term": "frogs", "writer": "joint-v1"}
+{"id": "j0613", "text": "What does a pig normally feed on?", "kind": "eats", "term": "pig", "writer": "joint-v1"}
+{"id": "j0614", "text": "What city is the capital of Azerbaijan?", "kind": "capital", "term": "Azerbaijan", "writer": "joint-v1"}
+{"id": "j0615", "text": "What makes sheep special?", "kind": "about", "thing": "animal", "term": "sheep", "writer": "joint-v1"}
+{"id": "j0616", "text": "For Ethiopia, which city is the capital?", "kind": "capital", "term": "Ethiopia", "writer": "joint-v1"}
+{"id": "j0618", "text": "How would you describe the call of a pig?", "kind": "sound", "term": "pig", "writer": "joint-v1"}
+{"id": "j0619", "text": "For Israel, which city is the capital?", "kind": "capital", "term": "Israel", "writer": "joint-v1"}
+{"id": "j0620", "text": "How many legs does a panda normally have?", "kind": "legs", "term": "panda", "writer": "joint-v1"}
+{"id": "j0621", "text": "What makes dogs special?", "kind": "about", "thing": "animal", "term": "dogs", "writer": "joint-v1"}
+{"id": "j0622", "text": "What do you call a baby bear?", "kind": "baby", "term": "bear", "writer": "joint-v1"}
+{"id": "j0623", "text": "How many people live in Montenegro?", "kind": "population", "term": "Montenegro", "writer": "joint-v1"}
+{"id": "j0624", "text": "What city should I mark as the capital of Tanzania on my map?", "kind": "capital", "term": "Tanzania", "writer": "joint-v1"}
+{"id": "j0626", "text": "What should I know about Sudan?", "kind": "about", "thing": "country", "term": "Sudan", "writer": "joint-v1"}
+{"id": "j0628", "text": "How many residents are there in Austria?", "kind": "population", "term": "Austria", "writer": "joint-v1"}
+{"id": "j0629", "text": "Could you give me a short overview of Switzerland?", "kind": "about", "thing": "country", "term": "Switzerland", "writer": "joint-v1"}
+{"id": "j0630", "text": "Can you introduce me to Namibia in a few words?", "kind": "about", "thing": "country", "term": "Namibia", "writer": "joint-v1"}
+{"id": "j0631", "text": "Could you look up how many inhabitants France has?", "kind": "population", "term": "France", "writer": "joint-v1"}
+{"id": "j0632", "text": "What can you tell me about Egypt?", "kind": "about", "thing": "country", "term": "Egypt", "writer": "joint-v1"}
+{"id": "j0633", "text": "What sort of place does an otter live in?", "kind": "habitat", "term": "otter", "writer": "joint-v1"}
+{"id": "j0634", "text": "Could you tell me the name of the capital city of Japan?", "kind": "capital", "term": "Japan", "writer": "joint-v1"}
+{"id": "j0635", "text": "What foods make up the diet of a snake?", "kind": "eats", "term": "snake", "writer": "joint-v1"}
+{"id": "j0636", "text": "What noise is a fox known for?", "kind": "sound", "term": "fox", "writer": "joint-v1"}
+{"id": "j0637", "text": "What noise would I hear from a goose?", "kind": "sound", "term": "goose", "writer": "joint-v1"}
+{"id": "j0638", "text": "What do leopards feed on?", "kind": "eats", "term": "leopards", "writer": "joint-v1"}
+{"id": "j0639", "text": "What do you know about South Africa?", "kind": "about", "thing": "country", "term": "South Africa", "writer": "joint-v1"}
+{"id": "j0640", "text": "What surroundings are typical for a beaver?", "kind": "habitat", "term": "beaver", "writer": "joint-v1"}
+{"id": "j0643", "text": "How many legs should I draw on a hawk?", "kind": "legs", "term": "hawk", "writer": "joint-v1"}
+{"id": "j0645", "text": "What's the population of Iraq?", "kind": "population", "term": "Iraq", "writer": "joint-v1"}
+{"id": "j0646", "text": "What's interesting about raccoons?", "kind": "about", "thing": "animal", "term": "raccoons", "writer": "joint-v1"}
+{"id": "j0647", "text": "Which city in Croatia is its capital?", "kind": "capital", "term": "Croatia", "writer": "joint-v1"}
+{"id": "j0648", "text": "Do you know the name for a young chimpanzee?", "kind": "baby", "term": "chimpanzee", "writer": "joint-v1"}
+{"id": "j0649", "text": "What is the national capital of Guyana?", "kind": "capital", "term": "Guyana", "writer": "joint-v1"}
+{"id": "j0650", "text": "How many legs are there on a whale?", "kind": "legs", "term": "whale", "writer": "joint-v1"}
+{"id": "j0651", "text": "What kind of habitat do raccoons prefer?", "kind": "habitat", "term": "raccoons", "writer": "joint-v1"}
+{"id": "j0652", "text": "How would you explain what a giraffe is?", "kind": "about", "thing": "animal", "term": "giraffe", "writer": "joint-v1"}
+{"id": "j0653", "text": "What's Ecuador best known for?", "kind": "about", "thing": "country", "term": "Ecuador", "writer": "joint-v1"}
+{"id": "j0654", "text": "If you count everyone living in Pakistan, how many people is that?", "kind": "population", "term": "Pakistan", "writer": "joint-v1"}
+{"id": "j0655", "text": "If you count everyone living in Spain, how many people is that?", "kind": "population", "term": "Spain", "writer": "joint-v1"}
+{"id": "j0656", "text": "Do you know the name for a young monkey?", "kind": "baby", "term": "monkey", "writer": "joint-v1"}
+{"id": "j0657", "text": "What are some interesting facts about Iceland?", "kind": "about", "thing": "country", "term": "Iceland", "writer": "joint-v1"}
+{"id": "j0658", "text": "What city is the capital of Senegal?", "kind": "capital", "term": "Senegal", "writer": "joint-v1"}
+{"id": "j0660", "text": "What is the natural habitat of a chicken?", "kind": "habitat", "term": "chicken", "writer": "joint-v1"}
+{"id": "j0661", "text": "What are young parrots called?", "kind": "baby", "term": "parrots", "writer": "joint-v1"}
+{"id": "j0662", "text": "What's a typical meal for a lion?", "kind": "eats", "term": "lion", "writer": "joint-v1"}
+{"id": "j0663", "text": "Is there a special name for a baby gorilla?", "kind": "baby", "term": "gorilla", "writer": "joint-v1"}
+{"id": "j0664", "text": "Where would I find an eagle in the wild?", "kind": "habitat", "term": "eagle", "writer": "joint-v1"}
+{"id": "j0665", "text": "What's the total population of Brazil?", "kind": "population", "term": "Brazil", "writer": "joint-v1"}
+{"id": "j0666", "text": "Could you look up how many inhabitants the United States has?", "kind": "population", "term": "United States", "writer": "joint-v1"}
+{"id": "j0667", "text": "How many people reside in Saudi Arabia?", "kind": "population", "term": "Saudi Arabia", "writer": "joint-v1"}
+{"id": "j0669", "text": "Do you know the name for a young jaguar?", "kind": "baby", "term": "jaguar", "writer": "joint-v1"}
+{"id": "j0671", "text": "Can you name the capital of Haiti?", "kind": "capital", "term": "Haiti", "writer": "joint-v1"}
+{"id": "j0672", "text": "Which city would I label as the capital of Kenya?", "kind": "capital", "term": "Kenya", "writer": "joint-v1"}
+{"id": "j0673", "text": "What's the capital of Ecuador called?", "kind": "capital", "term": "Ecuador", "writer": "joint-v1"}
+{"id": "j0675", "text": "What do we call the young of a bee?", "kind": "baby", "term": "bee", "writer": "joint-v1"}
+{"id": "j0676", "text": "What do robins usually eat?", "kind": "eats", "term": "robins", "writer": "joint-v1"}
+{"id": "j0677", "text": "What's the total population of Costa Rica?", "kind": "population", "term": "Costa Rica", "writer": "joint-v1"}
+{"id": "j0678", "text": "Could you help me learn a little about Portugal?", "kind": "about", "thing": "country", "term": "Portugal", "writer": "joint-v1"}
+{"id": "j0679", "text": "Where would I find a wolf in the wild?", "kind": "habitat", "term": "wolf", "writer": "joint-v1"}
+{"id": "j0680", "text": "Which foods do buffalo eat most often?", "kind": "eats", "term": "buffalo", "writer": "joint-v1"}
+{"id": "j0681", "text": "Which city serves as the capital of Belize?", "kind": "capital", "term": "Belize", "writer": "joint-v1"}
+{"id": "j0682", "text": "How many legs does a bear have?", "kind": "legs", "term": "bear", "writer": "joint-v1"}
+{"id": "j0683", "text": "Could you tell me the name of the capital city of Paraguay?", "kind": "capital", "term": "Paraguay", "writer": "joint-v1"}
+{"id": "j0684", "text": "What sorts of things do turtles eat?", "kind": "eats", "term": "turtles", "writer": "joint-v1"}
+{"id": "j0686", "text": "What would a hamster eat for dinner?", "kind": "eats", "term": "hamster", "writer": "joint-v1"}
+{"id": "j0687", "text": "What city should I mark as the capital of Morocco on my map?", "kind": "capital", "term": "Morocco", "writer": "joint-v1"}
+{"id": "j0688", "text": "Where are leopards normally found?", "kind": "habitat", "term": "leopards", "writer": "joint-v1"}
+{"id": "j0689", "text": "What makes penguins special?", "kind": "about", "thing": "animal", "term": "penguins", "writer": "joint-v1"}
+{"id": "j0691", "text": "What city is the capital of Panama?", "kind": "capital", "term": "Panama", "writer": "joint-v1"}
+{"id": "j0692", "text": "Do you know how many people live in Senegal?", "kind": "population", "term": "Senegal", "writer": "joint-v1"}
+{"id": "j0694", "text": "If a hawk has a baby, what do you call it?", "kind": "baby", "term": "hawk", "writer": "joint-v1"}
+{"id": "j0695", "text": "Do you know how many legs horses have?", "kind": "legs", "term": "horses", "writer": "joint-v1"}
+{"id": "j0697", "text": "What city is the capital of the Netherlands?", "kind": "capital", "term": "Netherlands", "writer": "joint-v1"}
+{"id": "j0698", "text": "Could you look up how many inhabitants Finland has?", "kind": "population", "term": "Finland", "writer": "joint-v1"}
+{"id": "j0699", "text": "If a pigeon has a baby, what do you call it?", "kind": "baby", "term": "pigeon", "writer": "joint-v1"}
+{"id": "j0701", "text": "Do you know how many legs crocodiles have?", "kind": "legs", "term": "crocodiles", "writer": "joint-v1"}
+{"id": "j0702", "text": "What kind of environment do giraffes live in?", "kind": "habitat", "term": "giraffes", "writer": "joint-v1"}
+{"id": "j0703", "text": "How many residents are there in Armenia?", "kind": "population", "term": "Armenia", "writer": "joint-v1"}
+{"id": "j0705", "text": "Can you give me a population estimate for Mali?", "kind": "population", "term": "Mali", "writer": "joint-v1"}
+{"id": "j0706", "text": "Where in the wild do elephants make their homes?", "kind": "habitat", "term": "elephants", "writer": "joint-v1"}
+{"id": "j0707", "text": "What does a hawk sound like?", "kind": "sound", "term": "hawk", "writer": "joint-v1"}
+{"id": "j0708", "text": "Could you tell me what a baby peacock is called?", "kind": "baby", "term": "peacock", "writer": "joint-v1"}
+{"id": "j0709", "text": "What's the capital city of Angola?", "kind": "capital", "term": "Angola", "writer": "joint-v1"}
+{"id": "j0710", "text": "Can you introduce me to Zambia in a few words?", "kind": "about", "thing": "country", "term": "Zambia", "writer": "joint-v1"}
+{"id": "j0711", "text": "For Spain, which city is the capital?", "kind": "capital", "term": "Spain", "writer": "joint-v1"}
+{"id": "j0712", "text": "What's the usual sound made by a bear?", "kind": "sound", "term": "bear", "writer": "joint-v1"}
+{"id": "j0714", "text": "Do you know how many people live in Algeria?", "kind": "population", "term": "Algeria", "writer": "joint-v1"}
+{"id": "j0715", "text": "Do you know how many people live in Venezuela?", "kind": "population", "term": "Venezuela", "writer": "joint-v1"}
+{"id": "j0716", "text": "How would you describe the diet of a lobster?", "kind": "eats", "term": "lobster", "writer": "joint-v1"}
+{"id": "j0717", "text": "Could you tell me the population of Liberia?", "kind": "population", "term": "Liberia", "writer": "joint-v1"}
+{"id": "j0718", "text": "How many inhabitants does Mozambique have?", "kind": "population", "term": "Mozambique", "writer": "joint-v1"}
+{"id": "j0719", "text": "Do you know the capital of Spain?", "kind": "capital", "term": "Spain", "writer": "joint-v1"}
+{"id": "j0720", "text": "What would I hear if I listened to a lion?", "kind": "sound", "term": "lion", "writer": "joint-v1"}
+{"id": "j0722", "text": "What's the capital of Sweden called?", "kind": "capital", "term": "Sweden", "writer": "joint-v1"}
+{"id": "j0723", "text": "Where in the wild do seals make their homes?", "kind": "habitat", "term": "seals", "writer": "joint-v1"}
+{"id": "j0724", "text": "What city should I mark as the capital of Namibia on my map?", "kind": "capital", "term": "Namibia", "writer": "joint-v1"}
+{"id": "j0725", "text": "Which city is the capital of Austria?", "kind": "capital", "term": "Austria", "writer": "joint-v1"}
+{"id": "j0726", "text": "What is the population size of Albania?", "kind": "population", "term": "Albania", "writer": "joint-v1"}
+{"id": "j0727", "text": "How many residents are there in Niger?", "kind": "population", "term": "Niger", "writer": "joint-v1"}
+{"id": "j0728", "text": "What is the main food of a polar bear?", "kind": "eats", "term": "polar bear", "writer": "joint-v1"}
+{"id": "j0729", "text": "Can you tell me what sound whales make?", "kind": "sound", "term": "whales", "writer": "joint-v1"}
+{"id": "j0730", "text": "How big is Uruguay in terms of population?", "kind": "population", "term": "Uruguay", "writer": "joint-v1"}
+{"id": "j0731", "text": "What is the capital of Rwanda?", "kind": "capital", "term": "Rwanda", "writer": "joint-v1"}
+{"id": "j0732", "text": "About how many people call Nicaragua home?", "kind": "population", "term": "Nicaragua", "writer": "joint-v1"}
+{"id": "j0734", "text": "What's the total population of El Salvador?", "kind": "population", "term": "El Salvador", "writer": "joint-v1"}
+{"id": "j0735", "text": "Can you help me remember the capital of Bulgaria?", "kind": "capital", "term": "Bulgaria", "writer": "joint-v1"}
+{"id": "j0736", "text": "What is the capital city I should learn for Chile?", "kind": "capital", "term": "Chile", "writer": "joint-v1"}
+{"id": "j0737", "text": "How do you refer to a newborn polar bear?", "kind": "baby", "term": "polar bear", "writer": "joint-v1"}
+{"id": "j0738", "text": "Where might I see a cat in nature?", "kind": "habitat", "term": "cat", "writer": "joint-v1"}
+{"id": "j0739", "text": "How large is the population of Peru?", "kind": "population", "term": "Peru", "writer": "joint-v1"}
+{"id": "j0740", "text": "Can you share a few facts about Guinea for my project?", "kind": "about", "thing": "country", "term": "Guinea", "writer": "joint-v1"}
+{"id": "j0741", "text": "What noise would I hear from a peacock?", "kind": "sound", "term": "peacock", "writer": "joint-v1"}
+{"id": "j0742", "text": "Could you share a few facts about llamas?", "kind": "about", "thing": "animal", "term": "llamas", "writer": "joint-v1"}
+{"id": "j0743", "text": "Is there a special name for a baby falcon?", "kind": "baby", "term": "falcon", "writer": "joint-v1"}
+{"id": "j0744", "text": "How many legs would you count on a lizard?", "kind": "legs", "term": "lizard", "writer": "joint-v1"}
+{"id": "j0745", "text": "What is the population size of Singapore?", "kind": "population", "term": "Singapore", "writer": "joint-v1"}
+{"id": "j0746", "text": "Where are grasshoppers normally found?", "kind": "habitat", "term": "grasshoppers", "writer": "joint-v1"}
+{"id": "j0747", "text": "Which city is the capital of Portugal?", "kind": "capital", "term": "Portugal", "writer": "joint-v1"}
+{"id": "j0748", "text": "How many legs are there on a beaver?", "kind": "legs", "term": "beaver", "writer": "joint-v1"}
+{"id": "j0749", "text": "What is a young donkey called?", "kind": "baby", "term": "donkey", "writer": "joint-v1"}
+{"id": "j0751", "text": "What noise do eagles make?", "kind": "sound", "term": "eagles", "writer": "joint-v1"}
+{"id": "j0752", "text": "How many people does Germany have?", "kind": "population", "term": "Germany", "writer": "joint-v1"}
+{"id": "j0753", "text": "Can you introduce me to Argentina in a few words?", "kind": "about", "thing": "country", "term": "Argentina", "writer": "joint-v1"}
+{"id": "j0754", "text": "What should I know about Spain?", "kind": "about", "thing": "country", "term": "Spain", "writer": "joint-v1"}
+{"id": "j0755", "text": "What city is the capital of Nicaragua?", "kind": "capital", "term": "Nicaragua", "writer": "joint-v1"}
+{"id": "j0756", "text": "How many residents are there in Uganda?", "kind": "population", "term": "Uganda", "writer": "joint-v1"}
+{"id": "j0757", "text": "Roughly how many people are there in Colombia?", "kind": "population", "term": "Colombia", "writer": "joint-v1"}
+{"id": "j0758", "text": "Where do snakes make their homes?", "kind": "habitat", "term": "snakes", "writer": "joint-v1"}
+{"id": "j0759", "text": "What do people call baby frogs?", "kind": "baby", "term": "frogs", "writer": "joint-v1"}
+{"id": "j0761", "text": "What do you know about ostriches?", "kind": "about", "thing": "animal", "term": "ostriches", "writer": "joint-v1"}
+{"id": "j0762", "text": "Could I get a quick summary of Colombia?", "kind": "about", "thing": "country", "term": "Colombia", "writer": "joint-v1"}
+{"id": "j0763", "text": "Could you tell me the population of Bangladesh?", "kind": "population", "term": "Bangladesh", "writer": "joint-v1"}
+{"id": "j0764", "text": "Can you tell me which city is the capital of Niger?", "kind": "capital", "term": "Niger", "writer": "joint-v1"}
+{"id": "j0765", "text": "Can you give me a population estimate for Bhutan?", "kind": "population", "term": "Bhutan", "writer": "joint-v1"}
+{"id": "j0766", "text": "What sound should I make if I'm pretending to be a peacock?", "kind": "sound", "term": "peacock", "writer": "joint-v1"}
+{"id": "j0767", "text": "How does a sheep sound?", "kind": "sound", "term": "sheep", "writer": "joint-v1"}
+{"id": "j0768", "text": "How many legs does a dolphin have in all?", "kind": "legs", "term": "dolphin", "writer": "joint-v1"}
+{"id": "j0769", "text": "What surroundings are typical for a fox?", "kind": "habitat", "term": "fox", "writer": "joint-v1"}
+{"id": "j0770", "text": "Could you tell me the number of legs a moose has?", "kind": "legs", "term": "moose", "writer": "joint-v1"}
+{"id": "j0771", "text": "Can you tell me how many legs a monkey has?", "kind": "legs", "term": "monkey", "writer": "joint-v1"}
+{"id": "j0772", "text": "What sort of place does a koala live in?", "kind": "habitat", "term": "koala", "writer": "joint-v1"}
+{"id": "j0773", "text": "What is the capital of Switzerland?", "kind": "capital", "term": "Switzerland", "writer": "joint-v1"}
+{"id": "j0774", "text": "How do you refer to a newborn flamingo?", "kind": "baby", "term": "flamingo", "writer": "joint-v1"}
+{"id": "j0775", "text": "What do you call a baby dolphin?", "kind": "baby", "term": "dolphin", "writer": "joint-v1"}
+{"id": "j0777", "text": "How many people reside in Montenegro?", "kind": "population", "term": "Montenegro", "writer": "joint-v1"}
+{"id": "j0778", "text": "What population figure should I use for Pakistan?", "kind": "population", "term": "Pakistan", "writer": "joint-v1"}
+{"id": "j0779", "text": "Could you tell me the number of legs an otter has?", "kind": "legs", "term": "otter", "writer": "joint-v1"}
+{"id": "j0780", "text": "Could you share a few facts about robins?", "kind": "about", "thing": "animal", "term": "robins", "writer": "joint-v1"}
+{"id": "j0782", "text": "About how many people call the United Arab Emirates home?", "kind": "population", "term": "United Arab Emirates", "writer": "joint-v1"}
+{"id": "j0783", "text": "How would you describe a beetle to a child?", "kind": "about", "thing": "animal", "term": "beetle", "writer": "joint-v1"}
+{"id": "j0784", "text": "If a crab has a baby, what do you call it?", "kind": "baby", "term": "crab", "writer": "joint-v1"}
+{"id": "j0785", "text": "How would you explain what a bear is?", "kind": "about", "thing": "animal", "term": "bear", "writer": "joint-v1"}
+{"id": "j0786", "text": "How would you describe South Korea?", "kind": "about", "thing": "country", "term": "South Korea", "writer": "joint-v1"}
+{"id": "j0787", "text": "Could you tell me the population of Belgium?", "kind": "population", "term": "Belgium", "writer": "joint-v1"}
+{"id": "j0788", "text": "What population figure should I use for Romania?", "kind": "population", "term": "Romania", "writer": "joint-v1"}
+{"id": "j0789", "text": "What do you know about ravens?", "kind": "about", "thing": "animal", "term": "ravens", "writer": "joint-v1"}
+{"id": "j0791", "text": "What is the capital of Brazil?", "kind": "capital", "term": "Brazil", "writer": "joint-v1"}
+{"id": "j0792", "text": "What noise is an owl known for?", "kind": "sound", "term": "owl", "writer": "joint-v1"}
+{"id": "j0793", "text": "Can you tell me what sound crows make?", "kind": "sound", "term": "crows", "writer": "joint-v1"}
+{"id": "j0794", "text": "What sound should I make if I'm pretending to be a hyena?", "kind": "sound", "term": "hyena", "writer": "joint-v1"}
+{"id": "j0795", "text": "Which city in Kazakhstan is its capital?", "kind": "capital", "term": "Kazakhstan", "writer": "joint-v1"}
+{"id": "j0796", "text": "Which city is the capital of Ghana?", "kind": "capital", "term": "Ghana", "writer": "joint-v1"}
+{"id": "j0797", "text": "What is the usual leg count for a cheetah?", "kind": "legs", "term": "cheetah", "writer": "joint-v1"}
+{"id": "j0798", "text": "What is the capital of Japan?", "kind": "capital", "term": "Japan", "writer": "joint-v1"}
+{"id": "j0799", "text": "Could you tell me what a baby swan is called?", "kind": "baby", "term": "swan", "writer": "joint-v1"}
+{"id": "j0800", "text": "Could you tell me the number of legs a penguin has?", "kind": "legs", "term": "penguin", "writer": "joint-v1"}
+{"id": "j0801", "text": "What does an elephant sound like?", "kind": "sound", "term": "elephant", "writer": "joint-v1"}
+{"id": "j0802", "text": "What should I know about Vietnam?", "kind": "about", "thing": "country", "term": "Vietnam", "writer": "joint-v1"}
+{"id": "j0803", "text": "What is the capital city I should learn for Somalia?", "kind": "capital", "term": "Somalia", "writer": "joint-v1"}
+{"id": "j0804", "text": "Could you remind me what the capital of Switzerland is?", "kind": "capital", "term": "Switzerland", "writer": "joint-v1"}
+{"id": "j0805", "text": "Where might I see a mouse in nature?", "kind": "habitat", "term": "mouse", "writer": "joint-v1"}
+{"id": "j0806", "text": "What sound does a bear make?", "kind": "sound", "term": "bear", "writer": "joint-v1"}
+{"id": "j0807", "text": "Which city serves as the capital of Colombia?", "kind": "capital", "term": "Colombia", "writer": "joint-v1"}
+{"id": "j0808", "text": "What is the main food of a dog?", "kind": "eats", "term": "dog", "writer": "joint-v1"}
+{"id": "j0809", "text": "How many legs does a bee have in all?", "kind": "legs", "term": "bee", "writer": "joint-v1"}
+{"id": "j0810", "text": "What city is the capital of Sweden?", "kind": "capital", "term": "Sweden", "writer": "joint-v1"}
+{"id": "j0812", "text": "How many legs does a beetle have?", "kind": "legs", "term": "beetle", "writer": "joint-v1"}
+{"id": "j0815", "text": "What can you tell me about Liberia?", "kind": "about", "thing": "country", "term": "Liberia", "writer": "joint-v1"}
+{"id": "j0816", "text": "Where do swans usually live?", "kind": "habitat", "term": "swans", "writer": "joint-v1"}
+{"id": "j0817", "text": "How would you describe the call of a penguin?", "kind": "sound", "term": "penguin", "writer": "joint-v1"}
+{"id": "j0818", "text": "What is the national capital of Cyprus?", "kind": "capital", "term": "Cyprus", "writer": "joint-v1"}
+{"id": "j0819", "text": "How many legs do foxes have?", "kind": "legs", "term": "foxes", "writer": "joint-v1"}
+{"id": "j0820", "text": "Which city is the capital of El Salvador?", "kind": "capital", "term": "El Salvador", "writer": "joint-v1"}
+{"id": "j0821", "text": "What's Bolivia best known for?", "kind": "about", "thing": "country", "term": "Bolivia", "writer": "joint-v1"}
+{"id": "j0822", "text": "What should I know about lizards?", "kind": "about", "thing": "animal", "term": "lizards", "writer": "joint-v1"}
+{"id": "j0823", "text": "What's the capital city of Uruguay?", "kind": "capital", "term": "Uruguay", "writer": "joint-v1"}
+{"id": "j0824", "text": "What is the population size of Jamaica?", "kind": "population", "term": "Jamaica", "writer": "joint-v1"}
+{"id": "j0825", "text": "Could you tell me the name of the capital city of Madagascar?", "kind": "capital", "term": "Madagascar", "writer": "joint-v1"}
+{"id": "j0826", "text": "Where are crabs normally found?", "kind": "habitat", "term": "crabs", "writer": "joint-v1"}
+{"id": "j0827", "text": "What are young koalas called?", "kind": "baby", "term": "koalas", "writer": "joint-v1"}
+{"id": "j0828", "text": "Can you describe the habitat of a raven?", "kind": "habitat", "term": "raven", "writer": "joint-v1"}
+{"id": "j0829", "text": "Roughly how many people are there in Bhutan?", "kind": "population", "term": "Bhutan", "writer": "joint-v1"}
+{"id": "j0830", "text": "How many legs should I draw on a squirrel?", "kind": "legs", "term": "squirrel", "writer": "joint-v1"}
+{"id": "j0831", "text": "How many legs would you count on a rhinoceros?", "kind": "legs", "term": "rhinoceros", "writer": "joint-v1"}
+{"id": "j0832", "text": "What kind of environment do penguins live in?", "kind": "habitat", "term": "penguins", "writer": "joint-v1"}
+{"id": "j0833", "text": "Can you tell me how many legs a wolf has?", "kind": "legs", "term": "wolf", "writer": "joint-v1"}
+{"id": "j0834", "text": "What's the capital of Iceland again?", "kind": "capital", "term": "Iceland", "writer": "joint-v1"}
+{"id": "j0835", "text": "What do you call a baby camel?", "kind": "baby", "term": "camel", "writer": "joint-v1"}
+{"id": "j0836", "text": "What do you call a baby moose?", "kind": "baby", "term": "moose", "writer": "joint-v1"}
+{"id": "j0837", "text": "Which city would I label as the capital of Canada?", "kind": "capital", "term": "Canada", "writer": "joint-v1"}
+{"id": "j0838", "text": "Could you give me a short overview of Jordan?", "kind": "about", "thing": "country", "term": "Jordan", "writer": "joint-v1"}
+{"id": "j0839", "text": "If I draw a tortoise, how many legs should I give it?", "kind": "legs", "term": "tortoise", "writer": "joint-v1"}
+{"id": "j0840", "text": "What's the total population of Cameroon?", "kind": "population", "term": "Cameroon", "writer": "joint-v1"}
+{"id": "j0841", "text": "What would I hear if I listened to a bee?", "kind": "sound", "term": "bee", "writer": "joint-v1"}
+{"id": "j0842", "text": "What is the national capital of Algeria?", "kind": "capital", "term": "Algeria", "writer": "joint-v1"}
+{"id": "j0843", "text": "What is the approximate population of Kenya?", "kind": "population", "term": "Kenya", "writer": "joint-v1"}
+{"id": "j0844", "text": "Can you name the capital of Hungary?", "kind": "capital", "term": "Hungary", "writer": "joint-v1"}
+{"id": "j0845", "text": "What do we call the young of a cheetah?", "kind": "baby", "term": "cheetah", "writer": "joint-v1"}
+{"id": "j0846", "text": "How many legs does a zebra normally have?", "kind": "legs", "term": "zebra", "writer": "joint-v1"}
+{"id": "j0847", "text": "If I draw a kangaroo, how many legs should I give it?", "kind": "legs", "term": "kangaroo", "writer": "joint-v1"}
+{"id": "j0851", "text": "What noise is a whale known for?", "kind": "sound", "term": "whale", "writer": "joint-v1"}
+{"id": "j0852", "text": "Which foods do raccoons eat most often?", "kind": "eats", "term": "raccoons", "writer": "joint-v1"}
+{"id": "j0854", "text": "Where does a parrot live?", "kind": "habitat", "term": "parrot", "writer": "joint-v1"}
+{"id": "j0855", "text": "What is the capital city I should learn for Guatemala?", "kind": "capital", "term": "Guatemala", "writer": "joint-v1"}
+{"id": "j0856", "text": "Could you remind me what the capital of El Salvador is?", "kind": "capital", "term": "El Salvador", "writer": "joint-v1"}
+{"id": "j0857", "text": "What is the word for a newborn penguin?", "kind": "baby", "term": "penguin", "writer": "joint-v1"}
+{"id": "j0858", "text": "What is the approximate population of Iceland?", "kind": "population", "term": "Iceland", "writer": "joint-v1"}
+{"id": "j0859", "text": "What's the name of the capital of Nigeria?", "kind": "capital", "term": "Nigeria", "writer": "joint-v1"}
+{"id": "j0860", "text": "Do you know the capital of Poland?", "kind": "capital", "term": "Poland", "writer": "joint-v1"}
+{"id": "j0861", "text": "What is the national capital of Mozambique?", "kind": "capital", "term": "Mozambique", "writer": "joint-v1"}
+{"id": "j0862", "text": "Can you tell me what crocodiles eat?", "kind": "eats", "term": "crocodiles", "writer": "joint-v1"}
+{"id": "j0863", "text": "What's interesting about alpacas?", "kind": "about", "thing": "animal", "term": "alpacas", "writer": "joint-v1"}
+{"id": "j0864", "text": "What's the proper term for a young butterfly?", "kind": "baby", "term": "butterfly", "writer": "joint-v1"}
+{"id": "j0865", "text": "What is the usual leg count for a hyena?", "kind": "legs", "term": "hyena", "writer": "joint-v1"}
+{"id": "j0866", "text": "How large is the population of the Netherlands?", "kind": "population", "term": "Netherlands", "writer": "joint-v1"}
+{"id": "j0868", "text": "How would you describe a butterfly to a child?", "kind": "about", "thing": "animal", "term": "butterfly", "writer": "joint-v1"}
+{"id": "j0869", "text": "What's in the diet of a llama?", "kind": "eats", "term": "llama", "writer": "joint-v1"}
+{"id": "j0870", "text": "How big is Armenia in terms of population?", "kind": "population", "term": "Armenia", "writer": "joint-v1"}
+{"id": "j0871", "text": "What do rabbits feed on?", "kind": "eats", "term": "rabbits", "writer": "joint-v1"}
+{"id": "j0872", "text": "How many residents are there in Belize?", "kind": "population", "term": "Belize", "writer": "joint-v1"}
+{"id": "j0873", "text": "If you count everyone living in China, how many people is that?", "kind": "population", "term": "China", "writer": "joint-v1"}
+{"id": "j0874", "text": "What do people call baby chickens?", "kind": "baby", "term": "chickens", "writer": "joint-v1"}
+{"id": "j0875", "text": "What is the usual diet of a tortoise?", "kind": "eats", "term": "tortoise", "writer": "joint-v1"}
+{"id": "j0876", "text": "What makes hamsters special?", "kind": "about", "thing": "animal", "term": "hamsters", "writer": "joint-v1"}
+{"id": "j0878", "text": "What is a young snake called?", "kind": "baby", "term": "snake", "writer": "joint-v1"}
+{"id": "j0879", "text": "Could you help me learn a little about Belize?", "kind": "about", "thing": "country", "term": "Belize", "writer": "joint-v1"}
+{"id": "j0881", "text": "What surroundings are typical for a crow?", "kind": "habitat", "term": "crow", "writer": "joint-v1"}
+{"id": "j0882", "text": "What's the population of Lebanon?", "kind": "population", "term": "Lebanon", "writer": "joint-v1"}
+{"id": "j0883", "text": "Is there a figure for the number of people living in South Africa?", "kind": "population", "term": "South Africa", "writer": "joint-v1"}
+{"id": "j0884", "text": "Where would I find a llama in the wild?", "kind": "habitat", "term": "llama", "writer": "joint-v1"}
+{"id": "j0885", "text": "What's Greece best known for?", "kind": "about", "thing": "country", "term": "Greece", "writer": "joint-v1"}
+{"id": "j0886", "text": "How many inhabitants does Cuba have?", "kind": "population", "term": "Cuba", "writer": "joint-v1"}
+{"id": "j0887", "text": "How many legs does an elephant have?", "kind": "legs", "term": "elephant", "writer": "joint-v1"}
+{"id": "j0889", "text": "What is the natural habitat of a bat?", "kind": "habitat", "term": "bat", "writer": "joint-v1"}
+{"id": "j0890", "text": "Can you give me a population estimate for Malaysia?", "kind": "population", "term": "Malaysia", "writer": "joint-v1"}
+{"id": "j0891", "text": "What noise is a dog known for?", "kind": "sound", "term": "dog", "writer": "joint-v1"}
+{"id": "j0892", "text": "What sound should I make if I'm pretending to be a sparrow?", "kind": "sound", "term": "sparrow", "writer": "joint-v1"}
+{"id": "j0893", "text": "What is the national capital of South Korea?", "kind": "capital", "term": "South Korea", "writer": "joint-v1"}
+{"id": "j0895", "text": "What should I know about polar bears?", "kind": "about", "thing": "animal", "term": "polar bears", "writer": "joint-v1"}
+{"id": "j0896", "text": "Roughly how many people are there in Germany?", "kind": "population", "term": "Germany", "writer": "joint-v1"}
+{"id": "j0897", "text": "What is the usual leg count for a polar bear?", "kind": "legs", "term": "polar bear", "writer": "joint-v1"}
+{"id": "j0898", "text": "Do you know the capital of Oman?", "kind": "capital", "term": "Oman", "writer": "joint-v1"}
+{"id": "j0899", "text": "How many people reside in Namibia?", "kind": "population", "term": "Namibia", "writer": "joint-v1"}
+{"id": "j0900", "text": "How many people live in Finland?", "kind": "population", "term": "Finland", "writer": "joint-v1"}
+{"id": "j0901", "text": "If I draw a penguin, how many legs should I give it?", "kind": "legs", "term": "penguin", "writer": "joint-v1"}
+{"id": "j0903", "text": "What are hedgehogs like?", "kind": "about", "thing": "animal", "term": "hedgehogs", "writer": "joint-v1"}
+{"id": "j0906", "text": "Where might I see a spider in nature?", "kind": "habitat", "term": "spider", "writer": "joint-v1"}
+{"id": "j0907", "text": "What city is the capital of North Macedonia?", "kind": "capital", "term": "North Macedonia", "writer": "joint-v1"}
+{"id": "j0909", "text": "What's the usual sound made by a cat?", "kind": "sound", "term": "cat", "writer": "joint-v1"}
+{"id": "j0911", "text": "What's the capital city of Denmark?", "kind": "capital", "term": "Denmark", "writer": "joint-v1"}
+{"id": "j0912", "text": "What sound should I make if I'm pretending to be a penguin?", "kind": "sound", "term": "penguin", "writer": "joint-v1"}
+{"id": "j0913", "text": "Where does a flamingo live?", "kind": "habitat", "term": "flamingo", "writer": "joint-v1"}
+{"id": "j0914", "text": "Could you tell me the name of the capital city of Mozambique?", "kind": "capital", "term": "Mozambique", "writer": "joint-v1"}
+{"id": "j0915", "text": "What do moose feed on?", "kind": "eats", "term": "moose", "writer": "joint-v1"}
+{"id": "j0916", "text": "How many legs do rats have?", "kind": "legs", "term": "rats", "writer": "joint-v1"}
+{"id": "j0917", "text": "Which city would I label as the capital of Montenegro?", "kind": "capital", "term": "Montenegro", "writer": "joint-v1"}
+{"id": "j0918", "text": "What does a butterfly eat?", "kind": "eats", "term": "butterfly", "writer": "joint-v1"}
+{"id": "j0919", "text": "What is the natural habitat of a rabbit?", "kind": "habitat", "term": "rabbit", "writer": "joint-v1"}
+{"id": "j0921", "text": "How many legs are there on a snake?", "kind": "legs", "term": "snake", "writer": "joint-v1"}
+{"id": "j0922", "text": "What's the usual sound made by a monkey?", "kind": "sound", "term": "monkey", "writer": "joint-v1"}
+{"id": "j0923", "text": "What do you call the noise a pigeon makes?", "kind": "sound", "term": "pigeon", "writer": "joint-v1"}
+{"id": "j0924", "text": "What habitat would I expect to find a duck in?", "kind": "habitat", "term": "duck", "writer": "joint-v1"}
+{"id": "j0925", "text": "What does a zebra sound like?", "kind": "sound", "term": "zebra", "writer": "joint-v1"}
+{"id": "j0926", "text": "What is the capital city I should learn for New Zealand?", "kind": "capital", "term": "New Zealand", "writer": "joint-v1"}
+{"id": "j0927", "text": "What's the population of Chile?", "kind": "population", "term": "Chile", "writer": "joint-v1"}
+{"id": "j0928", "text": "Where in the wild do mice make their homes?", "kind": "habitat", "term": "mice", "writer": "joint-v1"}
+{"id": "j0929", "text": "How many legs does a crab normally have?", "kind": "legs", "term": "crab", "writer": "joint-v1"}
+{"id": "j0930", "text": "How large is the population of Slovakia?", "kind": "population", "term": "Slovakia", "writer": "joint-v1"}
+{"id": "j0931", "text": "How many legs do spiders have?", "kind": "legs", "term": "spiders", "writer": "joint-v1"}
+{"id": "j0932", "text": "What do you call the noise a snake makes?", "kind": "sound", "term": "snake", "writer": "joint-v1"}
+{"id": "j0933", "text": "What would a giraffe eat for dinner?", "kind": "eats", "term": "giraffe", "writer": "joint-v1"}
+{"id": "j0934", "text": "How would you describe a rabbit to a child?", "kind": "about", "thing": "animal", "term": "rabbit", "writer": "joint-v1"}
+{"id": "j0935", "text": "What do monkeys say?", "kind": "sound", "term": "monkeys", "writer": "joint-v1"}
+{"id": "j0936", "text": "Which city in the United Kingdom is its capital?", "kind": "capital", "term": "United Kingdom", "writer": "joint-v1"}
+{"id": "j0937", "text": "What does a chicken eat?", "kind": "eats", "term": "chicken", "writer": "joint-v1"}
+{"id": "j0938", "text": "What is the word for a newborn tiger?", "kind": "baby", "term": "tiger", "writer": "joint-v1"}
+{"id": "j0939", "text": "Can you name the capital of Albania?", "kind": "capital", "term": "Albania", "writer": "joint-v1"}
+{"id": "j0940", "text": "What's the number of legs on a zebra?", "kind": "legs", "term": "zebra", "writer": "joint-v1"}
+{"id": "j0941", "text": "Could you share a few facts about cows?", "kind": "about", "thing": "animal", "term": "cows", "writer": "joint-v1"}
+{"id": "j0942", "text": "What can you tell me about foxes?", "kind": "about", "thing": "animal", "term": "foxes", "writer": "joint-v1"}
+{"id": "j0943", "text": "What sorts of things do raccoons eat?", "kind": "eats", "term": "raccoons", "writer": "joint-v1"}
+{"id": "j0944", "text": "What surroundings are typical for an ant?", "kind": "habitat", "term": "ant", "writer": "joint-v1"}
+{"id": "j0945", "text": "What is the word for a newborn pig?", "kind": "baby", "term": "pig", "writer": "joint-v1"}
+{"id": "j0946", "text": "What does a wolf normally feed on?", "kind": "eats", "term": "wolf", "writer": "joint-v1"}
+{"id": "j0949", "text": "What is the word for a newborn deer?", "kind": "baby", "term": "deer", "writer": "joint-v1"}
+{"id": "j0951", "text": "How many legs does a raven have in all?", "kind": "legs", "term": "raven", "writer": "joint-v1"}
+{"id": "j0952", "text": "How many people does Zimbabwe have?", "kind": "population", "term": "Zimbabwe", "writer": "joint-v1"}
+{"id": "j0954", "text": "Where do moose make their homes?", "kind": "habitat", "term": "moose", "writer": "joint-v1"}
+{"id": "j0955", "text": "For Pakistan, which city is the capital?", "kind": "capital", "term": "Pakistan", "writer": "joint-v1"}
+{"id": "j0956", "text": "What's a typical meal for a jaguar?", "kind": "eats", "term": "jaguar", "writer": "joint-v1"}
+{"id": "j0957", "text": "How would you describe Sri Lanka?", "kind": "about", "thing": "country", "term": "Sri Lanka", "writer": "joint-v1"}
+{"id": "j0959", "text": "What is Saudi Arabia like?", "kind": "about", "thing": "country", "term": "Saudi Arabia", "writer": "joint-v1"}
+{"id": "j0960", "text": "How many legs do buffalo have?", "kind": "legs", "term": "buffalo", "writer": "joint-v1"}
+{"id": "j0961", "text": "How many legs should I draw on a goat?", "kind": "legs", "term": "goat", "writer": "joint-v1"}
+{"id": "j0962", "text": "What's the population of Vietnam?", "kind": "population", "term": "Vietnam", "writer": "joint-v1"}
+{"id": "j0963", "text": "In what kind of place do falcons live?", "kind": "habitat", "term": "falcons", "writer": "joint-v1"}
+{"id": "j0964", "text": "What is the capital city I should learn for Bulgaria?", "kind": "capital", "term": "Bulgaria", "writer": "joint-v1"}
+{"id": "j0966", "text": "How many legs would you count on a buffalo?", "kind": "legs", "term": "buffalo", "writer": "joint-v1"}
+{"id": "j0967", "text": "How many legs does a squirrel normally have?", "kind": "legs", "term": "squirrel", "writer": "joint-v1"}
+{"id": "j0968", "text": "Could you remind me what the capital of Slovenia is?", "kind": "capital", "term": "Slovenia", "writer": "joint-v1"}
+{"id": "j0969", "text": "Can you give me a short description of a crab?", "kind": "about", "thing": "animal", "term": "crab", "writer": "joint-v1"}
+{"id": "j0970", "text": "What's the proper term for a young bison?", "kind": "baby", "term": "bison", "writer": "joint-v1"}
+{"id": "j0971", "text": "What sound should I make if I'm pretending to be a chicken?", "kind": "sound", "term": "chicken", "writer": "joint-v1"}
+{"id": "j0972", "text": "What does a chimpanzee eat?", "kind": "eats", "term": "chimpanzee", "writer": "joint-v1"}
+{"id": "j0973", "text": "Is there a special name for a baby hamster?", "kind": "baby", "term": "hamster", "writer": "joint-v1"}
+{"id": "j0974", "text": "How many residents are there in the Dominican Republic?", "kind": "population", "term": "Dominican Republic", "writer": "joint-v1"}
+{"id": "j0975", "text": "How many people live in South Africa?", "kind": "population", "term": "South Africa", "writer": "joint-v1"}
+{"id": "j0976", "text": "What's the capital city of the Dominican Republic?", "kind": "capital", "term": "Dominican Republic", "writer": "joint-v1"}
+{"id": "j0977", "text": "How many legs would you count on a sparrow?", "kind": "legs", "term": "sparrow", "writer": "joint-v1"}
+{"id": "j0979", "text": "How large is the population of Cambodia?", "kind": "population", "term": "Cambodia", "writer": "joint-v1"}
+{"id": "j0980", "text": "What do chickens say?", "kind": "sound", "term": "chickens", "writer": "joint-v1"}
+{"id": "j0981", "text": "Where in the wild do squirrels make their homes?", "kind": "habitat", "term": "squirrels", "writer": "joint-v1"}
+{"id": "j0982", "text": "What's the proper term for a young cow?", "kind": "baby", "term": "cow", "writer": "joint-v1"}
+{"id": "j0984", "text": "What is the approximate population of Malta?", "kind": "population", "term": "Malta", "writer": "joint-v1"}
+{"id": "j0985", "text": "What do hedgehogs usually eat?", "kind": "eats", "term": "hedgehogs", "writer": "joint-v1"}
+{"id": "j0986", "text": "Roughly how many people are there in Ireland?", "kind": "population", "term": "Ireland", "writer": "joint-v1"}
+{"id": "j0988", "text": "How many people reside in Tanzania?", "kind": "population", "term": "Tanzania", "writer": "joint-v1"}
+{"id": "j0989", "text": "About how many people call Liberia home?", "kind": "population", "term": "Liberia", "writer": "joint-v1"}
+{"id": "j0990", "text": "What noise would I hear from a cow?", "kind": "sound", "term": "cow", "writer": "joint-v1"}
+{"id": "j0992", "text": "What sound does a bee make?", "kind": "sound", "term": "bee", "writer": "joint-v1"}
+{"id": "j0993", "text": "How many inhabitants does Georgia have?", "kind": "population", "term": "Georgia", "writer": "joint-v1"}
+{"id": "j0994", "text": "What is the capital of Madagascar?", "kind": "capital", "term": "Madagascar", "writer": "joint-v1"}
+{"id": "j0995", "text": "Could you tell me the name of the capital city of Honduras?", "kind": "capital", "term": "Honduras", "writer": "joint-v1"}
+{"id": "j0997", "text": "What name do we give to the offspring of a crocodile?", "kind": "baby", "term": "crocodile", "writer": "joint-v1"}
+{"id": "j0998", "text": "How would you describe the call of a sparrow?", "kind": "sound", "term": "sparrow", "writer": "joint-v1"}
+{"id": "j0999", "text": "What is the main food of a leopard?", "kind": "eats", "term": "leopard", "writer": "joint-v1"}
+{"id": "j1000", "text": "Could you remind me what the capital of Luxembourg is?", "kind": "capital", "term": "Luxembourg", "writer": "joint-v1"}
+{"id": "j1001", "text": "In what kind of place do pigeons live?", "kind": "habitat", "term": "pigeons", "writer": "joint-v1"}
+{"id": "j1002", "text": "What's in the diet of a spider?", "kind": "eats", "term": "spider", "writer": "joint-v1"}
+{"id": "j1003", "text": "How does a pigeon sound?", "kind": "sound", "term": "pigeon", "writer": "joint-v1"}
+{"id": "j1004", "text": "How many people live in Croatia?", "kind": "population", "term": "Croatia", "writer": "joint-v1"}
+{"id": "j1005", "text": "What's in the diet of a pigeon?", "kind": "eats", "term": "pigeon", "writer": "joint-v1"}
+{"id": "j1006", "text": "What population figure should I use for Greece?", "kind": "population", "term": "Greece", "writer": "joint-v1"}
+{"id": "j1007", "text": "What is the population size of Switzerland?", "kind": "population", "term": "Switzerland", "writer": "joint-v1"}
+{"id": "j1008", "text": "What's the total population of Ghana?", "kind": "population", "term": "Ghana", "writer": "joint-v1"}
+{"id": "j1009", "text": "Which city in Senegal is its capital?", "kind": "capital", "term": "Senegal", "writer": "joint-v1"}
+{"id": "j1011", "text": "Could you tell me the number of legs a pigeon has?", "kind": "legs", "term": "pigeon", "writer": "joint-v1"}
+{"id": "j1012", "text": "What would a rhinoceros eat for dinner?", "kind": "eats", "term": "rhinoceros", "writer": "joint-v1"}
+{"id": "j1013", "text": "What is the approximate population of Haiti?", "kind": "population", "term": "Haiti", "writer": "joint-v1"}
+{"id": "j1014", "text": "What does a bat sound like?", "kind": "sound", "term": "bat", "writer": "joint-v1"}
+{"id": "j1015", "text": "What is the usual diet of a panda?", "kind": "eats", "term": "panda", "writer": "joint-v1"}
+{"id": "j1016", "text": "Can you tell me which city is the capital of Honduras?", "kind": "capital", "term": "Honduras", "writer": "joint-v1"}
+{"id": "j1017", "text": "Where do ostriches usually live?", "kind": "habitat", "term": "ostriches", "writer": "joint-v1"}
+{"id": "j1018", "text": "Could you look up how many inhabitants Oman has?", "kind": "population", "term": "Oman", "writer": "joint-v1"}
+{"id": "j1019", "text": "Could you tell me the population of Cyprus?", "kind": "population", "term": "Cyprus", "writer": "joint-v1"}
+{"id": "j1020", "text": "What noise would I hear from a cat?", "kind": "sound", "term": "cat", "writer": "joint-v1"}
+{"id": "j1021", "text": "Which city serves as the capital of France?", "kind": "capital", "term": "France", "writer": "joint-v1"}
+{"id": "j1022", "text": "Could you tell me what a baby rat is called?", "kind": "baby", "term": "rat", "writer": "joint-v1"}
+{"id": "j1023", "text": "Where are sparrows normally found?", "kind": "habitat", "term": "sparrows", "writer": "joint-v1"}
+{"id": "j1024", "text": "What do you know about Peru?", "kind": "about", "thing": "country", "term": "Peru", "writer": "joint-v1"}
+{"id": "j1026", "text": "What is the approximate population of Turkey?", "kind": "population", "term": "Turkey", "writer": "joint-v1"}
+{"id": "j1027", "text": "What would a hyena eat for dinner?", "kind": "eats", "term": "hyena", "writer": "joint-v1"}
+{"id": "j1028", "text": "What is Japan like?", "kind": "about", "thing": "country", "term": "Japan", "writer": "joint-v1"}
+{"id": "j1029", "text": "If you count everyone living in Cameroon, how many people is that?", "kind": "population", "term": "Cameroon", "writer": "joint-v1"}
+{"id": "j1030", "text": "What population figure should I use for the Netherlands?", "kind": "population", "term": "Netherlands", "writer": "joint-v1"}
+{"id": "j1031", "text": "What are some interesting facts about the United Kingdom?", "kind": "about", "thing": "country", "term": "United Kingdom", "writer": "joint-v1"}
+{"id": "j1032", "text": "What would a duck eat for dinner?", "kind": "eats", "term": "duck", "writer": "joint-v1"}
+{"id": "j1033", "text": "What is the national capital of Australia?", "kind": "capital", "term": "Australia", "writer": "joint-v1"}
+{"id": "j1034", "text": "Can you give me a short description of a lion?", "kind": "about", "thing": "animal", "term": "lion", "writer": "joint-v1"}
+{"id": "j1035", "text": "What name do we give to the offspring of a hippo?", "kind": "baby", "term": "hippo", "writer": "joint-v1"}
+{"id": "j1036", "text": "Which city is the capital of New Zealand?", "kind": "capital", "term": "New Zealand", "writer": "joint-v1"}
+{"id": "j1037", "text": "What sorts of things do grasshoppers eat?", "kind": "eats", "term": "grasshoppers", "writer": "joint-v1"}
+{"id": "j1038", "text": "What name do we give to the offspring of a lion?", "kind": "baby", "term": "lion", "writer": "joint-v1"}
+{"id": "j1039", "text": "What does a wolf say?", "kind": "sound", "term": "wolf", "writer": "joint-v1"}
+{"id": "j1040", "text": "What do you call a baby beaver?", "kind": "baby", "term": "beaver", "writer": "joint-v1"}
+{"id": "j1041", "text": "How many residents are there in India?", "kind": "population", "term": "India", "writer": "joint-v1"}
+{"id": "j1042", "text": "How would you describe the call of a cat?", "kind": "sound", "term": "cat", "writer": "joint-v1"}
+{"id": "j1043", "text": "What foods make up the diet of a cheetah?", "kind": "eats", "term": "cheetah", "writer": "joint-v1"}
+{"id": "j1044", "text": "Where would I find a shark in the wild?", "kind": "habitat", "term": "shark", "writer": "joint-v1"}
+{"id": "j1045", "text": "What is the usual leg count for a cat?", "kind": "legs", "term": "cat", "writer": "joint-v1"}
+{"id": "j1047", "text": "Where do turkeys usually live?", "kind": "habitat", "term": "turkeys", "writer": "joint-v1"}
+{"id": "j1048", "text": "What sound does a seal make?", "kind": "sound", "term": "seal", "writer": "joint-v1"}
+{"id": "j1049", "text": "How many people live in Hungary?", "kind": "population", "term": "Hungary", "writer": "joint-v1"}
+{"id": "j1050", "text": "Can you share a few facts about Denmark for my project?", "kind": "about", "thing": "country", "term": "Denmark", "writer": "joint-v1"}
+{"id": "j1051", "text": "Can you tell me which city is the capital of Pakistan?", "kind": "capital", "term": "Pakistan", "writer": "joint-v1"}
+{"id": "j1052", "text": "What's the name of the capital of Costa Rica?", "kind": "capital", "term": "Costa Rica", "writer": "joint-v1"}
+{"id": "j1053", "text": "Is there a special name for a baby zebra?", "kind": "baby", "term": "zebra", "writer": "joint-v1"}
+{"id": "j1054", "text": "Do you know how many people live in Nicaragua?", "kind": "population", "term": "Nicaragua", "writer": "joint-v1"}
+{"id": "j1055", "text": "What's interesting about crocodiles?", "kind": "about", "thing": "animal", "term": "crocodiles", "writer": "joint-v1"}
+{"id": "j1056", "text": "How do you refer to a newborn crow?", "kind": "baby", "term": "crow", "writer": "joint-v1"}
+{"id": "j1057", "text": "What population figure should I use for Norway?", "kind": "population", "term": "Norway", "writer": "joint-v1"}
+{"id": "j1058", "text": "What sound does a turkey make?", "kind": "sound", "term": "turkey", "writer": "joint-v1"}
+{"id": "j1059", "text": "What is the national capital of Jordan?", "kind": "capital", "term": "Jordan", "writer": "joint-v1"}
+{"id": "j1060", "text": "What sort of place does an ant live in?", "kind": "habitat", "term": "ant", "writer": "joint-v1"}
+{"id": "j1061", "text": "What's a typical meal for a donkey?", "kind": "eats", "term": "donkey", "writer": "joint-v1"}
+{"id": "j1062", "text": "Could you look up how many inhabitants Argentina has?", "kind": "population", "term": "Argentina", "writer": "joint-v1"}
+{"id": "j1063", "text": "What's the name of the capital of Armenia?", "kind": "capital", "term": "Armenia", "writer": "joint-v1"}
+{"id": "j1064", "text": "What's the capital of the Philippines again?", "kind": "capital", "term": "Philippines", "writer": "joint-v1"}
+{"id": "j1065", "text": "Where do butterflies usually live?", "kind": "habitat", "term": "butterflies", "writer": "joint-v1"}
+{"id": "j1066", "text": "Could you remind me what the capital of Nigeria is?", "kind": "capital", "term": "Nigeria", "writer": "joint-v1"}
+{"id": "j1067", "text": "How would you describe the diet of a wolf?", "kind": "eats", "term": "wolf", "writer": "joint-v1"}
+{"id": "j1068", "text": "What population figure should I use for Azerbaijan?", "kind": "population", "term": "Azerbaijan", "writer": "joint-v1"}
+{"id": "j1069", "text": "What is Laos like?", "kind": "about", "thing": "country", "term": "Laos", "writer": "joint-v1"}
+{"id": "j1071", "text": "How many legs does a giraffe normally have?", "kind": "legs", "term": "giraffe", "writer": "joint-v1"}
+{"id": "j1072", "text": "What's the proper term for a young jaguar?", "kind": "baby", "term": "jaguar", "writer": "joint-v1"}
+{"id": "j1073", "text": "How would you describe Angola?", "kind": "about", "thing": "country", "term": "Angola", "writer": "joint-v1"}
+{"id": "j1074", "text": "If a bear has a baby, what do you call it?", "kind": "baby", "term": "bear", "writer": "joint-v1"}
+{"id": "j1076", "text": "What do you call a baby kangaroo?", "kind": "baby", "term": "kangaroo", "writer": "joint-v1"}
+{"id": "j1077", "text": "What should I know about Finland?", "kind": "about", "thing": "country", "term": "Finland", "writer": "joint-v1"}
+{"id": "j1078", "text": "How big is Belgium in terms of population?", "kind": "population", "term": "Belgium", "writer": "joint-v1"}
+{"id": "j1079", "text": "Can you tell me which city is the capital of Vietnam?", "kind": "capital", "term": "Vietnam", "writer": "joint-v1"}
+{"id": "j1080", "text": "What are ducks like?", "kind": "about", "thing": "animal", "term": "ducks", "writer": "joint-v1"}
+{"id": "j1081", "text": "What's the capital of Latvia again?", "kind": "capital", "term": "Latvia", "writer": "joint-v1"}
+{"id": "j1083", "text": "What's the sound of a gorilla called?", "kind": "sound", "term": "gorilla", "writer": "joint-v1"}
+{"id": "j1084", "text": "What is the approximate population of Denmark?", "kind": "population", "term": "Denmark", "writer": "joint-v1"}
+{"id": "j1085", "text": "Which city is the capital of India?", "kind": "capital", "term": "India", "writer": "joint-v1"}
+{"id": "j1086", "text": "How big is Ethiopia in terms of population?", "kind": "population", "term": "Ethiopia", "writer": "joint-v1"}
+{"id": "j1087", "text": "What does a lizard eat?", "kind": "eats", "term": "lizard", "writer": "joint-v1"}
+{"id": "j1088", "text": "What does a penguin sound like?", "kind": "sound", "term": "penguin", "writer": "joint-v1"}
+{"id": "j1089", "text": "Which city in Iran is its capital?", "kind": "capital", "term": "Iran", "writer": "joint-v1"}
+{"id": "j1090", "text": "Can you help me remember the capital of Uruguay?", "kind": "capital", "term": "Uruguay", "writer": "joint-v1"}
+{"id": "j1091", "text": "Do you know the name for a young whale?", "kind": "baby", "term": "whale", "writer": "joint-v1"}
+{"id": "j1092", "text": "How many people reside in Iraq?", "kind": "population", "term": "Iraq", "writer": "joint-v1"}
+{"id": "j1093", "text": "Which city serves as the capital of Bolivia?", "kind": "capital", "term": "Bolivia", "writer": "joint-v1"}
+{"id": "j1094", "text": "What's the capital of Guatemala again?", "kind": "capital", "term": "Guatemala", "writer": "joint-v1"}
+{"id": "j1095", "text": "What's in the diet of a buffalo?", "kind": "eats", "term": "buffalo", "writer": "joint-v1"}
+{"id": "j1096", "text": "What's the proper term for a young shark?", "kind": "baby", "term": "shark", "writer": "joint-v1"}
+{"id": "j1099", "text": "What is a young sheep called?", "kind": "baby", "term": "sheep", "writer": "joint-v1"}
+{"id": "j1100", "text": "Roughly how many people are there in Rwanda?", "kind": "population", "term": "Rwanda", "writer": "joint-v1"}
+{"id": "j1101", "text": "What is a snake?", "kind": "about", "thing": "animal", "term": "snake", "writer": "joint-v1"}
+{"id": "j1102", "text": "Can you give me a population estimate for the Philippines?", "kind": "population", "term": "Philippines", "writer": "joint-v1"}
+{"id": "j1103", "text": "How many legs would you count on a turtle?", "kind": "legs", "term": "turtle", "writer": "joint-v1"}
+{"id": "j1104", "text": "What do octopuses feed on?", "kind": "eats", "term": "octopuses", "writer": "joint-v1"}
+{"id": "j1105", "text": "Do you know how many people live in Uganda?", "kind": "population", "term": "Uganda", "writer": "joint-v1"}
+{"id": "j1106", "text": "Can you describe the habitat of a peacock?", "kind": "habitat", "term": "peacock", "writer": "joint-v1"}
+{"id": "j1107", "text": "What is the capital city I should learn for Bhutan?", "kind": "capital", "term": "Bhutan", "writer": "joint-v1"}
+{"id": "j1109", "text": "How many people reside in Laos?", "kind": "population", "term": "Laos", "writer": "joint-v1"}
+{"id": "j1110", "text": "What is the capital city I should learn for Argentina?", "kind": "capital", "term": "Argentina", "writer": "joint-v1"}
+{"id": "j1111", "text": "What sound should I make if I'm pretending to be a donkey?", "kind": "sound", "term": "donkey", "writer": "joint-v1"}
+{"id": "j1112", "text": "Could you give me a short overview of Malta?", "kind": "about", "thing": "country", "term": "Malta", "writer": "joint-v1"}
+{"id": "j1113", "text": "Do you know how many legs crows have?", "kind": "legs", "term": "crows", "writer": "joint-v1"}
+{"id": "j1114", "text": "Do you know the capital of Ireland?", "kind": "capital", "term": "Ireland", "writer": "joint-v1"}
+{"id": "j1115", "text": "Can you help me learn about turtles?", "kind": "about", "thing": "animal", "term": "turtles", "writer": "joint-v1"}
+{"id": "j1116", "text": "What city should I mark as the capital of Haiti on my map?", "kind": "capital", "term": "Haiti", "writer": "joint-v1"}
+{"id": "j1117", "text": "Could you tell me the name of the capital city of Iran?", "kind": "capital", "term": "Iran", "writer": "joint-v1"}
+{"id": "j1118", "text": "What do turkeys feed on?", "kind": "eats", "term": "turkeys", "writer": "joint-v1"}
+{"id": "j1119", "text": "Do you know how many legs donkeys have?", "kind": "legs", "term": "donkeys", "writer": "joint-v1"}
+{"id": "j1120", "text": "What is the usual diet of a koala?", "kind": "eats", "term": "koala", "writer": "joint-v1"}
+{"id": "j1121", "text": "What's the capital city of Lithuania?", "kind": "capital", "term": "Lithuania", "writer": "joint-v1"}
+{"id": "j1122", "text": "What does a bee sound like?", "kind": "sound", "term": "bee", "writer": "joint-v1"}
+{"id": "j1123", "text": "What's the capital of Sri Lanka called?", "kind": "capital", "term": "Sri Lanka", "writer": "joint-v1"}
+{"id": "j1124", "text": "Can you give me a short description of a gorilla?", "kind": "about", "thing": "animal", "term": "gorilla", "writer": "joint-v1"}
+{"id": "j1125", "text": "Which city serves as the capital of Morocco?", "kind": "capital", "term": "Morocco", "writer": "joint-v1"}
+{"id": "j1126", "text": "How large is the population of South Korea?", "kind": "population", "term": "South Korea", "writer": "joint-v1"}
+{"id": "j1127", "text": "What is the national capital of Sudan?", "kind": "capital", "term": "Sudan", "writer": "joint-v1"}
+{"id": "j1128", "text": "What does a sparrow normally feed on?", "kind": "eats", "term": "sparrow", "writer": "joint-v1"}
+{"id": "j1129", "text": "Could you remind me what the capital of Moldova is?", "kind": "capital", "term": "Moldova", "writer": "joint-v1"}
+{"id": "j1130", "text": "Could you tell me the number of legs a deer has?", "kind": "legs", "term": "deer", "writer": "joint-v1"}
+{"id": "j1131", "text": "What kind of habitat do hippos prefer?", "kind": "habitat", "term": "hippos", "writer": "joint-v1"}
+{"id": "j1132", "text": "What's the number of legs on an ostrich?", "kind": "legs", "term": "ostrich", "writer": "joint-v1"}
+{"id": "j1133", "text": "What's Albania best known for?", "kind": "about", "thing": "country", "term": "Albania", "writer": "joint-v1"}
+{"id": "j1134", "text": "Can you tell me how many legs a rhinoceros has?", "kind": "legs", "term": "rhinoceros", "writer": "joint-v1"}
+{"id": "j1135", "text": "What's the proper term for a young raccoon?", "kind": "baby", "term": "raccoon", "writer": "joint-v1"}

@@ -1,0 +1,16 @@
+{
+ "files": {
+  "authored/joint.jsonl": {
+   "sha256": "a25a2a18b0c9d84d47b55681e04d60ef56e21dae204c8bd2555b2e38c739405a",
+   "rows": 1007
+  },
+  "authored/sonnet.jsonl": {
+   "sha256": "7eb044b941da1fb7f73a17fdf3b10c8875235fb7467955ac481f7be704b7ae15",
+   "rows": 576
+  },
+  "authored/sources.jsonl": {
+   "sha256": "6559197d3ffbae18b741476f8f1b06ab53b06fd40fa4c8436e26b206a85b597c",
+   "rows": 86
+  }
+ }
+}

@@ -1,0 +1,576 @@
+{"id": "s0001", "text": "Tell me about {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0002", "text": "what do you know about {X}", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0003", "text": "Can you give me some info on {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0004", "text": "I'm curious about {X}, what can you say?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0005", "text": "anything on {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0006", "text": "{X}. Go.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0007", "text": "Please share whatever you have about the country {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0008", "text": "hey whats {X} like", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0009", "text": "My homework is about {X}, can you help me learn things about it?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0010", "text": "We are visiting {X} next month. What should I know about it?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0011", "text": "info {X} pls", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0013", "text": "I want to know about {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0014", "text": "got any facts about {X}?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0015", "text": "What can you tell me regarding {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0017", "text": "teach me about {X}", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0018", "text": "My grandma was born in {X} and I know nothing about it. Fill me in?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0019", "text": "so what's the deal with {X}", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0020", "text": "Give me the basics on {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0022", "text": "facts about {X} please", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0023", "text": "How about {X}? What do you have on it?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0024", "text": "Do you know {X}? Say me about it.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0025", "text": "ok now {X}, everything you got", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0026", "text": "Just wondering, what kind of place is {X}?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0027", "text": "Would you mind telling me a bit about {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0028", "text": "can u tell me stuff about {X}", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0029", "text": "For my school project I need information about {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0030", "text": "{X} - what's there to know?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0031", "text": "I've heard the name {X} a lot lately. What is it all about?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0032", "text": "Fill me in on {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0033", "text": "What's {X} all about?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0034", "text": "show me what you know on {X}", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0036", "text": "Quick overview of {X}, thanks.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0037", "text": "whats up with {X}, never learned about it", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0038", "text": "I need some background on {X} before my meeting.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0039", "text": "Any chance you could tell me about {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0040", "text": "um what is {X} like to know about", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0041", "text": "Let's talk about {X}. What do you have?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0042", "text": "Looking for general information about {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0043", "text": "dad says {X} is cool, why? tell me about it", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0044", "text": "Briefly, what should a person know about {X}?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0045", "text": "{X}?? tell me more", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0046", "text": "You there? I want to hear about {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0048", "text": "pull up whatever there is on {X}", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0049", "text": "I don't know anything about {X}. Can you explain me?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0050", "text": "Before we go on, what can you say about {X}?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0052", "text": "what's the story of {X}", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0053", "text": "Describe the country of {X}, please.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0054", "text": "Our class is doing {X} this week, what is it like?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0056", "text": "Curious: what have you got about the city of {X}?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0057", "text": "Share some knowledge about {X} with me.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0058", "text": "I was looking at photos of {X} and now I want to know more.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0059", "text": "yo tell me bout {X}", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0060", "text": "Some information about {X} would be lovely.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0061", "text": "Do you have details on {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0062", "text": "whats there in {X}", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0063", "text": "Explain {X} to me like I'm ten.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0064", "text": "Right, next one is {X}. What do we know?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0065", "text": "Is {X} a nice country? Tell me things about it.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0066", "text": "search {X} for me", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0067", "text": "I'd love to hear about {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0070", "text": "Where I work, a new colleague comes from {X}. Tell me about the place.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0071", "text": "can i get some info about {X} plz", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0072", "text": "Help me understand what {X} is like.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0073", "text": "What kind of country is {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0074", "text": "thinking of moving to {X}, what's it like there", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0075", "text": "Introduce me to {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0076", "text": "This might be random, but tell me about {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0077", "text": "u know anything about {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0078", "text": "Give us a little info about {X}, we are arguing about it.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0079", "text": "I am learning geography and now is {X}. What is there to learn?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0080", "text": "More about {X}, please.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0081", "text": "Out of interest, what's {X} like?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0082", "text": "lemme know about {X}", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0083", "text": "Could I have an overview of {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0084", "text": "Say something about {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0085", "text": "what info you have for {X}", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0086", "text": "I keep seeing {X} on TV. What sort of city is it?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0087", "text": "And {X}? Anything you can tell?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0088", "text": "Please can you tell me about {X}, my teacher asked.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0089", "text": "Wondering about {X} today.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0090", "text": "got a minute? tell me what {X} is like", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0091", "text": "Know much about {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0092", "text": "Read me the facts on {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0093", "text": "hmm {X}... what can you tell", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0094", "text": "Tell us something about {X}!", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0095", "text": "Sorry to bother, but I would like information on {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0096", "text": "whatever you know about {X}, tell me", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0097", "text": "Profile of {X}, please.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0098", "text": "What is worth knowing about {X}?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0099", "text": "my friend moved to {X} and i wanna know what its like", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0100", "text": "Talk to me about {X}.", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0101", "text": "Need a rundown on {X}.", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0102", "text": "Can we learn about {X} now?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0103", "text": "interesting stuff about {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0104", "text": "Mind giving me the lowdown on {X}?", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0105", "text": "Great, thanks. Now what about {X}?", "kind": "about", "thing": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0106", "text": "how is {X}, the city I mean, tell me all", "kind": "about", "thing": "city", "writer": "claude-sonnet-5-6"}
+{"id": "s0107", "text": "what do you know about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0108", "text": "Tell me everything about the {X}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0109", "text": "can u tell me stuff about {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0110", "text": "I'd love to hear about {XS}, whatever you have.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0111", "text": "{XS}? anything interesting?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0112", "text": "Please give me some information on the {X}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0113", "text": "my daughter wants to know about {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0114", "text": "Got any facts on {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0115", "text": "hey, info about {X} pls", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0116", "text": "Could you share what you know regarding {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0117", "text": "im curious about the {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0118", "text": "Teach me something about {XS}, anything at all.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0119", "text": "whats a {X} like", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0120", "text": "We just saw one at the zoo! What can you say about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0121", "text": "Is there anything you can tell me about a {X}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0122", "text": "about {XS} please", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0123", "text": "I need to learn about the {X} for school.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0124", "text": "So, {XS}. What's their deal?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0125", "text": "anything on {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0126", "text": "How much do you know about the {X}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0127", "text": "Would you mind telling me a bit about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0128", "text": "give me the lowdown on {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0129", "text": "facts about {XS} now", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0130", "text": "For my homework I have to write about {XS}, can you help me with what you know?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0131", "text": "Who or what is a {X}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0132", "text": "ok now tell me about {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0133", "text": "Describe the {X} to me.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0134", "text": "I keep hearing about {XS} lately, fill me in.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0135", "text": "do you know anything about a {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0136", "text": "Information about {XS}, if you have it.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0137", "text": "i want know about {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0138", "text": "Say something about {XS}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0139", "text": "Whatever you've got on the {X}, I'm all ears.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0140", "text": "my son is obsessed with {XS}, what can I tell him?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0141", "text": "Can I get some details on {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0142", "text": "explain me the {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0143", "text": "What's there to know about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0144", "text": "tell me bout {XS} lol", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0145", "text": "Just wondering, what are {XS} all about?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0146", "text": "Quick question: what can you find on the {X}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0147", "text": "{X} facts!!", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0148", "text": "Hello! I would like to know more about {XS}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0149", "text": "u know {XS}? tell me", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0151", "text": "Let's talk about {XS}. What do you have?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0152", "text": "Are you able to tell me about the {X}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0153", "text": "something about {XS} would be nice", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0154", "text": "I have never seen a {X}. What is it like?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0155", "text": "What info is available on {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0157", "text": "Curious: anything worth knowing about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0158", "text": "Grandpa says he saw a {X} once. Tell us about it.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0159", "text": "look up {XS} for me", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0160", "text": "Kindly provide an overview of the {X}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0161", "text": "wat is {XS} like", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0162", "text": "Enlighten me about {XS}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0163", "text": "You probably know a lot about the {X}, right? Go on.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0164", "text": "before we go on, what can you tell me about {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0165", "text": "I'm doing a poster on {XS}. What should I know?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0166", "text": "can you teach me about the {X} please", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0167", "text": "Any knowledge about {XS} to share?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0168", "text": "more about the {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0169", "text": "Hi there, what have you got about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0170", "text": "I wanna learn all about {XS}!", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0171", "text": "Give me a rundown of the {X}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0173", "text": "Share some facts about the {X}, thanks.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0174", "text": "what about {XS}, anything", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0175", "text": "Talk to me about {XS}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0177", "text": "we are arguing about {XS}, so what do you know", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0178", "text": "Where do I even start with the {X}? Just tell me what you know.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0179", "text": "animal info: {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0180", "text": "Mind giving me the basics on {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0181", "text": "plz tell {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0182", "text": "I was reading a book with a {X} in it and now I want to know more.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0183", "text": "Show me what you've got on {XS}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0184", "text": "know anything cool about the {X}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0185", "text": "Sorry to bother you, but could you tell me something about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0186", "text": "{XS}. Go.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0187", "text": "What should a kid know about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0188", "text": "spill everything on the {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0190", "text": "ooh do {XS} next, what do you know", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0191", "text": "My friend asked about {XS} and I had no idea. Help?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0192", "text": "Run me through the {X}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0193", "text": "i like {XS} very much, tell me things", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0194", "text": "Anything you can offer on {XS} is welcome.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0195", "text": "How about a little info on the {X}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0196", "text": "can we learn about {XS} now", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0198", "text": "got info?? {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0199", "text": "Gimme facts on the {X}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0200", "text": "Been wondering about {XS} all day, what's the story?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0201", "text": "what things you know of {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0202", "text": "Question about nature: what can you tell about {XS}?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0203", "text": "thinking about the {X}... tell me more", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0204", "text": "Surprise me with whatever you know about {XS}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0206", "text": "Right, next up is the {X}. What have you got?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0207", "text": "for a quiz tonight I need to know about {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0208", "text": "Walk me through what's known about {XS}.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0210", "text": "Please, I want to understand {XS} better.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0211", "text": "search {X}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0212", "text": "Never really thought about {XS} before. What are they like?", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0213", "text": "one {X} summary please", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0214", "text": "Could we have some background on the {X}? Thank you.", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0215", "text": "yo what's up with {XS}", "kind": "about", "thing": "animal", "writer": "claude-sonnet-5-6"}
+{"id": "s0216", "text": "Which country is {X} in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0218", "text": "Where is {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0219", "text": "{X} is in which country", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0220", "text": "Can you tell me the country of {X}, please?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0221", "text": "Do I need a passport to visit {X}, or is it in our own country? Which one is it in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0222", "text": "hey quick one, {X} is where exactly, which country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0223", "text": "I keep hearing about {X}. What country is that?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0224", "text": "My teacher asked us about {X} and I don't know what country it is.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0226", "text": "Is {X} abroad? If yes, where?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0227", "text": "To which country does {X} belong?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0228", "text": "tell me where {X} is", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0229", "text": "Could you please let me know which nation {X} is part of?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0230", "text": "whats the country for {X}", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0231", "text": "If I fly to {X}, what country will I land in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0232", "text": "My friend is moving to {X}. Which country are they going to?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0233", "text": "Sorry to bother you, but where in the world is {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0234", "text": "{X}, what country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0236", "text": "What is the country where {X} is located?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0239", "text": "Just wondering which country you go to if you go to {X}.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0240", "text": "Do you know where {X} is?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0241", "text": "Does {X} belong to some other country, and which?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0242", "text": "country of {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0243", "text": "I need the name of the country that {X} is in.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0244", "text": "For my homework, where is the city of {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0245", "text": "Would going to {X} mean leaving the country? Where is it?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0246", "text": "You know {X}? Which country is it?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0247", "text": "Help me out here, I can't remember what country {X} is in.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0248", "text": "the city {X} is from what country", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0249", "text": "Where can I find {X} on a map, meaning which country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0250", "text": "ok so {X}. whose country is it", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0251", "text": "Are you able to say which country {X} lies in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0252", "text": "We are arguing at dinner: what country is {X} actually in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0253", "text": "Name the country that has {X}.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0254", "text": "What country do people from {X} live in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0255", "text": "For {X}, do I have to go abroad, and to where?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0256", "text": "Excuse me, {X} is part of which state or country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0258", "text": "I was looking at flights to {X} but which country is that even?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0259", "text": "Which part of the world is {X} in, and what country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0260", "text": "Is there any chance you know the country {X} belongs to?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0261", "text": "Remind me where {X} is, would you?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0262", "text": "I want to know the country from {X}.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0263", "text": "So which flag would they fly in {X}? I mean what country is it.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0264", "text": "Can anyone tell me what country {X} sits in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0266", "text": "got a postcard from {X}, where is that", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0267", "text": "Which land is {X} in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0268", "text": "Before I book anything, is {X} in another country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0269", "text": "Tell me the nation of {X}.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0270", "text": "Where would I be if I was standing in {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0271", "text": "I'm not good at geography. Where is {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0272", "text": "One question: what country is home to {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0274", "text": "what contry is not my question, I just mean which country has {X} in it", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0275", "text": "Curious, where exactly might {X} be?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0276", "text": "Is it possible to tell me {X}'s country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0277", "text": "Somebody mentioned {X} today. Where is it located?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0278", "text": "Hi! What country can I find {X} in? Thank you!", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0279", "text": "need to know which country {X} is, fast", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0280", "text": "Under which country's government is {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0281", "text": "How do I know which country {X} is in? Can you just tell me?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0282", "text": "And {X}, where's that?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0283", "text": "Which one is the country with {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0284", "text": "My grandpa was born in {X}. What country is that?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0285", "text": "is {X} in our country or somewhere else", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0286", "text": "Please tell which country the town of {X} is in.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0287", "text": "What nationality are people born in {X}, like which country is it?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0288", "text": "I forgot, is {X} overseas? What country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0289", "text": "Where abroad is {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0290", "text": "The football match is in {X}. Which country is hosting then?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0291", "text": "can u tell me wich place, sorry, which country {X} is", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0292", "text": "Which country should I put on the form for {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0293", "text": "Not sure about this one, {X} belongs where?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0294", "text": "Got any idea what country {X} is in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0295", "text": "Kindly inform me of the country in which {X} is situated.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0296", "text": "dad wants to drive to {X}, is that another country", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0297", "text": "Travelling to {X} next month, which country is it in again?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0298", "text": "What is {X}'s country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0299", "text": "I have a question about {X}. In which country is it?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0300", "text": "where do you go to see {X}, what country I mean", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0302", "text": "Look up which country {X} is in.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0303", "text": "This might sound silly, but where is {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0304", "text": "In which state of the world, I mean country, is {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0305", "text": "Whereabouts is {X}, country-wise?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0306", "text": "When people go to {X}, what country are they visiting?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0307", "text": "Give me the country for the city {X}.", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0308", "text": "yo where {X} at", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0309", "text": "Have you heard of {X}? What country is it from?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0311", "text": "May I ask in which country {X} can be found?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0312", "text": "Which currency aside, what country is {X} in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0313", "text": "What do you call the country around {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0314", "text": "For our trip to {X}, will we be going abroad?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0315", "text": "the {X} city, it is in what country please", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0317", "text": "Am I leaving the country if I take the train to {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0318", "text": "Someone told me to visit {X}. Where do I have to go?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0319", "text": "What country, {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0320", "text": "Is {X} in a country near us or far, and which one?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0321", "text": "Really stuck on a quiz: {X} is in what country?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0323", "text": "Where on earth would you put {X}?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0324", "text": "Thanks for before. Now, which country is {X} in?", "kind": "country", "writer": "claude-sonnet-5-6"}
+{"id": "s0325", "text": "What is the capital of {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0326", "text": "How many people live in {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0327", "text": "Which country has {X} as its capital?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0328", "text": "capital of {X}", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0329", "text": "population of {X} please", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0330", "text": "{X} is the capital of where?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0331", "text": "Can you tell me the capital city of {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0332", "text": "Do you know how big the population of {X} is?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0333", "text": "Can you say which country {X} is the capital of?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0334", "text": "hey whats the capital for {X}", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0335", "text": "hey, how many folks are living in {X} these days", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0336", "text": "hey which nation has {X} as capital", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0337", "text": "I forgot the capital of {X}, can you remind me?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0338", "text": "I need the number of inhabitants of {X}.", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0339", "text": "I keep hearing about {X}, what country is it the capital of?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0340", "text": "Quick question, what city is the capital of {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0341", "text": "Quick one: {X} has how many people?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0342", "text": "Quickly, {X} is capital of which country", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0345", "text": "Please name the country whose capital is {X}.", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0348", "text": "Whose capital is {X}?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0349", "text": "my teacher asked me the capital of {X} and i dont know", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0350", "text": "my homework says how many people in {X}, help", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0351", "text": "my friend says {X} is a capital city, but of what country?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0352", "text": "Do you know what the capital of {X} is called?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0353", "text": "How populated is {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0354", "text": "Where is {X} the capital?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0355", "text": "What's {X}'s main city, the official capital I mean?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0356", "text": "What number of people call {X} home?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0357", "text": "What country uses {X} as its capital city?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0358", "text": "ok so what is capital city from {X}", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0359", "text": "ok and how much people is in {X}", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0361", "text": "Sorry to bother you, but what is the capital of {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0362", "text": "Sorry, just wondering about the population of {X}.", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0363", "text": "Sorry if this is silly, but which state has {X} for a capital?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0365", "text": "{X} population?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0367", "text": "Tell me the capital of {X} now.", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0368", "text": "Tell us how many residents {X} has.", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0369", "text": "Tell me which land has {X} as the capital", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0370", "text": "For {X}, which city is the capital?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0371", "text": "For a school project I need to know how many live in {X}.", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0372", "text": "For which country is {X} the capital?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0373", "text": "Where is the government of {X} based, what is the capital?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0374", "text": "Is there any figure for how many people {X} has?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0375", "text": "Is {X} a capital? If so, of which country?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0376", "text": "wait what's the capital of {X} again", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0377", "text": "wait how many ppl live in {X}", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0378", "text": "wait, {X} is the capital city of which place?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0379", "text": "Could you remind me what {X} has as its capital?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0380", "text": "Could I get the current population of {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0381", "text": "Could you find the country that {X} is the capital of?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0382", "text": "pls capital of the country {X} thx", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0383", "text": "pls how big is {X} in people", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0384", "text": "pls tell country for capital {X}", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0386", "text": "Give me the headcount for the whole of {X}.", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0387", "text": "Name of the country with capital {X}?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0388", "text": "Just curious, what's the capital over in {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0389", "text": "Just wondering how crowded {X} is, how many people are there?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0390", "text": "Just checking, {X} is which country's capital?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0391", "text": "I am wanting to know which is capital of {X}.", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0392", "text": "I'd like to know the number of people in {X}.", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0393", "text": "I want to know {X} is capital of what country.", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0394", "text": "mum wants to know the capital of {X}", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0395", "text": "dad asked how many people are in {X}", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0396", "text": "sis wants to know where {X} is the capital", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0397", "text": "That was fun. Now what is the capital of {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0398", "text": "Thanks for that! And how many people does {X} have?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0399", "text": "Great, one more: what country has its capital at {X}?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0400", "text": "And the capital of {X} would be?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0402", "text": "And {X}, which country is it the capital for?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0403", "text": "Any idea what the capital of {X} is?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0404", "text": "Any clue how many humans live in {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0405", "text": "Any chance you know whose capital city {X} is?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0407", "text": "Help, what is the population of the country {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0408", "text": "Help me figure out which country is run from its capital {X}.", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0409", "text": "we are doing a quiz, capital of {X}??", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0410", "text": "we need to know {X}'s population for the quiz", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0411", "text": "we have a quiz question, {X} is the capital of?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0412", "text": "Would you happen to know the capital of {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0413", "text": "Would you mind telling me how many people reside in {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0414", "text": "Would you tell me the country where {X} is the capital?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0415", "text": "yo what city do they call the capital in {X}", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0416", "text": "yo how many people {X} got", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0417", "text": "yo {X} is the capital of what", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0418", "text": "In {X}, what is the capital city?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0419", "text": "In total, how many people are living in {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0420", "text": "In which country is {X} the capital?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0421", "text": "Excuse me, which town is the capital of {X}?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0422", "text": "Excuse me, what is the size of the population in {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0423", "text": "Excuse me, do you know what nation {X} is the capital of?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0424", "text": "The capital of {X}, what is it?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0425", "text": "The population of {X} is how much?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0426", "text": "The city {X} is capital of which country?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0427", "text": "So which city runs the country of {X} as capital?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0428", "text": "So how many inhabitants are we talking about in {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0429", "text": "So {X} is a capital somewhere, right? Where?", "kind": "capital-of", "writer": "claude-sonnet-5-6"}
+{"id": "s0430", "text": "Can't remember the capital of {X}. What is it?", "kind": "capital", "writer": "claude-sonnet-5-6"}
+{"id": "s0431", "text": "Number of people in {X}?", "kind": "population", "writer": "claude-sonnet-5-6"}
+{"id": "s0432", "text": "how many legs does a {X} have", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0433", "text": "What do {XS} eat?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0434", "text": "where do {XS} live", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0435", "text": "What noise does a {X} make?", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0436", "text": "what is a baby {X} called", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0437", "text": "Do you know the number of legs on a {X}?", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0438", "text": "my son asks what a {X} eats", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0439", "text": "Can you tell me where a {X} makes its home?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0440", "text": "how does a {X} sound", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0441", "text": "Babies of {XS} have what name?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0444", "text": "In which places can {XS} be found?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0445", "text": "pls what sound {XS} do", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0446", "text": "The young of a {X}, what do we call it?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0447", "text": "quick question, how many feet does a {X} walk on", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0448", "text": "Please tell me the diet of a {X}.", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0449", "text": "wich country or place the {X} is living", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0450", "text": "I wonder what {XS} sound like.", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0451", "text": "do u know what baby {XS} are called", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0452", "text": "I need to know how many legs {XS} got.", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0453", "text": "hey what does a {X} like to munch on", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0454", "text": "natural home of a {X}?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0455", "text": "Which noise comes out of a {X}?", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0456", "text": "For my homework I need the name for a {X} baby.", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0457", "text": "is it four legs on a {X} or more", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0458", "text": "Are {XS} meat eaters or what do they eat?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0459", "text": "we are curious where {XS} usually stay", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0460", "text": "mum wants to know the noise of a {X}", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0461", "text": "What's the word for a young {X}?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0462", "text": "Leg count for a {X}, please.", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0463", "text": "wat do {XS} eat for dinner", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0464", "text": "Habitat of the {X}?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0465", "text": "can {XS} make a noise? which one", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0466", "text": "little ones of {XS} are named how", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0467", "text": "Could you say how many legs a {X} has, please?", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0468", "text": "I am wondering about what {XS} feed on.", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0470", "text": "Tell me the sound a {X} makes.", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0471", "text": "baby name for {X}?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0472", "text": "me and my friend argue, how many legs has a {X}", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0473", "text": "Which food does a {X} prefer?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0474", "text": "Do {XS} live in the forest or somewhere else?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0475", "text": "what does the {X} say", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0477", "text": "so the {XS}, how many legs is it", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0479", "text": "tell me please in what kind of place {XS} are living", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0481", "text": "my daughter wants the name of {X} babies", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0482", "text": "How many paws or legs do {XS} use?", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0483", "text": "do {XS} eat plants? what do they eat", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0484", "text": "What sort of environment suits a {X}?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0485", "text": "{X} noise?", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0486", "text": "Name the offspring of a {X}.", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0487", "text": "number of legs {X}", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0488", "text": "thanks for before, now what does the {X} eat", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0489", "text": "A {X} lives where?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0490", "text": "when {XS} talk to each other what noise is it", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0491", "text": "how we call the child of a {X}", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0492", "text": "On how many legs does a {X} stand?", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0493", "text": "What should a {X} be eating?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0494", "text": "whereabouts in the world are {XS} from", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0495", "text": "Kindly tell me which cry a {X} has.", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0496", "text": "Young {XS} go by which name?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0497", "text": "yo how many legs on them {XS}", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0498", "text": "typical meal for {XS}?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0499", "text": "Where does the {X} sleep and live?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0500", "text": "ok and the sound of {XS}, what is it", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0501", "text": "Is there a name for newborn {XS}?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0503", "text": "The {X} survives by eating what?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0504", "text": "looking for info on where {XS} live, thanks", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0505", "text": "how do {XS} call out", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0506", "text": "i forgot what {X} babies are called lol", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0507", "text": "Count the legs of a {X} for me.", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0508", "text": "can you say what food {XS} are needing", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0509", "text": "Which habitat do {XS} belong to?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0510", "text": "Does a {X} bark, squeak or what? Which sound?", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0511", "text": "one thing, what do you call a {X} when it is just born", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0512", "text": "What is the amount of legs for {XS}?", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0513", "text": "teacher asked what {XS} are eating", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0514", "text": "home of {XS}??", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0515", "text": "I want to hear about the noise a {X} produces.", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0516", "text": "Could someone tell me the term for {X} young?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0517", "text": "hi, legs of a {X}, how many are there", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0518", "text": "Anything you know about what a {X} feeds itself with?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0521", "text": "whats a {X}'s baby named", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0522", "text": "Are there six legs on a {X}? How many exactly?", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0523", "text": "feeding habits of {XS} please", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0524", "text": "In the wild, where would I meet a {X}?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0525", "text": "what kind of noises are {XS} making at night", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0526", "text": "After birth, a {X} is called what?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0527", "text": "can u tell how many legs {XS} have", "kind": "legs", "writer": "claude-sonnet-5-6"}
+{"id": "s0528", "text": "If I see a {X}, what does it usually eat?", "kind": "eats", "writer": "claude-sonnet-5-6"}
+{"id": "s0529", "text": "Please, where is the living place of a {X}?", "kind": "habitat", "writer": "claude-sonnet-5-6"}
+{"id": "s0530", "text": "we want to know how a {X} goes", "kind": "sound", "writer": "claude-sonnet-5-6"}
+{"id": "s0531", "text": "Tiny {XS}, what is their proper name?", "kind": "baby", "writer": "claude-sonnet-5-6"}
+{"id": "s0532", "text": "who was Marie Curie", "kind": "unknown", "term": "Marie Curie", "writer": "claude-sonnet-5-6"}
+{"id": "s0535", "text": "When did the French Revolution start?", "kind": "unknown", "term": "French Revolution", "writer": "claude-sonnet-5-6"}
+{"id": "s0536", "text": "ok random question, what is helium used for", "kind": "unknown", "term": "helium", "writer": "claude-sonnet-5-6"}
+{"id": "s0537", "text": "Can you explain what a jet engine does?", "kind": "unknown", "term": "jet engine", "writer": "claude-sonnet-5-6"}
+{"id": "s0538", "text": "my teacher said something about Beowulf, what is it?", "kind": "unknown", "term": "Beowulf", "writer": "claude-sonnet-5-6"}
+{"id": "s0539", "text": "I'd like to know who wrote Dracula.", "kind": "unknown", "term": "Dracula", "writer": "claude-sonnet-5-6"}
+{"id": "s0540", "text": "whats sushi made of", "kind": "unknown", "term": "sushi", "writer": "claude-sonnet-5-6"}
+{"id": "s0541", "text": "How long does a cricket match last?", "kind": "unknown", "term": "cricket", "writer": "claude-sonnet-5-6"}
+{"id": "s0542", "text": "info on Esperanto pls", "kind": "unknown", "term": "Esperanto", "writer": "claude-sonnet-5-6"}
+{"id": "s0543", "text": "Why is the word serendipity so famous?", "kind": "unknown", "term": "serendipity", "writer": "claude-sonnet-5-6"}
+{"id": "s0544", "text": "is Pluto still a planet or not", "kind": "unknown", "term": "Pluto", "writer": "claude-sonnet-5-6"}
+{"id": "s0545", "text": "Please tell me who painted the Mona Lisa.", "kind": "unknown", "term": "Mona Lisa", "writer": "claude-sonnet-5-6"}
+{"id": "s0546", "text": "hey do you know when Casablanca came out", "kind": "unknown", "term": "Casablanca", "writer": "claude-sonnet-5-6"}
+{"id": "s0547", "text": "Who sang Bohemian Rhapsody first?", "kind": "unknown", "term": "Bohemian Rhapsody", "writer": "claude-sonnet-5-6"}
+{"id": "s0548", "text": "what temperature does iron melt at", "kind": "unknown", "term": "iron", "writer": "claude-sonnet-5-6"}
+{"id": "s0550", "text": "I am wondering, what is kimchi?", "kind": "unknown", "term": "kimchi", "writer": "claude-sonnet-5-6"}
+{"id": "s0551", "text": "explain the steam engine to me like im 8", "kind": "unknown", "term": "steam engine", "writer": "claude-sonnet-5-6"}
+{"id": "s0553", "text": "how many players in water polo", "kind": "unknown", "term": "water polo", "writer": "claude-sonnet-5-6"}
+{"id": "s0554", "text": "Where does the language Swahili come from?", "kind": "unknown", "term": "Swahili", "writer": "claude-sonnet-5-6"}
+{"id": "s0555", "text": "yo whats the deal with Stonehenge", "kind": "unknown", "term": "Stonehenge", "writer": "claude-sonnet-5-6"}
+{"id": "s0556", "text": "Do you have any information about the Black Death?", "kind": "unknown", "term": "Black Death", "writer": "claude-sonnet-5-6"}
+{"id": "s0557", "text": "mercury is liquid why", "kind": "unknown", "term": "mercury", "writer": "claude-sonnet-5-6"}
+{"id": "s0558", "text": "Quick one before lunch: how big is Jupiter?", "kind": "unknown", "term": "Jupiter", "writer": "claude-sonnet-5-6"}
+{"id": "s0559", "text": "Was Cleopatra really Egyptian?", "kind": "unknown", "term": "Cleopatra", "writer": "claude-sonnet-5-6"}
+{"id": "s0560", "text": "tell me something cool about Saturn", "kind": "unknown", "term": "Saturn", "writer": "claude-sonnet-5-6"}
+{"id": "s0561", "text": "In what year was The Hobbit published?", "kind": "unknown", "term": "The Hobbit", "writer": "claude-sonnet-5-6"}
+{"id": "s0562", "text": "need to know who invented the telephone, thanks", "kind": "unknown", "term": "telephone", "writer": "claude-sonnet-5-6"}
+{"id": "s0563", "text": "What does the word ubiquitous mean?", "kind": "unknown", "term": "ubiquitous", "writer": "claude-sonnet-5-6"}
+{"id": "s0564", "text": "can u tell me who is Shakespeare", "kind": "unknown", "term": "Shakespeare", "writer": "claude-sonnet-5-6"}
+{"id": "s0565", "text": "Has anyone ever figured out why gold doesn't rust?", "kind": "unknown", "term": "gold", "writer": "claude-sonnet-5-6"}
+{"id": "s0566", "text": "pizza, who made it first?", "kind": "unknown", "term": "pizza", "writer": "claude-sonnet-5-6"}
+{"id": "s0567", "text": "Just curious how a microwave oven heats food.", "kind": "unknown", "term": "microwave oven", "writer": "claude-sonnet-5-6"}
+{"id": "s0568", "text": "the Cold War... how long did it go on", "kind": "unknown", "term": "Cold War", "writer": "claude-sonnet-5-6"}
+{"id": "s0571", "text": "Is Latin completely dead as a language?", "kind": "unknown", "term": "Latin", "writer": "claude-sonnet-5-6"}
+{"id": "s0573", "text": "Kindly inform me about Nelson Mandela.", "kind": "unknown", "term": "Nelson Mandela", "writer": "claude-sonnet-5-6"}
+{"id": "s0574", "text": "how old was Mozart when he died", "kind": "unknown", "term": "Mozart", "writer": "claude-sonnet-5-6"}
+{"id": "s0575", "text": "For my homework I need facts about Neptune", "kind": "unknown", "term": "Neptune", "writer": "claude-sonnet-5-6"}
+{"id": "s0576", "text": "Why did the Berlin Wall fall?", "kind": "unknown", "term": "Berlin Wall", "writer": "claude-sonnet-5-6"}
+{"id": "s0577", "text": "anyone here know what tofu is made from", "kind": "unknown", "term": "tofu", "writer": "claude-sonnet-5-6"}
+{"id": "s0578", "text": "Who is the author of Frankenstein?", "kind": "unknown", "term": "Frankenstein", "writer": "claude-sonnet-5-6"}
+{"id": "s0579", "text": "carbon. what makes it so special?", "kind": "unknown", "term": "carbon", "writer": "claude-sonnet-5-6"}
+{"id": "s0580", "text": "Sorry to bother, but when was the printing press invented?", "kind": "unknown", "term": "printing press", "writer": "claude-sonnet-5-6"}
+{"id": "s0581", "text": "give me the story behind Silent Night", "kind": "unknown", "term": "Silent Night", "writer": "claude-sonnet-5-6"}
+{"id": "s0582", "text": "How far away is Mars from us?", "kind": "unknown", "term": "Mars", "writer": "claude-sonnet-5-6"}
+{"id": "s0583", "text": "i want learn about Isaac Newton", "kind": "unknown", "term": "Isaac Newton", "writer": "claude-sonnet-5-6"}
+{"id": "s0584", "text": "Are you able to say how chess started?", "kind": "unknown", "term": "chess", "writer": "claude-sonnet-5-6"}
+{"id": "s0585", "text": "good morning! what year did Apollo 13 fly", "kind": "unknown", "term": "Apollo 13", "writer": "claude-sonnet-5-6"}
+{"id": "s0586", "text": "Uranium, is it dangerous to touch?", "kind": "unknown", "term": "Uranium", "writer": "claude-sonnet-5-6"}
+{"id": "s0587", "text": "what is haggis exactly, asking for a friend", "kind": "unknown", "term": "haggis", "writer": "claude-sonnet-5-6"}
+{"id": "s0588", "text": "Mind telling me the plot of Hamlet?", "kind": "unknown", "term": "Hamlet", "writer": "claude-sonnet-5-6"}
+{"id": "s0589", "text": "how does a submarine go up and down", "kind": "unknown", "term": "submarine", "writer": "claude-sonnet-5-6"}
+{"id": "s0590", "text": "Napoleon was short? true or not", "kind": "unknown", "term": "Napoleon", "writer": "claude-sonnet-5-6"}
+{"id": "s0592", "text": "my kid asks why neon glows", "kind": "unknown", "term": "neon", "writer": "claude-sonnet-5-6"}
+{"id": "s0593", "text": "Which country first played rugby, do you know?", "kind": "unknown", "term": "rugby", "writer": "claude-sonnet-5-6"}
+{"id": "s0594", "text": "um what was the Renaissance", "kind": "unknown", "term": "Renaissance", "writer": "claude-sonnet-5-6"}
+{"id": "s0595", "text": "Frida Kahlo - who was she and why famous?", "kind": "unknown", "term": "Frida Kahlo", "writer": "claude-sonnet-5-6"}
+{"id": "s0596", "text": "At what temperature should sourdough bread be baked?", "kind": "unknown", "term": "sourdough bread", "writer": "claude-sonnet-5-6"}
+{"id": "s0598", "text": "Hydrogen is the lightest element, right? Tell me more.", "kind": "unknown", "term": "Hydrogen", "writer": "claude-sonnet-5-6"}
+{"id": "s0599", "text": "whos Leonardo da Vinci", "kind": "unknown", "term": "Leonardo da Vinci", "writer": "claude-sonnet-5-6"}
+{"id": "s0600", "text": "Educate me on the Industrial Revolution.", "kind": "unknown", "term": "Industrial Revolution", "writer": "claude-sonnet-5-6"}
+{"id": "s0601", "text": "curious, how many strings has a violin", "kind": "unknown", "term": "violin", "writer": "claude-sonnet-5-6"}
+{"id": "s0602", "text": "What's so hard about learning Japanese?", "kind": "unknown", "term": "Japanese", "writer": "claude-sonnet-5-6"}
+{"id": "s0603", "text": "the song Imagine, who wrote it", "kind": "unknown", "term": "Imagine", "writer": "claude-sonnet-5-6"}
+{"id": "s0604", "text": "Could chocolate really be bitter originally?", "kind": "unknown", "term": "chocolate", "writer": "claude-sonnet-5-6"}
+{"id": "s0607", "text": "How come Mercury's neighbour the Sun is so hot?", "kind": "unknown", "term": "Sun", "writer": "claude-sonnet-5-6"}
+{"id": "s0608", "text": "history of judo?", "kind": "unknown", "term": "judo", "writer": "claude-sonnet-5-6"}
+{"id": "s0609", "text": "One thing I never understood: what caused World War One?", "kind": "unknown", "term": "World War One", "writer": "claude-sonnet-5-6"}
+{"id": "s0611", "text": "Any idea who composed Für Elise?", "kind": "unknown", "term": "Für Elise", "writer": "claude-sonnet-5-6"}
+{"id": "s0612", "text": "nitrogen how much of the air is it", "kind": "unknown", "term": "nitrogen", "writer": "claude-sonnet-5-6"}
+{"id": "s0613", "text": "I forgot, what is the ending of Romeo and Juliet?", "kind": "unknown", "term": "Romeo and Juliet", "writer": "claude-sonnet-5-6"}
+{"id": "s0614", "text": "Would you share some background on flamenco?", "kind": "unknown", "term": "flamenco", "writer": "claude-sonnet-5-6"}
+{"id": "s0615", "text": "hi, where was paella first cooked", "kind": "unknown", "term": "paella", "writer": "claude-sonnet-5-6"}
+{"id": "s0616", "text": "Define photosynthesis in simple words", "kind": "unknown", "term": "photosynthesis", "writer": "claude-sonnet-5-6"}
+{"id": "s0617", "text": "who's the guy that made Star Wars", "kind": "unknown", "term": "Star Wars", "writer": "claude-sonnet-5-6"}
+{"id": "s0618", "text": "About the Hubble telescope, when did it launch?", "kind": "unknown", "term": "Hubble telescope", "writer": "claude-sonnet-5-6"}
+{"id": "s0619", "text": "is it true that honey never goes bad", "kind": "unknown", "term": "honey", "writer": "claude-sonnet-5-6"}
+{"id": "s0620", "text": "Lately I keep hearing about Nikola Tesla. Who was he?", "kind": "unknown", "term": "Nikola Tesla", "writer": "claude-sonnet-5-6"}
+{"id": "s0622", "text": "Teach me a little about Sanskrit.", "kind": "unknown", "term": "Sanskrit", "writer": "claude-sonnet-5-6"}
+{"id": "s0623", "text": "silly question but why is Uranus tilted", "kind": "unknown", "term": "Uranus", "writer": "claude-sonnet-5-6"}
+{"id": "s0624", "text": "Did Homer actually write the Odyssey?", "kind": "unknown", "term": "Odyssey", "writer": "claude-sonnet-5-6"}
+{"id": "s0625", "text": "wondering how long a marathon is", "kind": "unknown", "term": "marathon", "writer": "claude-sonnet-5-6"}
+{"id": "s0626", "text": "Say, what is the symbol for sodium?", "kind": "unknown", "term": "sodium", "writer": "claude-sonnet-5-6"}
+{"id": "s0627", "text": "the French Open, when is it usually held?", "kind": "unknown", "term": "French Open", "writer": "claude-sonnet-5-6"}
+{"id": "s0628", "text": "Excuse me, who was Joan of Arc?", "kind": "unknown", "term": "Joan of Arc", "writer": "claude-sonnet-5-6"}
+{"id": "s0629", "text": "what's inside a car battery", "kind": "unknown", "term": "car battery", "writer": "claude-sonnet-5-6"}
+{"id": "s0630", "text": "Help me remember who wrote Don Quixote", "kind": "unknown", "term": "Don Quixote", "writer": "claude-sonnet-5-6"}
+{"id": "s0631", "text": "lol ok but where does the word robot come from", "kind": "unknown", "term": "robot", "writer": "claude-sonnet-5-6"}
+{"id": "s0632", "text": "Shed some light on the Trojan War for me?", "kind": "unknown", "term": "Trojan War", "writer": "claude-sonnet-5-6"}
+{"id": "s0633", "text": "baguette why is it so long", "kind": "unknown", "term": "baguette", "writer": "claude-sonnet-5-6"}
+{"id": "s0634", "text": "For how many years did Queen Victoria reign?", "kind": "unknown", "term": "Queen Victoria", "writer": "claude-sonnet-5-6"}
+{"id": "s0635", "text": "interesting facts about titanium, go", "kind": "unknown", "term": "titanium", "writer": "claude-sonnet-5-6"}
+{"id": "s0636", "text": "Never read it, what happens in Moby Dick?", "kind": "unknown", "term": "Moby Dick", "writer": "claude-sonnet-5-6"}
+{"id": "s0638", "text": "Hello there, can a helicopter fly upside down?", "kind": "unknown", "term": "helicopter", "writer": "claude-sonnet-5-6"}
