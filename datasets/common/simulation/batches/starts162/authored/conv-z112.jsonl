@@ -1,0 +1,71 @@
+{"id":"z112001","kind":"links","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"hm ok so {A} and {B} are just sitting there. ","do":[]},{"text":"Could you join them all up?","do":[["links"]]}]]}
+{"id":"z112002","kind":"grow","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Put down {A} first. ","do":[["node","A"]]},{"text":"Then {B}. ","do":[["node","B"]]},{"text":"Then the arrow from {A} to {B} is good.","do":[["arrow","A","B"]]}]]}
+{"id":"z112003","kind":"sketch","board":{"nodes":[],"edges":[]},"turns":[[{"text":"My son kicks the ball every morning, then the dog chases it. ","do":[["sketch","My son"],["sketch","the dog"]]},{"text":"Do not draw the weather, it was rainy.","do":[]}]]}
+{"id":"z112004","kind":"layout","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"ok so everything on the page, arrange it as a square, like a box.","do":[["layout","square"]]}]]}
+{"id":"z112005","kind":"shape","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} should be a diamond, ","do":[["shape","A","diamond"]]},{"text":"and paint {B} gold, it looks dull grey.","do":[["colour","B","gold"]]}]]}
+{"id":"z112007","kind":"series","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I need nodes N1 to N6, thanks. ","do":[["series","N",1,6]]}],[{"text":"Arrow N1 to N6 directly.","do":[["arrow","N1","N6"]]}]]}
+{"id":"z112008","kind":"label","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Write twice a day on the arrow from {A} to {B}.","do":[["label","A","B","twice a day"]]}],[{"text":"On the arrow from {A} to {B}, make it say once a week instead.","do":[["label","A","B","once a week"]]}]]}
+{"id":"z112009","kind":"unlink","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Take away the link between {A} and {B}, keep both nodes.","do":[["unlink","A","B"]]}]]}
+{"id":"z112010","kind":"move","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Move {B} right by 40 pixels.","do":[["move","B","right",40]]}]]}
+{"id":"z112011","kind":"nudge","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Nudge {A} up a little. ","do":[["nudge","A","up"]]},{"text":"Then send {B} to the bottom edge.","do":[["nudge","B","bottom"]]}]]}
+{"id":"z112012","kind":"describe","board":{"nodes":["A","B","C"],"edges":[["A","B"]],"colour":{"A":"red"}},"turns":[[{"text":"What does {A} look like, and where do its arrows go?","do":[["describe","A"]]}],[{"text":"Is {C} linked to anything?","do":[["describe","C"]]}]]}
+{"id":"z112013","kind":"list","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Can you read back everything here.","do":[["list"]]}],[{"text":"Thanks. Which arrows are there?","do":[["list"]]}]]}
+{"id":"z112015","kind":"redo","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make {B} green.","do":[["colour","B","green"]]}],[{"text":"Undo that.","do":[["undo"]]}],[{"text":"Put it back, I was wrong.","do":[["redo"]]}]]}
+{"id":"z112016","kind":"clear","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Wipe the whole page, start over with a blank page.","do":[["clear"]]}],[{"text":"Undo the wipe.","do":[["undo"]]}]]}
+{"id":"z112017","kind":"reverse","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Hmm, the arrow from {A} to {B} is backwards I think, turn it round.","do":[["reverse","A","B"]]}]]}
+{"id":"z112018","kind":"redirect","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"The arrow from {A} to {B}, make it end at {C} instead.","do":[["redirect","A","B","C"]]}]]}
+{"id":"z112020","kind":"swap","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Swap {A} and {C} around, keep their arrows.","do":[["swap","A","C"]]}]]}
+{"id":"z112021","kind":"place","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put {C} right of {B}.","do":[["place","C","right","B"]]}],[{"text":"Then {A} above {B}.","do":[["place","A","above","B"]]}]]}
+{"id":"z112022","kind":"copy","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"I want copy of {A}, same look, no need new name.","do":[["copy","A"]]}]]}
+{"id":"z112023","kind":"copy","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Give me another {A} and call it {C}.","do":[["copy","A","C"]]}]]}
+{"id":"z112024","kind":"stretch","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make {A} wider by 30.","do":[["stretch","A","wider",30]]}],[{"text":"Then taller by 12.","do":[["stretch","A","taller",12]]}]]}
+{"id":"z112025","kind":"size","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Set {A} to 120 wide and 60 tall.","do":[["size","A",120,60]]}]]}
+{"id":"z112026","kind":"group","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put {A} and {B} together in a group called {D}.","do":[["group","A","B","D"]]}]]}
+{"id":"z112027","kind":"group","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Group {A}, {B}, {C} under the heading {E}.","do":[["group","A","B","C","E"]]}]]}
+{"id":"z112029","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can you make {A} play a little tune when I click it?","do":[["cannot"]]}]]}
+{"id":"z112030","kind":"help","board":{"nodes":[],"edges":[]},"turns":[[{"text":"What can you do with this, I'm new to it.","do":[["help"]]}]]}
+{"id":"z112031","kind":"discussion","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Stop drawing what I say for a bit.","do":[["discussion","off"]]}],[{"text":"My sister left the house early and took the bus.","do":[["sketch","My sister"]]}],[{"text":"Draw what I tell you again.","do":[["discussion","on"]]}]]}
+{"id":"z112032","kind":"sketch","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Ines waves at the bus driver every morning.","do":[["sketch","Ines"]]}]]}
+{"id":"z112033","kind":"missing","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make {C} blue, please.","do":[["missing","C"]]}]]}
+{"id":"z112035","kind":"links","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Join them in a ring.","do":[["links","ring"]]}]]}
+{"id":"z112036","kind":"links","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Wire everything together in order.","do":[["links"]]}],[{"text":"Thanks, that is all.","do":[]}]]}
+{"id":"z112037","kind":"series","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make Step 1 through Step 4.","do":[["series","Step ",1,4]]}]]}
+{"id":"z112038","kind":"layout","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["B","D"]]},"turns":[[{"text":"Lay everything out as a tree.","do":[["layout","tree"]]}]]}
+{"id":"z112039","kind":"layout","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Arrange the whole page as a flow.","do":[["layout","flow"]]}]]}
+{"id":"z112040","kind":"links","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Link them in a hub, all off the first one.","do":[["links","hub"]]}]]}
+{"id":"z112041","kind":"colour","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Colour everything green except {A}.","do":[["colour","B","green"],["colour","C","green"],["colour","D","green"]]}]]}
+{"id":"z112042","kind":"shape","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Every node should be a circle.","do":[["shape","A","circle"],["shape","B","circle"]]}]]}
+{"id":"z112044","kind":"shape","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Hey, so {A} is a database, ","do":[["shape","A","database"]]},{"text":"and {B} feeds it, the arrow runs from {B} to {A}.","do":[["node","B"],["arrow","B","A"]]}]]}
+{"id":"z112046","kind":"sketch","board":{"nodes":[],"edges":[]},"turns":[[{"text":"The kids made a lemonade stand and Maya sold it to the neighbours.","do":[["sketch","The kids"],["sketch","Maya"]]}]]}
+{"id":"z112047","kind":"describe","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Thanks so much, you're great. ","do":[]},{"text":"What is {B} connected to?","do":[["describe","B"]]}]]}
+{"id":"z112048","kind":"arrow","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Make an arrow from {C} to {D}, ok, ","do":[["arrow","C","D"]]},{"text":"and also {D} to {A}?","do":[["arrow","D","A"]]}]]}
+{"id":"z112049","kind":"arrow","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Draw an arrow from {A} to {B}, ","do":[["node","B"],["arrow","A","B"]]},{"text":"{B} is not on it yet, so that is fine.","do":[]}]]}
+{"id":"z112050","kind":"label","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Put every other day on the arrow from {A} to {B}.","do":[["label","A","B","every other day"]]}]]}
+{"id":"z112051","kind":"layout","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Lay the nodes out as one row.","do":[["layout","row"]]}]]}
+{"id":"z112052","kind":"layout","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"make it a triangle, all of them.","do":[["layout","triangle"]]}]]}
+{"id":"z112053","kind":"series","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Give me Task 3 to Task 5 as nodes.","do":[["series","Task ",3,5]]}],[{"text":"Link Task 3 to Task 4.","do":[["arrow","Task 3","Task 4"]]}]]}
+{"id":"z112055","kind":"move","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Shift {A} down 25 pixels, then right 10.","do":[["move","A","down",25],["move","A","right",10]]}]]}
+{"id":"z112056","kind":"colour","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Turn {A} red.","do":[["colour","A","red"]]}],[{"text":"Undo.","do":[["undo"]]}],[{"text":"No wait, redo that.","do":[["redo"]]}]]}
+{"id":"z112057","kind":"unlink","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Take out the connection between {B} and {C}.","do":[["unlink","B","C"]]}]]}
+{"id":"z112058","kind":"discussion","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Stop drawing what I say.","do":[["discussion","off"]]}],[{"text":"I walked the dog in the park.","do":[["sketch","I"]]}],[{"text":"Go on sketching what I say again.","do":[["discussion","on"]]}]]}
+{"id":"z112059","kind":"copy","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Copy {B}, the same, and name it {D}.","do":[["copy","B","D"]]}]]}
+{"id":"z112060","kind":"describe","board":{"nodes":["A","B"],"edges":[["B","A"]]},"turns":[[{"text":"Which nodes point at {A}?","do":[["describe","A"]]}]]}
+{"id":"z112062","kind":"nudge","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Send {A} to the top of the page. ","do":[["nudge","A","top"]]},{"text":"And {B} to the far right.","do":[["nudge","B","farright"]]}]]}
+{"id":"z112063","kind":"layout","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Make it a hub with the first one in the middle.","do":[["layout","hub"]]}]]}
+{"id":"z112064","kind":"layout","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put everything on a diagonal, across the page.","do":[["layout","diagonal"]]}]]}
+{"id":"z112065","kind":"notes","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"- make {C} blue\n","do":[["colour","C","blue"]]},{"text":"- arrow {B} to {C}","do":[["arrow","B","C"]]}]]}
+{"id":"z112066","kind":"redirect","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Could you make the arrow from {A} to {B} end at {C}?","do":[["redirect","A","B","C"]]}]]}
+{"id":"z112067","kind":"stretch","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make {A} narrower by 15.","do":[["stretch","A","narrower",15]]}]]}
+{"id":"z112068","kind":"size","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} should be 200 by 80, ","do":[["size","A",200,80]]},{"text":"and {B} 90 by 90.","do":[["size","B",90,90]]}]]}
+{"id":"z112069","kind":"cannot","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Can you email this drawing to my boss?","do":[["cannot"]]}]]}
+{"id":"z112070","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Please translate the labels into Romanian.","do":[["cannot"]]}]]}
+{"id":"z112071","kind":"missing","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Rename {Q} to {R}.","do":[["missing","Q"]]}]]}
+{"id":"z112072","kind":"group","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Put {A} and {B} under the heading {G}.","do":[["group","A","B","G"]]}]]}
+{"id":"z112073","kind":"copy","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Reproduce {B} with the name {E}, ","do":[["copy","B","E"]]},{"text":"then put it right of {A}.","do":[["place","E","right","A"]]}]]}
+{"id":"z112074","kind":"label","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Write {C} on the link between {A} and {B}.","do":[["label","A","B","C"]]}]]}
+{"id":"z112075","kind":"clear","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Clear the whole page.","do":[["clear"]]}],[{"text":"Undo.","do":[["undo"]]}],[{"text":"Redo.","do":[["redo"]]}]]}
+{"id":"z112076","kind":"sketch","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Pedro sends the errors to the shared folder every hour.","do":[["sketch","Pedro"]]}]]}
+{"id":"z112077","kind":"series","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Nodes Q2 to Q5, all of them, ","do":[["series","Q",2,5]]},{"text":"and make Q2 blue.","do":[["colour","Q2","blue"]]}]]}
+{"id":"z112078","kind":"links","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Link the four of them up, I don't care how.","do":[["links"]]}]]}
+{"id":"z112079","kind":"shape","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Shape {B} as a hexagon.","do":[["shape","B","hexagon"]]}],[{"text":"That was the wrong one, undo it.","do":[["undo"]]}]]}
+{"id":"z112080","kind":"colour","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Kind of, could you please make {A} red? ","do":[["colour","A","red"]]},{"text":"Thanks, and also {C} a star.","do":[["shape","C","star"]]}]]}

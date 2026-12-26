@@ -1,0 +1,74 @@
+{"id":"z118001","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Hmm, so, ","do":[]},{"text":"can you turn {A} by forty five degrees? Just that one.","do":[["cannot"]]}],[{"text":"Now make {B} a circle.","do":[["shape","B","circle"]]}]]}
+{"id":"z118002","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Make the letters in {B} bold, the whole word please.","do":[["cannot"]]}],[{"text":"Ok, then just colour {A} teal.","do":[["colour","A","teal"]]}]]}
+{"id":"z118003","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Put a shadow under {B}.","do":[["cannot"]]}],[{"text":"Oh, and add a node called {C}.","do":[["node","C"]]}]]}
+{"id":"z118004","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Could you give the arrow from {A} to {B} a dashed line?","do":[["cannot"]]}],[{"text":"Put one more box in, call it {E}.","do":[["node","E"]]}]]}
+{"id":"z118005","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Can the arrow between {A} and {B} be thicker? Double the width, maybe.","do":[["cannot"]]}],[{"text":"Then grow {A} a little.","do":[["grow","A"]]}]]}
+{"id":"z118006","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"I want the link from {B} to {C} curved, not straight.","do":[["cannot"]]}],[{"text":"Delete {A} now.","do":[["delete","A"]]}]]}
+{"id":"z118007","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make it so the arrow from {A} to {B} is orange.","do":[["cannot"]]}],[{"text":"Thanks. Now make {A} green.","do":[["colour","A","green"]]}]]}
+{"id":"z118008","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Put a picture of a cat inside {C}.","do":[["cannot"]]}],[{"text":"Shrink {D}.","do":[["shrink","D"]]}]]}
+{"id":"z118010","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Can I have a little table inside {B}, three rows and two columns?","do":[["cannot"]]}]]}
+{"id":"z118011","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"I need {A} to blink every few seconds so people notice it.","do":[["cannot"]]}]]}
+{"id":"z118012","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Lock {B} so nobody can move it by mistake.","do":[["cannot"]]}]]}
+{"id":"z118013","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Hide {C} from the picture but keep it in the file.","do":[["cannot"]]}],[{"text":"Tell me about {A}: what colour and shape is it?","do":[["describe","A"]]}]]}
+{"id":"z118014","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Attach a comment to {A} saying check the numbers twice.","do":[["cannot"]]}]]}
+{"id":"z118015","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Describe {B} for me, what is it connected to?","do":[["describe","B"]]}],[{"text":"OK. Link {B} to the team web page I'll paste.","do":[["cannot"]]}]]}
+{"id":"z118017","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Print this drawing on one A4 page, please.","do":[["cannot"]]}]]}
+{"id":"z118018","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Save this as plan.pdf on my desktop.","do":[["cannot"]]}]]}
+{"id":"z118019","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Open the file from last week called budget.","do":[["cannot"]]}],[{"text":"Fine, then just colour {B} red.","do":[["colour","B","red"]]}]]}
+{"id":"z118020","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"E-mail this picture to Ana when it's done.","do":[["cannot"]]}],[{"text":"Make {C} purple.","do":[["colour","C","purple"]]}]]}
+{"id":"z118021","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Zoom in on {A} so it fills the whole screen.","do":[["cannot"]]}]]}
+{"id":"z118022","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put a grid behind everything, like graph paper.","do":[["cannot"]]}]]}
+{"id":"z118023","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make a second page and move {C} onto it.","do":[["cannot"]]}],[{"text":"Back here. Give {A} a diamond shape.","do":[["shape","A","diamond"]]}]]}
+{"id":"z118024","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Set a deadline of Friday on {B}.","do":[["cannot"]]}],[{"text":"List everything on the drawing.","do":[["list"]]}]]}
+{"id":"z118025","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Switch on voice so I can say the commands out loud.","do":[["cannot"]]}]]}
+{"id":"z118026","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Rotate {B} ninety degrees to the left.","do":[["cannot"]]}],[{"text":"Move {A} left, 20 pixels.","do":[["move","A","left",20]]}]]}
+{"id":"z118027","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Change the font of {A} to something serif.","do":[["cannot"]]}]]}
+{"id":"z118028","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Letter size twenty four inside {C}, please.","do":[["cannot"]]}]]}
+{"id":"z118029","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"Italicize the label on {A}, slanted, if you can.","do":[["cannot"]]}]]}
+{"id":"z118031","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Underline the name in {A}.","do":[["cannot"]]}],[{"text":"Ah, forget that. ","do":[]},{"text":"Instead, make a new node, {C}.","do":[["node","C"]]}]]}
+{"id":"z118032","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Wake me up at half past six on Saturday.","do":[["cannot"]]}]]}
+{"id":"z118033","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"What is seventeen percent of two hundred and forty?","do":[["cannot"]]}]]}
+{"id":"z118034","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Translate this sentence into German: the train leaves at nine.","do":[["cannot"]]}]]}
+{"id":"z118035","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Reserve two seats for the Thursday show.","do":[["cannot"]]}],[{"text":"Ok, drop the seats. Give me a box named {C} instead.","do":[["node","C"]]}]]}
+{"id":"z118036","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Text my sister that I'm running late.","do":[["cannot"]]}]]}
+{"id":"z118037","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Read me the headlines from this morning.","do":[["cannot"]]}]]}
+{"id":"z118038","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Will it rain at the lake this weekend?","do":[["cannot"]]}]]}
+{"id":"z118039","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Remind me to call the dentist at four.","do":[["cannot"]]}]]}
+{"id":"z118040","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Start a timer for ten minutes while I cook.","do":[["cannot"]]}]]}
+{"id":"z118041","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Okay, so I'm thinking about it. ","do":[]},{"text":"Maybe a soft shadow for {A}, if that's possible?","do":[["cannot"]]}]]}
+{"id":"z118042","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make {B} a diamond.","do":[["shape","B","diamond"]]}],[{"text":"And give that diamond a soft glow around it.","do":[["cannot"]]}]]}
+{"id":"z118043","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Can the arrow from {B} to {C} be dotted?","do":[["cannot"]]}],[{"text":"Also delete {C}.","do":[["delete","C"]]}]]}
+{"id":"z118044","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make {A} half transparent.","do":[["cannot"]]}]]}
+{"id":"z118045","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"I need {D} to vanish on the printout only.","do":[["cannot"]]}]]}
+{"id":"z118047","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Please, with a comment on {A}, tell it that it is temporary.","do":[["cannot"]]}],[{"text":"Now delete {C}.","do":[["delete","C"]]}]]}
+{"id":"z118048","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Pretty please?? Could {B} have a picture of a dog inside it?","do":[["cannot"]]}]]}
+{"id":"z118049","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["A","C"]]},"turns":[[{"text":"Can I attach a date to the arrow from {A} to {C}, like the day it was made?","do":[["cannot"]]}]]}
+{"id":"z118050","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Hey, make {A} sparkle, like it shines every now and then.","do":[["cannot"]]}]]}
+{"id":"z118051","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"List what is on the drawing right now.","do":[["list"]]}],[{"text":"Right. Make it so {C} has a shadow.","do":[["cannot"]]}]]}
+{"id":"z118052","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Give the whole drawing a background colour, a pale yellow paper.","do":[["cannot"]]}]]}
+{"id":"z118053","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Turn the arrow from {A} to {B} into a curve with a bend in the middle.","do":[["cannot"]]}]]}
+{"id":"z118054","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Convert twenty dollars into euros for me.","do":[["cannot"]]}]]}
+{"id":"z118055","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Book a table for four at eight.","do":[["cannot"]]}],[{"text":"Sorry, I mean just a box named {A}.","do":[["node","A"]]}]]}
+{"id":"z118056","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Let Mark know I'm running behind.","do":[["cannot"]]}]]}
+{"id":"z118057","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"What's the news about the bridge closure today?","do":[["cannot"]]}]]}
+{"id":"z118058","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Remind me every Monday, seven in the morning, to water the plants.","do":[["cannot"]]}],[{"text":"Right, I want a new box named {B} on the page.","do":[["node","B"]]}]]}
+{"id":"z118059","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Calculate the tip on a bill of eighty six euros at fifteen percent.","do":[["cannot"]]}]]}
+{"id":"z118060","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Is there a bus to the airport after ten tonight?","do":[["cannot"]]}]]}
+{"id":"z118061","kind":"cannot","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Give me the weather for Oslo tomorrow.","do":[["cannot"]]}],[{"text":"Okay thanks. Now rename {A} to {B}.","do":[["rename","A","B"]]}]]}
+{"id":"z118062","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Pay the electricity bill from my account on the first.","do":[["cannot"]]}]]}
+{"id":"z118063","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"How much do I owe after the three hundred and twelve euro bill, split four ways?","do":[["cannot"]]}]]}
+{"id":"z118064","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Look up the spelling of the word necessary in the dictionary.","do":[["cannot"]]}]]}
+{"id":"z118065","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Find me a cheap hotel for next Friday.","do":[["cannot"]]}]]}
+{"id":"z118066","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Email the minutes to the whole team, please.","do":[["cannot"]]}],[{"text":"Oh and one more, {D} as a box.","do":[["node","D"]]}]]}
+{"id":"z118067","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Play the news podcast from this morning.","do":[["cannot"]]}]]}
+{"id":"z118068","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Um, order me a pizza, the usual, delivered by seven.","do":[["cannot"]]}]]}
+{"id":"z118069","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Please call the clinic and move my appointment to Monday.","do":[["cannot"]]}]]}
+{"id":"z118071","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make the whole picture look hand drawn, like a sketch.","do":[["cannot"]]}],[{"text":"Right. Give {A} the star shape.","do":[["shape","A","star"]]}]]}
+{"id":"z118072","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Can {D} show the time it was last edited, in a small corner?","do":[["cannot"]]}],[{"text":"Arrange the whole drawing in a row.","do":[["layout","row"]]}]]}
+{"id":"z118073","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Would you mind putting {A} on a second sheet?","do":[["cannot"]]}],[{"text":"Good. Gold for {B}, please.","do":[["colour","B","gold"]]}]]}
+{"id":"z118075","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Make the arrows between them have a little arrowhead at both ends.","do":[["cannot"]]}],[{"text":"Then move {C} up 30 pixels.","do":[["move","C","up",30]]}]]}
+{"id":"z118076","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Give {A} a transparent background, so you see the grid under it.","do":[["cannot"]]}],[{"text":"Put in {C} as a fresh node.","do":[["node","C"]]}]]}
+{"id":"z118077","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","C"]]},"turns":[[{"text":"Make {B} lock into place, no dragging.","do":[["cannot"]]}],[{"text":"Okay, now rename {C} to {D}.","do":[["rename","C","D"]]}]]}
+{"id":"z118078","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Set the volume to four on the kitchen speaker.","do":[["cannot"]]}],[{"text":"Sorry, not that. Give me a box, {A}.","do":[["node","A"]]}]]}
+{"id":"z118079","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"How long until the train from platform nine gets here?","do":[["cannot"]]}],[{"text":"Fine. Describe {A} for me.","do":[["describe","A"]]}]]}
+{"id":"z118080","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Give me a quick summary of today's news, two lines only.","do":[["cannot"]]}],[{"text":"Ok, make {B} violet instead.","do":[["colour","B","violet"]]}]]}

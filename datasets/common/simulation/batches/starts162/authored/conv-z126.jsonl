@@ -1,0 +1,69 @@
+{"id":"z126001","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"can u rotate {A} 45 degrees its looking wrong","do":[["cannot"]]}],[{"text":"ok then make {B} red","do":[["colour","B","red"]]}]]}
+{"id":"z126002","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I need {B} in bold. Like really bold, the letters too.","do":[["cannot"]]}],[{"text":"Ok, make {A} a circle.","do":[["shape","A","circle"]]}]]}
+{"id":"z126003","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Change the font of {A} to a serif one, please.","do":[["cannot"]]}],[{"text":"Also add a node {C} and connect {B} to it.","do":[["node","C"],["arrow","B","C"]]}]]}
+{"id":"z126004","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"set an alarm for 7 tomorrow morning","do":[["cannot"]]}]]}
+{"id":"z126005","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"hm, could you make the arrow from {A} to {B} dashed?","do":[["cannot"]]}],[{"text":"and move {C} right by 40 pixels.","do":[["move","C","right",40]]}]]}
+{"id":"z126006","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Hide {B} for now, don't delete it, just hide it.","do":[["cannot"]]}]]}
+{"id":"z126007","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Put a photo of the office inside {A}.","do":[["cannot"]]}],[{"text":"Also colour {B} gold.","do":[["colour","B","gold"]]}]]}
+{"id":"z126008","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Lock {A} so nobody moves it by accident.","do":[["cannot"]]}]]}
+{"id":"z126009","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"What's the total if I add 45 and 80?","do":[["cannot"]]}],[{"text":"Fine, colour {A} blue.","do":[["colour","A","blue"]]}]]}
+{"id":"z126010","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Translate this into French: good morning team.","do":[["cannot"]]}]]}
+{"id":"z126013","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"save this as a pdf on my desktop, thx","do":[["cannot"]]}],[{"text":"ok make {A} orange","do":[["colour","A","orange"]]}]]}
+{"id":"z126014","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make {A} a triangle.","do":[["cannot"]]}],[{"text":"ok make {C} a star","do":[["shape","C","star"]]}]]}
+{"id":"z126015","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"book a table for two at 8 on friday","do":[["cannot"]]}]]}
+{"id":"z126018","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"i want to zoom in on {A}, it's too small to read","do":[["cannot"]]}]]}
+{"id":"z126019","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put a grid behind everything, like graph paper.","do":[["cannot"]]}],[{"text":"Ok, delete {C}.","do":[["delete","C"]]}]]}
+{"id":"z126020","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Give {B} a subtle shadow.","do":[["cannot"]]}],[{"text":"make {A} green","do":[["colour","A","green"]]}]]}
+{"id":"z126021","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"tell me the news about the election","do":[["cannot"]]}]]}
+{"id":"z126023","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Set a deadline of Friday on {B}.","do":[["cannot"]]}],[{"text":"And move {A} up 20 pixels.","do":[["move","A","up",20]]}]]}
+{"id":"z126026","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Add a link to our website on {A}.","do":[["cannot"]]}],[{"text":"delete {B}","do":[["delete","B"]]}]]}
+{"id":"z126027","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make {C} spin slowly when it's on the screen.","do":[["cannot"]]}],[{"text":"Colour {A} red.","do":[["colour","A","red"]]}]]}
+{"id":"z126028","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hi, can you set a reminder to call the dentist at 4?","do":[["cannot"]]}]]}
+{"id":"z126029","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"I'd like a voice note attached to {A}, can I speak into it?","do":[["cannot"]]}],[{"text":"Then colour {B} pink.","do":[["colour","B","pink"]]}]]}
+{"id":"z126030","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put a date, 12 March, inside {B}.","do":[["cannot"]]}],[{"text":"and delete {C} please.","do":[["delete","C"]]}]]}
+{"id":"z126031","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Make {D} invisible instead of deleting it.","do":[["cannot"]]}],[{"text":"Colour {A} blue.","do":[["colour","A","blue"]]}]]}
+{"id":"z126032","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Add a table with three columns inside {A}.","do":[["cannot"]]}],[{"text":"Add {C} after {B}.","do":[["node","C"],["arrow","B","C"]]}]]}
+{"id":"z126033","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"wait, first tell me the weather in Oslo tomorrow.","do":[["cannot"]]}],[{"text":"ok, then shrink {B} a bit.","do":[["shrink","B"]]}]]}
+{"id":"z126034","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Message Dan that I'll be late.","do":[["cannot"]]}]]}
+{"id":"z126035","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Turn {A} 90 degrees to the right.","do":[["cannot"]]}],[{"text":"Colour {C} gold.","do":[["colour","C","gold"]]}]]}
+{"id":"z126036","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Hey, can you open the drawing I made last week.","do":[["cannot"]]}]]}
+{"id":"z126037","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Change the typeface of everything to Comic Sans.","do":[["cannot"]]}],[{"text":"Add {C} after {A}.","do":[["node","C"],["arrow","A","C"]]}]]}
+{"id":"z126038","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Put a frame around {C} and {D} together.","do":[["cannot"]]}],[{"text":"Delete {D}.","do":[["delete","D"]]}]]}
+{"id":"z126039","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Schedule an email to the team for Monday 9am.","do":[["cannot"]]}],[{"text":"Make {B} a diamond.","do":[["shape","B","diamond"]]}]]}
+{"id":"z126040","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Start a call with Marta.","do":[["cannot"]]}]]}
+{"id":"z126042","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make the letters in {A} twice as big.","do":[["cannot"]]}],[{"text":"Colour {B} green.","do":[["colour","B","green"]]}]]}
+{"id":"z126043","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"I want the link between {A} and {B} thicker than the others.","do":[["cannot"]]}],[{"text":"Delete {C}.","do":[["delete","C"]]}]]}
+{"id":"z126044","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Turn {B} upside down.","do":[["cannot"]]}],[{"text":"colour {A} yellow","do":[["colour","A","yellow"]]}]]}
+{"id":"z126045","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"what's the weather going to be like on sunday","do":[["cannot"]]}]]}
+{"id":"z126046","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Make the arrow from {A} to {D} purple.","do":[["cannot"]]}],[{"text":"Make {C} teal.","do":[["colour","C","teal"]]}]]}
+{"id":"z126047","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Show {A} as a QR code.","do":[["cannot"]]}],[{"text":"Move {B} down 15 pixels.","do":[["move","B","down",15]]}]]}
+{"id":"z126048","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Hide {A} behind a password.","do":[["cannot"]]}]]}
+{"id":"z126049","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I wish {A} would open a web page when I click it.","do":[["cannot"]]}],[{"text":"move {C} left 30 pixels","do":[["move","C","left",30]]}]]}
+{"id":"z126050","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Translate 'where is the station' into German.","do":[["cannot"]]}]]}
+{"id":"z126051","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Stick a sticky note on {A} with my initials.","do":[["cannot"]]}],[{"text":"Make {B} violet.","do":[["colour","B","violet"]]}]]}
+{"id":"z126052","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Put a double border around {B}.","do":[["cannot"]]}],[{"text":"Make {A} red.","do":[["colour","A","red"]]}]]}
+{"id":"z126053","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Lock the whole drawing so it can't change.","do":[["cannot"]]}],[{"text":"Colour {C} blue.","do":[["colour","C","blue"]]}]]}
+{"id":"z126054","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Make {A} a gradient from red to blue.","do":[["cannot"]]}],[{"text":"Make {C} a star.","do":[["shape","C","star"]]}]]}
+{"id":"z126056","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Find me a flight from Lisbon to Oslo.","do":[["cannot"]]}]]}
+{"id":"z126057","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Please let {B} pop out in 3D.","do":[["cannot"]]}],[{"text":"Colour {A} red.","do":[["colour","A","red"]]}]]}
+{"id":"z126058","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Add an emoji to {A}.","do":[["cannot"]]}],[{"text":"Make {B} a circle.","do":[["shape","B","circle"]]}]]}
+{"id":"z126059","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Track my heart rate for today.","do":[["cannot"]]}]]}
+{"id":"z126060","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Make all the arrows dotted.","do":[["cannot"]]}],[{"text":"Make {B} red.","do":[["colour","B","red"]]}]]}
+{"id":"z126061","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"How much is 15 percent of 240?","do":[["cannot"]]}]]}
+{"id":"z126062","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Add a countdown timer on {C}.","do":[["cannot"]]}],[{"text":"and grow {A} a bit.","do":[["grow","A"]]}]]}
+{"id":"z126063","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Export {A} as a high resolution PNG.","do":[["cannot"]]}],[{"text":"Shrink {B}.","do":[["shrink","B"]]}]]}
+{"id":"z126064","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I'd like {A} moved to a separate page named Week 2.","do":[["cannot"]]}],[{"text":"Delete {C}.","do":[["delete","C"]]}]]}
+{"id":"z126065","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Remind me to pay rent on the first.","do":[["cannot"]]}]]}
+{"id":"z126068","kind":"cannot","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Put the nodes in alphabetical order by name.","do":[["cannot"]]}]]}
+{"id":"z126069","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Book a room for {A} on the 14th.","do":[["cannot"]]}]]}
+{"id":"z126070","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Turn the microphone on, I want to talk to the drawing.","do":[["cannot"]]}]]}
+{"id":"z126071","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Give me the headlines from the BBC.","do":[["cannot"]]}]]}
+{"id":"z126072","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"make {B} italic","do":[["cannot"]]}],[{"text":"add {D} after {C}","do":[["node","D"],["arrow","C","D"]]}]]}
+{"id":"z126073","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Please add a hyperlink on {B} to the docs site.","do":[["cannot"]]}]]}
+{"id":"z126074","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Tell my sister I'm on my way.","do":[["cannot"]]}]]}
+{"id":"z126075","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put a watermark over the whole picture.","do":[["cannot"]]}]]}
+{"id":"z126076","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make {A} glow.","do":[["cannot"]]}]]}
+{"id":"z126077","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Make {C} spin when I drag it.","do":[["cannot"]]}]]}
+{"id":"z126078","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Work out my monthly budget if I earn 2400 and spend 1800.","do":[["cannot"]]}]]}
+{"id":"z126079","kind":"cannot","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Can the drawing show a countdown to the launch date?","do":[["cannot"]]}],[{"text":"colour {B} teal","do":[["colour","B","teal"]]}]]}
+{"id":"z126080","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"is it possible to make the arrow a wave?","do":[["cannot"]]}]]}
