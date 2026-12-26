@@ -7,7 +7,7 @@ One JSON object per line:
 {"id":"a001","kind":"grow","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Now add {C} after {B}, ","do":[["node","C"],["arrow","B","C"]]},{"text":"and paint it blue.","do":[["colour","C","blue"]]}],[{"text":"Actually rename {C} to {D}.","do":[["rename","C","D"]]}]]}
 
 - Letters A to H stand for names. In the text write {A}. Any name may be put there: "Billing", "night market", "sensor 12". The text must read well with any of them, so no "the {A}s".
-- `board` is the drawing before the conversation. Often empty. Its nodes and arrows exist and may be mentioned.
+- `board` is the drawing before the conversation. Often empty. Its nodes and arrows exist and may be mentioned. Its nodes are grey rounded boxes unless it says otherwise: `"colour":{"A":"red"}`, `"shape":{"B":"diamond"}`.
 - `turns` are the messages of one person, in order, 1 to 4. The drawing carries over. The segments of a message joined together are the exact message, with spaces and punctuation.
 - A segment is the smallest stretch of text that asks for its operations on its own. An arrow's segment holds both ends, or the word that stands for them ("it", "both", "each of them", "the last two"). One arrow per segment when the wording allows it. A greeting, a reason or a remark is a segment with "do":[].
 - Operations, in the order a careful person would do them: ["node",X] ["arrow",FROM,TO] ["colour",X,word] ["shape",X,word] ["grow",X] ["shrink",X] ["rename",OLD,NEW] ["delete",X] ["missing",X].
