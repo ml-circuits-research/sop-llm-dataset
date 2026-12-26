@@ -33,6 +33,7 @@
     "one", "two", "three", "four", "same", "suppose", "afterwards", "someone", "whatever", "mark"],
   "nodeWord": ["box", "boxes", "node", "nodes", "arrow", "arrows"],
   "nodeNoun": ["box", "boxes", "node", "nodes"],
+  "thing": ["board", "page", "canvas", "diagram", "diagrams", "drawings", "picture", "pictures", "colour", "colours", "color", "colors", "layout", "layouts", "labels", "names", "position", "copy", "copies"],
   "nameJoin": ["of", "for", "in", "at", "on", "near", "from", "by", "before", "after", "with", "the"],
   "nameOpen": ["to", "as", "called", "named", "titled", "labelled", "labeled", "read", "reads", "say", "says", "into", "become", "becomes", "name", "label", "node", "box"],
   "nameBoundary": [
