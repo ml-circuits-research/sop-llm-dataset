@@ -14,7 +14,7 @@
 {"id":"10b014","kind":"ask","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["B","D"]]},"turns":[[{"text":"Before I hand this over, give me a full read-back of the drawing, every node and every arrow.","do":[["list"]]}]]}
 {"id":"10b015","kind":"ask","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Rename {C} to {D} ","do":[["rename","C","D"]]},{"text":"and tell me what the drawing looks like after that.","do":[["list"]]}]]}
 {"id":"10b016","kind":"ask","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["A","C"],["B","D"],["C","D"]]},"turns":[[{"text":"What does the whole thing look like now?","do":[["list"]]}],[{"text":"Make {A} and {D} both circles.","do":[["shape","A","circle"],["shape","D","circle"]]}]]}
-{"id":"10b017","kind":"ask","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"How many nodes are on the board?","do":[["list"]]}]]}
+{"id":"10b017","kind":"ask","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"How many nodes are on the board?","do":[["howmany","node"]]}]]}
 {"id":"10b018","kind":"ask","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"],["C","D"]]},"turns":[[{"text":"Take the line from {B} to {C} out, ","do":[["unlink","B","C"]]},{"text":"keep both boxes.","do":[]}],[{"text":"Now which arrows are still there?","do":[["list"]]}]]}
 {"id":"10b019","kind":"ask","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Add 3 nodes.","do":[["count",3]]}],[{"text":"Then tell me everything that's on the board.","do":[["list"]]}]]}
 {"id":"10b020","kind":"ask","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Is everything connected to something, or did we leave a box floating?","do":[["list"]]}]]}

@@ -1,0 +1,62 @@
+{
+ "whatchanged": [
+  4,
+  "This file holds conversations in which the person asks what the assistant has just done: [\"explain\"]. The first message asks for one or two changes, and a later one asks what was changed, what that did, what is different now, what the last step was, in many wordings, some with a reason (somebody interrupted, the screen was covered, the notes need it). One conversation in three then takes it back with [\"undo\"] (the change before must then be ONE thing asked in ONE sentence) or goes on with another change. For contrast, one conversation in three also holds a question of another kind in another message: how many nodes or arrows there are ([\"howmany\",kind]), what one node looks like ([\"describe\",X]), what is on the drawing ([\"list\"]). Boards of two to five nodes, some with arrows."
+ ],
+ "numberof": [
+  3,
+  "This file holds questions that ask only for a number: how many nodes, boxes, steps, arrows, links or groups there are by now: [\"howmany\",\"node\"], [\"howmany\",\"edge\"], [\"howmany\",\"group\"]. Every person asks it in another way: a count, a number for the report, whether it is seven already, a tally, how far they have got. Half of the conversations ask after a change in an earlier message, a few in the same message after the change. For contrast, one conversation in three also holds a request that names a number and makes nodes ([\"count\",n]), or a question that wants to hear which nodes there are ([\"list\"]), or one about a single node ([\"describe\",X])."
+ ],
+ "point": [
+  2,
+  "This file holds requests that put a node at a point of the board, with two numbers written as digits: [\"at\",X,x,y]: at 300 across and 80 down, to x 40 y 500, on the point 0, 250. The numbers are whole, from 0 to 900. The pair is written in many ways. One conversation in two also holds a move by a number of pixels in a direction ([\"move\",X,direction,pixels]), a width and a height ([\"size\",X,width,height]), or a place beside another node ([\"place\",X,side,Y]), so that the difference is plain from the words. Boards of two to six nodes."
+ ],
+ "bends": [
+  2,
+  "This file holds requests that bend an arrow by a number of pixels: [\"bend\",FROM,TO,direction,pixels]. The message says which arrow by a word for it (arrow, link, line, connection, connector, edge) and both its ends, the direction (up, down, left, right) and the number as digits. The verb varies: bend, bow, curve, push the middle, pull the line, make it arch. One conversation in three also moves a node by a number of pixels ([\"move\",...]), turns an arrow round ([\"reverse\",...]) or writes a label on one ([\"label\",...]). Boards of three to six nodes with two to five arrows."
+ ],
+ "bars": [
+  3,
+  "This file holds requests about the bar chart that stands beside the drawing: [\"bar\",NAME,number] for a new bar or a new height of a bar, [\"clearchart\"] to take the whole chart away. NAME is a letter that is no node of the board. Every message that sets a bar has a word for the chart or the bar and the number in digits, 0 to 5000: sales, visitors, hours, litres, votes. In half of the conversations a message sets two to four bars, sometimes as a list with line breaks, and a later one corrects one height. One in three also draws a node or an arrow on the board, so that a bar and a node are told apart by the words. One in four clears the chart, and the drawing stays."
+ ],
+ "vaguemany": [
+  4,
+  "This file holds requests for a number of nodes without names, [\"count\",number,{...}], where the number is told loosely or stands in an unusual place: a couple, a pair, a few, several, a handful, half of the time; a number after the noun, at the end of the sentence, or in a sentence of its own; a number corrected in the same breath, where only the last one counts. In half of the conversations the words also say how the nodes look, before or after the number: big, small, tiny, huge, a colour, a shape, all of it goes into the braces as the message writes it. Words such as new, extra, empty, blank, random set nothing apart. A later message works on them by their names L1, L2, ... or on all of them."
+ ],
+ "inventnames": [
+  2,
+  "This file holds requests for a number of nodes for which the person has no names yet and says so: placeholders, whatever you call them, any labels will do, dummy ones, names come later, call them anything. It is [\"count\",number], with a look in the braces where the words give one. The nodes get their automatic names L1, L2, ... and a later message renames one or two of them ([\"rename\",\"L2\",A]), connects them or colours one. One conversation in three gives real names in another message for contrast: there each is [\"node\",X]."
+ ],
+ "takeback": [
+  5,
+  "This file holds messages that take the last change back with a verb that elsewhere deletes or throws away, or with no verb at all: the thing thrown away is the change, the step, the edit, the last move, what was just done, and never a node: [\"undo\"]. Every person says it in another way, with another verb and another word for the change, some with a reason, some annoyed, some two words long. The message before asked for ONE change in ONE sentence: a node, an arrow, a colour, a shape, a size, a new name, a deletion, a move. One conversation in three then brings it back with [\"redo\"]. One in three is a contrast in a message of its own: the same verb with a node by its name, and there it is [\"delete\",X]."
+ ],
+ "follow2": [
+  5,
+  "This file holds conversations whose second and third messages lean on the message before and leave out what it said: only a colour, a shape or a size is said and it goes to the node of the message before; only another node is named and the same change goes to it; the same for the rest; one more change on the thing just made; the other one too. Two to four messages. Declare what an ordinary person would expect, by the letters. Colours, shapes, sizes, arrows to one more node, deletions with a plain verb, names. Never a message that could mean two things."
+ ],
+ "renamelist": [
+  3,
+  "This file holds messages that rename two to five nodes at once, as a list, in running text, with arrows of text or colons between the old and the new name, with line breaks, or one after another over two messages, and a reason beside it: shorter, for the slide, the client changed the terms, to save space. Every pair is [\"rename\",OLD,NEW], and nothing else is declared: no node is made, no arrow is drawn, although some people write -> or => between the names. The message says plainly that it is about names, titles, labels or calling. One conversation in three then draws a real arrow in another message, in words. Boards of three to six nodes."
+ ],
+ "leaveout": [
+  4,
+  "This file holds changes with a node that is named only to be left alone: two nodes change places and a third stays where it is; one goes to the left and another does not; two are made larger and the one between them is not; everything gets a colour but one; an arrow to one and none to the other; one is copied, moved, renamed or deleted and the one beside it is kept. The node that is left alone is named before, between or after the others, with not, except, but, leave, keep, without touching, never mind, apart from. Declare nothing for it. Boards of three to six nodes, half of them with arrows."
+ ],
+ "keepthis": [
+  3,
+  "This file holds messages that say which nodes stay and which one goes: this one alone is needed, that one can be taken away; keep these two, the third is to be removed; only this and that are left in the end. The node that goes is named beside a plain verb of removing (remove, delete, take away, take off the board, drop from the drawing, get rid of), and only that one is [\"delete\",X]. The nodes that stay are named in a sentence of their own, often the first one, sometimes with just or only. One conversation in three says that nothing is to be removed at all, and there the segment has \"do\":[]."
+ ],
+ "onebyplace": [
+  3,
+  "This file holds requests about ONE node of many that the person points at by what it looks like: its colour or its shape on a board that gives colours and shapes (\"colour\":{\"A\":\"red\"},\"shape\":{\"B\":\"star\"}): the red one, the only star, the blue circle. Exactly one node of the board fits, and the change is for that one alone: larger, smaller, another colour, another shape, a new name, an arrow from it or to it, a deletion with a plain verb. Boards of four to seven nodes with different looks. In one conversation of three a second message changes all nodes of a colour or a shape, and there every one that fits is declared."
+ ],
+ "brokenlines": [
+  2,
+  "This file holds messages typed over several lines: a list of nodes with dashes or numbers and one name on each line, a heading above it, blank lines, a sentence that breaks off in the middle and goes on in the next line, the request in the first line and the reason in the last. Nodes, arrows between them in the order of the list where the words ask for it, colours or shapes behind a name. A heading, a greeting or a signature is a segment with \"do\":[]. Two to six nodes."
+ ],
+ "sizewords": [
+  3,
+  "This file holds changes of size told by comparison and by degree: bigger, larger, a good deal smaller, it needs more presence, not so big, it is too small to read, blow it up, tone it down, one size up. Each is one [\"grow\",X] or one [\"shrink\",X] from the size the node has; two sizes up is that operation twice. In half of the messages the size stands with another change of the same node or of another one (a name, a shape, a colour). One conversation in four gives numbers instead, and there it is [\"size\",X,width,height] or [\"stretch\",X,change,number]."
+ ]
+}
