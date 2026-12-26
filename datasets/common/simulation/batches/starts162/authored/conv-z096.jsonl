@@ -1,0 +1,79 @@
+{"id":"z096001","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Tie {A} with {B}. ","do":[["arrow","A","B"]]},{"text":"Also {C} with {B}, please.","do":[["arrow","C","B"]]}]]}
+{"id":"z096002","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Chain {B}, {C}, {D}, {A}.","do":[["arrow","B","C"],["arrow","C","D"],["arrow","D","A"]]}]]}
+{"id":"z096003","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Hey, I need {A} linked to {C}, thanks.","do":[["arrow","A","C"]]}],[{"text":"Now {D} is new, couple it with {A}.","do":[["node","D"],["arrow","D","A"]]}]]}
+{"id":"z096004","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"I want {A} stitched to {B}. ","do":[["arrow","A","B"]]},{"text":"And {C} bridged with {D}.","do":[["arrow","C","D"]]}]]}
+{"id":"z096005","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Can you string {A}, {B} and {C} together?","do":[["arrow","A","B"],["arrow","B","C"]]}]]}
+{"id":"z096006","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Please line up {A} {B} {C} {D}.","do":[["arrow","A","B"],["arrow","B","C"],["arrow","C","D"]]}]]}
+{"id":"z096007","kind":"link","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Thank you for your patience, ","do":[]},{"text":"please tie {A} with {B}.","do":[["arrow","A","B"]]}]]}
+{"id":"z096008","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Wire {A} with {B}; ","do":[["arrow","A","B"]]},{"text":"also {C} with {E}.","do":[["arrow","C","E"]]}]]}
+{"id":"z096009","kind":"link","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Hook {A} up with {B}.","do":[["arrow","A","B"]]}]]}
+{"id":"z096010","kind":"link","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make a link from {A} to {B}.","do":[["node","A"],["node","B"],["arrow","A","B"]]},{"text":" They are not on the page yet.","do":[]}]]}
+{"id":"z096011","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Bridge {A} to {B} for me, ","do":[["arrow","A","B"]]},{"text":"then {C} to {D}.","do":[["arrow","C","D"]]}]]}
+{"id":"z096012","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Could you thread {A}, {B}, {C}, {D}, {E}?","do":[["arrow","A","B"],["arrow","B","C"],["arrow","C","D"],["arrow","D","E"]]}]]}
+{"id":"z096013","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Team up {A} with {C}. ","do":[["arrow","A","C"]]}],[{"text":"Oh and {B} with {C} too.","do":[["arrow","B","C"]]}]]}
+{"id":"z096014","kind":"link","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Pair {C} with {A}, please.","do":[["arrow","C","A"]]}]]}
+{"id":"z096015","kind":"link","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Stitch {A} with {B}, {C} with {D}, and {E} with {F}.","do":[["arrow","A","B"],["arrow","C","D"],["arrow","E","F"]]}]]}
+{"id":"z096016","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Chain {A} {B} {C}.","do":[["arrow","A","B"],["arrow","B","C"]]}]]}
+{"id":"z096017","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Wire {A} and {B} into {C}.","do":[["arrow","A","C"],["arrow","B","C"]]}]]}
+{"id":"z096018","kind":"link","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Thinking out loud: {A} should feed {B}.","do":[["arrow","A","B"]]}]]}
+{"id":"z096019","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Attach {C} to {D}, ","do":[["arrow","C","D"]]},{"text":"and fasten {A} to {D} too.","do":[["arrow","A","D"]]}]]}
+{"id":"z096020","kind":"link","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Brief for a colleague: tie {A} to {B}.","do":[["arrow","A","B"]]}]]}
+{"id":"z096021","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Link them up in order: {A}, {B}, {C}.","do":[["arrow","A","B"],["arrow","B","C"]]}]]}
+{"id":"z096022","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[["A","B"]]},"turns":[[{"text":"Line up {C} {D} {E}.","do":[["arrow","C","D"],["arrow","D","E"]]}]]}
+{"id":"z096023","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[["C","D"]]},"turns":[[{"text":"Ok so, join {A} with {B}. ","do":[["arrow","A","B"]]},{"text":"And also {B} with {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"z096024","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Make {A} go to {B}.","do":[["arrow","A","B"]]},{"text":" Then make {B} go to {C}, if you can.","do":[["arrow","B","C"]]}]]}
+{"id":"z096025","kind":"link","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Clip {A} to {B} first.","do":[["arrow","A","B"]]}],[{"text":"Also couple {C} to {D}, and {E} with {F}.","do":[["arrow","C","D"],["arrow","E","F"]]}]]}
+{"id":"z096026","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Right, so this one: {A} wired to {B}. ","do":[["arrow","A","B"]]},{"text":"And {B} wired to {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"z096027","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Quick one, ","do":[]},{"text":"could you pin {D} to {A}?","do":[["arrow","D","A"]]}]]}
+{"id":"z096028","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Thread {B} then {C} then {D} then {E}.","do":[["arrow","B","C"],["arrow","C","D"],["arrow","D","E"]]}]]}
+{"id":"z096029","kind":"link","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make {B} link to {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"z096030","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Chain {A}, {C}, {D}.","do":[["arrow","A","C"],["arrow","C","D"]]}]]}
+{"id":"z096031","kind":"link","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Bridge {A} with {B}","do":[["arrow","A","B"]]},{"text":" and {D} with {E}.","do":[["arrow","D","E"]]}]]}
+{"id":"z096032","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Yo, {A} hooked to {B}. ","do":[["arrow","A","B"]]}],[{"text":"{C} hooks into {A}.","do":[["arrow","C","A"]]}]]}
+{"id":"z096033","kind":"link","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Please connect {A} with {B} now.","do":[["arrow","A","B"]]}]]}
+{"id":"z096034","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"The nodes {A} and {B} need a link, ","do":[["arrow","A","B"]]},{"text":"then tie {C} with {D}.","do":[["arrow","C","D"]]}]]}
+{"id":"z096035","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"String {A} {C} {E} together.","do":[["arrow","A","C"],["arrow","C","E"]]}]]}
+{"id":"z096036","kind":"link","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Add a line from {C} to {A}.","do":[["arrow","C","A"]]}]]}
+{"id":"z096037","kind":"link","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Thread {A} then {B} then {C}.","do":[["node","A"],["node","B"],["arrow","A","B"],["node","C"],["arrow","B","C"]]}]]}
+{"id":"z096038","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Would you mind linking {D} to {A}?","do":[["arrow","D","A"]]}]]}
+{"id":"z096039","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Sorry, I forgot: ","do":[]},{"text":"{A} is joined to {C}.","do":[["arrow","A","C"]]}]]}
+{"id":"z096040","kind":"link","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[]},"turns":[[{"text":"{A} with {B}; {C} with {D}; {E} with {G}.","do":[["arrow","A","B"],["arrow","C","D"],["arrow","E","G"]]}]]}
+{"id":"z096041","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Right then, lash {C} to {A}.","do":[["arrow","C","A"]]}]]}
+{"id":"z096042","kind":"link","board":{"nodes":["A","B","C"],"edges":[["B","C"]]},"turns":[[{"text":"Honestly I'd just weld {A} to {B}.","do":[["arrow","A","B"]]}]]}
+{"id":"z096043","kind":"link","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"String {A}, {B}, {C}, {D}, {E}.","do":[["arrow","A","B"],["arrow","B","C"],["arrow","C","D"],["arrow","D","E"]]}]]}
+{"id":"z096044","kind":"link","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"A link between {A} and {B}, please.","do":[["arrow","A","B"]]}]]}
+{"id":"z096045","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Could you bind {D} to {B}? ","do":[["arrow","D","B"]]},{"text":"Thanks.","do":[]}]]}
+{"id":"z096046","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I keep forgetting: {A} then {C}.","do":[["arrow","A","C"]]}]]}
+{"id":"z096047","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Pair {D} with {E} and {A} with {C}.","do":[["arrow","D","E"],["arrow","A","C"]]}]]}
+{"id":"z096048","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Attach {B} to {A}.","do":[["arrow","B","A"]]}],[{"text":"Oh, one more: {C} to {A}.","do":[["arrow","C","A"]]}]]}
+{"id":"z096049","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Line up {A} then {C} then {D}.","do":[["arrow","A","C"],["arrow","C","D"]]}]]}
+{"id":"z096050","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Hi! I'm a bit rushed. ","do":[]},{"text":"Team {E} up with {A}.","do":[["arrow","E","A"]]}]]}
+{"id":"z096051","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Bridging {B} with {A} would be nice.","do":[["arrow","B","A"]]}]]}
+{"id":"z096053","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Chain {B} and {D} and {C}.","do":[["arrow","B","D"],["arrow","D","C"]]}]]}
+{"id":"z096054","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Thread {A} {D} {B} together.","do":[["arrow","A","D"],["arrow","D","B"]]}]]}
+{"id":"z096055","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Fasten both {A} and {B} to {C}.","do":[["arrow","A","C"],["arrow","B","C"]]}]]}
+{"id":"z096056","kind":"link","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Glue {D} to {E}.","do":[["arrow","D","E"]]}],[{"text":"Hmm, also {A} with {F}, and {B} with {C}.","do":[["arrow","A","F"],["arrow","B","C"]]}]]}
+{"id":"z096057","kind":"link","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Please give {B} a link to {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z096058","kind":"link","board":{"nodes":["A","B","C","D","E","F","G","H"],"edges":[]},"turns":[[{"text":"Chain {D}, {E}, {F}, {G}, {H}.","do":[["arrow","D","E"],["arrow","E","F"],["arrow","F","G"],["arrow","G","H"]]}]]}
+{"id":"z096059","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Yeah so {A} with {C}.","do":[["arrow","A","C"]]}]]}
+{"id":"z096060","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Shall we wire {D} into {B}?","do":[["arrow","D","B"]]}]]}
+{"id":"z096061","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Link {A} with {E} and {C} with {D} please, thank you.","do":[["arrow","A","E"],["arrow","C","D"]]}]]}
+{"id":"z096062","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I think {C} should be tied to {B}, ","do":[["arrow","C","B"]]},{"text":"not sure.","do":[]}]]}
+{"id":"z096063","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"String {A} {B} {C} {D}.","do":[["arrow","A","B"],["arrow","B","C"],["arrow","C","D"]]}]]}
+{"id":"z096064","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Do this: {A} with {B}, ","do":[["arrow","A","B"]]},{"text":"then {B} with {D}.","do":[["arrow","B","D"]]}]]}
+{"id":"z096065","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Quick question, sorry, ","do":[]},{"text":"can {C} be hooked to {A}?","do":[["arrow","C","A"]]}]]}
+{"id":"z096066","kind":"link","board":{"nodes":["A","B","C","D","E","F"],"edges":[]},"turns":[[{"text":"Couple {A} with {B}; ","do":[["arrow","A","B"]]},{"text":"thread {C} with {D}; ","do":[["arrow","C","D"]]},{"text":"and {E} with {F}.","do":[["arrow","E","F"]]}]]}
+{"id":"z096067","kind":"link","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Connect {A} with {B} and {B} with {C}.","do":[["node","A"],["node","B"],["arrow","A","B"],["node","C"],["arrow","B","C"]]}]]}
+{"id":"z096068","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Chain {A} then {B}.","do":[["arrow","A","B"]]}],[{"text":"Right, and tie {C} to {A}.","do":[["arrow","C","A"]]}]]}
+{"id":"z096069","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Stitch {D} with {C}.","do":[["arrow","D","C"]]}]]}
+{"id":"z096070","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Will you wire {B} to {E}?","do":[["arrow","B","E"]]},{"text":" I need it fast.","do":[]}]]}
+{"id":"z096071","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Team up {B} and {A} with {D}.","do":[["arrow","B","D"],["arrow","A","D"]]}]]}
+{"id":"z096072","kind":"link","board":{"nodes":["A","B","C"],"edges":[["C","A"]]},"turns":[[{"text":"Put {B} onto {A}.","do":[["arrow","B","A"]]}]]}
+{"id":"z096073","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Thread {A}, {C}, {E}, {D}, {B}.","do":[["arrow","A","C"],["arrow","C","E"],["arrow","E","D"],["arrow","D","B"]]}]]}
+{"id":"z096074","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Our deadline is close, ","do":[]},{"text":"link {A} to {D} now.","do":[["arrow","A","D"]]}]]}
+{"id":"z096075","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{B} wired with {C}, {A} with {B}.","do":[["arrow","B","C"],["arrow","A","B"]]}]]}
+{"id":"z096076","kind":"link","board":{"nodes":["A","B","C","D","E","F","G"],"edges":[]},"turns":[[{"text":"String {A}, {B}, {C}.","do":[["arrow","A","B"],["arrow","B","C"]]}],[{"text":"Also tie {E} with {G}.","do":[["arrow","E","G"]]}]]}
+{"id":"z096077","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Please let {A} lead into {C}.","do":[["arrow","A","C"]]}]]}
+{"id":"z096078","kind":"link","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Put {A} with {D}.","do":[["arrow","A","D"]]}],[{"text":"And {E} with {C}.","do":[["node","E"],["arrow","E","C"]]}],[{"text":"Good, that's all for now.","do":[]}]]}
+{"id":"z096079","kind":"link","board":{"nodes":["A","B","C","D","E"],"edges":[]},"turns":[[{"text":"Line up {A}, {B}, {C}, {D}.","do":[["arrow","A","B"],["arrow","B","C"],["arrow","C","D"]]}]]}
+{"id":"z096080","kind":"link","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Hey, sorry to bother you again, ","do":[]},{"text":"can you attach {A} to {C}?","do":[["arrow","A","C"]]}]]}

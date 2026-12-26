@@ -1,0 +1,30 @@
+{
+ "longtalk": [
+  8,
+  "This file holds long messages, forty to ninety words, in which someone explains how something of theirs works and wants it drawn: four to seven arrows and three to seven nodes. The person talks: who asked for the drawing, what went wrong last week, who else reads it, why one step matters. The people, things, places and times of that talk are not to be drawn, and nothing is declared for them; what is to be drawn is plain from the words. Another way of telling an arrow in almost every sentence (goes on to, hands over to, feeds, is what the next one waits for, ends up at, then comes), and at least one arrow told from the end that receives. The names come back later in the message, once or twice, some of them at the start of a sentence. The board is empty in half of the conversations, and in the others two or three of the nodes stand on it already. Count the arrows of each message before you write it down: fewer than four does not belong in this file. Every arrow stands in a segment of its own where the sentence allows it, in the order in which it is told. Leave out wordings where people could disagree about the direction or about what is a node."
+ ],
+ "dictatedlong": [
+  6,
+  "This file holds long messages as a phone writes down speech: no punctuation at all, no capitals, no line breaks, fillers, a word said twice, a restart. Each tells three to six arrows. Every verb of joining is another one (hands, pours, reports, answers, passes, signals, ships, tips, runs, climbs, drops and many others), and it stands right between two names, with nothing before the second name in half of them. The name that ends one link is often said again at once as the start of the next, so the same name stands twice side by side. A few words that are no part of the drawing stand at the start and at the end. Every node is declared, and every arrow, in the direction the thing goes. One reading only: leave out wordings where people could disagree."
+ ],
+ "endnouns": [
+  4,
+  "This file holds requests for one to three arrows where the ends are told by nouns or by verbs of giving and receiving, never by a plain from A to B alone: source, origin, sender, giver, start, tail for the end where the arrow begins; target, destination, receiver, taker, finish, head, tip, arrowhead for the end where it lands. In half of the messages the end that receives is named first. Half of the messages hold a node to be made as well, or a colour or a shape for one of the two. In one message of three each end has a sentence or a line of its own. In one message of five an arrow that is on the board is turned round or removed, told in the same way. The arrow is declared from the node where it begins to the node where it lands, whatever the order of the words, and every message has one reading only."
+ ],
+ "withpairs": [
+  3,
+  "This file holds requests that join nodes by a verb of tying and the word with, or by a verb and a bare row of names: tie, link, hook up, wire, couple, pair, stitch, bridge, team up, line up, chain, string, thread and many others. A pair told with the word with is an arrow from the first name to the second. A row of three to five names after chain, string, thread or line up is an arrow from each name to the next one. In half of the messages the names of a row stand with commas, in a quarter with then or and, in a quarter with nothing between them. Two or three pairs, or one row, in a message. Most nodes stand on the board already, and in one message of three one of them is new. In one message of five plain words of courtesy or a reason stand before the request."
+ ],
+ "notdrawn": [
+  5,
+  "This file holds messages in which nouns stand that are not to be drawn, beside a small request that is: a person (my uncle, the new editor), a trade, a document that is being read, a time, a place, the drawing itself, the answer that is hoped for, an earlier drawing that is not on this board. The request makes one to three nodes, or one or two arrows, or changes one node, and is told in plain words. The nouns that are not to be drawn stand as close to the request as people put them, before it, after it and in the middle of it. Nothing is declared for them. Some of them could be a name on another drawing, but here it is plain that they are not. In one message of four the name to be drawn has small words of its own around it: also, first, last, then, some, the. They are not part of the name, and the names are to be written so that this is plain."
+ ],
+ "listwork": [
+  3,
+  "This file holds lists: a short line of introduction and then three to seven lines, each with a dash, a star, a bullet, a number or nothing before it. In a third of the files the lines are names of new nodes and nothing else, in a third each line gives a node of the board a look (a colour, a shape, a size) or a new name or asks for its deletion, in a third each line is an arrow, with a sign or with words. The lines of one list are written alike in half of the messages and each in its own way in the other half. After the list one more request may follow that speaks of one line of it by its place (the first, the last one, the second) or of all of them. Every line that asks for something has an operation of its own, in the order of the list."
+ ],
+ "sizesteps": [
+  2,
+  "This file holds requests about the size of nodes: one step or two steps bigger or smaller (a notch, a touch, a size up, two sizes down), or a factor or a share (double it, twice as big, half the size, a third larger). Two nodes named together, the nodes of one colour or shape, all of them with one left out, or in a third of the messages one node. A step is one operation, grow or shrink, on each node that changes, and two steps are the same operation twice on each; a factor or a share, whatever its size, is one operation on each. In one message of three another plain request on the same node follows, and in one of five a node is named that keeps its size. Count the nodes that change before you write the operations down."
+ ]
+}
