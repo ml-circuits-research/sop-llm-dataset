@@ -27,7 +27,7 @@
 {"id":"v246030","kind":"ordinal","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"I'm looking for a arrow from second to fourth.","do":[["arrow","B","D"]]}]]}
 {"id":"v246031","kind":"ordinal","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Alright, ","do":[]},{"text":"what about the last one, make it smaller.","do":[["shrink","C"]]}]]}
 {"id":"v246032","kind":"ordinal","board":{"nodes":[],"edges":[]},"turns":[[{"text":"nodes {A} {B} {C}","do":[["node","A"],["node","B"],["node","C"]]}],[{"text":"how about the first two in pink","do":[["colour","A","pink"],["colour","B","pink"]]}]]}
-{"id":"v246033","kind":"ordinal","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I am wanting nodes {A}, {B}, {C},","do":[["node","A"],["node","B"],["node","C"]]},{"text":"will prefer the middle one in blue.","do":[["colour","B","blue"]]}]]}
+{"id":"v246033","kind":"ordinal","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I am wanting nodes {A}, {B}, {C}, ","do":[["node","A"],["node","B"],["node","C"]]},{"text":"will prefer the middle one in blue.","do":[["colour","B","blue"]]}]]}
 {"id":"v246034","kind":"ordinal","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"i need the first one gone ","do":[["delete","A"]]},{"text":"and the second renamed {D}","do":[["rename","B","D"]]}]]}
 {"id":"v246035","kind":"ordinal","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"add {D} to my drawing after the last one","do":[["node","D"],["arrow","C","D"]]}]]}
 {"id":"v246036","kind":"ordinal","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"I think a large first node would be good. ","do":[["grow","A"]]},{"text":"And a small second.","do":[["shrink","B"]]}]]}

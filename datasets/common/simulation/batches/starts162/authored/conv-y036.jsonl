@@ -1,0 +1,73 @@
+{"id":"y036001","kind":"grow","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Hi there, quick one. ","do":[]},{"text":"Add {C} after {B}, ","do":[["node","C"],["arrow","B","C"]]},{"text":"then make {C} a bit bigger.","do":[["grow","C"]]}],[{"text":"Hm, the link from {A} to {B} looks right to me.","do":[]}]]}
+{"id":"y036002","kind":"undo","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make {A} green.","do":[["colour","A","green"]]}],[{"text":"No, undo that, I changed my mind.","do":[["undo"]]}]]}
+{"id":"y036003","kind":"redo","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make {B} a diamond.","do":[["shape","B","diamond"]]}],[{"text":"Undo, the diamond was too much.","do":[["undo"]]}],[{"text":"Okay, bring back the diamond.","do":[["redo"]]}]]}
+{"id":"y036004","kind":"contain","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} contains {B}, so draw that link.","do":[["arrow","A","B"]]}],[{"text":"Does {B} contain anything yet?","do":[["describe","B"]]}]]}
+{"id":"y036005","kind":"located","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Where is {C} located on the board right now?","do":[["describe","C"]]}],[{"text":"Please move {B} so it is located a bit to the left, about 25 pixels.","do":[["move","B","left",25]]}]]}
+{"id":"y036006","kind":"drift","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Stop {A} drifting to the left, nudge it right.","do":[["nudge","A","right"]]}],[{"text":"Thanks, that's better.","do":[]}]]}
+{"id":"y036008","kind":"annotate","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Annotate the arrow from {A} to {B} with twice a day.","do":[["label","A","B","twice a day"]]}],[{"text":"Okay, the link between {A} and {B} is annotated now, good.","do":[]}]]}
+{"id":"y036009","kind":"plug","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Plug {C} into {A} for me.","do":[["node","C"],["arrow","C","A"]]}]]}
+{"id":"y036010","kind":"equip","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Equip {B} with a hexagon.","do":[["shape","B","hexagon"]]}],[{"text":"Make it red.","do":[["colour","B","red"]]}]]}
+{"id":"y036011","kind":"pending","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} is still pending, leave it alone for now.","do":[]}],[{"text":"Which nodes are pending at the moment?","do":[["list"]]}]]}
+{"id":"y036012","kind":"vanished","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make {B} green.","do":[["colour","B","green"]]}],[{"text":"Oh, the green has vanished from {B} somehow. ","do":[]},{"text":"Put it back how it was, that was a mistake.","do":[["undo"]]}]]}
+{"id":"y036013","kind":"contain","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make {A} blue, ","do":[["colour","A","blue"]]},{"text":"it contains {B} and {C}.","do":[["node","B"],["arrow","A","B"],["node","C"],["arrow","A","C"]]}],[{"text":"Okay, that's it for now.","do":[]}]]}
+{"id":"y036014","kind":"contain","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Does {A} contain {D}? I can't remember.","do":[["describe","A"]]}],[{"text":"Then {C} contains {D}, draw that arrow.","do":[["arrow","C","D"]]}]]}
+{"id":"y036015","kind":"contain","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Look, {A} contains {B} and nothing more, so keep it that way.","do":[["arrow","A","B"]]}],[{"text":"Rename {B} to {E}, I hate the old name.","do":[["rename","B","E"]]}]]}
+{"id":"y036016","kind":"contain","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"{C} contains nothing right now, so leave it.","do":[]}],[{"text":"Make {B} a star and say what {A} contains.","do":[["shape","B","star"],["describe","A"]]}]]}
+{"id":"y036017","kind":"located","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Where is the node {C} located, exactly?","do":[["describe","C"]]}],[{"text":"Make {A} red, then put {B} above {C}.","do":[["colour","A","red"],["place","B","above","C"]]}]]}
+{"id":"y036018","kind":"located","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Nothing else is located below {B}, so you can skip the bottom.","do":[]}],[{"text":"Please move {A} so it is located a bit higher, around 40 pixels.","do":[["move","A","up",40]]}]]}
+{"id":"y036019","kind":"located","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Is {D} located next to {C}, or is that a mistake?","do":[["describe","D"]]}]]}
+{"id":"y036020","kind":"located","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"{A} is located right in the middle of the board, I think. Keep it.","do":[]}],[{"text":"Put {B} to the right of {A}.","do":[["node","B"],["place","B","right","A"]]}]]}
+{"id":"y036021","kind":"layout","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Arrange the whole drawing in a honeycomb, please.","do":[["layout","honeycomb"]]}]]}
+{"id":"y036022","kind":"drift","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{B} keeps drifting up, can you nudge it down?","do":[["nudge","B","down"]]}]]}
+{"id":"y036023","kind":"drift","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Let {A} drift down a little, please.","do":[["nudge","A","down"]]}]]}
+{"id":"y036024","kind":"drift","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"The notes drifted over {A} earlier, ignore that.","do":[]}]]}
+{"id":"y036025","kind":"drift","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Can you drift {B} up just slightly?","do":[["nudge","B","up"]]}]]}
+{"id":"y036026","kind":"drift","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Does {A} drift when I move {B}?","do":[["describe","A"]]}]]}
+{"id":"y036027","kind":"consists","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"What does {A} consist of at the moment?","do":[["describe","A"]]}]]}
+{"id":"y036028","kind":"consists","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"{A} consists of {B} and {C}, so draw both.","do":[["node","B"],["arrow","A","B"],["node","C"],["arrow","A","C"]]}]]}
+{"id":"y036029","kind":"consists","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make {B} an ellipse. ","do":[["shape","B","ellipse"]]},{"text":"{B} consists of {A}, so draw that.","do":[["arrow","B","A"]]}]]}
+{"id":"y036030","kind":"consists","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{D} consists of nothing I can see yet, leave it.","do":[]}]]}
+{"id":"y036031","kind":"consists","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Is {C} consisting of anything at all?","do":[["describe","C"]]}]]}
+{"id":"y036032","kind":"annotate","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Could you annotate the link between {A} and {B} with the word {C}?","do":[["label","A","B","C"]]}]]}
+{"id":"y036033","kind":"annotate","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Annotate {C} with its owner, please.","do":[["cannot"]]}],[{"text":"Okay, then add a node called {D}.","do":[["node","D"]]}]]}
+{"id":"y036034","kind":"annotate","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"What is annotated on the arrow from {A} to {B}?","do":[["describe","A"]]}]]}
+{"id":"y036035","kind":"annotate","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"I want to annotate nothing on this drawing, so leave the labels.","do":[]}]]}
+{"id":"y036036","kind":"plug","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Plug {B} into {C}.","do":[["arrow","B","C"]]}]]}
+{"id":"y036037","kind":"plug","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"{A} is plugged into {B} already, so nothing to add.","do":[]}]]}
+{"id":"y036038","kind":"plug","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can you plug {A} into {B} and then colour {B} gold?","do":[["arrow","A","B"],["colour","B","gold"]]}]]}
+{"id":"y036039","kind":"plug","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Is {C} plugged into anything yet?","do":[["describe","C"]]}]]}
+{"id":"y036040","kind":"plug","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Okay, {A} plugs into {C} now.","do":[["arrow","A","C"]]}]]}
+{"id":"y036041","kind":"equip","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Equip the whole board with a grid, it looks messy.","do":[["layout","grid"]]}]]}
+{"id":"y036042","kind":"equip","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Equip {A} with a jet engine.","do":[["cannot"]]}]]}
+{"id":"y036043","kind":"equip","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"What is {B} equipped with?","do":[["describe","B"]]}]]}
+{"id":"y036044","kind":"equip","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"We equipped {C} last week, nothing to change.","do":[]}]]}
+{"id":"y036045","kind":"equip","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Equip {B} with a red colour, not blue.","do":[["colour","B","red"]]}]]}
+{"id":"y036046","kind":"pending","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Set {C} to pending, please.","do":[["cannot"]]}]]}
+{"id":"y036047","kind":"pending","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Keep {B} pending until the budget is in, ","do":[]},{"text":"and make {A} green.","do":[["colour","A","green"]]}]]}
+{"id":"y036048","kind":"pending","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{C} will stay pending until the budget is in.","do":[]}]]}
+{"id":"y036049","kind":"pending","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Is {B} still pending, or did it get done?","do":[["describe","B"]]}]]}
+{"id":"y036050","kind":"vanished","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"The arrow from {A} to {B} vanished after the last drag.","do":[]}]]}
+{"id":"y036051","kind":"vanished","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Has {A} vanished, or is it just hidden?","do":[["describe","A"]]}]]}
+{"id":"y036052","kind":"vanished","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{C} vanished last time too, weird, but leave it.","do":[]}]]}
+{"id":"y036053","kind":"vanished","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Things vanished from the top row, but I can't tell which ones.","do":[]}]]}
+{"id":"y036054","kind":"vanished","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Did {B} vanish when I moved {A}?","do":[["describe","B"]]}]]}
+{"id":"y036055","kind":"dial","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Dial {A} up a bit, it looks too small.","do":[["grow","A"]]}]]}
+{"id":"y036056","kind":"dial","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Dial {B} back down, it was bigger before.","do":[["shrink","B"]]}]]}
+{"id":"y036057","kind":"dial","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can you dial {B} for me on the phone?","do":[["cannot"]]}]]}
+{"id":"y036058","kind":"dial","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"I dialled in late so I missed the drawing.","do":[]}]]}
+{"id":"y036059","kind":"dial","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Dial {C} down and make {A} gold.","do":[["shrink","C"],["colour","A","gold"]]}]]}
+{"id":"y036060","kind":"dial","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Is {A} dialled to the right size yet?","do":[["describe","A"]]}]]}
+{"id":"y036061","kind":"layout","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Put everything in a ring, the bubbles look messy.","do":[["layout","ring"]]}]]}
+{"id":"y036062","kind":"layout","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Could you arrange the whole drawing as a flow? ","do":[["layout","flow"]]},{"text":"Move {A} right by 50 pixels.","do":[["move","A","right",50]]}]]}
+{"id":"y036063","kind":"series","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Make nodes N1 to N6, then colour N3 red.","do":[["series","N",1,6],["colour","N3","red"]]}]]}
+{"id":"y036065","kind":"discussion","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Stop drawing what I say for a moment.","do":[["discussion","off"]]}],[{"text":"My son left the house at seven and forgot his bag.","do":[["sketch","My son"]]}],[{"text":"Draw what I tell you again.","do":[["discussion","on"]]}]]}
+{"id":"y036069","kind":"reconnect","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Make the arrow from {A} to {B} start at {C} instead of {A}.","do":[["reconnect","A","B","C"]]}]]}
+{"id":"y036070","kind":"swap","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Swap {A} and {C} on the board, their arrows stay with them.","do":[["swap","A","C"]]}]]}
+{"id":"y036071","kind":"place","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put {C} below {B}, then make {A} an ellipse.","do":[["place","C","below","B"],["shape","A","ellipse"]]}]]}
+{"id":"y036072","kind":"nudge","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Nudge {A} to the far left edge of the board.","do":[["nudge","A","farleft"]]}],[{"text":"And nudge {B} to the bottom.","do":[["nudge","B","bottom"]]}]]}
+{"id":"y036074","kind":"stretch","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make {A} wider by 40.","do":[["stretch","A","wider",40]]}],[{"text":"And {B} shorter by 20.","do":[["stretch","B","shorter",20]]}]]}
+{"id":"y036075","kind":"size","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Size {A} to 120 by 60, please.","do":[["size","A",120,60]]}]]}
+{"id":"y036076","kind":"group","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Put {A} and {B} into a group called {D}.","do":[["group","A","B","D"]]}],[{"text":"Ungroup {D}, the group is not needed.","do":[["ungroup","D"]]}],[{"text":"Delete {C} too.","do":[["delete","C"]]}]]}
+{"id":"y036077","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can you play a sound when {A} is clicked?","do":[["cannot"]]}]]}
+{"id":"y036079","kind":"links","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Connect them all in order, please.","do":[["links"]]}],[{"text":"Make them all red, except {A}.","do":[["colour","B","red"],["colour","C","red"],["colour","D","red"]]}]]}
+{"id":"y036080","kind":"missing","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Make {E} red.","do":[["missing","E"]]}],[{"text":"What is on the drawing right now, read it back to me?","do":[["list"]]}]]}

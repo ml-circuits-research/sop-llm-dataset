@@ -1,0 +1,73 @@
+{"id":"y052002","kind":"colour","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Let's colour {B} green, no wait, make it teal.","do":[["colour","B","teal"]]}]]}
+{"id":"y052003","kind":"layout","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create 4 nodes, ","do":[["count",4]]},{"text":"then arrange them in a row.","do":[["layout","row"]]}]]}
+{"id":"y052004","kind":"place","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Settle {C} right of {B}, ","do":[["place","C","right","B"]]},{"text":"I'm tired of looking at it.","do":[]}]]}
+{"id":"y052005","kind":"read","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Scan the board and tell me what's on it.","do":[["list"]]}]]}
+{"id":"y052006","kind":"story","board":{"nodes":[],"edges":[]},"turns":[[{"text":"I'm telling you a story, ","do":[]},{"text":"my son screamed at the bus driver.","do":[["sketch","my son"]]}]]}
+{"id":"y052007","kind":"rename","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Yes. ","do":[]},{"text":"Can you rename {B} to {D}?","do":[["rename","B","D"]]}]]}
+{"id":"y052008","kind":"delete","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Okay, let's drop {C}.","do":[["delete","C"]]}]]}
+{"id":"y052009","kind":"arrow","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"add arrow {A} to {C}, ","do":[["arrow","A","C"]]},{"text":"this is the main one.","do":[]}]]}
+{"id":"y052010","kind":"style","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Favor {A} as a hexagon, please.","do":[["shape","A","hexagon"]]}]]}
+{"id":"y052011","kind":"colour","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"please make {B} purple, thanks.","do":[["colour","B","purple"]]}]]}
+{"id":"y052012","kind":"arrow","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{A} to {B} please, the arrow.","do":[["arrow","A","B"]]}]]}
+{"id":"y052013","kind":"layout","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"I still haven't seen it moved, ","do":[]},{"text":"arrange everything as a tree.","do":[["layout","tree"]]}]]}
+{"id":"y052014","kind":"copy","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Please copy {A}, uh, call the copy {E}.","do":[["copy","A","E"]]}]]}
+{"id":"y052015","kind":"place","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Slot {C} right beside {A}, ","do":[["place","C","right","A"]]},{"text":"thanks.","do":[]}]]}
+{"id":"y052016","kind":"resize","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Make {A} smaller, ","do":[["shrink","A"]]},{"text":"and {B} bigger.","do":[["grow","B"]]}]]}
+{"id":"y052017","kind":"sketch","board":{"nodes":[],"edges":[]},"turns":[[{"text":"The goat grazed by the fence all morning.","do":[["sketch","The goat"]]}]]}
+{"id":"y052018","kind":"unlink","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Take the link between {B} and {C} away, keep both.","do":[["unlink","B","C"]]}]]}
+{"id":"y052019","kind":"discussion","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Stop drawing what I say. ","do":[["discussion","off"]]},{"text":"I'm just thinking aloud now.","do":[]}],[{"text":"Okay, draw what I tell you again.","do":[["discussion","on"]]}]]}
+{"id":"y052021","kind":"help","board":{"nodes":[],"edges":[]},"turns":[[{"text":"How do I use this, what can I ask for?","do":[["help"]]}]]}
+{"id":"y052022","kind":"cannot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Can you email {A} to my boss?","do":[["cannot"]]}]]}
+{"id":"y052023","kind":"clear","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Clear the page, start over with a blank page.","do":[["clear"]]}]]}
+{"id":"y052024","kind":"undo","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Add {C} after {B}.","do":[["node","C"],["arrow","B","C"]]}],[{"text":"No, undo that.","do":[["undo"]]}]]}
+{"id":"y052025","kind":"redo","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Colour {A} red.","do":[["colour","A","red"]]}],[{"text":"Undo.","do":[["undo"]]}],[{"text":"Actually bring it back.","do":[["redo"]]}]]}
+{"id":"y052026","kind":"group","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Put {A} and {B} into a group called {E}.","do":[["group","A","B","E"]]}]]}
+{"id":"y052028","kind":"move","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Move {B} left by 40 pixels.","do":[["move","B","left",40]]}]]}
+{"id":"y052029","kind":"nudge","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Nail {A} to the top, ","do":[["nudge","A","top"]]},{"text":"it's floating.","do":[]}]]}
+{"id":"y052031","kind":"count","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Create 6 nodes.","do":[["count",6]]}],[{"text":"Connect L1 to L2, ","do":[["arrow","L1","L2"]]},{"text":"and L2 to L3.","do":[["arrow","L2","L3"]]}]]}
+{"id":"y052032","kind":"series","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Nodes N1 to N6, please.","do":[["series","N",1,6]]}],[{"text":"Colour N3 red.","do":[["colour","N3","red"]]}]]}
+{"id":"y052033","kind":"sketch","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Ines phoned her sister about the bill. ","do":[["sketch","Ines"]]},{"text":"Anyway, lunch.","do":[]}]]}
+{"id":"y052034","kind":"place","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Settle {A} on top of {C}.","do":[["place","A","above","C"]]}]]}
+{"id":"y052038","kind":"reconnect","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Let the arrow from {A} to {B} start at {C} instead.","do":[["reconnect","A","B","C"]]}]]}
+{"id":"y052039","kind":"label","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Write twice a day on the arrow from {A} to {B}.","do":[["label","A","B","twice a day"]]}]]}
+{"id":"y052040","kind":"label","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Put {D} on the link between {B} and {C}.","do":[["label","B","C","D"]]}]]}
+{"id":"y052041","kind":"links","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Connect them all in order.","do":[["links"]]}]]}
+{"id":"y052042","kind":"links","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Join them in a ring.","do":[["links","ring"]]}]]}
+{"id":"y052043","kind":"layout","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Arrange everything as a hub.","do":[["layout","hub"]]}]]}
+{"id":"y052044","kind":"layout","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Arrange all of them as a triangle.","do":[["layout","triangle"]]}]]}
+{"id":"y052045","kind":"colour","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"I'd favour blue for {A}, paint it that.","do":[["colour","A","blue"]]}]]}
+{"id":"y052046","kind":"colour","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Soften {A} to pink, ","do":[["colour","A","pink"]]},{"text":"it's too loud.","do":[]}]]}
+{"id":"y052047","kind":"cannot","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Soften the whole drawing.","do":[["cannot"]]}]]}
+{"id":"y052048","kind":"shape","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Surprise me, make {B} a star.","do":[["shape","B","star"]]}]]}
+{"id":"y052049","kind":"cannot","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Surprise me with something I didn't ask for.","do":[["cannot"]]}]]}
+{"id":"y052050","kind":"read","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Browse the nodes and tell me what there is.","do":[["list"]]}]]}
+{"id":"y052051","kind":"describe","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Browse {B} and tell me where its arrows go.","do":[["describe","B"]]}]]}
+{"id":"y052052","kind":"describe","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Scan {A} and tell me its colour.","do":[["describe","A"]]}]]}
+{"id":"y052053","kind":"arrow","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} grazes on {B}, all day.","do":[["arrow","A","B"]]}]]}
+{"id":"y052054","kind":"arrow","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"{A} screams at {B} when it fails.","do":[["node","B"],["arrow","A","B"]]}]]}
+{"id":"y052055","kind":"shape","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Soften {C} into a circle.","do":[["shape","C","circle"]]}]]}
+{"id":"y052056","kind":"place","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Slot {B} below {A}.","do":[["place","B","below","A"]]}]]}
+{"id":"y052057","kind":"read","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Scan the whole board and read it back.","do":[["list"]]}]]}
+{"id":"y052058","kind":"nudge","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Nail {C} to the bottom edge.","do":[["nudge","C","bottom"]]}]]}
+{"id":"y052059","kind":"colour","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Favor {A} over {B}: make {A} gold.","do":[["colour","A","gold"]]}]]}
+{"id":"y052060","kind":"sketch","board":{"nodes":[],"edges":[]},"turns":[[{"text":"The boy screamed at the dog.","do":[["sketch","The boy"]]}]]}
+{"id":"y052061","kind":"shape","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Soften {A}, make it a hexagon.","do":[["shape","A","hexagon"]]}]]}
+{"id":"y052062","kind":"colour","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Surprise me, {A} gets a gold fill.","do":[["colour","A","gold"]]}]]}
+{"id":"y052063","kind":"describe","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Browse {C} for its arrows.","do":[["describe","C"]]}]]}
+{"id":"y052064","kind":"nudge","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Nail {A} up top.","do":[["nudge","A","top"]]}]]}
+{"id":"y052065","kind":"place","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Slot {D} to the right of {B}.","do":[["place","D","right","B"]]}]]}
+{"id":"y052066","kind":"place","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Settle {D} to the left of {A}.","do":[["place","D","left","A"]]}]]}
+{"id":"y052067","kind":"shape","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"I favor rectangles, so make {A} a rectangle.","do":[["shape","A","rectangle"]]}]]}
+{"id":"y052068","kind":"arrow","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{A} grazes on {B} at dusk, sort of.","do":[["arrow","A","B"]]}],[{"text":"Settle {C} right beside {B}.","do":[["place","C","right","B"]]}]]}
+{"id":"y052069","kind":"read","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Scan what we've got and read it back.","do":[["list"]]}],[{"text":"Before we go on, browse {B}, I forgot what it links to.","do":[["describe","B"]]}]]}
+{"id":"y052070","kind":"shape","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Surprise me, {B} becomes a diamond.","do":[["shape","B","diamond"]]}],[{"text":"Then nail {A} right at the top.","do":[["nudge","A","top"]]}]]}
+{"id":"y052071","kind":"arrow","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{C} screams at {A} every hour.","do":[["arrow","C","A"]]}],[{"text":"Slot {B} below {C}, please.","do":[["place","B","below","C"]]}]]}
+{"id":"y052072","kind":"shape","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["C","D"]]},"turns":[[{"text":"Soften {D}, make it a star.","do":[["shape","D","star"]]}],[{"text":"I favour gold: {A} goes gold.","do":[["colour","A","gold"]]}]]}
+{"id":"y052073","kind":"arrow","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} grazes {A}, I think.","do":[["arrow","B","A"]]}],[{"text":"Scan the drawing and read out the arrows.","do":[["list"]]}]]}
+{"id":"y052074","kind":"place","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Settle {A} above {C} please.","do":[["place","A","above","C"]]}],[{"text":"Surprise me again, make {C} red.","do":[["colour","C","red"]]}]]}
+{"id":"y052075","kind":"nudge","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Nail {D} to the bottom.","do":[["nudge","D","bottom"]]}],[{"text":"Browse {A}, what's linked to it?","do":[["describe","A"]]}]]}
+{"id":"y052076","kind":"arrow","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} screams at {B}, ","do":[["arrow","A","B"]]},{"text":"and {B} screams back.","do":[["arrow","B","A"]]}]]}
+{"id":"y052077","kind":"place","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Slot {C} right of {A}, plz.","do":[["place","C","right","A"]]}],[{"text":"{C} grazes {B} in the afternoon.","do":[["arrow","C","B"]]}]]}
+{"id":"y052078","kind":"describe","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Scan {C} and tell me its colour.","do":[["describe","C"]]}],[{"text":"Nail {A} to the farleft, thanks.","do":[["nudge","A","farleft"]]}]]}
+{"id":"y052079","kind":"read","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Browse the drawing and read it to me.","do":[["list"]]}],[{"text":"Soften {B}'s edges, make it a hexagon.","do":[["shape","B","hexagon"]]}],[{"text":"Favour {A} with a green fill.","do":[["colour","A","green"]]}]]}
+{"id":"y052080","kind":"shape","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Surprise me, make {B} a circle.","do":[["shape","B","circle"]]}],[{"text":"{B} grazes {A} in the morning.","do":[["arrow","B","A"]]}],[{"text":"Slot {C} below {A}, ","do":[["place","C","below","A"]]},{"text":"then settle {B} right of {C}.","do":[["place","B","right","C"]]}],[{"text":"{C} screams at {A}, that's the arrow I want.","do":[["arrow","C","A"]]}]]}

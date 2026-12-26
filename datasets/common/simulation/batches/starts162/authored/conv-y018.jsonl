@@ -1,0 +1,79 @@
+{"id":"y018001","kind":"revisit","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Revisit {A} and make it teal.","do":[["colour","A","teal"]]}]]}
+{"id":"y018002","kind":"revisit","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"I'll revisit {A} on Monday, so nothing to change yet. ","do":[]},{"text":"Add {B} under it.","do":[["node","B"],["place","B","below","A"]]}]]}
+{"id":"y018003","kind":"revisit","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Can you revisit {C} and give it a rectangle shape?","do":[["shape","C","rectangle"]]}]]}
+{"id":"y018004","kind":"revisit","board":{"nodes":[],"edges":[]},"turns":[[{"text":"Okay. We keep revisiting {B} in every review. ","do":[]},{"text":"So add {D} after {B} and link {B} to {D}.","do":[["node","B"],["node","D"],["arrow","B","D"]]}]]}
+{"id":"y018005","kind":"revisit","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Revisit the arrow from {A} to {B} and label it twice a day.","do":[["label","A","B","twice a day"]]}]]}
+{"id":"y018006","kind":"revisit","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Oh, no need to revisit {A} again, that is done.","do":[]}]]}
+{"id":"y018007","kind":"verify","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Verify {A} is blue.","do":[["describe","A"]]}]]}
+{"id":"y018008","kind":"verify","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Can you verify {C} is linked to {A}?","do":[["describe","C"]]}]]}
+{"id":"y018009","kind":"verify","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Please verify the whole drawing and tell me what is there.","do":[["list"]]}]]}
+{"id":"y018010","kind":"verify","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} verifies every request that {A} sends.","do":[["arrow","B","A"]]}]]}
+{"id":"y018011","kind":"verify","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Verify {D} first. ","do":[["describe","D"]]},{"text":"Then make it a hexagon.","do":[["shape","D","hexagon"]]}]]}
+{"id":"y018012","kind":"verify","board":{"nodes":["A","B","D"],"edges":[["A","B"]]},"turns":[[{"text":"Who verifies {D} before it ships?","do":[["describe","D"]]}]]}
+{"id":"y018013","kind":"divided","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"{A} is divided into {B} and {C}.","do":[["node","B"],["arrow","A","B"],["node","C"],["arrow","A","C"]]}]]}
+{"id":"y018014","kind":"divided","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Hm, nothing is divided from {A} yet, so skip that.","do":[]}]]}
+{"id":"y018015","kind":"divided","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Divide {A} into two parts.","do":[["cannot"]]}]]}
+{"id":"y018016","kind":"divided","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{B} and {C} are divided by {A}.","do":[["arrow","A","B"],["arrow","A","C"]]}]]}
+{"id":"y018017","kind":"divided","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Which parts is {A} divided into?","do":[["describe","A"]]}]]}
+{"id":"y018018","kind":"divided","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Stop worrying, {D} is divided only at night.","do":[]}]]}
+{"id":"y018019","kind":"format","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Format {A} as a database.","do":[["shape","A","database"]]}]]}
+{"id":"y018020","kind":"format","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Please format {B} to look like a document.","do":[["shape","B","document"]]}]]}
+{"id":"y018021","kind":"format","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Format everything as circles.","do":[["shape","A","circle"],["shape","B","circle"],["shape","C","circle"]]}]]}
+{"id":"y018022","kind":"format","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"{C} formats what {A} sends.","do":[["arrow","C","A"]]}]]}
+{"id":"y018023","kind":"format","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Let's not format {B} yet.","do":[]}]]}
+{"id":"y018024","kind":"format","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Format {C} as a hexagon, and {A} as a star.","do":[["shape","C","hexagon"],["shape","A","star"]]}]]}
+{"id":"y018025","kind":"substitute","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} substitutes for {A} when {A} is down.","do":[["arrow","B","A"]]}]]}
+{"id":"y018026","kind":"substitute","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Substitute {A} with {B} everywhere.","do":[["cannot"]]}]]}
+{"id":"y018027","kind":"substitute","board":{"nodes":["A","B","C","D"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Could you substitute {C} for {B} in the chain?","do":[["cannot"]]}]]}
+{"id":"y018028","kind":"substitute","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Is there a rule that substitutes {D}? No, skip that.","do":[]}]]}
+{"id":"y018029","kind":"substitute","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"{D} substitutes {A}, so draw the arrow from {D} to {A}.","do":[["arrow","D","A"]]}]]}
+{"id":"y018030","kind":"substitute","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Nobody substitutes anything today, the whole team is out.","do":[]}]]}
+{"id":"y018031","kind":"pivot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Pivot the whole drawing ninety degrees.","do":[["cannot"]]}]]}
+{"id":"y018032","kind":"pivot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{A} pivots {B}, so the arrow runs from {A} to {B}.","do":[["arrow","A","B"]]}]]}
+{"id":"y018033","kind":"pivot","board":{"nodes":["A","B","D"],"edges":[]},"turns":[[{"text":"Pivot {D} to the left of {A}.","do":[["place","D","left","A"]]}]]}
+{"id":"y018034","kind":"pivot","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Pivot everything around {A}.","do":[["cannot"]]}]]}
+{"id":"y018035","kind":"pivot","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"Let's pivot the timer and the cache.","do":[["cannot"]]}]]}
+{"id":"y018036","kind":"pivot","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Our whole plan pivots around {B}, which sounds like a hub.","do":[]}]]}
+{"id":"y018037","kind":"overlaid","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Have {B} overlaid on {A}, please.","do":[["cannot"]]}]]}
+{"id":"y018038","kind":"overlaid","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"Is {C} overlaid on {A}? Tell me.","do":[["describe","C"]]}]]}
+{"id":"y018039","kind":"overlaid","board":{"nodes":["A","B","D"],"edges":[]},"turns":[[{"text":"Put {D} overlaid over {B}, same spot.","do":[["cannot"]]}]]}
+{"id":"y018040","kind":"overlaid","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"The metrics are overlaid on the chart.","do":[]}]]}
+{"id":"y018041","kind":"overlaid","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} is overlaid on {A} in the diagram, that is what I want.","do":[["cannot"]]}]]}
+{"id":"y018042","kind":"overlaid","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"A dashboard overlaid on a map sounds nice but skip it.","do":[]}]]}
+{"id":"y018043","kind":"twist","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Twist {A} into a star.","do":[["shape","A","star"]]}]]}
+{"id":"y018044","kind":"twist","board":{"nodes":["A","B","C"],"edges":[["A","B"]]},"turns":[[{"text":"{B} twists the signal before {C} reads it.","do":[["arrow","B","C"]]}]]}
+{"id":"y018045","kind":"twist","board":{"nodes":["A","C"],"edges":[]},"turns":[[{"text":"Twist {C} until it is green.","do":[["colour","C","green"]]}]]}
+{"id":"y018046","kind":"twist","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Don't twist {A} into anything, it stays a circle.","do":[]}]]}
+{"id":"y018047","kind":"twist","board":{"nodes":["A","B","D"],"edges":[]},"turns":[[{"text":"Twist the story a bit: {D} is the one who calls {A}.","do":[["arrow","D","A"]]}]]}
+{"id":"y018048","kind":"twist","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Twist {B} to be a diamond, just for this.","do":[["shape","B","diamond"]]}]]}
+{"id":"y018049","kind":"dip","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Dip {C} in red.","do":[["colour","C","red"]]}]]}
+{"id":"y018050","kind":"dip","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"{B} dips into {A} every hour.","do":[["arrow","B","A"]]}]]}
+{"id":"y018051","kind":"dip","board":{"nodes":["A","B","D"],"edges":[]},"turns":[[{"text":"Dip into {D} and tell me what it links to.","do":[["describe","D"]]}]]}
+{"id":"y018052","kind":"dip","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Let's dip the whole thing in blue.","do":[["colour","A","blue"],["colour","B","blue"],["colour","C","blue"]]}]]}
+{"id":"y018053","kind":"dip","board":{"nodes":["A","D"],"edges":[]},"turns":[[{"text":"{D} dips into {A} for a copy, then {A} goes on.","do":[["arrow","D","A"]]}]]}
+{"id":"y018054","kind":"dip","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"The rate dips below the line every night, nothing to draw.","do":[]}]]}
+{"id":"y018055","kind":"simmer","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Let {A} simmer, we'll come back to it.","do":[]}]]}
+{"id":"y018056","kind":"simmer","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{C} simmers until {B} takes it.","do":[["arrow","C","B"]]}]]}
+{"id":"y018057","kind":"simmer","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Make {A} blue and let it simmer.","do":[["colour","A","blue"]]}]]}
+{"id":"y018058","kind":"simmer","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Just simmer for a bit, no change.","do":[]}]]}
+{"id":"y018059","kind":"simmer","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"The batch simmers in {B} all night.","do":[]}]]}
+{"id":"y018060","kind":"simmer","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"The queue simmered all afternoon, so nothing happened.","do":[]}]]}
+{"id":"y018061","kind":"revisit","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Hey, quick one. ","do":[]},{"text":"Can we get {C} after {B}, then I'll revisit {A} later.","do":[["node","C"],["arrow","B","C"]]}]]}
+{"id":"y018062","kind":"list","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Hold on, what is on the board right now?","do":[["list"]]}],[{"text":"Good. Now dip {C} in green.","do":[["colour","C","green"]]}]]}
+{"id":"y018063","kind":"verify","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"We want {B} to verify what {A} hands over.","do":[["arrow","B","A"]]}]]}
+{"id":"y018064","kind":"divided","board":{"nodes":["A","D"],"edges":[]},"turns":[[{"text":"{A} is what {D} gets its input from, and nothing is divided there.","do":[["arrow","A","D"]]}]]}
+{"id":"y018065","kind":"dip","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Make all nodes teal, and dip {A} in violet too.","do":[["colour","A","teal"],["colour","B","teal"],["colour","C","teal"],["colour","A","violet"]]}]]}
+{"id":"y018066","kind":"simmer","board":{"nodes":["A","B","C","D"],"edges":[]},"turns":[[{"text":"During lunch the intake simmers, that's all, nothing to change.","do":[]}]]}
+{"id":"y018067","kind":"format","board":{"nodes":["A","B","C"],"edges":[["A","B"],["B","C"]]},"turns":[[{"text":"Right, so the flow is {A} then {B} then {C}. ","do":[]},{"text":"Please format {C} as a document and make {A} red.","do":[["shape","C","document"],["colour","A","red"]]}]]}
+{"id":"y018068","kind":"pivot","board":{"nodes":["B","C"],"edges":[]},"turns":[[{"text":"{B} pivots {C} twice a day, draw it.","do":[["arrow","B","C"]]}]]}
+{"id":"y018069","kind":"overlaid","board":{"nodes":["A","B","C","D"],"edges":[["A","B"]]},"turns":[[{"text":"Is {D} overlaid on {C}?","do":[["describe","D"]]}]]}
+{"id":"y018070","kind":"simmer","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"Okay, I give up on {B}, let it simmer.","do":[]}]]}
+{"id":"y018071","kind":"twist","board":{"nodes":["A"],"edges":[]},"turns":[[{"text":"Twist {A} into a hexagon. ","do":[["shape","A","hexagon"]]},{"text":"Then tell me what it links to.","do":[["describe","A"]]}]]}
+{"id":"y018072","kind":"divided","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"{C} is divided into {A} and {B}.","do":[["arrow","C","A"],["arrow","C","B"]]}]]}
+{"id":"y018073","kind":"format","board":{"nodes":[],"edges":[]},"turns":[[{"text":"New page, we start from nothing. ","do":[]},{"text":"Add {A} first, then {B} after it, and format {B} as a database.","do":[["node","A"],["node","B"],["arrow","A","B"],["shape","B","database"]]}]]}
+{"id":"y018075","kind":"verify","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Do we verify anything here? No.","do":[]}]]}
+{"id":"y018076","kind":"dip","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Sure, {A} dips into {C} overnight, that is fine.","do":[["arrow","A","C"]]}]]}
+{"id":"y018077","kind":"verify","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"I want to verify {A}, show me.","do":[["describe","A"]]}]]}
+{"id":"y018078","kind":"clear","board":{"nodes":["A","B"],"edges":[]},"turns":[[{"text":"Clear the board.","do":[["clear"]]}],[{"text":"I'll revisit that next week.","do":[]}]]}
+{"id":"y018079","kind":"twist","board":{"nodes":["A","B","C"],"edges":[]},"turns":[[{"text":"Make {C} a diamond, that's a twist on the old plan.","do":[["shape","C","diamond"]]}]]}
+{"id":"y018080","kind":"help","board":{"nodes":["A","B"],"edges":[["A","B"]]},"turns":[[{"text":"How do I use this? What can I ask for?","do":[["help"]]}]]}

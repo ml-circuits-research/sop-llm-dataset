@@ -1,0 +1,14 @@
+{
+ "arrowmention": [
+  3,
+  "This file holds messages that name an arrow of the drawing by its two ends, or both its nodes in one phrase, and ask for something else than that arrow. The arrow is a landmark (the box that sits on the line between {A} and {B} should go down a bit), a reason (now that {A} feeds {B}, make {B} green), a comparison, something already done and fine as it is, or part of a question (is the arrow from {A} to {B} still there). The operation is on a node: a colour, a shape, a size, a name, a move, a new node, a deletion that says delete; or on the label of that arrow; or none at all, where the person only remarks on it. The arrow itself stays as it is: it is not drawn again, not turned round, not taken away. Boards of three to seven nodes with two to six arrows. In a fifth of the conversations a second message does ask for a change of that same arrow, in words that leave no doubt, so that the two can be told apart."
+ ],
+ "otherone": [
+  3,
+  "This file holds messages that mean a node by what is left after others are named: the other one, the other two, the others, the remaining one, whichever is not {A}, both of the others. Boards of two to five nodes, so that what is left is plain to anyone who sees the board; now and then two of them share a colour or a shape and the message speaks of the other one of those two. In half of the messages the other one gets or gives an arrow (point the other one at {A} too; {A} goes into {B}, and so does the other one; from the other two to {C}); in the rest it gets a colour, a shape, a size or a new name. One arrow for each pair. Never a deletion."
+ ],
+ "lonely": [
+  2,
+  "This file holds messages that mean a node by the arrows it does not have, or by how many it has: the one with nothing attached, the only one without an arrow, the box nobody points at, the one that leads nowhere, the one with the most arrows, the one everything goes into. Boards of three to seven nodes with one to six arrows on which exactly one node fits the words. It gets a colour, a shape, a size, a name, an arrow to or from a node said by name, or is asked about. Never a deletion."
+ ]
+}

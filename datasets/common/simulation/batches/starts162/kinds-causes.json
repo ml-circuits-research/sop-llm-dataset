@@ -1,0 +1,122 @@
+{
+ "longbreath": [
+  4,
+  "This file holds long messages with three to six arrows told in one breath, on an empty board or on a board of one to three nodes that the message takes up. Every name after the first is said twice, once where something arrives and once where it goes on, as people do when they think a chain through. Use another verb of doing in every conversation and two or three different ones inside a message. Vary the shape: a chain, a chain that comes back to its start, a chain with a side branch, two short chains that meet, one that splits and joins again. Vary the sentence: no punctuation at all, commas only, full stops after three words, asides in the middle, a restart of the sentence. A third of the conversations have a short second message that changes one node or adds one more arrow. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "longlines": [
+  3,
+  "This file holds drawings written as notes of several lines, three to seven lines, one or two links to a line. Vary the notation from conversation to conversation: numbers, dashes, letters, a word such as step or then at the head of a line, a colon after the first name, an arrow typed with signs, the word to, a verb. Some notes have a line of names first, some a title line that is no node, some a line for a node with no link, some a last line that asks for a colour, a shape or a layout. On half of the boards some of the nodes stand already. The end of a line always ends its link: a name at the end of one line and a name at the start of the next are two mentions. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "longapart": [
+  3,
+  "This file holds drawings of four to eight nodes where two to five arrows are told and one to three nodes stand alone. The person says of the lone ones that they have no link, in very different ways: on its own, not part of it, just sitting there, we do not know yet where it goes, nothing leads to it, keep it to one side; or only names them among the nodes and never says a link for them. A lone node is declared as a node and gets no arrow. The lone one is named first in a third of the messages, in the middle in a third, last in a third. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "longback": [
+  3,
+  "This file holds messages with three to five arrows told from the end that receives: the name where the arrow arrives comes first, then where the thing comes from. Passives, gets from, is fed by, comes out of, is supplied by, waits for the output of, is filled from, and many others; use a different one in every conversation and mix it with a link told the usual way round. The board is empty in half of them; in the others some of the nodes stand already and some do not. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "longfan": [
+  3,
+  "This file holds messages in which one node has many arrows: one goes out to three to five others, or three to five go into one, or both in one message. The others are listed in very different ways: a plain list, a list with a word between, each with its own reason, two and then the rest, the hub said last, the hub said once at the start and left out after it (then to this one, and to that one as well). Half of the messages go on with a link between two of the others. A third have a second message that changes the hub by a word that points back at it. One arrow for each pair. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "longlook": [
+  2,
+  "This file holds messages that draw three to five arrows and then change how one or two of the nodes look: a colour, a shape, bigger or smaller, by the name of the node or by a word for it (the first one, the last one, the one in the middle, the one everything goes into). The change comes at the end in half of them, between the arrows in the others. Every node is declared, and every arrow in a segment of its own, in the direction the thing goes. Leave out wordings where the direction is a matter of opinion. Half of the names are to be written so that small letters would fit them too, so never lean on a capital letter."
+ ],
+ "reconnect": [
+  4,
+  "This file holds arrows that get another start ([\"reconnect\",FROM,TO,X]): the arrow from FROM to TO now leaves from X and still ends at TO. Boards of three to seven nodes with two to six arrows; X stands on the board. The message always holds a word for the arrow and says which arrow it is by both ends, by its end alone where only one arrow arrives there, or by its label. Say it in very different ways: it should start at, come from, leave from, begin at; not from this one but from that one; the wrong one feeds it; hang it on another one; as an order, as a correction, as a question, with a reason. A quarter have in the same drawing a second message that gives an arrow another end ([\"redirect\",FROM,TO,X]), so that the two differ only in the wording."
+ ],
+ "redirect": [
+  3,
+  "This file holds arrows that get another end. Boards of three to seven nodes with two to six arrows. Three quarters of the requests give an arrow another target ([\"redirect\",FROM,TO,X]), a quarter another start ([\"reconnect\",FROM,TO,X]). The message always holds a word for the arrow and names its ends or as much of them as a person would. Say it in very different ways: as an order, as a correction of a mistake, by what the arrow should do instead, with a reason. A third have a second message with something else.The node X stands on the board."
+ ],
+ "copy": [
+  3,
+  "This file holds copies of a node ([\"copy\",X] and, in half of them, [\"copy\",X,NEW] where the message says what the copy is called). Boards of one to six nodes. Very different ways of asking: copy, duplicate, another one like it, a second one that looks the same, clone. A third have a second message about another node.In a third the copy is then linked, coloured or renamed by its new name in the same message."
+ ],
+ "group": [
+  3,
+  "This file holds groups ([\"group\",X,Y,NAME] with two to four nodes, NAME the last letter; [\"ungroup\",NAME] in a third of them, in a later message). Boards of three to seven nodes. The message always says what the group is called. Very different ways of asking: group, put together, bundle, these belong together under the name, a box around them called.In half of them the message says the nodes in a list with a comma or \"and\", in the others by what they have in common on the board (the two red ones, both circles, the last three), and the group is broken up again later in half ([\"ungroup\",NAME]), said with other words than ungroup in most: break up, dissolve, take apart, no longer a group, separate them again, forget the group."
+ ],
+ "redo": [
+  3,
+  "This file holds bringing back what was taken back. Every conversation has one change asked for in one short sentence (any operation of the list), then [\"undo\"], then [\"redo\"]; a third go on with one more step back or one more change. The redo is said in as many ways as people have: the bare word, put it back, no I did want it, bring that back, again please, it was right the first time, restore it, a question, a regret about the regret. The undo as well: never the same wording twice in the file. A quarter begin from an empty board."
+ ],
+ "resize": [
+  3,
+  "This file holds sizes given in numbers ([\"stretch\",X,change,number] and [\"size\",X,width,height], half each). Boards of one to six nodes. Very different ways of asking: 40 pixels wider, 30 px taller, narrower by 20, 200 by 80, a width of 160 and a height of 90. Numbers of two or three digits. A quarter have a second message about another node. In a third the message states one side only of two nodes, one after the other."
+ ],
+ "help": [
+  1,
+  "This file holds people who do not know what the assistant can do ([\"help\"]). One or two messages; half begin on an empty board. Very different ways of asking: what can you do, how does this work, what can I say, is there a list of commands, I am lost, help. In half of them a second message asks for something simple: a node, two nodes and an arrow, a colour."
+ ],
+ "outside": [
+  3,
+  "This file holds requests that the assistant cannot serve ([\"cannot\"]), among ones that it can. Boards of one to six nodes, some with arrows. Half of the requests are about the drawing but ask for something no operation of the list does: turning a node by some degrees, zooming, printing, saving under a file name, sending it to someone, another typeface, bold or underlined words, a picture inside a node, shadows, a frame, a background, animation, sound, a table, a legend, locking a node, hiding a node, sorting, a deadline, a link to a page. The other half have nothing to do with a drawing: the weather, an alarm, a message to someone, a sum, a translation, a song, news, a booking. Invent many more of both sorts. The message often names a node of the drawing. Two messages in half of the conversations: the other one asks for something ordinary that the assistant can do (a node, an arrow, a colour, a shape, a rename, bigger or smaller, a layout, a move, a deletion that says delete), before or after. Every request says plainly what is wanted; none is a remark or a story. In this file at least half name a node or the drawing and use a verb that could be taken for the name of a node: a verb first in the sentence and a name after it."
+ ],
+ "verbs01": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: reserve, earn, involve, monitor, secure, embrace, unlock, flood, unfold, ruin. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs02": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: align, combine, involved, execute, reapply, exceed, offset, polish, refuse, preheat. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs03": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: plot, install, differ, acquire, observe, waste, explode, shine, brighten, sand. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs04": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: display, locate, swing, divide, kneel, aggregate, peel, usher, quote, tel. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs05": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: located, contain, dial, drift, consists, annotate, plug, equip, pending, vanished. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs06": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: render, distribute, compose, flush, maxed, subtract, forge, pluck, skew, declared. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs07": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: settle, surprise, soften, scan, browse, graze, slot, favor, nail, scream. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs08": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: dashed, adjust, discover, realized, import, shocked, derived, dream, elected, ascending. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs09": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: rotate, die, treat, assuming, drifting, upgrade, crush, evolve, reshape, greet. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs10": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: perched, scoot, simplify, annotated, steer, dry, segmented, bind, scroll, correspond. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs11": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: enjoy, act, filter, replay, sniff, redone, warn, reference, succeed, wedge. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs12": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: visualise, cast, glow, breathe, peeking, shave, uncover, slice, quantify, fuse. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs13": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: circulate, cry, extract, dye, chosen, eaten, soak, refit, conect, shot. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs14": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: kneeling, affect, dotted, dancing, correlate, dissolve, occupy, skewed, retreat, worn. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs15": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: curled, define, straighten, showcase, assemble, unify, repaint, ink, recreate, bounce. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ],
+ "verbs16": [
+  1,
+  "This file holds requests and remarks with verbs that the other files do not have: revisit, verify, divided, format, substitute, pivot, overlaid, twist, dip, simmer. Every one of them is the main verb of at least six messages, in any of its forms, each time in another kind of sentence. Use it for what a person at this drawing would mean by it. Where it asks for something the assistant can do, declare that operation. Where it says that one named thing does something to another, and the person is drawing how things work, it is an arrow from the one to the other. Where it asks for something no operation serves, declare that it cannot be done. Where it only tells something about the day, nothing is done. Never use one of these verbs for a deletion."
+ ]
+}
