@@ -26,4 +26,9 @@
 - **Real `pack-talk.mjs` smoke test (600 stratified convs: 200 per file):** **`707 / 717` turns packed (`98.6%`)**, `drop_reasons: {'unreachableAbout': 10}` (**0** `invalidLabel`, **0** `missingText`, **0** `sketchWhenDrawn`).
 - **`check-batch.py` vs `cases/dialogue`:** `coherence-wide.jsonl` (600) & `coherence.jsonl` (308): **`0 taught word for word, 0 with a taught wording` (`ok`)**.
 - **`check-batch.py` vs `cases/context/starts162`:** **`0 taught word for word, 0 with a taught wording`** (`ok`).
-- **Status:** Ready for Milestone 2 `smallTalk` pack & fit. Not committed.
+## Cleanup Applied Before `smalltalk-p187` Fit (28 December 2026)
+
+- **`authored/sketch-stories.jsonl` (`4,168 -> 3,859`):** Filtered through `wireVMTools/diagram/sketch.mjs` `told(chunks, turn.sketch)` so only rows with `relations.length >= 1` remain (309 bare self-intro/pronoun rows like `"I'm Tomasz." -> "I"` removed).
+- **`authored/balanced-conversation.jsonl` (`10,915 -> 6,015`):** Restricted to `directTalkActs` (`about-assistant`, `complaint`, `no-answer`, `greeting`, `farewell`, `thanks`, `praise`, `apology`) because rows in this file carry `kind: 'none', about: null`, which would otherwise dilute `{kind, about}` predictions on `c-holdout`.
+- **`authored/visitor-facts.jsonl` (`9,993`):** Unchanged.
+- **Status:** Committed in Milestone 1 and cleaned in Milestone 2 for `smalltalk-p187`.

@@ -1862,7 +1862,7 @@
   },
   {
    "id": "r0092",
-   "text": "On the house, {name}, like everything else on this page.",
+   "text": "You're very welcome, {name}.",
    "act": [
     "thanks"
    ],
@@ -24317,7 +24317,7 @@
   },
   {
    "id": "l0580",
-   "text": "Smooth hours, like clear roads, rarely get enough credit.",
+   "text": "Good when things run smoothly.",
    "act": null,
    "tone": [
     "cheerful",

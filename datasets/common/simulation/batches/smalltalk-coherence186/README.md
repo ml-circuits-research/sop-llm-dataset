@@ -23,4 +23,7 @@
 - **Leak check (`textvsa-drawing186/leak-check.py`, skipping `context/independent/`):** **`eval_files: 102, eval_texts: 16026, exact_hits: 0, fivegram_hits: 0`** (`rows_dropped: 0` after pruning 613 5-gram hits).
 - **`check-batch.py` vs `cases/dialogue`:** `coherence-wide.jsonl` (600) & `coherence.jsonl` (308): **`0 taught word for word, 0 with a taught wording` (`ok`)**.
 - **`check-batch.py` vs `cases/context/starts162`:** **`0 taught word for word, 0 with a taught wording`** across all 7 files (`ok`).
-- **Status:** Ready for `build-reason-s5.py` / full live-execution packing. Not committed.
+## S8 Supplements (`smalltalk-v8` Menu, 28 December 2026)
+
+- **`authored/coherence-s8-supplements.jsonl` (`23,315` convs, `1,305` overlapping prompts stripped against eligible `cases/` excluding `context/independent/`):** Generated & oracle-verified by `wireVM-webmeet/tools/reasoning/generate-s8-supplements.mjs` (`F_calc_time_compare: 6,500` across all 7 ops incl. `time_diff`/`time_add`, `G_quantifier_contrast: 4,120` oracle-verified `wt.some`/undistributed-middle/`rel.either_or`/exceptions, `D_deductive_chains: 2,500` 3–5 step chains, `C_unanswerable: 2,499` incl. off-schema KB & private interrogatives, `A_visitor_memory: 1,952` all 8 fields `talk=0..12`, `identity-and-anaphora: 1,886` incl. 2-call `frame-confirm`, `dialogue-board-safety: 1,500`, `B_followon_register: 1,358`, `E_property_contrast: 1,000` `about <place/animal>`).
+- **Status:** Committed and used in `reason-s8` (`smalltalk-v8`).

@@ -1,0 +1,24 @@
+{
+ "batch": "textvsa-delegation187",
+ "created": "2026-12-28",
+ "files": {
+  "authored/multi-statement-delegation.jsonl": {
+   "sha256": "0cb867d8fa4afc1b50a4fd959f30cc31306ff37ce000c2b5a73f5220dae3fe11",
+   "rows": 7500,
+   "distinctMessages": 7500,
+   "distinctPatterns": 34
+  },
+  "authored/opinion-and-question-on-board.jsonl": {
+   "sha256": "7001686c7249a8c11ce6cad01fb4b38c28bd0897d4495cbe220c2f6e9ab39092",
+   "rows": 2500,
+   "distinctMessages": 2500,
+   "distinctPatterns": 15
+  },
+  "authored/near-twin-draw-requests.jsonl": {
+   "sha256": "5ff5d48c9793451b47ac4de9d74bde38582b1ef65183aafe245d4132dcc3fb15",
+   "rows": 3500,
+   "distinctMessages": 3500,
+   "distinctPatterns": 6
+  }
+ }
+}
