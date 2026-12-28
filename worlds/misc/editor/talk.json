@@ -2649,7 +2649,7 @@
   },
   {
    "id": "r0137",
-   "text": "Like fresh chalk on a clean board.",
+   "text": "Good to see it worked out.",
    "act": [
     "praise"
    ],
@@ -6552,7 +6552,7 @@
   },
   {
    "id": "r0362",
-   "text": "Funny how one small fact puts everything else in frame.",
+   "text": "Good to know.",
    "act": [
     "interest"
    ],
@@ -10106,7 +10106,7 @@
   },
   {
    "id": "r0567",
-   "text": "Asking me that is like asking a ruler for the weather.",
+   "text": "That's outside what I can answer.",
    "act": [
     "no-answer"
    ],

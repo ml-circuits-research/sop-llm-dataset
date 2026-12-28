@@ -1,0 +1,11 @@
+{
+ "batch": "smalltalk-v9-188",
+ "split": "train",
+ "writer": "wireVM-webmeet/tools/reasoning/gen-v9-188.mjs (deterministic seed 20261228, oracle-verified)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "f9f72a206c540aab24045ac9d2aecd73cfddc7863c89a9acbb3f137ed96ae999",
+   "rows": 1872
+  }
+ }
+}

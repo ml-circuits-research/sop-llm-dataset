@@ -24,3 +24,5 @@
 - **Concise replies:** `Unknown` renders strictly as `"I don’t know."`; known verdicts render as 1 crisp natural sentence with no raw bracketed source tags.
 - **Disjoint leak check:** Checked against all files under `nlu-demo/benchmarks/webmeet/cases/` (including `heldout.jsonl`, `external-public.jsonl`, `academic-verbatim.jsonl`, and `cases/context/`). 2727 candidate rows skipped for overlap. **0** overlap between `authored/*.jsonl` and `fit/holdout-r185.jsonl` (grouped & deduplicated by normalized turns + initial context before splitting).
 - **Status:** Slice-1 training data; `fit/holdout-r185.jsonl` is strictly disjoint internal dev holdout; `cases/reasoning/heldout.jsonl` is development material; `cases/reasoning/academic-verbatim.jsonl` (400 unmodified HuggingFace rows) is strictly independent.
+
+- Also includes `authored/v42-knowledge.jsonl` (11,333 KB rows restored from `runs/v45/v42-knowledge.jsonl` for reproducible `knowledge163` / Type E training).

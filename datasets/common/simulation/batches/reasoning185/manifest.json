@@ -29,6 +29,10 @@
     "fit/holdout-r185.jsonl": {
       "sha256": "6fac7bc6a698eb5c62c76788346fdc516d3fbbb01e2e723805cb4b38a0ca8985",
       "rows": 653
+    },
+    "authored/v42-knowledge.jsonl": {
+      "sha256": "2a030814413a316ad18ceb2dab0771362ce5b5b16cefe7c98478d3adf89539f4",
+      "rows": 11333
     }
   }
 }
