@@ -1,0 +1,44 @@
+{
+ "batch": "textvsa-drawing186",
+ "split": "train",
+ "writer": "generate.mjs + deterministic seeded Node generators",
+ "source": "fictional-everyday",
+ "files": {
+  "authored/indirect-ends-exceptions.jsonl": {
+   "sha256": "c96bfdffe3ea8fa0d9ca090bcd382be0e95badf2d931801c85044c350582bee4",
+   "rows": 3460
+  },
+  "authored/negation-autodraw-contrasts.jsonl": {
+   "sha256": "b38be0265a4e27ca1a9a234095f301ddc95ac3b1a49bd9df01c8e5955e49b79a",
+   "rows": 2080
+  },
+  "authored/no-tool.jsonl": {
+   "sha256": "5bfbf3b85faffe9474b0196d4b59dc34b93417c1f877c20fa8dcd7c1cd95f3d5",
+   "rows": 3133
+  },
+  "authored/other-contrast.jsonl": {
+   "sha256": "bdcf0d057ecfcec3924594a4c8d39335f395f4ecc78754c686a8bd2286137c2a",
+   "rows": 3459
+  },
+  "authored/rare-ops.jsonl": {
+   "sha256": "b317875c4602766515cb90bd8d50370756dffe587abf641f04a75dac77f2a48c",
+   "rows": 3588
+  },
+  "authored/remark-vs-request.jsonl": {
+   "sha256": "2c59c6b2aa9ddb8660333ef06fc45eaf279aa8ef5f9d7caa6da4ddf628780382",
+   "rows": 4109
+  },
+  "authored/same-again.jsonl": {
+   "sha256": "2164574f51733d36e18a7cd34ff48d1b7fb5c0f071f98573246fdf10aeca98bf",
+   "rows": 3109
+  },
+  "authored/single-msg-5to10.jsonl": {
+   "sha256": "aa6e268432c9382432ddff7ad5fd7eb64f8e4e522c8a1c5c929abc8cc28bc206",
+   "rows": 5540
+  },
+  "names.jsonl": {
+   "sha256": "b5210f3152ec2e1e2ce41154ad22b07c9023717737cf4acc48b002c87750c489",
+   "rows": 60
+  }
+ }
+}

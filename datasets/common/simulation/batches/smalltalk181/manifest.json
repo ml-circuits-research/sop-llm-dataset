@@ -1,36 +1,40 @@
 {
- "files": {
-  "authored/conversations.jsonl": {
-   "sha256": "2a54f2917932a44eef8c562f80d22de7911368b169b42dfcef40a0c2f3b44559",
-   "rows": 2216
-  },
-  "authored/lines.jsonl.gz": {
-   "sha256": "27d95b8ca3adde38c9d64191adb5ad846e4cde9b708ba14e253458136feda43e",
-   "rows": 11100
-  },
-  "authored/pieces.jsonl.gz": {
-   "sha256": "11ae66aad8e7ea1668c350e1d6b22251625a1e45e3cdaebca99fe9f671bebcb8",
-   "rows": 1828
-  },
-  "authored/replies.jsonl.gz": {
-   "sha256": "6f1d7d7bcbb8c7be40cd59ec7a33d30aaace07b9a94d36c3b2dd9435264c0865",
-   "rows": 14591
-  },
-  "authored/templates-2of3.jsonl.gz": {
-   "sha256": "26483154c7a65ba4a069167d0a7885c5241401fbf6e65c7763f1e1402d1705a9",
-   "rows": 1447
-  },
-  "authored/templates-3of3.jsonl.gz": {
-   "sha256": "5be427d1ee7965e8c6da778c63146ad66974ee86b0d6d0c9414706e3792a3a01",
-   "rows": 1531
-  },
-  "fit/holdout.jsonl.gz": {
-   "sha256": "724fd882b7d75969784700fc60bdb7652f225d45cd7db351aaa2368b9022f62c",
-   "rows": 639
-  },
-  "fit/train.jsonl.gz": {
-   "sha256": "1990f951b37ddc0e1967b3da1b3103a7477765fef11fdb30659280119feb9f4b",
-   "rows": 12633
+  "files": {
+    "authored/balanced-r2.jsonl": {
+      "sha256": "808eaccfd794d461f6ad3ee20d9c7caeb0d9d6dd91c9cd13f3f20c820fd21e83",
+      "rows": 1720
+    },
+    "authored/conversations.jsonl": {
+      "sha256": "2a54f2917932a44eef8c562f80d22de7911368b169b42dfcef40a0c2f3b44559",
+      "rows": 2216
+    },
+    "authored/lines.jsonl.gz": {
+      "sha256": "27d95b8ca3adde38c9d64191adb5ad846e4cde9b708ba14e253458136feda43e",
+      "rows": 11100
+    },
+    "authored/pieces.jsonl.gz": {
+      "sha256": "11ae66aad8e7ea1668c350e1d6b22251625a1e45e3cdaebca99fe9f671bebcb8",
+      "rows": 1828
+    },
+    "authored/replies.jsonl.gz": {
+      "sha256": "6f1d7d7bcbb8c7be40cd59ec7a33d30aaace07b9a94d36c3b2dd9435264c0865",
+      "rows": 14591
+    },
+    "authored/templates-2of3.jsonl.gz": {
+      "sha256": "26483154c7a65ba4a069167d0a7885c5241401fbf6e65c7763f1e1402d1705a9",
+      "rows": 1447
+    },
+    "authored/templates-3of3.jsonl.gz": {
+      "sha256": "5be427d1ee7965e8c6da778c63146ad66974ee86b0d6d0c9414706e3792a3a01",
+      "rows": 1531
+    },
+    "fit/holdout.jsonl.gz": {
+      "sha256": "724fd882b7d75969784700fc60bdb7652f225d45cd7db351aaa2368b9022f62c",
+      "rows": 639
+    },
+    "fit/train.jsonl.gz": {
+      "sha256": "1990f951b37ddc0e1967b3da1b3103a7477765fef11fdb30659280119feb9f4b",
+      "rows": 12633
+    }
   }
- }
 }

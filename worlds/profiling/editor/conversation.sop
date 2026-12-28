@@ -44,6 +44,7 @@
 @dialog.statement.deny vm.entry category="talk-statement" name="deny" content="denied"
 @dialog.statement.correct vm.entry category="talk-statement" name="correct" content="updated"
 @dialog.report.unknown vm.entry category="talk-report" name="unknown" content="I don’t know that yet."
+@dialog.report.unnamed vm.entry category="talk-report" name="unnamed" content="I don’t have a name yet — you can give me one."
 @dialog.report.ambiguous vm.entry category="talk-report" name="ambiguous" content="Which one do you mean?"
 @dialog.report.yes vm.entry category="talk-report" name="yes" content="Yes."
 @dialog.report.no vm.entry category="talk-report" name="no" content="No."

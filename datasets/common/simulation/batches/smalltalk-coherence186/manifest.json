@@ -1,0 +1,36 @@
+{
+  "batch": "smalltalk-coherence186",
+  "split": "train",
+  "writer": "generate.mjs (deterministic seeded Node generator, seed=186400)",
+  "source": "fictional-everyday-disjoint",
+  "files": {
+    "authored/type-a-visitor-memory.jsonl": {
+      "sha256": "8795b3d0d8700dfad5104ac159676b8ea306e24653869a9c4b47db39ffd66825",
+      "rows": 4121
+    },
+    "authored/type-b-followon-register.jsonl": {
+      "sha256": "872645abb65385ef01c3ddb9ed9e6d49d02e9a845a2b05f8a873df3704e777a7",
+      "rows": 4032
+    },
+    "authored/type-c-unanswerable.jsonl": {
+      "sha256": "b312a03f67ae768029379c7b7ecb2c9339a836643f44b9154b75b96b547a3d3e",
+      "rows": 3000
+    },
+    "authored/type-d-deductive-chains.jsonl": {
+      "sha256": "4e80ec6c3e4715ea0cf8ab369215fcd31e615aed0ec0578c4bdf878dd035681c",
+      "rows": 4600
+    },
+    "authored/type-e-property-contrast.jsonl": {
+      "sha256": "223a1b08052a76cebd3da3dc136753518b5486024b11501696bb8b2bfb44df66",
+      "rows": 2948
+    },
+    "authored/type-f-calc-time-compare.jsonl": {
+      "sha256": "2e1732bb2954d757528f682b8bf0b84d6a1a981526f86fcbec1be2827c0fdef5",
+      "rows": 2986
+    },
+    "authored/type-g-quantifier-contrast.jsonl": {
+      "sha256": "0dd6018d5890921820de7028497dc950bed1f08308dcf00c2aae21ab354fe658",
+      "rows": 3000
+    }
+  }
+}

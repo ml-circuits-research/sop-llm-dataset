@@ -1,0 +1,34 @@
+{
+  "batch": "reasoning185",
+  "slice": 2,
+  "date": "2026-12-28",
+  "generator": "wireVM-webmeet-reason/tools/reasoning/build-slice2.mjs",
+  "totalTrain": 14258,
+  "totalHoldout": 653,
+  "files": {
+    "authored/syllogism-deductive.jsonl": {
+      "sha256": "9d6792562171555a287a234072a758511cdb371802af944e16324d0da169756d",
+      "rows": 5200
+    },
+    "authored/cold-knowledge.jsonl": {
+      "sha256": "46a8cb4cd69aecec9e01b841a59488592d5c96fff184593cd75cf3e2faddc174",
+      "rows": 974
+    },
+    "authored/identity-and-anaphora.jsonl": {
+      "sha256": "a32cbb8378daf9c48b768a768b930777aa6752ec366097619ef1b22050aad300",
+      "rows": 3930
+    },
+    "authored/slice2-solver-skills.jsonl": {
+      "sha256": "73d04a9311799d8d803dfcca019daa988be7ed6b77255426b3b54a961916bc90",
+      "rows": 3200
+    },
+    "authored/dialogue-board-safety.jsonl": {
+      "sha256": "6e21a061515b428d19daf04a7e542e2013f3b79f8f05356aaf8e446c59d3f7aa",
+      "rows": 954
+    },
+    "fit/holdout-r185.jsonl": {
+      "sha256": "6fac7bc6a698eb5c62c76788346fdc516d3fbbb01e2e723805cb4b38a0ca8985",
+      "rows": 653
+    }
+  }
+}

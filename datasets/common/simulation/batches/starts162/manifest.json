@@ -4384,6 +4384,10 @@
    "sha256": "ff98ac1a632f2ccebc9a7046fa949db40346815ab786c535c4151a64795d57cf",
    "rows": 76
   },
+  "authored/conv-z415.jsonl": {
+   "sha256": "5aad2644c1d0f0170a1b3c3ce806e569599c46a7c4412f455c5d0807ea4b6c8a",
+   "rows": 70
+  },
   "authored/conv-z416.jsonl": {
    "sha256": "aeac508e14701aa6d700d10736a6d850e2a26da75ba24025c66c2de77ee98968",
    "rows": 77
@@ -4439,102 +4443,6 @@
   "authored/conv-z429.jsonl": {
    "sha256": "3deedb5c94624b466e10b06bff6d073c42738ae8300aaddfa133e0324baf45e8",
    "rows": 80
-  },
-  "authored/gestures.jsonl": {
-   "sha256": "ca970ea9bc352e888d6e05cb17525a0338fa8b3e32a8b369e5f4fbaf3b01f5e2",
-   "rows": 728
-  },
-  "authored/requests.jsonl": {
-   "sha256": "ac9caf1951522e3b878d152ea7299018211aade25e4747923fb6661943b91568",
-   "rows": 649
-  },
-  "episodes/round3-0.jsonl.gz": {
-   "sha256": "d9027bb2396b07dd31a3716a3cc22d93e83a620ac594e08cef5d470abd22dd98",
-   "rows": 1869
-  },
-  "episodes/round3-1.jsonl.gz": {
-   "sha256": "2225641d31155c1cb6388f7934886449660c089f3b8e65f8ecc3a2a8dd698dbe",
-   "rows": 1717
-  },
-  "episodes/round3-10.jsonl.gz": {
-   "sha256": "8a2e536ef7e5eef5bdb81a42f4b18ea47f191778c0b69e9a80103673ed2e3026",
-   "rows": 1838
-  },
-  "episodes/round3-11.jsonl.gz": {
-   "sha256": "5659b89154678adc14fd975e74526963bfdee45aabfe3cc964902f607d591261",
-   "rows": 1718
-  },
-  "episodes/round3-12.jsonl.gz": {
-   "sha256": "b8972b2de2d8b360863f67b97d7fc6afa7b929e877ffa4c3b00282769f2ed4a0",
-   "rows": 1898
-  },
-  "episodes/round3-13.jsonl.gz": {
-   "sha256": "cebf9954a9a2df20fbb8ba24bf18c937d78ef507d2262fc10264b2c6ad71e55a",
-   "rows": 1841
-  },
-  "episodes/round3-14.jsonl.gz": {
-   "sha256": "90296f9ed0403f49b77dfd624fdb2c00578b80a67f0db10fd3cccc8a7227c05e",
-   "rows": 1650
-  },
-  "episodes/round3-15.jsonl.gz": {
-   "sha256": "50e538fab2975efa097f50d4c470015613a9223546586d3e62609a64195daaba",
-   "rows": 1761
-  },
-  "episodes/round3-2.jsonl.gz": {
-   "sha256": "1c2327e3cc250d8e66e7a9049b9825580dda1ff35e0ea1e68a9c9a822e515782",
-   "rows": 1820
-  },
-  "episodes/round3-3.jsonl.gz": {
-   "sha256": "f65103994bfbcaa2e588946ce3c2a57d8059b3b8c8b31ed7f4dd17b26b359c90",
-   "rows": 1831
-  },
-  "episodes/round3-4.jsonl.gz": {
-   "sha256": "bf022c0e5110d34dad12103bf30179e0cc24382fc4c2650304fdce2d8ad2c5e4",
-   "rows": 1955
-  },
-  "episodes/round3-5.jsonl.gz": {
-   "sha256": "5d8554d20cb609ead79f5db73dcc660fc382aef3078bf44645ea0aa58c32ad7c",
-   "rows": 1713
-  },
-  "episodes/round3-6.jsonl.gz": {
-   "sha256": "ddaa5dec67ddfdb18dcf8dc03e71f3a4a1f353e0abd4f1f8699af7fe0e9a7f2e",
-   "rows": 1803
-  },
-  "episodes/round3-7.jsonl.gz": {
-   "sha256": "893baedd771267beab1ced9186cc694be12a83e2edbd11984956c0359a5a1587",
-   "rows": 1717
-  },
-  "episodes/round3-8.jsonl.gz": {
-   "sha256": "1510e39ea3e4a836d406e1d10c2641b9d0c7b501d4d5747127503d95e3645052",
-   "rows": 1571
-  },
-  "episodes/round3-9.jsonl.gz": {
-   "sha256": "abf5b2bf3272c091a4b75449f1432d2a48070756340d5cf99eec48226572bad2",
-   "rows": 1713
-  },
-  "left-out.jsonl": {
-   "sha256": "dbddf2c175750de5ae3c631a16a6f7dfd1bfc3811c31f0e396883b8b23144909",
-   "rows": 131
-  },
-  "names.jsonl": {
-   "sha256": "4c3a539d6b97ecf4c9d6c216afb1f882fe2b7202f3f06c0c1e3e9b8ec83aa682",
-   "rows": 230
-  },
-  "overlay/courtesy.jsonl": {
-   "sha256": "6c45c13c6acfeef4c6177d2a47ad13a6834f3453b330f6f944185a023f4fc0e7",
-   "rows": 4169
-  },
-  "overlay/sketch.jsonl": {
-   "sha256": "44aa85d37c3159138f8a4f3c2e6d6ac48a79a8461158b0288494e284163743e6",
-   "rows": 127
-  },
-  "overlay/teller.jsonl": {
-   "sha256": "92d02cd003c9494ae608e8181463fc0c0cd68d13a026ca725045410f4f6061dd",
-   "rows": 802
-  },
-  "authored/conv-z415.jsonl": {
-   "sha256": "5aad2644c1d0f0170a1b3c3ce806e569599c46a7c4412f455c5d0807ea4b6c8a",
-   "rows": 70
   },
   "authored/conv-z430.jsonl": {
    "sha256": "0100d9b16c3e491f7f97648f4b5dd98edf2091f84ae550f5cc52f7adef659dd3",
@@ -4779,6 +4687,130 @@
   "authored/conv-z496.jsonl": {
    "sha256": "f673f8d96f3b623ee82c5edefdfb958f29f86f2af7a5bb4cc3ec75b9f0dd071f",
    "rows": 80
+  },
+  "authored/conv-z497.jsonl": {
+   "sha256": "009f27cc913bf8eba10591f1daba9be61a9404714dfe16fa3afa4314820cc0d2",
+   "rows": 100
+  },
+  "authored/conv-z498.jsonl": {
+   "sha256": "166e8f797d94490db3b6e6e960b9aa018388dbfaca1941ab5b905886d4fbda9e",
+   "rows": 100
+  },
+  "authored/conv-z499.jsonl": {
+   "sha256": "ad61069dd042af488386e0c5eb662340628891e2118576e4ae0458fcb65ded9e",
+   "rows": 100
+  },
+  "authored/conv-z500.jsonl": {
+   "sha256": "b2aa8f42f39093a4bce776b6d70a6c8f75367dc4d255370083b9210fd63cb61a",
+   "rows": 100
+  },
+  "authored/conv-z501.jsonl": {
+   "sha256": "85da3a5c09c0bcd52c775f6e7763fe5f475e0f79c4332e118e16037f66340d32",
+   "rows": 80
+  },
+  "authored/conv-z502.jsonl": {
+   "sha256": "1e24608760cb3a5f65584f473e1478dcbf131c732fb22b16fc7c293dd1239862",
+   "rows": 80
+  },
+  "authored/conv-z503.jsonl": {
+   "sha256": "02cd008a69a87b8076d2aa740a9b113fc5280a9fb06b2ca3f9aa3aa31e7bbbf0",
+   "rows": 80
+  },
+  "authored/conv-z504.jsonl": {
+   "sha256": "96a2b968500c871c13cbe9761ad8df9d04499224a01a180d3178a53aeef3eeee",
+   "rows": 80
+  },
+  "authored/gestures.jsonl": {
+   "sha256": "ca970ea9bc352e888d6e05cb17525a0338fa8b3e32a8b369e5f4fbaf3b01f5e2",
+   "rows": 728
+  },
+  "authored/requests.jsonl": {
+   "sha256": "ac9caf1951522e3b878d152ea7299018211aade25e4747923fb6661943b91568",
+   "rows": 649
+  },
+  "episodes/round3-0.jsonl.gz": {
+   "sha256": "d9027bb2396b07dd31a3716a3cc22d93e83a620ac594e08cef5d470abd22dd98",
+   "rows": 1869
+  },
+  "episodes/round3-1.jsonl.gz": {
+   "sha256": "2225641d31155c1cb6388f7934886449660c089f3b8e65f8ecc3a2a8dd698dbe",
+   "rows": 1717
+  },
+  "episodes/round3-10.jsonl.gz": {
+   "sha256": "8a2e536ef7e5eef5bdb81a42f4b18ea47f191778c0b69e9a80103673ed2e3026",
+   "rows": 1838
+  },
+  "episodes/round3-11.jsonl.gz": {
+   "sha256": "5659b89154678adc14fd975e74526963bfdee45aabfe3cc964902f607d591261",
+   "rows": 1718
+  },
+  "episodes/round3-12.jsonl.gz": {
+   "sha256": "b8972b2de2d8b360863f67b97d7fc6afa7b929e877ffa4c3b00282769f2ed4a0",
+   "rows": 1898
+  },
+  "episodes/round3-13.jsonl.gz": {
+   "sha256": "cebf9954a9a2df20fbb8ba24bf18c937d78ef507d2262fc10264b2c6ad71e55a",
+   "rows": 1841
+  },
+  "episodes/round3-14.jsonl.gz": {
+   "sha256": "90296f9ed0403f49b77dfd624fdb2c00578b80a67f0db10fd3cccc8a7227c05e",
+   "rows": 1650
+  },
+  "episodes/round3-15.jsonl.gz": {
+   "sha256": "50e538fab2975efa097f50d4c470015613a9223546586d3e62609a64195daaba",
+   "rows": 1761
+  },
+  "episodes/round3-2.jsonl.gz": {
+   "sha256": "1c2327e3cc250d8e66e7a9049b9825580dda1ff35e0ea1e68a9c9a822e515782",
+   "rows": 1820
+  },
+  "episodes/round3-3.jsonl.gz": {
+   "sha256": "f65103994bfbcaa2e588946ce3c2a57d8059b3b8c8b31ed7f4dd17b26b359c90",
+   "rows": 1831
+  },
+  "episodes/round3-4.jsonl.gz": {
+   "sha256": "bf022c0e5110d34dad12103bf30179e0cc24382fc4c2650304fdce2d8ad2c5e4",
+   "rows": 1955
+  },
+  "episodes/round3-5.jsonl.gz": {
+   "sha256": "5d8554d20cb609ead79f5db73dcc660fc382aef3078bf44645ea0aa58c32ad7c",
+   "rows": 1713
+  },
+  "episodes/round3-6.jsonl.gz": {
+   "sha256": "ddaa5dec67ddfdb18dcf8dc03e71f3a4a1f353e0abd4f1f8699af7fe0e9a7f2e",
+   "rows": 1803
+  },
+  "episodes/round3-7.jsonl.gz": {
+   "sha256": "893baedd771267beab1ced9186cc694be12a83e2edbd11984956c0359a5a1587",
+   "rows": 1717
+  },
+  "episodes/round3-8.jsonl.gz": {
+   "sha256": "1510e39ea3e4a836d406e1d10c2641b9d0c7b501d4d5747127503d95e3645052",
+   "rows": 1571
+  },
+  "episodes/round3-9.jsonl.gz": {
+   "sha256": "abf5b2bf3272c091a4b75449f1432d2a48070756340d5cf99eec48226572bad2",
+   "rows": 1713
+  },
+  "left-out.jsonl": {
+   "sha256": "dbddf2c175750de5ae3c631a16a6f7dfd1bfc3811c31f0e396883b8b23144909",
+   "rows": 131
+  },
+  "names.jsonl": {
+   "sha256": "4c3a539d6b97ecf4c9d6c216afb1f882fe2b7202f3f06c0c1e3e9b8ec83aa682",
+   "rows": 230
+  },
+  "overlay/courtesy.jsonl": {
+   "sha256": "6c45c13c6acfeef4c6177d2a47ad13a6834f3453b330f6f944185a023f4fc0e7",
+   "rows": 4169
+  },
+  "overlay/sketch.jsonl": {
+   "sha256": "44aa85d37c3159138f8a4f3c2e6d6ac48a79a8461158b0288494e284163743e6",
+   "rows": 127
+  },
+  "overlay/teller.jsonl": {
+   "sha256": "92d02cd003c9494ae608e8181463fc0c0cd68d13a026ca725045410f4f6061dd",
+   "rows": 802
   }
  }
 }

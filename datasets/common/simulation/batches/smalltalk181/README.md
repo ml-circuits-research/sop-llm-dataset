@@ -10,6 +10,7 @@
 | `authored/pieces.jsonl.gz` | Reactions, lines and moves written for the program, before those left out by reading. Gemini Hydrogen, Carbon and Neon. | 1,828 |
 | `authored/templates-3of3.jsonl.gz`, `templates-2of3.jsonl.gz` | Templates with a hole for what is taken up, put into three other real messages of the same act, move and kind and judged there by Gemini Helium: right in all three, or in two. Only those of the first file go to the program (1,507 of them, after reading). Of 5,468 made from replies 454 passed all three; of 2,895 written for the purpose, 1,079. | 1,531 and 1,447 |
 | `fit/train.jsonl.gz`, `fit/holdout.jsonl.gz` | What the fit reads (`tools/talk/build-fit.py`), one in twenty kept out by the hash of the id. 19,978 and 1,084 messages. | 12,633 and 639 |
+| `authored/balanced-r2.jsonl` | Balanced augmentation round 2 (28 December, `runs/v43/gen-talk-balanced.py`, vocab-checked against `starts162.zip` with zero `[UNK]`): fills verified class/state gaps (`greeting` 260, `farewell` 140, `thanks` 120, `praise` 80, `apology` 120, `complaint` meta-repairs 260, `about-assistant` 160, post-`answered` `plain` 240, post-`refused` `plain` 160, `sketch` 180). | 1,720 |
 
 **Left out.** 34 records in which a message stands word for word in an evaluation case (97 files of `nlu-demo/benchmarks/webmeet/cases`, messages of four words or more); 41 conversations that broke the form; 1,026 facts whose value does not stand in the message (the conversation stays); facts given as known later that nobody had said (2,341).
 

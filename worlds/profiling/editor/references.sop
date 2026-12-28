@@ -24,3 +24,6 @@
 @reference.it vm.entry category="talk-reference" name="it" content="animal object place event activity concept group"
 @reference.its vm.entry category="talk-reference" name="its" content="animal object place event activity concept group"
 @reference.itself vm.entry category="talk-reference" name="itself" content="animal object place event activity concept group"
+@reference.that vm.entry category="talk-reference" name="that" content="animal object place event activity concept group"
+@reference.this vm.entry category="talk-reference" name="this" content="animal object place event activity concept group"
+@reference.there vm.entry category="talk-reference" name="there" content="place"

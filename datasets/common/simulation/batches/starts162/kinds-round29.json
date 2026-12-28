@@ -1,0 +1,18 @@
+{
+ "assistantname": [
+  2,
+  "Naming and renaming the assistant (party.assistant) and asking my name vs your name before and after naming, beside drawing."
+ ],
+ "confirmfacts": [
+  2,
+  "Declarative and interrogative confirmation questions on user, assistant and both via frame-confirm, contrasted with writes and recalls."
+ ],
+ "metarepair": [
+  2,
+  "Meta-conversational repairs and critiques leaving the drawing and stored facts untouched."
+ ],
+ "shortmulti": [
+  2,
+  "Short (<=20 word) multi-sentence messages exercising semantic/syntactic splitting across facts, sketches, and drawing requests."
+ ]
+}

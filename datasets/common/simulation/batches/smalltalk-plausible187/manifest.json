@@ -1,0 +1,20 @@
+{
+  "batch": "smalltalk-plausible187",
+  "split": "train",
+  "writer": "generate.mjs (deterministic seeded Node generator + conv-h/11a/11b extraction, seed=187001)",
+  "source": "fictional-everyday-and-starts162-stories",
+  "files": {
+    "authored/balanced-conversation.jsonl": {
+      "sha256": "996725615f537cf51dd639f47e6866dbd975f6c9a262b177d68b5aff78b365cb",
+      "rows": 10915
+    },
+    "authored/sketch-stories.jsonl": {
+      "sha256": "cd2747a2ce6d539afce7cb29d90a0eeb4a1df63b9581e6c7052870cf21dbede7",
+      "rows": 4168
+    },
+    "authored/visitor-facts.jsonl": {
+      "sha256": "21b16d11cee4dbecb8bedd976daa71c275ccb3e83be14efbec9165ed3a536446",
+      "rows": 9993
+    }
+  }
+}
