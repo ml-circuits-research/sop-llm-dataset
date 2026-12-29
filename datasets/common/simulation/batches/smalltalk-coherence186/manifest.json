@@ -1,12 +1,12 @@
 {
   "batch": "smalltalk-coherence186",
   "split": "train",
-  "writer": "generate.mjs (deterministic seeded Node generator, seed=186400)",
+  "writer": "generate.mjs (deterministic seeded Node generator, seed=186400) + wireVM-webmeet/tools/reasoning/generate-s8-supplements.mjs",
   "source": "fictional-everyday-disjoint",
   "files": {
     "authored/coherence-s8-supplements.jsonl": {
-      "sha256": "2a7583c7a5d2da2e72ecb9aa1b80d0d4c55ab6990e5d0707345e2ed51ec3f2ce",
-      "rows": 23316
+      "sha256": "b0d2ceb09709dd3b6fedf15a396fafcf67631ba82e8d3a48631a8c37c0279c03",
+      "rows": 23754
     },
     "authored/type-a-visitor-memory.jsonl": {
       "sha256": "8795b3d0d8700dfad5104ac159676b8ea306e24653869a9c4b47db39ffd66825",
@@ -21,7 +21,7 @@
       "rows": 3000
     },
     "authored/type-d-deductive-chains.jsonl": {
-      "sha256": "4e80ec6c3e4715ea0cf8ab369215fcd31e615aed0ec0578c4bdf878dd035681c",
+      "sha256": "13b91c600019a6b5f8437a0d0a8162f6de351b097062fdbc1dc608f75a5ee244",
       "rows": 4600
     },
     "authored/type-e-property-contrast.jsonl": {

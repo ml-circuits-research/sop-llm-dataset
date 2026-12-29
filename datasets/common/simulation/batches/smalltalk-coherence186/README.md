@@ -31,3 +31,11 @@
 ## Review #5 (Astra #G) & Review #6 Fixes — 29 December 2026
 - Fixed `exception_no` and `exception_member_yes` (replaced corrupted `is_a(animal, habitat)` / `has_prop(habitat, prop)` with `rel.implies(hab, prop)` + `rel.at_loc(exc/mem, hab)` + `rel.has_prop(exc, prop, mod.neg)`).
 - Fixed `const say` shadowing in `either_elim_yes` and `either_open_unk` in `wireVM-webmeet/tools/reasoning/generate-s8-supplements.mjs` (`coherence-s8-supplements.jsonl`, `23,316` rows, sha256 in `manifest.json`), restoring disjunctive syllogism prompts that previously emitted `say: undefined`. Verified `check-batch.py` `ok` (`0` overlap).
+
+## S14 Prep Balance Updates (29 December 2026)
+- **`authored/coherence-s8-supplements.jsonl` (`23,754` rows, sha256 `b0d2ceb09709dd3b...`, `bad_kb = 0`, `leaks_dropped = 1,374`):**
+  - **D balance (`D_deductive_chains: 3,000`):** Exact 6-way symmetry across `{All, Every} x {yes, unknown, no}` (`500` each), oracle-verified via `solver.mjs`, breaking the `"All"` = entails / `"Every"` = non-entails shortcut.
+  - **F balance (`F_calc_time_compare: 6,500`):** `time_add` diversified across singular/plural units (`hour: 80`, `hours: 183`, `minute: 90`, `minutes: 575`) and duration-before-clock (`464/928`, 50.0%); `compare` includes entity-named targets (`Tower West`, `Marco`, `salad`, etc.).
+  - **B balance (`B_followon_register: 1,264`):** 2-turn follow-ons using real Turn 1 lookup state across all 9 KB fields (`kb.baby: 129`, `kb.capital: 129`, `kb.country: 168`, `kb.currency: 134`, `kb.eats: 155`, `kb.habitat: 112`, `kb.legs: 138`, `kb.population: 147`, `kb.sound: 152`).
+- **`authored/type-d-deductive-chains.jsonl` (`4,600` rows, sha256 `13b91c600019a6b5...`, `0` exact / `0` 5-gram):** Balanced `{All, Every} x {entails=True, entails=False}` (`1,150` each) without disturbing the PRNG stream of other `type-*.jsonl` files (which remain unchanged from their 5-gram pruned versions).
+- **Verified:** `check-batch.py` `ok` (`0` exact, `0` wording) across `cases/dialogue`, `cases/context/{appended8,kept162,knowledge163,negation8,othertools,starts162}`, and `cases/reasoning` (`heldout`, `external-public`, `academic-verbatim`).

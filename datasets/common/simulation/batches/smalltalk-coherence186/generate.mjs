@@ -458,13 +458,15 @@ function genTypeD() {
       const prop = TR_PROP[(depth + j) % TR_PROP.length]
       const reason = [{type: 'tool.reason-assert', args: {rel: 'rel.is_a', polarity: 'mod.pos', weight: 'wt.all', subject: subj, object: chain[0]}}]
       const sents = [`${subj} is a ${chain[0]}.`]
+      const useAll = (j + depth) % 2 === 0
+      const tok = k => useAll ? `${chain[k]}s` : chain[k]
       for (let k = 0; k < depth - 1; k++) {
-        sents.push(`Every ${chain[k]} is a ${chain[k + 1]}.`)
-        reason.push({type: 'tool.reason-assert', args: {rel: 'rel.is_a', polarity: 'mod.pos', weight: 'wt.all', subject: chain[k], object: chain[k + 1]}})
+        sents.push(useAll ? `All ${chain[k]}s are ${chain[k + 1]}s.` : `Every ${chain[k]} is a ${chain[k + 1]}.`)
+        reason.push({type: 'tool.reason-assert', args: {rel: 'rel.is_a', polarity: 'mod.pos', weight: 'wt.all', subject: k === 0 && useAll ? `${chain[0]}s` : tok(k), object: tok(k + 1)}})
       }
       const endProp = entails ? prop : TR_PROP[(depth + j + 5) % TR_PROP.length]
-      sents.push(`Every ${chain[depth - 1]} is ${endProp}.`)
-      reason.push({type: 'tool.reason-assert', args: {rel: 'rel.has_prop', polarity: 'mod.pos', weight: 'wt.all', subject: chain[depth - 1], object: endProp}})
+      sents.push(useAll ? `All ${chain[depth - 1]}s are ${endProp}.` : `Every ${chain[depth - 1]} is ${endProp}.`)
+      reason.push({type: 'tool.reason-assert', args: {rel: 'rel.has_prop', polarity: 'mod.pos', weight: 'wt.all', subject: tok(depth - 1), object: endProp}})
       const qStep = reason.length + 1
       reason.push({type: 'tool.reason-query', args: {op: 'rop.check', rel: 'rel.has_prop', subject: subj, object: prop}})
       reason.push({type: 'tool.reason-render', args: {format: 'rout.explain', verdict: `verdict.${qStep}`}})
