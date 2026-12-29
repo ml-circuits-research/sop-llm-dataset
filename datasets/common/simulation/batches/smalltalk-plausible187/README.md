@@ -30,5 +30,5 @@
 
 - **`authored/sketch-stories.jsonl` (`4,168 -> 3,859`):** Filtered through `wireVMTools/diagram/sketch.mjs` `told(chunks, turn.sketch)` so only rows with `relations.length >= 1` remain (309 bare self-intro/pronoun rows like `"I'm Tomasz." -> "I"` removed).
 - **`authored/balanced-conversation.jsonl` (`10,915 -> 6,015`):** Restricted to `directTalkActs` (`about-assistant`, `complaint`, `no-answer`, `greeting`, `farewell`, `thanks`, `praise`, `apology`) because rows in this file carry `kind: 'none', about: null`, which would otherwise dilute `{kind, about}` predictions on `c-holdout`.
-- **`authored/visitor-facts.jsonl` (`9,993`):** Unchanged.
-- **Status:** Committed in Milestone 1 and cleaned in Milestone 2 for `smalltalk-p187`.
+- **`authored/visitor-facts.jsonl` (`9,993`):** Scrubbed `155` origin/hometown-only `tool.frame-set(field.city)` calls (`"My hometown is..."` without current residence -> `calls: []`) via `wireVM-webmeet/tools/reasoning/scrub-and-audit-talk-data.mjs` (Review #9, 29 December 2026; verified `0` leaks via `check-batch.py`).
+- **Status:** Committed in Milestone 1, cleaned in Milestone 2 for `smalltalk-p187`, and scrubbed for Review #9 origin/residence hygiene.

@@ -1,11 +1,11 @@
 {
-  "batch": "reasoning-v9-188",
-  "split": "train",
-  "writer": "wireVM-webmeet/tools/reasoning/gen-v9-188.mjs (deterministic seed 20261228, oracle-verified)",
-  "files": {
-    "authored/train.jsonl": {
-      "sha256": "453d31b3e4cf9a5e70c3e5793b7dadf9bc3e6868017c4c231a8a72f4aeddc975",
-      "rows": 13438
-    }
+ "batch": "reasoning-v9-188",
+ "split": "train",
+ "writer": "wireVM-webmeet/tools/reasoning/gen-v9-188.mjs (deterministic seed 20261228, oracle-verified)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "b0e0a747cf4f451c24321181f71526a7fd19e69826813d1f5af1ae6198a9089a",
+   "rows": 14270
   }
+ }
 }

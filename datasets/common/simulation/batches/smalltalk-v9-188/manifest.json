@@ -1,11 +1,11 @@
 {
-  "batch": "smalltalk-v9-188",
-  "split": "train",
-  "writer": "wireVM-webmeet/tools/reasoning/gen-v9-188.mjs (deterministic seed 20261228, oracle-verified)",
-  "files": {
-    "authored/train.jsonl": {
-      "sha256": "730f1eb7cb272c6516b21c1a383fa03fcd3b5852bd1223cc5a1e9fa631e41345",
-      "rows": 3032
-    }
+ "batch": "smalltalk-v9-188",
+ "split": "train",
+ "writer": "wireVM-webmeet/tools/reasoning/gen-v9-188.mjs (deterministic seed 20261228, oracle-verified)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "3e4bf90aea025542532a35b4739136dcc3e5b2248cd8a1de9c4e18f96e46fc71",
+   "rows": 3048
   }
+ }
 }

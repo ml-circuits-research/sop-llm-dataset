@@ -1,38 +1,38 @@
 {
-  "batch": "reasoning185",
-  "slice": 2,
-  "date": "2026-12-28",
-  "generator": "wireVM-webmeet-reason/tools/reasoning/build-slice2.mjs",
-  "totalTrain": 14258,
-  "totalHoldout": 653,
-  "files": {
-    "authored/syllogism-deductive.jsonl": {
-      "sha256": "9d6792562171555a287a234072a758511cdb371802af944e16324d0da169756d",
-      "rows": 5200
-    },
-    "authored/cold-knowledge.jsonl": {
-      "sha256": "46a8cb4cd69aecec9e01b841a59488592d5c96fff184593cd75cf3e2faddc174",
-      "rows": 974
-    },
-    "authored/identity-and-anaphora.jsonl": {
-      "sha256": "a32cbb8378daf9c48b768a768b930777aa6752ec366097619ef1b22050aad300",
-      "rows": 3930
-    },
-    "authored/slice2-solver-skills.jsonl": {
-      "sha256": "73d04a9311799d8d803dfcca019daa988be7ed6b77255426b3b54a961916bc90",
-      "rows": 3200
-    },
-    "authored/dialogue-board-safety.jsonl": {
-      "sha256": "6e21a061515b428d19daf04a7e542e2013f3b79f8f05356aaf8e446c59d3f7aa",
-      "rows": 954
-    },
-    "fit/holdout-r185.jsonl": {
-      "sha256": "6fac7bc6a698eb5c62c76788346fdc516d3fbbb01e2e723805cb4b38a0ca8985",
-      "rows": 653
-    },
-    "authored/v42-knowledge.jsonl": {
-      "sha256": "2a030814413a316ad18ceb2dab0771362ce5b5b16cefe7c98478d3adf89539f4",
-      "rows": 11333
-    }
+ "batch": "reasoning185",
+ "slice": 2,
+ "date": "2026-12-28",
+ "generator": "wireVM-webmeet-reason/tools/reasoning/build-slice2.mjs",
+ "totalTrain": 14258,
+ "totalHoldout": 653,
+ "files": {
+  "authored/cold-knowledge.jsonl": {
+   "sha256": "16fc33c43126e5b8a47bdfcaea3a67a8b73c4ad093429d242568e77f4bff5a03",
+   "rows": 974
+  },
+  "authored/dialogue-board-safety.jsonl": {
+   "sha256": "c5a02160c894350731552cc70176e04180cedfd4b1a215638ad17f77cb69c3e2",
+   "rows": 953
+  },
+  "authored/identity-and-anaphora.jsonl": {
+   "sha256": "db114b713d481b47603c7155f4d53963a9849fc5229d4e275c6ac53981cb8790",
+   "rows": 3896
+  },
+  "authored/slice2-solver-skills.jsonl": {
+   "sha256": "47003a19ed524bfe76bc7df69ba1b502b5ba915d2f8c0b1fa6abce5891d6995e",
+   "rows": 3200
+  },
+  "authored/syllogism-deductive.jsonl": {
+   "sha256": "8fda1c9ae8d417b3480c14b2a7c951a6f33f10d18f5bdb370bb189c6274b4c6f",
+   "rows": 5200
+  },
+  "authored/v42-knowledge.jsonl": {
+   "sha256": "426510f02b087e6f53ace12e0ff7618867430f61dc21a0279b06356b5a2e28ef",
+   "rows": 11332
+  },
+  "fit/holdout-r185.jsonl": {
+   "sha256": "6fac7bc6a698eb5c62c76788346fdc516d3fbbb01e2e723805cb4b38a0ca8985",
+   "rows": 653
   }
+ }
 }

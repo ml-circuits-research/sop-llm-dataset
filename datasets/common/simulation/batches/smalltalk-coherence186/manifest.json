@@ -1,40 +1,40 @@
 {
-  "batch": "smalltalk-coherence186",
-  "split": "train",
-  "writer": "generate.mjs (deterministic seeded Node generator, seed=186400) + wireVM-webmeet/tools/reasoning/generate-s8-supplements.mjs",
-  "source": "fictional-everyday-disjoint",
-  "files": {
-    "authored/coherence-s8-supplements.jsonl": {
-      "sha256": "b0d2ceb09709dd3b6fedf15a396fafcf67631ba82e8d3a48631a8c37c0279c03",
-      "rows": 23754
-    },
-    "authored/type-a-visitor-memory.jsonl": {
-      "sha256": "8795b3d0d8700dfad5104ac159676b8ea306e24653869a9c4b47db39ffd66825",
-      "rows": 4121
-    },
-    "authored/type-b-followon-register.jsonl": {
-      "sha256": "872645abb65385ef01c3ddb9ed9e6d49d02e9a845a2b05f8a873df3704e777a7",
-      "rows": 4032
-    },
-    "authored/type-c-unanswerable.jsonl": {
-      "sha256": "b312a03f67ae768029379c7b7ecb2c9339a836643f44b9154b75b96b547a3d3e",
-      "rows": 3000
-    },
-    "authored/type-d-deductive-chains.jsonl": {
-      "sha256": "13b91c600019a6b5f8437a0d0a8162f6de351b097062fdbc1dc608f75a5ee244",
-      "rows": 4600
-    },
-    "authored/type-e-property-contrast.jsonl": {
-      "sha256": "223a1b08052a76cebd3da3dc136753518b5486024b11501696bb8b2bfb44df66",
-      "rows": 2948
-    },
-    "authored/type-f-calc-time-compare.jsonl": {
-      "sha256": "2e1732bb2954d757528f682b8bf0b84d6a1a981526f86fcbec1be2827c0fdef5",
-      "rows": 2986
-    },
-    "authored/type-g-quantifier-contrast.jsonl": {
-      "sha256": "0dd6018d5890921820de7028497dc950bed1f08308dcf00c2aae21ab354fe658",
-      "rows": 3000
-    }
+ "batch": "smalltalk-coherence186",
+ "split": "train",
+ "writer": "generate.mjs (deterministic seeded Node generator, seed=186400) + wireVM-webmeet/tools/reasoning/generate-s8-supplements.mjs",
+ "source": "fictional-everyday-disjoint",
+ "files": {
+  "authored/coherence-s8-supplements.jsonl": {
+   "sha256": "4b603723a2e4a7ce13b9c88cf4d79609291fef7c73b46f790da3edef5012eb4d",
+   "rows": 23754
+  },
+  "authored/type-a-visitor-memory.jsonl": {
+   "sha256": "35c728cb88c89b1f27d6c04eee5223fff92538c83b760678cbaaf8f6c250e5c3",
+   "rows": 4121
+  },
+  "authored/type-b-followon-register.jsonl": {
+   "sha256": "14789311258ffe17be7a0fec01f7d76c4bb1685196da7287d149e9bf39e025c9",
+   "rows": 4032
+  },
+  "authored/type-c-unanswerable.jsonl": {
+   "sha256": "16b8b46177a8f986e6404491d7112ab2e6fbd3fe884f9b5f00241fc7a327064b",
+   "rows": 2000
+  },
+  "authored/type-d-deductive-chains.jsonl": {
+   "sha256": "6e61c95fba40edd3d9dd726250048cf9b3247ab6f887fc4712107702d98ba7a6",
+   "rows": 4600
+  },
+  "authored/type-e-property-contrast.jsonl": {
+   "sha256": "65deaa3f20db8225b29bf50d8e596181cd714df838975e71c081cf36d9ac3568",
+   "rows": 2948
+  },
+  "authored/type-f-calc-time-compare.jsonl": {
+   "sha256": "b375f9ec4f536abda572e101c67b66ce8ec97e1acd5d1e07e08d0d9a03ce19d6",
+   "rows": 2986
+  },
+  "authored/type-g-quantifier-contrast.jsonl": {
+   "sha256": "9d7c4a30674cf73aceaf74963809c6d46ce31bbfbe9f21988f08273686938aab",
+   "rows": 3000
   }
+ }
 }
