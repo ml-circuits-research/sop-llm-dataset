@@ -1,0 +1,11 @@
+{
+ "batch": "moved-objects-v53",
+ "split": "train",
+ "writer": "wireVM-webmeet/tools/reasoning/gen-moved-objects-v53.mjs (deterministic seed 20261229, 100% solver & smalltalk-v10 oracle-verified)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "eda6c2ca34b92906cd560e4f46220f80936576c780f44fdbc10635c6acf4db8e",
+   "rows": 2400
+  }
+ }
+}
