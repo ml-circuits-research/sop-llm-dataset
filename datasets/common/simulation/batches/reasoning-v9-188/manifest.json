@@ -4,8 +4,8 @@
  "writer": "wireVM-webmeet/tools/reasoning/gen-v9-188.mjs (deterministic seed 20261228, oracle-verified)",
  "files": {
   "authored/train.jsonl": {
-   "sha256": "60cdb43d89ad5dd6a13940dff6e7769d3c78d36fde32a238fa38cc160c6d6ecb",
-   "rows": 3540
+   "sha256": "af187ce2cbf61fb9bc93ec6e76f25b73bf41f8f3c68023a22b12ca9ac42eeb47",
+   "rows": 5227
   }
  }
 }

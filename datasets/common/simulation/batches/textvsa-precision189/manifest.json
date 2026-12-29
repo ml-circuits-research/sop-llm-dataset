@@ -1,26 +1,30 @@
 {
  "batch": "textvsa-precision189",
  "split": "train",
- "writer": "wireVM-webmeet/tools/simulation/starts162/gen-precision189.mjs (seed 1892026)",
+ "writer": "wireVM-webmeet/tools/simulation/starts162/gen-precision189.mjs (v2, seed 1892027)",
  "files": {
-  "authored/info-seeking-delegation.jsonl": {
-   "sha256": "ab38ef6637bcd0eda9a2a05258d6c20fc4225be169aedff56022e4d59931ce0c",
-   "rows": 3000
+  "authored/auto-draw-paraphrases.jsonl": {
+   "sha256": "654398166f12742d462e65fb88dda693370be4415ce3ab004cd3ac3231ef2ff8",
+   "rows": 600
   },
   "authored/board-opinion-delegation.jsonl": {
-   "sha256": "a38eb9656c6845dd1175b4408cdbb39d02edc17af9289527ca1637013a0e4434",
+   "sha256": "c363ee7a51b5651868aae4fedd6d1d7ff8447e3e41e1f2a26fa6acbbdd9516a6",
+   "rows": 1080
+  },
+  "authored/comparison-superlative-delegation.jsonl": {
+   "sha256": "6cd01f221f7301add960cd471b1401119de4269f752690c003d97c5807f5420e",
+   "rows": 600
+  },
+  "authored/info-seeking-delegation.jsonl": {
+   "sha256": "a847a3df5ca60bc509e59fbaabf4597d26f7bd044d4e4728ddbcdb9b404643c0",
+   "rows": 3000
+  },
+  "authored/negation-self-correction.jsonl": {
+   "sha256": "332791dc37263b9228b9a62722fe3a26d12705e2f5c46fb3bbf03fd3c49fb70c",
    "rows": 1200
   },
   "authored/polite-board-requests.jsonl": {
-   "sha256": "e4018250ad533681875bc7c57c20cd25affc536b21674d092e583a6e2b71ebc3",
-   "rows": 1200
-  },
-  "authored/auto-draw-paraphrases.jsonl": {
-   "sha256": "9cfd9f30e51824f10b69c393da043abff6b81a3611580bd83430bafac29049bb",
-   "rows": 600
-  },
-  "authored/negation-self-correction.jsonl": {
-   "sha256": "592a671cfe2068f1034e197c064b8abb79594553e31d9193ecc13c7f32439f6d",
+   "sha256": "d77536bbe8a1a3af0596bc3ccb2721c91a5a2fc86206f932e70d9800b7db76fe",
    "rows": 1200
   }
  }
