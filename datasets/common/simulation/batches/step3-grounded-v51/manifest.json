@@ -2,34 +2,41 @@
  "batch": "step3-grounded-v51",
  "seed": 20261251,
  "generator": "wireVM-webmeet/tools/simulation/starts162/gen-step3-v51.mjs",
+ "generated": 16000,
+ "kept": 14897,
+ "rejected": 1103,
  "files": {
   "authored/slice-a-public-sets.jsonl": {
-   "sha256": "689365b27182c0bb1b3bd9927ffdbce08980a90c46814e188d6e4a93b5edfa2d",
-   "rows": 3000
+   "sha256": "fd4535c06ffbb35fafccba60af54a8d610d98de7794429d9a15e48e9fc425a16",
+   "rows": 2558
   },
   "authored/slice-b-nothing-found.jsonl": {
-   "sha256": "a15a35714aa37d644739109ca5fa212aee2ac53a95db6511338cbca1bb3af167",
-   "rows": 1000
+   "sha256": "b6c1f53e95e7bc77d36c2f69eb9c60f3744eecffa24449227dc2926bed28e1a9",
+   "rows": 596
   },
   "authored/slice-c-conversation-setup.jsonl": {
-   "sha256": "a578188e30ca55e51c561b927e173c910cc582a7f2d4bbb9abe0dda952bac01a",
-   "rows": 2000
+   "sha256": "49b772130c072993a326632aa651476431f93a10590fda996270e0c0f63d92b7",
+   "rows": 1756
   },
   "authored/slice-d-delegation.jsonl": {
-   "sha256": "b7517bd9b5e504883655bc0ccb66c2086421183eb5f248a2044f52d89b5daa0f",
-   "rows": 2500
+   "sha256": "82b0b02f82c2964cabdbcdabefccc561783c1bb6d8a2ae318a353559cd3691c8",
+   "rows": 2487
   },
   "authored/slice-e-register-and-find.jsonl": {
-   "sha256": "97979f30eeb2975bf5ec6913540849a52b9e04e2ea7bc917253212bfffc7be03",
+   "sha256": "9305c3df7c5ead2072b7eb4743a36a0a3437faf209cfa39e95ccce93acf74087",
    "rows": 2000
   },
   "authored/slice-f-topologies.jsonl": {
-   "sha256": "95a18568b26b3eba8353647a23346e4d8ef276ebec63e5a0c7a2a66f09817c9a",
+   "sha256": "2edbb2ebf8c176f45ae2cd5e8fe8220cb0ffc81f705b462a37aadc6bd5dfa5a2",
    "rows": 2500
   },
   "authored/slice-g-negation-remarks-rare-quoted.jsonl": {
-   "sha256": "d2182de9b038dbe7c37709d9b6679d99a59bb4be3344a5c00594f3a1aedebcd0",
+   "sha256": "75f79e3213c5da614f3e492545ce4230854e4cd438b861a2e646215aa9240f2e",
    "rows": 3000
+  },
+  "rejected.jsonl": {
+   "sha256": "3bb9ca23609bfcac60c45cc8991833d9083367d71013f58c3409917f9cc25a0a",
+   "rows": 1103
   }
  }
 }
