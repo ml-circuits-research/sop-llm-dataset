@@ -1,0 +1,27 @@
+{
+ "batch": "textvsa-precision189",
+ "split": "train",
+ "writer": "wireVM-webmeet/tools/simulation/starts162/gen-precision189.mjs (seed 1892026)",
+ "files": {
+  "authored/info-seeking-delegation.jsonl": {
+   "sha256": "ab38ef6637bcd0eda9a2a05258d6c20fc4225be169aedff56022e4d59931ce0c",
+   "rows": 3000
+  },
+  "authored/board-opinion-delegation.jsonl": {
+   "sha256": "a38eb9656c6845dd1175b4408cdbb39d02edc17af9289527ca1637013a0e4434",
+   "rows": 1200
+  },
+  "authored/polite-board-requests.jsonl": {
+   "sha256": "e4018250ad533681875bc7c57c20cd25affc536b21674d092e583a6e2b71ebc3",
+   "rows": 1200
+  },
+  "authored/auto-draw-paraphrases.jsonl": {
+   "sha256": "9cfd9f30e51824f10b69c393da043abff6b81a3611580bd83430bafac29049bb",
+   "rows": 600
+  },
+  "authored/negation-self-correction.jsonl": {
+   "sha256": "592a671cfe2068f1034e197c064b8abb79594553e31d9193ecc13c7f32439f6d",
+   "rows": 1200
+  }
+ }
+}
