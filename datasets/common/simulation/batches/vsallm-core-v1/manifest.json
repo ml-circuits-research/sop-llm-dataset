@@ -1,0 +1,11 @@
+{
+ "batch": "vsallm-core-v1",
+ "split": "train",
+ "writer": "vsaLLM/training/gen-vsallm-core-v1.mjs (deterministic seed 20261230, 100% syntacticChunker & 6-step loop oracle-verified)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "0dbd04d836d274804c0e7e262c20a657c5a7e30e3fa549641318ecbefebe466f",
+   "rows": 2400
+  }
+ }
+}
