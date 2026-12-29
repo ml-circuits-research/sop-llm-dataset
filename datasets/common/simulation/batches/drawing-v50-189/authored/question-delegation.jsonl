@@ -1,0 +1,800 @@
+{"id":"v50-qd-0","kind":"non-board-question-delegation","board":[["Pallet","blue"],["Hoist","blue"]],"say":"The cabinet is made of copper. What is the cabinet made of?"}
+{"id":"v50-qd-1","kind":"non-board-question-delegation","board":[["Impeller","grey"],["Chute","blue"],["Boom","blue"]],"say":"The lantern is made of copper. Is the lantern made of glass?"}
+{"id":"v50-qd-2","kind":"non-board-question-delegation","board":[["Casing","blue"],["Shed","grey"],["Press","blue"],["Diode","blue"]],"say":"Is compass heavier than chest?"}
+{"id":"v50-qd-3","kind":"non-board-question-delegation","board":[["Weir","blue"],["Hoist","blue"],["Fuse","grey"],["Trolley","grey"],["Baffle","blue"]],"say":"Milo is taller than Nora. Who is taller?"}
+{"id":"v50-qd-4","kind":"non-board-question-delegation","board":[["Diode","grey"],["Culvert","blue"]],"say":"Nora traveled to either Turin or Lyon, and not to Turin. Did Nora travel to Lyon?"}
+{"id":"v50-qd-5","kind":"non-board-question-delegation","board":[["Drain","blue"],["Trolley","grey"],["Diode","grey"]],"say":"Bram starts in the shed. Bram walks to the garage. Where is Bram now?"}
+{"id":"v50-qd-6","kind":"non-board-question-delegation","board":[["Sump","grey"],["Feeder","grey"],["Trough","blue"],["Shredder","grey"]],"say":"What is the currency of Denmark?"}
+{"id":"v50-qd-7","kind":"non-board-question-delegation","board":[["Hopper","blue"],["Bin","grey"],["Atrium","blue"],["Greenhouse","grey"],["Spar","grey"]],"say":"Who is the current president of Vietnam?"}
+{"id":"v50-qd-8","kind":"non-board-question-delegation","board":[["Fuse","grey"],["Courtyard","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-9","kind":"non-board-question-delegation","board":[["Sensor","grey"],["Anchor","grey"],["Orchard","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-10","kind":"non-board-question-delegation","board":[["Roller","blue"],["Pallet","grey"],["Sieve","grey"],["Trough","grey"]],"say":"What is 41 plus 27?"}
+{"id":"v50-qd-11","kind":"non-board-question-delegation","board":[["Spillway","grey"],["Roller","blue"],["Chute","blue"],["Pallet","blue"],["Kennel","grey"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-12","kind":"non-board-question-delegation","board":[["Alcove","grey"],["Gasket","grey"]],"say":"The bench is made of oak. What is the bench made of?"}
+{"id":"v50-qd-13","kind":"non-board-question-delegation","board":[["Barn","grey"],["Switch","grey"],["Alcove","blue"]],"say":"The statue is made of steel. Is the statue made of glass?"}
+{"id":"v50-qd-14","kind":"non-board-question-delegation","board":[["Boiler","grey"],["Gasket","grey"],["Riser","grey"],["Beacon","blue"]],"say":"Is statue heavier than compass?"}
+{"id":"v50-qd-15","kind":"non-board-question-delegation","board":[["Heater","grey"],["Blower","blue"],["Chute","grey"],["Gasket","grey"],["Sensor","blue"]],"say":"Ingrid is taller than Nora. Who is taller?"}
+{"id":"v50-qd-16","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Header","blue"]],"say":"Klara traveled to either Lyon or Porto, and not to Lyon. Did Klara travel to Porto?"}
+{"id":"v50-qd-17","kind":"non-board-question-delegation","board":[["Damper","blue"],["Impeller","grey"],["Mooring","grey"]],"say":"Nora starts in the garage. Nora walks to the study. Where is Nora now?"}
+{"id":"v50-qd-18","kind":"non-board-question-delegation","board":[["Cooler","grey"],["Dial","grey"],["Feeder","grey"],["Courtyard","blue"]],"say":"What language do people speak in Kenya?"}
+{"id":"v50-qd-19","kind":"non-board-question-delegation","board":[["Heater","grey"],["Riser","grey"],["Hatch","grey"],["Agitator","blue"],["Rudder","grey"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-20","kind":"non-board-question-delegation","board":[["Porthole","grey"],["Sump","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-21","kind":"non-board-question-delegation","board":[["Culvert","grey"],["Pulley","blue"],["Coil","blue"]],"say":"Can ostriches fly?"}
+{"id":"v50-qd-22","kind":"non-board-question-delegation","board":[["Pulley","grey"],["Porch","grey"],["Trough","blue"],["Boiler","blue"]],"say":"What is 46 plus 9?"}
+{"id":"v50-qd-23","kind":"non-board-question-delegation","board":[["Hoist","grey"],["Landing","blue"],["Cutter","blue"],["Stator","grey"],["Capstan","grey"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-24","kind":"non-board-question-delegation","board":[["Bracket","blue"],["Depot","grey"]],"say":"The clock is made of oak. What is the clock made of?"}
+{"id":"v50-qd-25","kind":"non-board-question-delegation","board":[["Chute","grey"],["Bin","grey"],["Pulley","grey"]],"say":"The vase is made of linen. Is the vase made of glass?"}
+{"id":"v50-qd-26","kind":"non-board-question-delegation","board":[["Loader","grey"],["Aviary","blue"],["Jetty","grey"],["Socket","grey"]],"say":"Is teapot heavier than chest?"}
+{"id":"v50-qd-27","kind":"non-board-question-delegation","board":[["Silo","blue"],["Auger","grey"],["Gasket","blue"],["Spillway","blue"],["Pallet","grey"]],"say":"Ingrid is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-28","kind":"non-board-question-delegation","board":[["Probe","grey"],["Damper","grey"]],"say":"Tariq traveled to either Prague or Bern, and not to Prague. Did Tariq travel to Bern?"}
+{"id":"v50-qd-29","kind":"non-board-question-delegation","board":[["Bulkhead","grey"],["Spool","grey"],["Socket","blue"]],"say":"Milo starts in the garage. Milo walks to the porch. Where is Milo now?"}
+{"id":"v50-qd-30","kind":"non-board-question-delegation","board":[["Bollard","blue"],["Roller","blue"],["Loader","blue"],["Feeder","grey"]],"say":"What language do people speak in Morocco?"}
+{"id":"v50-qd-31","kind":"non-board-question-delegation","board":[["Baffle","blue"],["Casing","grey"],["Hull","blue"],["Chime","grey"],["Bracket","blue"]],"say":"Who is the current president of Vietnam?"}
+{"id":"v50-qd-32","kind":"non-board-question-delegation","board":[["Weir","blue"],["Nursery","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-33","kind":"non-board-question-delegation","board":[["Cistern","blue"],["Pulley","grey"],["Feeder","grey"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-34","kind":"non-board-question-delegation","board":[["Baffle","blue"],["Chiller","blue"],["Spar","blue"],["Sieve","grey"]],"say":"What is 37 plus 23?"}
+{"id":"v50-qd-35","kind":"non-board-question-delegation","board":[["Shed","grey"],["Depot","grey"],["Press","blue"],["Pallet","blue"],["Cradle","grey"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-36","kind":"non-board-question-delegation","board":[["Bollard","grey"],["Gantry","grey"]],"say":"The chest is made of linen. What is the chest made of?"}
+{"id":"v50-qd-37","kind":"non-board-question-delegation","board":[["Boom","blue"],["Spar","grey"],["Cradle","grey"]],"say":"The bench is made of cedar. Is the bench made of glass?"}
+{"id":"v50-qd-38","kind":"non-board-question-delegation","board":[["Pulley","blue"],["Diode","grey"],["Boom","blue"],["Header","blue"]],"say":"Is vase heavier than chest?"}
+{"id":"v50-qd-39","kind":"non-board-question-delegation","board":[["Nozzle","blue"],["Annex","blue"],["Rack","blue"],["Arbor","blue"],["Spillway","grey"]],"say":"Bram is taller than Nora. Who is taller?"}
+{"id":"v50-qd-40","kind":"non-board-question-delegation","board":[["Damper","grey"],["Auger","grey"]],"say":"Pietro traveled to either Basel or Oslo, and not to Basel. Did Pietro travel to Oslo?"}
+{"id":"v50-qd-41","kind":"non-board-question-delegation","board":[["Silo","grey"],["Auger","blue"],["Jetty","blue"]],"say":"Tariq starts in the pantry. Tariq walks to the shed. Where is Tariq now?"}
+{"id":"v50-qd-42","kind":"non-board-question-delegation","board":[["Fuse","grey"],["Chiller","blue"],["Casing","grey"],["Spillway","blue"]],"say":"What is Vietnam's national anthem?"}
+{"id":"v50-qd-43","kind":"non-board-question-delegation","board":[["Sluice","blue"],["Chute","blue"],["Buoy","blue"],["Gantry","grey"],["Heater","grey"]],"say":"Who is the current president of Japan?"}
+{"id":"v50-qd-44","kind":"non-board-question-delegation","board":[["Belt","blue"],["Impeller","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-45","kind":"non-board-question-delegation","board":[["Anchor","blue"],["Latch","blue"],["Hatch","blue"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-46","kind":"non-board-question-delegation","board":[["Cellar","grey"],["Belt","grey"],["Agitator","blue"],["Cistern","grey"]],"say":"What is 31 plus 10?"}
+{"id":"v50-qd-47","kind":"non-board-question-delegation","board":[["Cradle","blue"],["Rack","blue"],["Filter","grey"],["Rudder","blue"],["Gasket","grey"]],"say":"What is the capital of Poland?"}
+{"id":"v50-qd-48","kind":"non-board-question-delegation","board":[["Relay","grey"],["Beacon","blue"]],"say":"The cabinet is made of linen. What is the cabinet made of?"}
+{"id":"v50-qd-49","kind":"non-board-question-delegation","board":[["Cistern","blue"],["Loft","grey"],["Conduit","grey"]],"say":"The chest is made of copper. Is the chest made of glass?"}
+{"id":"v50-qd-50","kind":"non-board-question-delegation","board":[["Gauge","blue"],["Blower","grey"],["Conduit","blue"],["Orchard","blue"]],"say":"Is chalice heavier than compass?"}
+{"id":"v50-qd-51","kind":"non-board-question-delegation","board":[["Cutter","blue"],["Winch","blue"],["Bulkhead","blue"],["Turbine","grey"],["Casing","blue"]],"say":"Ingrid is taller than Pietro. Who is taller?"}
+{"id":"v50-qd-52","kind":"non-board-question-delegation","board":[["Header","grey"],["Damper","grey"]],"say":"Klara traveled to either Cork or Lisbon, and not to Cork. Did Klara travel to Lisbon?"}
+{"id":"v50-qd-53","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Riser","grey"],["Hull","blue"]],"say":"Bram starts in the garage. Bram walks to the hall. Where is Bram now?"}
+{"id":"v50-qd-54","kind":"non-board-question-delegation","board":[["Piston","grey"],["Loft","blue"],["Latch","blue"],["Mooring","grey"]],"say":"What is Kenya's national anthem?"}
+{"id":"v50-qd-55","kind":"non-board-question-delegation","board":[["Gantry","blue"],["Belt","blue"],["Anchor","grey"],["Shredder","blue"],["Press","grey"]],"say":"Who is the current president of Vietnam?"}
+{"id":"v50-qd-56","kind":"non-board-question-delegation","board":[["Choke","grey"],["Spool","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-57","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Riser","grey"],["Trough","grey"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-58","kind":"non-board-question-delegation","board":[["Alcove","blue"],["Nursery","blue"],["Diode","grey"],["Riser","grey"]],"say":"What is 33 plus 6?"}
+{"id":"v50-qd-59","kind":"non-board-question-delegation","board":[["Buoy","blue"],["Sluice","blue"],["Pallet","blue"],["Mooring","grey"],["Roller","blue"]],"say":"What is the capital of Japan?"}
+{"id":"v50-qd-60","kind":"non-board-question-delegation","board":[["Greenhouse","grey"],["Crusher","blue"]],"say":"The lantern is made of oak. What is the lantern made of?"}
+{"id":"v50-qd-61","kind":"non-board-question-delegation","board":[["Flange","grey"],["Annex","grey"],["Piston","grey"]],"say":"The chest is made of porcelain. Is the chest made of glass?"}
+{"id":"v50-qd-62","kind":"non-board-question-delegation","board":[["Probe","blue"],["Spillway","blue"],["Alcove","grey"],["Buoy","grey"]],"say":"Is compass heavier than vase?"}
+{"id":"v50-qd-63","kind":"non-board-question-delegation","board":[["Cellar","blue"],["Meter","blue"],["Nursery","grey"],["Bin","blue"],["Porch","blue"]],"say":"Ingrid is taller than Sonia. Who is taller?"}
+{"id":"v50-qd-64","kind":"non-board-question-delegation","board":[["Spillway","blue"],["Atrium","blue"]],"say":"Sonia traveled to either Tallinn or Turin, and not to Tallinn. Did Sonia travel to Turin?"}
+{"id":"v50-qd-65","kind":"non-board-question-delegation","board":[["Feeder","blue"],["Hatch","grey"],["Aviary","blue"]],"say":"Tariq starts in the attic. Tariq walks to the pantry. Where is Tariq now?"}
+{"id":"v50-qd-66","kind":"non-board-question-delegation","board":[["Hull","grey"],["Alcove","blue"],["Arbor","grey"],["Sluice","grey"]],"say":"What currency does Poland use?"}
+{"id":"v50-qd-67","kind":"non-board-question-delegation","board":[["Silo","blue"],["Dial","grey"],["Anchor","grey"],["Hull","grey"],["Flange","grey"]],"say":"Who is the current president of Poland?"}
+{"id":"v50-qd-68","kind":"non-board-question-delegation","board":[["Porch","grey"],["Riser","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-69","kind":"non-board-question-delegation","board":[["Baffle","blue"],["Porthole","grey"],["Cradle","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-70","kind":"non-board-question-delegation","board":[["Cellar","blue"],["Filter","grey"],["Nursery","grey"],["Shed","grey"]],"say":"What is 12 plus 16?"}
+{"id":"v50-qd-71","kind":"non-board-question-delegation","board":[["Shed","grey"],["Culvert","blue"],["Trough","grey"],["Gasket","blue"],["Sensor","blue"]],"say":"What is the capital of Canada?"}
+{"id":"v50-qd-72","kind":"non-board-question-delegation","board":[["Terrace","blue"],["Porthole","blue"]],"say":"The cabinet is made of iron. What is the cabinet made of?"}
+{"id":"v50-qd-73","kind":"non-board-question-delegation","board":[["Alcove","grey"],["Screen","blue"],["Rotor","grey"]],"say":"The vase is made of copper. Is the vase made of glass?"}
+{"id":"v50-qd-74","kind":"non-board-question-delegation","board":[["Crusher","grey"],["Flange","grey"],["Gasket","blue"],["Keel","grey"]],"say":"Is clock heavier than cabinet?"}
+{"id":"v50-qd-75","kind":"non-board-question-delegation","board":[["Blower","grey"],["Boom","blue"],["Sump","grey"],["Pulley","blue"],["Beacon","blue"]],"say":"Tariq is taller than Sonia. Who is taller?"}
+{"id":"v50-qd-76","kind":"non-board-question-delegation","board":[["Beacon","grey"],["Depot","blue"]],"say":"Klara traveled to either Ghent or Tallinn, and not to Ghent. Did Klara travel to Tallinn?"}
+{"id":"v50-qd-77","kind":"non-board-question-delegation","board":[["Trestle","grey"],["Rotor","blue"],["Shed","blue"]],"say":"Sonia starts in the study. Sonia walks to the attic. Where is Sonia now?"}
+{"id":"v50-qd-78","kind":"non-board-question-delegation","board":[["Gallery","grey"],["Rack","grey"],["Turbine","blue"],["Weir","blue"]],"say":"What currency does Brazil use?"}
+{"id":"v50-qd-79","kind":"non-board-question-delegation","board":[["Pulley","blue"],["Barn","grey"],["Keel","grey"],["Relay","blue"],["Boom","grey"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-80","kind":"non-board-question-delegation","board":[["Rack","blue"],["Shredder","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-81","kind":"non-board-question-delegation","board":[["Belt","grey"],["Gallery","blue"],["Blower","grey"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-82","kind":"non-board-question-delegation","board":[["Nozzle","blue"],["Turbine","grey"],["Alcove","blue"],["Silo","blue"]],"say":"What is 50 plus 22?"}
+{"id":"v50-qd-83","kind":"non-board-question-delegation","board":[["Cradle","grey"],["Press","blue"],["Gasket","blue"],["Nursery","grey"],["Loader","blue"]],"say":"What is the capital of Chile?"}
+{"id":"v50-qd-84","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Jetty","grey"]],"say":"The clock is made of brass. What is the clock made of?"}
+{"id":"v50-qd-85","kind":"non-board-question-delegation","board":[["Cistern","grey"],["Stator","grey"],["Auger","blue"]],"say":"The teapot is made of clay. Is the teapot made of glass?"}
+{"id":"v50-qd-86","kind":"non-board-question-delegation","board":[["Pulley","blue"],["Sheave","grey"],["Porch","blue"],["Beacon","blue"]],"say":"Is clock heavier than chalice?"}
+{"id":"v50-qd-87","kind":"non-board-question-delegation","board":[["Switch","grey"],["Boiler","blue"],["Socket","blue"],["Porthole","grey"],["Winch","grey"]],"say":"Tariq is taller than Sonia. Who is taller?"}
+{"id":"v50-qd-88","kind":"non-board-question-delegation","board":[["Loader","grey"],["Spool","grey"]],"say":"Klara traveled to either Bern or Prague, and not to Bern. Did Klara travel to Prague?"}
+{"id":"v50-qd-89","kind":"non-board-question-delegation","board":[["Heater","grey"],["Buoy","blue"],["Shredder","grey"]],"say":"Bram starts in the porch. Bram walks to the pantry. Where is Bram now?"}
+{"id":"v50-qd-90","kind":"non-board-question-delegation","board":[["Diode","grey"],["Switch","blue"],["Landing","blue"],["Relay","grey"]],"say":"What currency does Morocco use?"}
+{"id":"v50-qd-91","kind":"non-board-question-delegation","board":[["Latch","grey"],["Hatch","grey"],["Chiller","blue"],["Depot","grey"],["Chime","grey"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-92","kind":"non-board-question-delegation","board":[["Sieve","blue"],["Shredder","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-93","kind":"non-board-question-delegation","board":[["Spillway","grey"],["Coil","grey"],["Choke","blue"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-94","kind":"non-board-question-delegation","board":[["Shed","blue"],["Capstan","grey"],["Atrium","grey"],["Bin","grey"]],"say":"What is 29 plus 11?"}
+{"id":"v50-qd-95","kind":"non-board-question-delegation","board":[["Jetty","blue"],["Drain","blue"],["Depot","blue"],["Blower","grey"],["Cistern","grey"]],"say":"What is the capital of Vietnam?"}
+{"id":"v50-qd-96","kind":"non-board-question-delegation","board":[["Greenhouse","grey"],["Header","grey"]],"say":"The statue is made of iron. What is the statue made of?"}
+{"id":"v50-qd-97","kind":"non-board-question-delegation","board":[["Filter","blue"],["Spool","blue"],["Cellar","blue"]],"say":"The clock is made of clay. Is the clock made of glass?"}
+{"id":"v50-qd-98","kind":"non-board-question-delegation","board":[["Orchard","grey"],["Cradle","blue"],["Courtyard","blue"],["Barn","blue"]],"say":"Is cabinet heavier than clock?"}
+{"id":"v50-qd-99","kind":"non-board-question-delegation","board":[["Arbor","grey"],["Spool","grey"],["Nozzle","blue"],["Shredder","grey"],["Depot","blue"]],"say":"Pietro is taller than Bram. Who is taller?"}
+{"id":"v50-qd-100","kind":"non-board-question-delegation","board":[["Casing","blue"],["Cradle","grey"]],"say":"Hana traveled to either Turin or Ghent, and not to Turin. Did Hana travel to Ghent?"}
+{"id":"v50-qd-101","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Trough","grey"],["Chime","blue"]],"say":"Jonas starts in the hall. Jonas walks to the shed. Where is Jonas now?"}
+{"id":"v50-qd-102","kind":"non-board-question-delegation","board":[["Bracket","blue"],["Diode","blue"],["Socket","grey"],["Switch","blue"]],"say":"What language do people speak in Thailand?"}
+{"id":"v50-qd-103","kind":"non-board-question-delegation","board":[["Hatch","blue"],["Filter","blue"],["Switch","grey"],["Sieve","blue"],["Choke","blue"]],"say":"Who is the current president of Morocco?"}
+{"id":"v50-qd-104","kind":"non-board-question-delegation","board":[["Socket","blue"],["Mooring","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-105","kind":"non-board-question-delegation","board":[["Socket","grey"],["Casing","grey"],["Bracket","blue"]],"say":"Can ostriches fly?"}
+{"id":"v50-qd-106","kind":"non-board-question-delegation","board":[["Orchard","grey"],["Fuse","blue"],["Stator","blue"],["Bollard","grey"]],"say":"What is 26 plus 12?"}
+{"id":"v50-qd-107","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Courtyard","grey"],["Gasket","grey"],["Chime","grey"],["Crusher","grey"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-108","kind":"non-board-question-delegation","board":[["Annex","grey"],["Hopper","blue"]],"say":"The bench is made of oak. What is the bench made of?"}
+{"id":"v50-qd-109","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Depot","blue"],["Loader","blue"]],"say":"The vase is made of linen. Is the vase made of glass?"}
+{"id":"v50-qd-110","kind":"non-board-question-delegation","board":[["Gauge","grey"],["Hatch","grey"],["Auger","blue"],["Trestle","grey"]],"say":"Is statue heavier than compass?"}
+{"id":"v50-qd-111","kind":"non-board-question-delegation","board":[["Loader","blue"],["Sheave","grey"],["Turbine","grey"],["Sensor","grey"],["Spool","grey"]],"say":"Milo is taller than Ingrid. Who is taller?"}
+{"id":"v50-qd-112","kind":"non-board-question-delegation","board":[["Chime","grey"],["Nursery","blue"]],"say":"Jonas traveled to either Tallinn or Oslo, and not to Tallinn. Did Jonas travel to Oslo?"}
+{"id":"v50-qd-113","kind":"non-board-question-delegation","board":[["Cutter","grey"],["Filter","blue"],["Piston","blue"]],"say":"Milo starts in the study. Milo walks to the hall. Where is Milo now?"}
+{"id":"v50-qd-114","kind":"non-board-question-delegation","board":[["Agitator","blue"],["Mast","blue"],["Bracket","blue"],["Press","blue"]],"say":"What is the currency of Poland?"}
+{"id":"v50-qd-115","kind":"non-board-question-delegation","board":[["Landing","blue"],["Rudder","blue"],["Latch","blue"],["Conduit","grey"],["Anchor","grey"]],"say":"Who is the current president of Denmark?"}
+{"id":"v50-qd-116","kind":"non-board-question-delegation","board":[["Crusher","grey"],["Blower","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-117","kind":"non-board-question-delegation","board":[["Shed","blue"],["Sensor","blue"],["Impeller","grey"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-118","kind":"non-board-question-delegation","board":[["Gasket","blue"],["Rotor","blue"],["Rudder","blue"],["Greenhouse","blue"]],"say":"What is 52 plus 25?"}
+{"id":"v50-qd-119","kind":"non-board-question-delegation","board":[["Orchard","blue"],["Anchor","blue"],["Bin","blue"],["Trolley","grey"],["Cutter","grey"]],"say":"What is the capital of Kenya?"}
+{"id":"v50-qd-120","kind":"non-board-question-delegation","board":[["Alcove","blue"],["Stator","grey"]],"say":"The chest is made of iron. What is the chest made of?"}
+{"id":"v50-qd-121","kind":"non-board-question-delegation","board":[["Depot","grey"],["Weir","blue"],["Porthole","blue"]],"say":"The teapot is made of granite. Is the teapot made of glass?"}
+{"id":"v50-qd-122","kind":"non-board-question-delegation","board":[["Capstan","grey"],["Kennel","blue"],["Impeller","blue"],["Annex","grey"]],"say":"Is cabinet heavier than bench?"}
+{"id":"v50-qd-123","kind":"non-board-question-delegation","board":[["Trolley","blue"],["Cistern","blue"],["Blower","grey"],["Capstan","blue"],["Buoy","blue"]],"say":"Tariq is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-124","kind":"non-board-question-delegation","board":[["Barn","grey"],["Loft","grey"]],"say":"Pietro traveled to either Bern or Graz, and not to Bern. Did Pietro travel to Graz?"}
+{"id":"v50-qd-125","kind":"non-board-question-delegation","board":[["Rudder","grey"],["Porthole","grey"],["Buoy","grey"]],"say":"Tariq starts in the porch. Tariq walks to the pantry. Where is Tariq now?"}
+{"id":"v50-qd-126","kind":"non-board-question-delegation","board":[["Gallery","grey"],["Meter","grey"],["Alcove","grey"],["Blower","grey"]],"say":"What language do people speak in Japan?"}
+{"id":"v50-qd-127","kind":"non-board-question-delegation","board":[["Shredder","grey"],["Orchard","grey"],["Depot","grey"],["Conduit","blue"],["Riser","grey"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-128","kind":"non-board-question-delegation","board":[["Latch","grey"],["Fuse","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-129","kind":"non-board-question-delegation","board":[["Rudder","blue"],["Mill","grey"],["Trolley","grey"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-130","kind":"non-board-question-delegation","board":[["Sheave","grey"],["Belt","blue"],["Shed","blue"],["Cistern","grey"]],"say":"What is 22 plus 10?"}
+{"id":"v50-qd-131","kind":"non-board-question-delegation","board":[["Gallery","blue"],["Culvert","blue"],["Hatch","grey"],["Aviary","blue"],["Porthole","blue"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-132","kind":"non-board-question-delegation","board":[["Jetty","grey"],["Bin","blue"]],"say":"The teapot is made of brass. What is the teapot made of?"}
+{"id":"v50-qd-133","kind":"non-board-question-delegation","board":[["Anchor","grey"],["Alcove","blue"],["Spillway","grey"]],"say":"The teapot is made of steel. Is the teapot made of glass?"}
+{"id":"v50-qd-134","kind":"non-board-question-delegation","board":[["Pantry","blue"],["Cradle","grey"],["Blower","blue"],["Nozzle","grey"]],"say":"Is compass heavier than teapot?"}
+{"id":"v50-qd-135","kind":"non-board-question-delegation","board":[["Atrium","grey"],["Arbor","grey"],["Sheave","grey"],["Rudder","grey"],["Beacon","grey"]],"say":"Tariq is taller than Milo. Who is taller?"}
+{"id":"v50-qd-136","kind":"non-board-question-delegation","board":[["Stator","grey"],["Anchor","blue"]],"say":"Nora traveled to either Cork or Lisbon, and not to Cork. Did Nora travel to Lisbon?"}
+{"id":"v50-qd-137","kind":"non-board-question-delegation","board":[["Sump","grey"],["Switch","blue"],["Conduit","grey"]],"say":"Jonas starts in the shed. Jonas walks to the garage. Where is Jonas now?"}
+{"id":"v50-qd-138","kind":"non-board-question-delegation","board":[["Nozzle","blue"],["Crusher","grey"],["Press","blue"],["Choke","blue"]],"say":"What is Vietnam's national anthem?"}
+{"id":"v50-qd-139","kind":"non-board-question-delegation","board":[["Beacon","blue"],["Bracket","grey"],["Sensor","blue"],["Nozzle","grey"],["Stator","blue"]],"say":"Who is the current president of Egypt?"}
+{"id":"v50-qd-140","kind":"non-board-question-delegation","board":[["Choke","grey"],["Terrace","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-141","kind":"non-board-question-delegation","board":[["Weir","blue"],["Hatch","grey"],["Diode","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-142","kind":"non-board-question-delegation","board":[["Spillway","grey"],["Fuse","blue"],["Trough","grey"],["Rotor","blue"]],"say":"What is 12 plus 15?"}
+{"id":"v50-qd-143","kind":"non-board-question-delegation","board":[["Trestle","blue"],["Filter","grey"],["Sieve","blue"],["Mooring","grey"],["Capstan","blue"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-144","kind":"non-board-question-delegation","board":[["Filter","blue"],["Impeller","blue"]],"say":"The teapot is made of granite. What is the teapot made of?"}
+{"id":"v50-qd-145","kind":"non-board-question-delegation","board":[["Coil","grey"],["Keel","blue"],["Trestle","grey"]],"say":"The vase is made of copper. Is the vase made of glass?"}
+{"id":"v50-qd-146","kind":"non-board-question-delegation","board":[["Header","blue"],["Riser","blue"],["Conduit","blue"],["Loft","blue"]],"say":"Is compass heavier than clock?"}
+{"id":"v50-qd-147","kind":"non-board-question-delegation","board":[["Roller","grey"],["Hopper","blue"],["Nozzle","blue"],["Blower","blue"],["Kennel","grey"]],"say":"Sonia is taller than Milo. Who is taller?"}
+{"id":"v50-qd-148","kind":"non-board-question-delegation","board":[["Diode","blue"],["Sensor","grey"]],"say":"Hana traveled to either Tallinn or Porto, and not to Tallinn. Did Hana travel to Porto?"}
+{"id":"v50-qd-149","kind":"non-board-question-delegation","board":[["Latch","blue"],["Nursery","blue"],["Feeder","grey"]],"say":"Bram starts in the hall. Bram walks to the study. Where is Bram now?"}
+{"id":"v50-qd-150","kind":"non-board-question-delegation","board":[["Hatch","grey"],["Rudder","grey"],["Buoy","blue"],["Spool","blue"]],"say":"What is Kenya's national anthem?"}
+{"id":"v50-qd-151","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Crusher","blue"],["Winch","blue"],["Gantry","grey"],["Rotor","blue"]],"say":"Who is the current president of Canada?"}
+{"id":"v50-qd-152","kind":"non-board-question-delegation","board":[["Riser","grey"],["Culvert","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-153","kind":"non-board-question-delegation","board":[["Jetty","blue"],["Cradle","blue"],["Gallery","grey"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-154","kind":"non-board-question-delegation","board":[["Weir","grey"],["Courtyard","grey"],["Latch","grey"],["Drain","blue"]],"say":"What is 20 plus 26?"}
+{"id":"v50-qd-155","kind":"non-board-question-delegation","board":[["Rudder","blue"],["Landing","grey"],["Orchard","blue"],["Gasket","grey"],["Damper","grey"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-156","kind":"non-board-question-delegation","board":[["Baffle","grey"],["Kennel","grey"]],"say":"The clock is made of granite. What is the clock made of?"}
+{"id":"v50-qd-157","kind":"non-board-question-delegation","board":[["Bracket","blue"],["Heater","blue"],["Aviary","grey"]],"say":"The lantern is made of oak. Is the lantern made of glass?"}
+{"id":"v50-qd-158","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Trap","blue"],["Crusher","grey"],["Sump","blue"]],"say":"Is lantern heavier than chalice?"}
+{"id":"v50-qd-159","kind":"non-board-question-delegation","board":[["Weir","grey"],["Spillway","grey"],["Feeder","blue"],["Boiler","grey"],["Baffle","blue"]],"say":"Klara is taller than Sonia. Who is taller?"}
+{"id":"v50-qd-160","kind":"non-board-question-delegation","board":[["Cradle","grey"],["Press","blue"]],"say":"Hana traveled to either Bern or Porto, and not to Bern. Did Hana travel to Porto?"}
+{"id":"v50-qd-161","kind":"non-board-question-delegation","board":[["Cellar","blue"],["Rudder","blue"],["Bulkhead","blue"]],"say":"Bram starts in the shed. Bram walks to the garage. Where is Bram now?"}
+{"id":"v50-qd-162","kind":"non-board-question-delegation","board":[["Dial","blue"],["Casing","blue"],["Mast","grey"],["Orchard","grey"]],"say":"What currency does Chile use?"}
+{"id":"v50-qd-163","kind":"non-board-question-delegation","board":[["Sump","blue"],["Bollard","grey"],["Choke","grey"],["Porch","blue"],["Screen","grey"]],"say":"Who is the current president of Egypt?"}
+{"id":"v50-qd-164","kind":"non-board-question-delegation","board":[["Rack","grey"],["Piston","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-165","kind":"non-board-question-delegation","board":[["Relay","blue"],["Gantry","blue"],["Sump","blue"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-166","kind":"non-board-question-delegation","board":[["Spool","blue"],["Casing","blue"],["Damper","blue"],["Cradle","blue"]],"say":"What is 54 plus 16?"}
+{"id":"v50-qd-167","kind":"non-board-question-delegation","board":[["Mill","blue"],["Beacon","grey"],["Blower","grey"],["Relay","blue"],["Stator","grey"]],"say":"What is the capital of Brazil?"}
+{"id":"v50-qd-168","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Rudder","blue"]],"say":"The lantern is made of granite. What is the lantern made of?"}
+{"id":"v50-qd-169","kind":"non-board-question-delegation","board":[["Capstan","grey"],["Riser","blue"],["Cistern","blue"]],"say":"The chest is made of copper. Is the chest made of glass?"}
+{"id":"v50-qd-170","kind":"non-board-question-delegation","board":[["Sump","grey"],["Boiler","grey"],["Choke","blue"],["Damper","blue"]],"say":"Is lantern heavier than compass?"}
+{"id":"v50-qd-171","kind":"non-board-question-delegation","board":[["Chute","blue"],["Pantry","grey"],["Shredder","grey"],["Pallet","grey"],["Capstan","blue"]],"say":"Bram is taller than Nora. Who is taller?"}
+{"id":"v50-qd-172","kind":"non-board-question-delegation","board":[["Jetty","grey"],["Auger","grey"]],"say":"Milo traveled to either Graz or Oslo, and not to Graz. Did Milo travel to Oslo?"}
+{"id":"v50-qd-173","kind":"non-board-question-delegation","board":[["Aviary","grey"],["Bulkhead","grey"],["Kennel","grey"]],"say":"Klara starts in the hall. Klara walks to the garage. Where is Klara now?"}
+{"id":"v50-qd-174","kind":"non-board-question-delegation","board":[["Crusher","blue"],["Buoy","grey"],["Nozzle","grey"],["Boom","blue"]],"say":"What language do people speak in Japan?"}
+{"id":"v50-qd-175","kind":"non-board-question-delegation","board":[["Sensor","blue"],["Jetty","grey"],["Buoy","blue"],["Fuse","blue"],["Gallery","grey"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-176","kind":"non-board-question-delegation","board":[["Trestle","blue"],["Orchard","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-177","kind":"non-board-question-delegation","board":[["Chute","blue"],["Blower","blue"],["Jetty","blue"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-178","kind":"non-board-question-delegation","board":[["Switch","blue"],["Mast","blue"],["Riser","grey"],["Atrium","blue"]],"say":"What is 59 plus 20?"}
+{"id":"v50-qd-179","kind":"non-board-question-delegation","board":[["Alcove","grey"],["Cutter","blue"],["Feeder","blue"],["Beacon","grey"],["Bracket","blue"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-180","kind":"non-board-question-delegation","board":[["Cooler","blue"],["Annex","grey"]],"say":"The statue is made of porcelain. What is the statue made of?"}
+{"id":"v50-qd-181","kind":"non-board-question-delegation","board":[["Capstan","blue"],["Drain","blue"],["Filter","grey"]],"say":"The lantern is made of porcelain. Is the lantern made of glass?"}
+{"id":"v50-qd-182","kind":"non-board-question-delegation","board":[["Crusher","grey"],["Probe","blue"],["Orchard","grey"],["Loader","blue"]],"say":"Is chalice heavier than compass?"}
+{"id":"v50-qd-183","kind":"non-board-question-delegation","board":[["Drain","blue"],["Cistern","blue"],["Anchor","grey"],["Cradle","blue"],["Gauge","grey"]],"say":"Ingrid is taller than Milo. Who is taller?"}
+{"id":"v50-qd-184","kind":"non-board-question-delegation","board":[["Cellar","grey"],["Drain","grey"]],"say":"Klara traveled to either Porto or Cork, and not to Porto. Did Klara travel to Cork?"}
+{"id":"v50-qd-185","kind":"non-board-question-delegation","board":[["Coil","grey"],["Pantry","blue"],["Switch","grey"]],"say":"Nora starts in the hall. Nora walks to the shed. Where is Nora now?"}
+{"id":"v50-qd-186","kind":"non-board-question-delegation","board":[["Casing","grey"],["Dryer","grey"],["Loft","blue"],["Boiler","blue"]],"say":"What is Chile's national anthem?"}
+{"id":"v50-qd-187","kind":"non-board-question-delegation","board":[["Press","grey"],["Atrium","grey"],["Chime","blue"],["Aviary","blue"],["Relay","grey"]],"say":"Who is the current president of Brazil?"}
+{"id":"v50-qd-188","kind":"non-board-question-delegation","board":[["Spar","blue"],["Orchard","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-189","kind":"non-board-question-delegation","board":[["Cellar","blue"],["Meter","blue"],["Agitator","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-190","kind":"non-board-question-delegation","board":[["Capstan","grey"],["Jetty","grey"],["Nursery","blue"],["Terrace","grey"]],"say":"What is 16 plus 20?"}
+{"id":"v50-qd-191","kind":"non-board-question-delegation","board":[["Roller","blue"],["Conduit","grey"],["Gantry","blue"],["Kennel","grey"],["Alcove","grey"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-192","kind":"non-board-question-delegation","board":[["Barn","grey"],["Riser","blue"]],"say":"The statue is made of steel. What is the statue made of?"}
+{"id":"v50-qd-193","kind":"non-board-question-delegation","board":[["Sensor","blue"],["Spool","blue"],["Stator","grey"]],"say":"The clock is made of copper. Is the clock made of glass?"}
+{"id":"v50-qd-194","kind":"non-board-question-delegation","board":[["Arbor","blue"],["Flange","blue"],["Anchor","grey"],["Terrace","grey"]],"say":"Is chest heavier than chalice?"}
+{"id":"v50-qd-195","kind":"non-board-question-delegation","board":[["Dial","blue"],["Crusher","blue"],["Trolley","grey"],["Rudder","grey"],["Pallet","grey"]],"say":"Bram is taller than Ingrid. Who is taller?"}
+{"id":"v50-qd-196","kind":"non-board-question-delegation","board":[["Orchard","blue"],["Buoy","blue"]],"say":"Bram traveled to either Bern or Lisbon, and not to Bern. Did Bram travel to Lisbon?"}
+{"id":"v50-qd-197","kind":"non-board-question-delegation","board":[["Filter","blue"],["Shed","blue"],["Landing","blue"]],"say":"Bram starts in the study. Bram walks to the cellar. Where is Bram now?"}
+{"id":"v50-qd-198","kind":"non-board-question-delegation","board":[["Spool","grey"],["Pallet","grey"],["Choke","grey"],["Arbor","blue"]],"say":"What language do people speak in Sweden?"}
+{"id":"v50-qd-199","kind":"non-board-question-delegation","board":[["Shed","blue"],["Bracket","blue"],["Feeder","blue"],["Gasket","blue"],["Sieve","blue"]],"say":"Who is the current president of Poland?"}
+{"id":"v50-qd-200","kind":"non-board-question-delegation","board":[["Jetty","blue"],["Sump","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-201","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Socket","blue"],["Arbor","blue"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-202","kind":"non-board-question-delegation","board":[["Bollard","blue"],["Shed","grey"],["Drain","grey"],["Sieve","grey"]],"say":"What is 33 plus 31?"}
+{"id":"v50-qd-203","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Cutter","blue"],["Casing","blue"],["Choke","grey"],["Chute","grey"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-204","kind":"non-board-question-delegation","board":[["Culvert","grey"],["Rack","grey"]],"say":"The chalice is made of cedar. What is the chalice made of?"}
+{"id":"v50-qd-205","kind":"non-board-question-delegation","board":[["Trestle","blue"],["Choke","blue"],["Alcove","grey"]],"say":"The clock is made of steel. Is the clock made of glass?"}
+{"id":"v50-qd-206","kind":"non-board-question-delegation","board":[["Socket","blue"],["Filter","grey"],["Spillway","blue"],["Trough","grey"]],"say":"Is clock heavier than bench?"}
+{"id":"v50-qd-207","kind":"non-board-question-delegation","board":[["Weir","blue"],["Agitator","blue"],["Buoy","grey"],["Piston","blue"],["Screen","grey"]],"say":"Jonas is taller than Pietro. Who is taller?"}
+{"id":"v50-qd-208","kind":"non-board-question-delegation","board":[["Hoist","blue"],["Cradle","grey"]],"say":"Bram traveled to either Ghent or Lyon, and not to Ghent. Did Bram travel to Lyon?"}
+{"id":"v50-qd-209","kind":"non-board-question-delegation","board":[["Loader","blue"],["Beacon","grey"],["Mixer","blue"]],"say":"Sonia starts in the shed. Sonia walks to the hall. Where is Sonia now?"}
+{"id":"v50-qd-210","kind":"non-board-question-delegation","board":[["Mast","blue"],["Trolley","blue"],["Greenhouse","grey"],["Bulkhead","blue"]],"say":"What currency does Brazil use?"}
+{"id":"v50-qd-211","kind":"non-board-question-delegation","board":[["Mooring","blue"],["Sluice","blue"],["Dial","blue"],["Boiler","grey"],["Latch","blue"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-212","kind":"non-board-question-delegation","board":[["Winch","grey"],["Mixer","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-213","kind":"non-board-question-delegation","board":[["Sheave","blue"],["Shredder","blue"],["Silo","blue"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-214","kind":"non-board-question-delegation","board":[["Buoy","blue"],["Barn","grey"],["Silo","blue"],["Roller","grey"]],"say":"What is 28 plus 33?"}
+{"id":"v50-qd-215","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Sluice","blue"],["Boom","blue"],["Socket","blue"],["Rotor","blue"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-216","kind":"non-board-question-delegation","board":[["Terrace","grey"],["Piston","grey"]],"say":"The bench is made of clay. What is the bench made of?"}
+{"id":"v50-qd-217","kind":"non-board-question-delegation","board":[["Trolley","grey"],["Barn","blue"],["Nursery","grey"]],"say":"The chest is made of iron. Is the chest made of glass?"}
+{"id":"v50-qd-218","kind":"non-board-question-delegation","board":[["Screen","blue"],["Latch","grey"],["Press","blue"],["Chiller","blue"]],"say":"Is chalice heavier than compass?"}
+{"id":"v50-qd-219","kind":"non-board-question-delegation","board":[["Annex","blue"],["Hoist","grey"],["Sheave","grey"],["Shredder","grey"],["Impeller","blue"]],"say":"Klara is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-220","kind":"non-board-question-delegation","board":[["Alcove","grey"],["Bin","blue"]],"say":"Nora traveled to either Cork or Ghent, and not to Cork. Did Nora travel to Ghent?"}
+{"id":"v50-qd-221","kind":"non-board-question-delegation","board":[["Landing","grey"],["Bollard","grey"],["Barn","blue"]],"say":"Pietro starts in the garage. Pietro walks to the pantry. Where is Pietro now?"}
+{"id":"v50-qd-222","kind":"non-board-question-delegation","board":[["Spool","blue"],["Auger","grey"],["Porthole","grey"],["Spar","grey"]],"say":"What currency does Thailand use?"}
+{"id":"v50-qd-223","kind":"non-board-question-delegation","board":[["Choke","grey"],["Cooler","grey"],["Coil","blue"],["Beacon","grey"],["Kennel","blue"]],"say":"Who is the current president of Denmark?"}
+{"id":"v50-qd-224","kind":"non-board-question-delegation","board":[["Relay","blue"],["Crusher","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-225","kind":"non-board-question-delegation","board":[["Cutter","blue"],["Annex","blue"],["Flange","grey"]],"say":"Can whales fly?"}
+{"id":"v50-qd-226","kind":"non-board-question-delegation","board":[["Blower","grey"],["Mixer","blue"],["Dryer","blue"],["Anchor","grey"]],"say":"What is 14 plus 23?"}
+{"id":"v50-qd-227","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Feeder","grey"],["Choke","grey"],["Press","blue"],["Riser","grey"]],"say":"What is the capital of Chile?"}
+{"id":"v50-qd-228","kind":"non-board-question-delegation","board":[["Mooring","grey"],["Barn","blue"]],"say":"The bench is made of steel. What is the bench made of?"}
+{"id":"v50-qd-229","kind":"non-board-question-delegation","board":[["Sieve","grey"],["Pallet","grey"],["Agitator","blue"]],"say":"The teapot is made of copper. Is the teapot made of glass?"}
+{"id":"v50-qd-230","kind":"non-board-question-delegation","board":[["Flange","blue"],["Filter","grey"],["Pulley","grey"],["Roller","grey"]],"say":"Is chest heavier than chalice?"}
+{"id":"v50-qd-231","kind":"non-board-question-delegation","board":[["Beacon","blue"],["Spool","blue"],["Hull","grey"],["Boom","blue"],["Jetty","blue"]],"say":"Nora is taller than Pietro. Who is taller?"}
+{"id":"v50-qd-232","kind":"non-board-question-delegation","board":[["Pallet","grey"],["Cradle","blue"]],"say":"Ingrid traveled to either Graz or Prague, and not to Graz. Did Ingrid travel to Prague?"}
+{"id":"v50-qd-233","kind":"non-board-question-delegation","board":[["Orchard","blue"],["Buoy","grey"],["Impeller","blue"]],"say":"Bram starts in the attic. Bram walks to the garage. Where is Bram now?"}
+{"id":"v50-qd-234","kind":"non-board-question-delegation","board":[["Keel","grey"],["Damper","grey"],["Choke","grey"],["Flange","grey"]],"say":"What is Chile's national anthem?"}
+{"id":"v50-qd-235","kind":"non-board-question-delegation","board":[["Heater","grey"],["Turbine","blue"],["Bollard","grey"],["Blower","grey"],["Arbor","grey"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-236","kind":"non-board-question-delegation","board":[["Hatch","blue"],["Press","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-237","kind":"non-board-question-delegation","board":[["Hopper","grey"],["Boiler","blue"],["Sheave","blue"]],"say":"Can whales fly?"}
+{"id":"v50-qd-238","kind":"non-board-question-delegation","board":[["Turbine","grey"],["Cistern","grey"],["Arbor","blue"],["Heater","blue"]],"say":"What is 21 plus 10?"}
+{"id":"v50-qd-239","kind":"non-board-question-delegation","board":[["Cutter","grey"],["Switch","blue"],["Trestle","blue"],["Beacon","grey"],["Anchor","blue"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-240","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Boiler","blue"]],"say":"The bench is made of granite. What is the bench made of?"}
+{"id":"v50-qd-241","kind":"non-board-question-delegation","board":[["Spool","grey"],["Trestle","blue"],["Boiler","blue"]],"say":"The vase is made of copper. Is the vase made of glass?"}
+{"id":"v50-qd-242","kind":"non-board-question-delegation","board":[["Culvert","grey"],["Chiller","grey"],["Dryer","grey"],["Hopper","blue"]],"say":"Is vase heavier than bench?"}
+{"id":"v50-qd-243","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Sump","blue"],["Riser","grey"],["Mast","grey"],["Shed","grey"]],"say":"Bram is taller than Nora. Who is taller?"}
+{"id":"v50-qd-244","kind":"non-board-question-delegation","board":[["Socket","blue"],["Aviary","grey"]],"say":"Tariq traveled to either Graz or Oslo, and not to Graz. Did Tariq travel to Oslo?"}
+{"id":"v50-qd-245","kind":"non-board-question-delegation","board":[["Screen","grey"],["Baffle","blue"],["Rotor","blue"]],"say":"Ingrid starts in the shed. Ingrid walks to the hall. Where is Ingrid now?"}
+{"id":"v50-qd-246","kind":"non-board-question-delegation","board":[["Fuse","blue"],["Belt","blue"],["Rotor","grey"],["Trap","blue"]],"say":"What is the currency of Poland?"}
+{"id":"v50-qd-247","kind":"non-board-question-delegation","board":[["Nozzle","blue"],["Hopper","grey"],["Landing","blue"],["Buoy","grey"],["Boom","blue"]],"say":"Who is the current president of Morocco?"}
+{"id":"v50-qd-248","kind":"non-board-question-delegation","board":[["Greenhouse","blue"],["Weir","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-249","kind":"non-board-question-delegation","board":[["Kennel","blue"],["Dial","grey"],["Cutter","blue"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-250","kind":"non-board-question-delegation","board":[["Hopper","blue"],["Riser","grey"],["Porch","blue"],["Weir","grey"]],"say":"What is 59 plus 12?"}
+{"id":"v50-qd-251","kind":"non-board-question-delegation","board":[["Keel","grey"],["Landing","grey"],["Pantry","grey"],["Pulley","grey"],["Cooler","blue"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-252","kind":"non-board-question-delegation","board":[["Bollard","grey"],["Trap","grey"]],"say":"The chalice is made of granite. What is the chalice made of?"}
+{"id":"v50-qd-253","kind":"non-board-question-delegation","board":[["Mill","blue"],["Pulley","grey"],["Cistern","blue"]],"say":"The cabinet is made of clay. Is the cabinet made of glass?"}
+{"id":"v50-qd-254","kind":"non-board-question-delegation","board":[["Meter","blue"],["Baffle","grey"],["Capstan","blue"],["Coil","blue"]],"say":"Is chest heavier than statue?"}
+{"id":"v50-qd-255","kind":"non-board-question-delegation","board":[["Gallery","blue"],["Mast","grey"],["Courtyard","blue"],["Orchard","blue"],["Belt","grey"]],"say":"Sonia is taller than Ingrid. Who is taller?"}
+{"id":"v50-qd-256","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Trolley","blue"]],"say":"Jonas traveled to either Ghent or Lisbon, and not to Ghent. Did Jonas travel to Lisbon?"}
+{"id":"v50-qd-257","kind":"non-board-question-delegation","board":[["Silo","grey"],["Rack","blue"],["Bracket","blue"]],"say":"Nora starts in the cellar. Nora walks to the shed. Where is Nora now?"}
+{"id":"v50-qd-258","kind":"non-board-question-delegation","board":[["Mill","blue"],["Belt","blue"],["Beacon","grey"],["Flange","blue"]],"say":"What is Kenya's national anthem?"}
+{"id":"v50-qd-259","kind":"non-board-question-delegation","board":[["Trough","blue"],["Cooler","blue"],["Nozzle","grey"],["Buoy","blue"],["Weir","grey"]],"say":"Who is the current president of Canada?"}
+{"id":"v50-qd-260","kind":"non-board-question-delegation","board":[["Mast","grey"],["Hoist","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-261","kind":"non-board-question-delegation","board":[["Capstan","blue"],["Riser","grey"],["Pulley","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-262","kind":"non-board-question-delegation","board":[["Pallet","grey"],["Mill","blue"],["Bollard","grey"],["Pantry","blue"]],"say":"What is 25 plus 15?"}
+{"id":"v50-qd-263","kind":"non-board-question-delegation","board":[["Shredder","blue"],["Socket","grey"],["Trap","blue"],["Jetty","grey"],["Loft","blue"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-264","kind":"non-board-question-delegation","board":[["Chiller","blue"],["Mooring","blue"]],"say":"The teapot is made of porcelain. What is the teapot made of?"}
+{"id":"v50-qd-265","kind":"non-board-question-delegation","board":[["Atrium","grey"],["Mooring","blue"],["Orchard","grey"]],"say":"The statue is made of porcelain. Is the statue made of glass?"}
+{"id":"v50-qd-266","kind":"non-board-question-delegation","board":[["Bracket","grey"],["Hull","blue"],["Gauge","blue"],["Cellar","grey"]],"say":"Is statue heavier than vase?"}
+{"id":"v50-qd-267","kind":"non-board-question-delegation","board":[["Pantry","grey"],["Culvert","blue"],["Cutter","blue"],["Switch","grey"],["Sump","grey"]],"say":"Tariq is taller than Bram. Who is taller?"}
+{"id":"v50-qd-268","kind":"non-board-question-delegation","board":[["Coil","blue"],["Greenhouse","blue"]],"say":"Hana traveled to either Turin or Bern, and not to Turin. Did Hana travel to Bern?"}
+{"id":"v50-qd-269","kind":"non-board-question-delegation","board":[["Sensor","blue"],["Chiller","blue"],["Feeder","grey"]],"say":"Ingrid starts in the porch. Ingrid walks to the garage. Where is Ingrid now?"}
+{"id":"v50-qd-270","kind":"non-board-question-delegation","board":[["Hopper","blue"],["Pulley","blue"],["Socket","grey"],["Dryer","grey"]],"say":"What language do people speak in Thailand?"}
+{"id":"v50-qd-271","kind":"non-board-question-delegation","board":[["Trestle","grey"],["Trolley","grey"],["Hull","blue"],["Buoy","grey"],["Switch","blue"]],"say":"Who is the current president of Denmark?"}
+{"id":"v50-qd-272","kind":"non-board-question-delegation","board":[["Aviary","blue"],["Silo","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-273","kind":"non-board-question-delegation","board":[["Terrace","grey"],["Impeller","grey"],["Diode","blue"]],"say":"Can whales fly?"}
+{"id":"v50-qd-274","kind":"non-board-question-delegation","board":[["Rack","grey"],["Gallery","grey"],["Bollard","blue"],["Socket","blue"]],"say":"What is 30 plus 14?"}
+{"id":"v50-qd-275","kind":"non-board-question-delegation","board":[["Culvert","blue"],["Spillway","blue"],["Loader","blue"],["Header","grey"],["Cutter","grey"]],"say":"What is the capital of Chile?"}
+{"id":"v50-qd-276","kind":"non-board-question-delegation","board":[["Arbor","blue"],["Rotor","blue"]],"say":"The compass is made of iron. What is the compass made of?"}
+{"id":"v50-qd-277","kind":"non-board-question-delegation","board":[["Kennel","grey"],["Baffle","blue"],["Filter","blue"]],"say":"The cabinet is made of clay. Is the cabinet made of glass?"}
+{"id":"v50-qd-278","kind":"non-board-question-delegation","board":[["Blower","blue"],["Culvert","blue"],["Sump","blue"],["Press","blue"]],"say":"Is bench heavier than vase?"}
+{"id":"v50-qd-279","kind":"non-board-question-delegation","board":[["Press","blue"],["Capstan","grey"],["Switch","grey"],["Keel","blue"],["Blower","grey"]],"say":"Jonas is taller than Milo. Who is taller?"}
+{"id":"v50-qd-280","kind":"non-board-question-delegation","board":[["Silo","grey"],["Drain","blue"]],"say":"Pietro traveled to either Bern or Oslo, and not to Bern. Did Pietro travel to Oslo?"}
+{"id":"v50-qd-281","kind":"non-board-question-delegation","board":[["Terrace","grey"],["Chute","grey"],["Cradle","blue"]],"say":"Ingrid starts in the porch. Ingrid walks to the study. Where is Ingrid now?"}
+{"id":"v50-qd-282","kind":"non-board-question-delegation","board":[["Sieve","blue"],["Culvert","blue"],["Header","grey"],["Screen","grey"]],"say":"What currency does Japan use?"}
+{"id":"v50-qd-283","kind":"non-board-question-delegation","board":[["Dial","grey"],["Piston","blue"],["Hatch","grey"],["Porthole","blue"],["Alcove","blue"]],"say":"Who is the current president of Denmark?"}
+{"id":"v50-qd-284","kind":"non-board-question-delegation","board":[["Relay","grey"],["Buoy","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-285","kind":"non-board-question-delegation","board":[["Landing","grey"],["Buoy","blue"],["Orchard","blue"]],"say":"Can whales fly?"}
+{"id":"v50-qd-286","kind":"non-board-question-delegation","board":[["Feeder","blue"],["Chime","blue"],["Chiller","grey"],["Porthole","grey"]],"say":"What is 25 plus 20?"}
+{"id":"v50-qd-287","kind":"non-board-question-delegation","board":[["Mast","grey"],["Rudder","grey"],["Agitator","blue"],["Gasket","grey"],["Sluice","blue"]],"say":"What is the capital of Egypt?"}
+{"id":"v50-qd-288","kind":"non-board-question-delegation","board":[["Heater","grey"],["Shed","blue"]],"say":"The chalice is made of porcelain. What is the chalice made of?"}
+{"id":"v50-qd-289","kind":"non-board-question-delegation","board":[["Silo","grey"],["Probe","blue"],["Shredder","grey"]],"say":"The vase is made of linen. Is the vase made of glass?"}
+{"id":"v50-qd-290","kind":"non-board-question-delegation","board":[["Press","grey"],["Coil","grey"],["Cooler","grey"],["Trap","grey"]],"say":"Is bench heavier than lantern?"}
+{"id":"v50-qd-291","kind":"non-board-question-delegation","board":[["Anchor","blue"],["Cradle","blue"],["Shredder","grey"],["Boiler","blue"],["Capstan","blue"]],"say":"Klara is taller than Milo. Who is taller?"}
+{"id":"v50-qd-292","kind":"non-board-question-delegation","board":[["Culvert","blue"],["Conduit","grey"]],"say":"Hana traveled to either Porto or Ghent, and not to Porto. Did Hana travel to Ghent?"}
+{"id":"v50-qd-293","kind":"non-board-question-delegation","board":[["Mooring","grey"],["Sluice","blue"],["Hoist","blue"]],"say":"Klara starts in the study. Klara walks to the hall. Where is Klara now?"}
+{"id":"v50-qd-294","kind":"non-board-question-delegation","board":[["Pulley","blue"],["Switch","blue"],["Alcove","blue"],["Buoy","blue"]],"say":"What is the currency of Egypt?"}
+{"id":"v50-qd-295","kind":"non-board-question-delegation","board":[["Bulkhead","grey"],["Hatch","blue"],["Conduit","grey"],["Trap","blue"],["Landing","blue"]],"say":"Who is the current president of Sweden?"}
+{"id":"v50-qd-296","kind":"non-board-question-delegation","board":[["Damper","grey"],["Beacon","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-297","kind":"non-board-question-delegation","board":[["Socket","grey"],["Winch","blue"],["Impeller","grey"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-298","kind":"non-board-question-delegation","board":[["Roller","blue"],["Choke","blue"],["Hopper","grey"],["Buoy","blue"]],"say":"What is 30 plus 8?"}
+{"id":"v50-qd-299","kind":"non-board-question-delegation","board":[["Stator","grey"],["Landing","blue"],["Anchor","grey"],["Chute","blue"],["Flange","grey"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-300","kind":"non-board-question-delegation","board":[["Switch","grey"],["Terrace","blue"]],"say":"The compass is made of steel. What is the compass made of?"}
+{"id":"v50-qd-301","kind":"non-board-question-delegation","board":[["Blower","grey"],["Turbine","grey"],["Relay","blue"]],"say":"The vase is made of copper. Is the vase made of glass?"}
+{"id":"v50-qd-302","kind":"non-board-question-delegation","board":[["Depot","blue"],["Sheave","blue"],["Annex","blue"],["Keel","grey"]],"say":"Is chalice heavier than clock?"}
+{"id":"v50-qd-303","kind":"non-board-question-delegation","board":[["Shredder","grey"],["Porch","blue"],["Bulkhead","blue"],["Sieve","blue"],["Gallery","blue"]],"say":"Pietro is taller than Klara. Who is taller?"}
+{"id":"v50-qd-304","kind":"non-board-question-delegation","board":[["Bin","blue"],["Chiller","blue"]],"say":"Milo traveled to either Basel or Oslo, and not to Basel. Did Milo travel to Oslo?"}
+{"id":"v50-qd-305","kind":"non-board-question-delegation","board":[["Trolley","grey"],["Shredder","grey"],["Diode","blue"]],"say":"Nora starts in the cellar. Nora walks to the attic. Where is Nora now?"}
+{"id":"v50-qd-306","kind":"non-board-question-delegation","board":[["Weir","grey"],["Rack","grey"],["Press","grey"],["Gallery","grey"]],"say":"What is Vietnam's national anthem?"}
+{"id":"v50-qd-307","kind":"non-board-question-delegation","board":[["Casing","grey"],["Spar","grey"],["Nursery","blue"],["Fuse","blue"],["Sump","grey"]],"say":"Who is the current president of Vietnam?"}
+{"id":"v50-qd-308","kind":"non-board-question-delegation","board":[["Stator","grey"],["Bin","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-309","kind":"non-board-question-delegation","board":[["Crusher","blue"],["Orchard","grey"],["Beacon","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-310","kind":"non-board-question-delegation","board":[["Greenhouse","blue"],["Stator","blue"],["Pallet","blue"],["Hatch","blue"]],"say":"What is 30 plus 23?"}
+{"id":"v50-qd-311","kind":"non-board-question-delegation","board":[["Spar","blue"],["Auger","blue"],["Depot","blue"],["Porthole","blue"],["Capstan","blue"]],"say":"What is the capital of Poland?"}
+{"id":"v50-qd-312","kind":"non-board-question-delegation","board":[["Keel","grey"],["Piston","blue"]],"say":"The bench is made of granite. What is the bench made of?"}
+{"id":"v50-qd-313","kind":"non-board-question-delegation","board":[["Sluice","grey"],["Capstan","blue"],["Heater","grey"]],"say":"The vase is made of clay. Is the vase made of glass?"}
+{"id":"v50-qd-314","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Riser","blue"],["Terrace","blue"],["Agitator","grey"]],"say":"Is lantern heavier than chest?"}
+{"id":"v50-qd-315","kind":"non-board-question-delegation","board":[["Roller","blue"],["Hatch","blue"],["Shed","grey"],["Weir","grey"],["Cellar","blue"]],"say":"Sonia is taller than Bram. Who is taller?"}
+{"id":"v50-qd-316","kind":"non-board-question-delegation","board":[["Hopper","grey"],["Chime","blue"]],"say":"Bram traveled to either Lyon or Prague, and not to Lyon. Did Bram travel to Prague?"}
+{"id":"v50-qd-317","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Switch","grey"],["Aviary","blue"]],"say":"Ingrid starts in the porch. Ingrid walks to the study. Where is Ingrid now?"}
+{"id":"v50-qd-318","kind":"non-board-question-delegation","board":[["Chiller","blue"],["Mixer","grey"],["Trough","grey"],["Alcove","blue"]],"say":"What is Denmark's national anthem?"}
+{"id":"v50-qd-319","kind":"non-board-question-delegation","board":[["Riser","grey"],["Switch","grey"],["Meter","grey"],["Latch","grey"],["Blower","blue"]],"say":"Who is the current president of Thailand?"}
+{"id":"v50-qd-320","kind":"non-board-question-delegation","board":[["Press","grey"],["Fuse","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-321","kind":"non-board-question-delegation","board":[["Impeller","blue"],["Shed","grey"],["Dryer","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-322","kind":"non-board-question-delegation","board":[["Hoist","blue"],["Spool","blue"],["Rack","grey"],["Bollard","grey"]],"say":"What is 52 plus 13?"}
+{"id":"v50-qd-323","kind":"non-board-question-delegation","board":[["Dryer","grey"],["Hoist","grey"],["Annex","blue"],["Rudder","grey"],["Aviary","grey"]],"say":"What is the capital of Brazil?"}
+{"id":"v50-qd-324","kind":"non-board-question-delegation","board":[["Cradle","blue"],["Blower","blue"]],"say":"The clock is made of linen. What is the clock made of?"}
+{"id":"v50-qd-325","kind":"non-board-question-delegation","board":[["Header","grey"],["Bulkhead","blue"],["Riser","grey"]],"say":"The teapot is made of linen. Is the teapot made of glass?"}
+{"id":"v50-qd-326","kind":"non-board-question-delegation","board":[["Kennel","blue"],["Weir","grey"],["Boom","blue"],["Trestle","blue"]],"say":"Is clock heavier than chalice?"}
+{"id":"v50-qd-327","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Relay","blue"],["Jetty","grey"],["Sieve","grey"],["Loft","grey"]],"say":"Tariq is taller than Hana. Who is taller?"}
+{"id":"v50-qd-328","kind":"non-board-question-delegation","board":[["Gantry","grey"],["Depot","blue"]],"say":"Klara traveled to either Oslo or Basel, and not to Oslo. Did Klara travel to Basel?"}
+{"id":"v50-qd-329","kind":"non-board-question-delegation","board":[["Mooring","blue"],["Sump","blue"],["Porch","blue"]],"say":"Jonas starts in the porch. Jonas walks to the shed. Where is Jonas now?"}
+{"id":"v50-qd-330","kind":"non-board-question-delegation","board":[["Belt","blue"],["Cooler","grey"],["Porch","blue"],["Pantry","blue"]],"say":"What currency does Canada use?"}
+{"id":"v50-qd-331","kind":"non-board-question-delegation","board":[["Drain","blue"],["Mooring","grey"],["Orchard","blue"],["Relay","grey"],["Rudder","grey"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-332","kind":"non-board-question-delegation","board":[["Choke","blue"],["Spool","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-333","kind":"non-board-question-delegation","board":[["Auger","blue"],["Dial","blue"],["Turbine","blue"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-334","kind":"non-board-question-delegation","board":[["Sieve","grey"],["Cutter","blue"],["Casing","grey"],["Latch","blue"]],"say":"What is 50 plus 12?"}
+{"id":"v50-qd-335","kind":"non-board-question-delegation","board":[["Beacon","grey"],["Buoy","blue"],["Trolley","grey"],["Press","blue"],["Coil","grey"]],"say":"What is the capital of Egypt?"}
+{"id":"v50-qd-336","kind":"non-board-question-delegation","board":[["Trap","blue"],["Feeder","grey"]],"say":"The teapot is made of brass. What is the teapot made of?"}
+{"id":"v50-qd-337","kind":"non-board-question-delegation","board":[["Fuse","blue"],["Dryer","grey"],["Sensor","grey"]],"say":"The chalice is made of copper. Is the chalice made of glass?"}
+{"id":"v50-qd-338","kind":"non-board-question-delegation","board":[["Nozzle","blue"],["Cutter","blue"],["Riser","grey"],["Culvert","grey"]],"say":"Is lantern heavier than vase?"}
+{"id":"v50-qd-339","kind":"non-board-question-delegation","board":[["Shed","blue"],["Dryer","grey"],["Nursery","blue"],["Arbor","grey"],["Diode","blue"]],"say":"Ingrid is taller than Pietro. Who is taller?"}
+{"id":"v50-qd-340","kind":"non-board-question-delegation","board":[["Socket","grey"],["Cistern","blue"]],"say":"Sonia traveled to either Ghent or Cork, and not to Ghent. Did Sonia travel to Cork?"}
+{"id":"v50-qd-341","kind":"non-board-question-delegation","board":[["Cutter","grey"],["Sensor","blue"],["Mooring","grey"]],"say":"Ingrid starts in the cellar. Ingrid walks to the hall. Where is Ingrid now?"}
+{"id":"v50-qd-342","kind":"non-board-question-delegation","board":[["Belt","blue"],["Auger","grey"],["Sieve","blue"],["Dryer","blue"]],"say":"What currency does Kenya use?"}
+{"id":"v50-qd-343","kind":"non-board-question-delegation","board":[["Terrace","grey"],["Damper","blue"],["Trolley","blue"],["Barn","blue"],["Latch","grey"]],"say":"Who is the current president of Vietnam?"}
+{"id":"v50-qd-344","kind":"non-board-question-delegation","board":[["Casing","blue"],["Fuse","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-345","kind":"non-board-question-delegation","board":[["Mooring","blue"],["Feeder","blue"],["Blower","blue"]],"say":"Can ostriches fly?"}
+{"id":"v50-qd-346","kind":"non-board-question-delegation","board":[["Porthole","grey"],["Bracket","grey"],["Spillway","grey"],["Mill","grey"]],"say":"What is 56 plus 5?"}
+{"id":"v50-qd-347","kind":"non-board-question-delegation","board":[["Press","blue"],["Aviary","grey"],["Anchor","grey"],["Nursery","blue"],["Trolley","blue"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-348","kind":"non-board-question-delegation","board":[["Hatch","blue"],["Riser","grey"]],"say":"The compass is made of granite. What is the compass made of?"}
+{"id":"v50-qd-349","kind":"non-board-question-delegation","board":[["Weir","blue"],["Press","grey"],["Mooring","grey"]],"say":"The statue is made of brass. Is the statue made of glass?"}
+{"id":"v50-qd-350","kind":"non-board-question-delegation","board":[["Boom","blue"],["Atrium","blue"],["Socket","blue"],["Filter","blue"]],"say":"Is clock heavier than cabinet?"}
+{"id":"v50-qd-351","kind":"non-board-question-delegation","board":[["Bollard","grey"],["Roller","blue"],["Beacon","blue"],["Rack","blue"],["Mill","blue"]],"say":"Klara is taller than Milo. Who is taller?"}
+{"id":"v50-qd-352","kind":"non-board-question-delegation","board":[["Dryer","blue"],["Header","grey"]],"say":"Jonas traveled to either Tallinn or Lyon, and not to Tallinn. Did Jonas travel to Lyon?"}
+{"id":"v50-qd-353","kind":"non-board-question-delegation","board":[["Screen","blue"],["Agitator","grey"],["Terrace","blue"]],"say":"Nora starts in the cellar. Nora walks to the hall. Where is Nora now?"}
+{"id":"v50-qd-354","kind":"non-board-question-delegation","board":[["Latch","grey"],["Belt","blue"],["Fuse","grey"],["Feeder","grey"]],"say":"What is the currency of Canada?"}
+{"id":"v50-qd-355","kind":"non-board-question-delegation","board":[["Gasket","grey"],["Greenhouse","grey"],["Hopper","blue"],["Belt","blue"],["Depot","blue"]],"say":"Who is the current president of Brazil?"}
+{"id":"v50-qd-356","kind":"non-board-question-delegation","board":[["Keel","grey"],["Coil","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-357","kind":"non-board-question-delegation","board":[["Latch","blue"],["Chute","grey"],["Diode","blue"]],"say":"Can whales fly?"}
+{"id":"v50-qd-358","kind":"non-board-question-delegation","board":[["Jetty","blue"],["Atrium","grey"],["Gantry","blue"],["Courtyard","blue"]],"say":"What is 42 plus 21?"}
+{"id":"v50-qd-359","kind":"non-board-question-delegation","board":[["Spool","grey"],["Bollard","grey"],["Capstan","blue"],["Atrium","grey"],["Header","grey"]],"say":"What is the capital of Egypt?"}
+{"id":"v50-qd-360","kind":"non-board-question-delegation","board":[["Jetty","blue"],["Header","grey"]],"say":"The chest is made of linen. What is the chest made of?"}
+{"id":"v50-qd-361","kind":"non-board-question-delegation","board":[["Capstan","blue"],["Trough","blue"],["Trolley","blue"]],"say":"The compass is made of oak. Is the compass made of glass?"}
+{"id":"v50-qd-362","kind":"non-board-question-delegation","board":[["Porthole","blue"],["Dial","blue"],["Bin","blue"],["Cradle","blue"]],"say":"Is chalice heavier than bench?"}
+{"id":"v50-qd-363","kind":"non-board-question-delegation","board":[["Porch","grey"],["Gauge","grey"],["Filter","grey"],["Atrium","blue"],["Riser","blue"]],"say":"Hana is taller than Bram. Who is taller?"}
+{"id":"v50-qd-364","kind":"non-board-question-delegation","board":[["Rack","grey"],["Turbine","grey"]],"say":"Klara traveled to either Bern or Lyon, and not to Bern. Did Klara travel to Lyon?"}
+{"id":"v50-qd-365","kind":"non-board-question-delegation","board":[["Coil","grey"],["Riser","grey"],["Sieve","blue"]],"say":"Ingrid starts in the shed. Ingrid walks to the attic. Where is Ingrid now?"}
+{"id":"v50-qd-366","kind":"non-board-question-delegation","board":[["Shed","grey"],["Drain","blue"],["Cellar","grey"],["Capstan","grey"]],"say":"What currency does Japan use?"}
+{"id":"v50-qd-367","kind":"non-board-question-delegation","board":[["Gauge","blue"],["Conduit","grey"],["Turbine","blue"],["Feeder","grey"],["Gantry","grey"]],"say":"Who is the current president of Poland?"}
+{"id":"v50-qd-368","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Heater","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-369","kind":"non-board-question-delegation","board":[["Beacon","grey"],["Gauge","grey"],["Boiler","blue"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-370","kind":"non-board-question-delegation","board":[["Trough","grey"],["Trestle","blue"],["Heater","blue"],["Hoist","blue"]],"say":"What is 45 plus 28?"}
+{"id":"v50-qd-371","kind":"non-board-question-delegation","board":[["Aviary","grey"],["Feeder","blue"],["Greenhouse","blue"],["Gauge","blue"],["Agitator","blue"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-372","kind":"non-board-question-delegation","board":[["Alcove","grey"],["Rudder","grey"]],"say":"The chalice is made of copper. What is the chalice made of?"}
+{"id":"v50-qd-373","kind":"non-board-question-delegation","board":[["Loader","grey"],["Winch","blue"],["Hoist","blue"]],"say":"The clock is made of granite. Is the clock made of glass?"}
+{"id":"v50-qd-374","kind":"non-board-question-delegation","board":[["Nursery","blue"],["Jetty","grey"],["Porch","blue"],["Alcove","blue"]],"say":"Is chest heavier than clock?"}
+{"id":"v50-qd-375","kind":"non-board-question-delegation","board":[["Keel","blue"],["Fuse","blue"],["Turbine","blue"],["Trolley","blue"],["Auger","blue"]],"say":"Pietro is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-376","kind":"non-board-question-delegation","board":[["Choke","grey"],["Jetty","blue"]],"say":"Pietro traveled to either Graz or Cork, and not to Graz. Did Pietro travel to Cork?"}
+{"id":"v50-qd-377","kind":"non-board-question-delegation","board":[["Choke","blue"],["Probe","blue"],["Switch","grey"]],"say":"Sonia starts in the cellar. Sonia walks to the study. Where is Sonia now?"}
+{"id":"v50-qd-378","kind":"non-board-question-delegation","board":[["Anchor","blue"],["Boiler","blue"],["Turbine","blue"],["Blower","blue"]],"say":"What currency does Japan use?"}
+{"id":"v50-qd-379","kind":"non-board-question-delegation","board":[["Mast","blue"],["Press","blue"],["Blower","blue"],["Baffle","grey"],["Capstan","grey"]],"say":"Who is the current president of Poland?"}
+{"id":"v50-qd-380","kind":"non-board-question-delegation","board":[["Stator","blue"],["Press","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-381","kind":"non-board-question-delegation","board":[["Anchor","grey"],["Hatch","blue"],["Rudder","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-382","kind":"non-board-question-delegation","board":[["Boom","grey"],["Casing","grey"],["Mixer","grey"],["Rotor","grey"]],"say":"What is 19 plus 18?"}
+{"id":"v50-qd-383","kind":"non-board-question-delegation","board":[["Blower","grey"],["Spar","grey"],["Trap","grey"],["Barn","blue"],["Buoy","grey"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-384","kind":"non-board-question-delegation","board":[["Sheave","blue"],["Dial","grey"]],"say":"The vase is made of oak. What is the vase made of?"}
+{"id":"v50-qd-385","kind":"non-board-question-delegation","board":[["Stator","grey"],["Dial","blue"],["Feeder","grey"]],"say":"The vase is made of clay. Is the vase made of glass?"}
+{"id":"v50-qd-386","kind":"non-board-question-delegation","board":[["Sump","grey"],["Hoist","blue"],["Crusher","blue"],["Sheave","blue"]],"say":"Is cabinet heavier than vase?"}
+{"id":"v50-qd-387","kind":"non-board-question-delegation","board":[["Rudder","blue"],["Pallet","grey"],["Bollard","blue"],["Mixer","grey"],["Flange","grey"]],"say":"Bram is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-388","kind":"non-board-question-delegation","board":[["Hoist","blue"],["Impeller","blue"]],"say":"Nora traveled to either Prague or Oslo, and not to Prague. Did Nora travel to Oslo?"}
+{"id":"v50-qd-389","kind":"non-board-question-delegation","board":[["Hoist","blue"],["Nozzle","blue"],["Turbine","blue"]],"say":"Milo starts in the attic. Milo walks to the garage. Where is Milo now?"}
+{"id":"v50-qd-390","kind":"non-board-question-delegation","board":[["Loft","grey"],["Relay","grey"],["Blower","grey"],["Bulkhead","grey"]],"say":"What language do people speak in Chile?"}
+{"id":"v50-qd-391","kind":"non-board-question-delegation","board":[["Feeder","grey"],["Sump","blue"],["Rotor","blue"],["Pulley","grey"],["Drain","grey"]],"say":"Who is the current president of Canada?"}
+{"id":"v50-qd-392","kind":"non-board-question-delegation","board":[["Header","blue"],["Gantry","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-393","kind":"non-board-question-delegation","board":[["Feeder","blue"],["Hatch","blue"],["Flange","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-394","kind":"non-board-question-delegation","board":[["Socket","blue"],["Agitator","grey"],["Bollard","blue"],["Chute","grey"]],"say":"What is 13 plus 22?"}
+{"id":"v50-qd-395","kind":"non-board-question-delegation","board":[["Silo","blue"],["Spool","grey"],["Damper","blue"],["Shredder","grey"],["Depot","blue"]],"say":"What is the capital of Poland?"}
+{"id":"v50-qd-396","kind":"non-board-question-delegation","board":[["Keel","blue"],["Latch","blue"]],"say":"The clock is made of steel. What is the clock made of?"}
+{"id":"v50-qd-397","kind":"non-board-question-delegation","board":[["Riser","blue"],["Pantry","grey"],["Bulkhead","blue"]],"say":"The bench is made of copper. Is the bench made of glass?"}
+{"id":"v50-qd-398","kind":"non-board-question-delegation","board":[["Aviary","blue"],["Gantry","blue"],["Silo","blue"],["Flange","grey"]],"say":"Is teapot heavier than bench?"}
+{"id":"v50-qd-399","kind":"non-board-question-delegation","board":[["Barn","blue"],["Probe","grey"],["Cistern","blue"],["Cradle","blue"],["Depot","blue"]],"say":"Ingrid is taller than Pietro. Who is taller?"}
+{"id":"v50-qd-400","kind":"non-board-question-delegation","board":[["Terrace","blue"],["Bin","grey"]],"say":"Nora traveled to either Ghent or Bern, and not to Ghent. Did Nora travel to Bern?"}
+{"id":"v50-qd-401","kind":"non-board-question-delegation","board":[["Silo","blue"],["Spar","grey"],["Socket","blue"]],"say":"Ingrid starts in the study. Ingrid walks to the hall. Where is Ingrid now?"}
+{"id":"v50-qd-402","kind":"non-board-question-delegation","board":[["Agitator","blue"],["Trap","grey"],["Loft","grey"],["Feeder","blue"]],"say":"What language do people speak in Kenya?"}
+{"id":"v50-qd-403","kind":"non-board-question-delegation","board":[["Dial","grey"],["Bollard","blue"],["Mill","grey"],["Kennel","grey"],["Filter","grey"]],"say":"Who is the current president of Thailand?"}
+{"id":"v50-qd-404","kind":"non-board-question-delegation","board":[["Spool","blue"],["Cistern","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-405","kind":"non-board-question-delegation","board":[["Hoist","blue"],["Culvert","blue"],["Chute","grey"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-406","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Depot","blue"],["Mast","blue"],["Trough","blue"]],"say":"What is 31 plus 21?"}
+{"id":"v50-qd-407","kind":"non-board-question-delegation","board":[["Sluice","blue"],["Belt","grey"],["Porch","blue"],["Gasket","grey"],["Bin","grey"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-408","kind":"non-board-question-delegation","board":[["Cooler","grey"],["Depot","grey"]],"say":"The teapot is made of iron. What is the teapot made of?"}
+{"id":"v50-qd-409","kind":"non-board-question-delegation","board":[["Bulkhead","grey"],["Buoy","grey"],["Shed","blue"]],"say":"The cabinet is made of steel. Is the cabinet made of glass?"}
+{"id":"v50-qd-410","kind":"non-board-question-delegation","board":[["Baffle","blue"],["Dryer","grey"],["Spar","blue"],["Cutter","grey"]],"say":"Is chalice heavier than statue?"}
+{"id":"v50-qd-411","kind":"non-board-question-delegation","board":[["Depot","blue"],["Heater","blue"],["Shredder","blue"],["Hoist","grey"],["Belt","grey"]],"say":"Tariq is taller than Pietro. Who is taller?"}
+{"id":"v50-qd-412","kind":"non-board-question-delegation","board":[["Winch","blue"],["Rack","grey"]],"say":"Jonas traveled to either Basel or Tallinn, and not to Basel. Did Jonas travel to Tallinn?"}
+{"id":"v50-qd-413","kind":"non-board-question-delegation","board":[["Anchor","blue"],["Culvert","grey"],["Beacon","grey"]],"say":"Bram starts in the porch. Bram walks to the garage. Where is Bram now?"}
+{"id":"v50-qd-414","kind":"non-board-question-delegation","board":[["Capstan","blue"],["Beacon","blue"],["Gasket","blue"],["Arbor","grey"]],"say":"What is Sweden's national anthem?"}
+{"id":"v50-qd-415","kind":"non-board-question-delegation","board":[["Bollard","grey"],["Coil","grey"],["Pallet","grey"],["Porch","grey"],["Trestle","blue"]],"say":"Who is the current president of Sweden?"}
+{"id":"v50-qd-416","kind":"non-board-question-delegation","board":[["Rack","blue"],["Choke","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-417","kind":"non-board-question-delegation","board":[["Barn","blue"],["Spar","grey"],["Casing","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-418","kind":"non-board-question-delegation","board":[["Depot","grey"],["Sensor","grey"],["Gasket","grey"],["Atrium","grey"]],"say":"What is 40 plus 16?"}
+{"id":"v50-qd-419","kind":"non-board-question-delegation","board":[["Bin","grey"],["Culvert","blue"],["Jetty","grey"],["Porthole","grey"],["Hatch","blue"]],"say":"What is the capital of Canada?"}
+{"id":"v50-qd-420","kind":"non-board-question-delegation","board":[["Winch","blue"],["Buoy","blue"]],"say":"The lantern is made of steel. What is the lantern made of?"}
+{"id":"v50-qd-421","kind":"non-board-question-delegation","board":[["Auger","blue"],["Arbor","blue"],["Trolley","grey"]],"say":"The chest is made of porcelain. Is the chest made of glass?"}
+{"id":"v50-qd-422","kind":"non-board-question-delegation","board":[["Filter","blue"],["Belt","grey"],["Dryer","blue"],["Arbor","grey"]],"say":"Is bench heavier than statue?"}
+{"id":"v50-qd-423","kind":"non-board-question-delegation","board":[["Sump","blue"],["Depot","blue"],["Latch","blue"],["Screen","grey"],["Impeller","blue"]],"say":"Jonas is taller than Bram. Who is taller?"}
+{"id":"v50-qd-424","kind":"non-board-question-delegation","board":[["Shed","grey"],["Pantry","blue"]],"say":"Tariq traveled to either Prague or Tallinn, and not to Prague. Did Tariq travel to Tallinn?"}
+{"id":"v50-qd-425","kind":"non-board-question-delegation","board":[["Piston","grey"],["Cellar","blue"],["Auger","blue"]],"say":"Jonas starts in the cellar. Jonas walks to the porch. Where is Jonas now?"}
+{"id":"v50-qd-426","kind":"non-board-question-delegation","board":[["Trestle","grey"],["Damper","blue"],["Auger","blue"],["Barn","blue"]],"say":"What is Japan's national anthem?"}
+{"id":"v50-qd-427","kind":"non-board-question-delegation","board":[["Flange","grey"],["Choke","blue"],["Pallet","blue"],["Screen","grey"],["Header","grey"]],"say":"Who is the current president of Morocco?"}
+{"id":"v50-qd-428","kind":"non-board-question-delegation","board":[["Pallet","blue"],["Impeller","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-429","kind":"non-board-question-delegation","board":[["Blower","blue"],["Capstan","grey"],["Probe","blue"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-430","kind":"non-board-question-delegation","board":[["Bracket","blue"],["Chute","blue"],["Casing","grey"],["Sensor","blue"]],"say":"What is 36 plus 21?"}
+{"id":"v50-qd-431","kind":"non-board-question-delegation","board":[["Gantry","grey"],["Arbor","grey"],["Spillway","grey"],["Feeder","blue"],["Stator","blue"]],"say":"What is the capital of Poland?"}
+{"id":"v50-qd-432","kind":"non-board-question-delegation","board":[["Bulkhead","blue"],["Barn","grey"]],"say":"The compass is made of oak. What is the compass made of?"}
+{"id":"v50-qd-433","kind":"non-board-question-delegation","board":[["Boom","blue"],["Gasket","blue"],["Filter","blue"]],"say":"The statue is made of copper. Is the statue made of glass?"}
+{"id":"v50-qd-434","kind":"non-board-question-delegation","board":[["Bracket","blue"],["Annex","grey"],["Choke","grey"],["Bollard","blue"]],"say":"Is clock heavier than teapot?"}
+{"id":"v50-qd-435","kind":"non-board-question-delegation","board":[["Porthole","blue"],["Gantry","grey"],["Impeller","grey"],["Piston","grey"],["Screen","grey"]],"say":"Nora is taller than Bram. Who is taller?"}
+{"id":"v50-qd-436","kind":"non-board-question-delegation","board":[["Fuse","grey"],["Atrium","blue"]],"say":"Klara traveled to either Cork or Graz, and not to Cork. Did Klara travel to Graz?"}
+{"id":"v50-qd-437","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Casing","blue"],["Dial","grey"]],"say":"Hana starts in the attic. Hana walks to the cellar. Where is Hana now?"}
+{"id":"v50-qd-438","kind":"non-board-question-delegation","board":[["Terrace","grey"],["Sieve","grey"],["Annex","grey"],["Pallet","blue"]],"say":"What is the currency of Egypt?"}
+{"id":"v50-qd-439","kind":"non-board-question-delegation","board":[["Shed","blue"],["Sluice","blue"],["Spar","grey"],["Cradle","blue"],["Hopper","blue"]],"say":"Who is the current president of Egypt?"}
+{"id":"v50-qd-440","kind":"non-board-question-delegation","board":[["Impeller","grey"],["Trestle","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-441","kind":"non-board-question-delegation","board":[["Bulkhead","blue"],["Flange","blue"],["Gasket","grey"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-442","kind":"non-board-question-delegation","board":[["Latch","blue"],["Kennel","grey"],["Trolley","blue"],["Sump","blue"]],"say":"What is 35 plus 24?"}
+{"id":"v50-qd-443","kind":"non-board-question-delegation","board":[["Gasket","grey"],["Damper","blue"],["Trap","grey"],["Buoy","blue"],["Arbor","blue"]],"say":"What is the capital of Canada?"}
+{"id":"v50-qd-444","kind":"non-board-question-delegation","board":[["Trolley","grey"],["Boom","blue"]],"say":"The cabinet is made of cedar. What is the cabinet made of?"}
+{"id":"v50-qd-445","kind":"non-board-question-delegation","board":[["Auger","grey"],["Roller","grey"],["Hoist","grey"]],"say":"The clock is made of linen. Is the clock made of glass?"}
+{"id":"v50-qd-446","kind":"non-board-question-delegation","board":[["Annex","grey"],["Gallery","blue"],["Bin","blue"],["Aviary","blue"]],"say":"Is statue heavier than vase?"}
+{"id":"v50-qd-447","kind":"non-board-question-delegation","board":[["Cradle","grey"],["Terrace","grey"],["Rack","blue"],["Silo","blue"],["Gantry","grey"]],"say":"Tariq is taller than Milo. Who is taller?"}
+{"id":"v50-qd-448","kind":"non-board-question-delegation","board":[["Sensor","grey"],["Cistern","blue"]],"say":"Tariq traveled to either Turin or Ghent, and not to Turin. Did Tariq travel to Ghent?"}
+{"id":"v50-qd-449","kind":"non-board-question-delegation","board":[["Barn","grey"],["Buoy","grey"],["Pantry","grey"]],"say":"Ingrid starts in the porch. Ingrid walks to the shed. Where is Ingrid now?"}
+{"id":"v50-qd-450","kind":"non-board-question-delegation","board":[["Flange","grey"],["Dryer","blue"],["Cooler","grey"],["Courtyard","blue"]],"say":"What is Chile's national anthem?"}
+{"id":"v50-qd-451","kind":"non-board-question-delegation","board":[["Greenhouse","grey"],["Turbine","blue"],["Spool","grey"],["Bin","blue"],["Screen","blue"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-452","kind":"non-board-question-delegation","board":[["Probe","grey"],["Hatch","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-453","kind":"non-board-question-delegation","board":[["Mooring","grey"],["Nursery","grey"],["Nozzle","blue"]],"say":"Can whales fly?"}
+{"id":"v50-qd-454","kind":"non-board-question-delegation","board":[["Cooler","blue"],["Spillway","grey"],["Mixer","grey"],["Conduit","grey"]],"say":"What is 48 plus 18?"}
+{"id":"v50-qd-455","kind":"non-board-question-delegation","board":[["Hatch","blue"],["Chiller","grey"],["Riser","grey"],["Keel","blue"],["Cradle","grey"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-456","kind":"non-board-question-delegation","board":[["Trolley","blue"],["Riser","blue"]],"say":"The statue is made of brass. What is the statue made of?"}
+{"id":"v50-qd-457","kind":"non-board-question-delegation","board":[["Riser","blue"],["Fuse","grey"],["Hoist","blue"]],"say":"The bench is made of granite. Is the bench made of glass?"}
+{"id":"v50-qd-458","kind":"non-board-question-delegation","board":[["Impeller","grey"],["Sump","blue"],["Pallet","grey"],["Drain","blue"]],"say":"Is teapot heavier than chest?"}
+{"id":"v50-qd-459","kind":"non-board-question-delegation","board":[["Trestle","grey"],["Weir","grey"],["Stator","grey"],["Orchard","blue"],["Silo","grey"]],"say":"Sonia is taller than Klara. Who is taller?"}
+{"id":"v50-qd-460","kind":"non-board-question-delegation","board":[["Chime","blue"],["Baffle","grey"]],"say":"Pietro traveled to either Prague or Oslo, and not to Prague. Did Pietro travel to Oslo?"}
+{"id":"v50-qd-461","kind":"non-board-question-delegation","board":[["Sieve","blue"],["Probe","grey"],["Sluice","grey"]],"say":"Milo starts in the garage. Milo walks to the cellar. Where is Milo now?"}
+{"id":"v50-qd-462","kind":"non-board-question-delegation","board":[["Spool","grey"],["Loft","grey"],["Switch","blue"],["Auger","grey"]],"say":"What currency does Chile use?"}
+{"id":"v50-qd-463","kind":"non-board-question-delegation","board":[["Arbor","blue"],["Loft","blue"],["Roller","grey"],["Mast","blue"],["Courtyard","blue"]],"say":"Who is the current president of Vietnam?"}
+{"id":"v50-qd-464","kind":"non-board-question-delegation","board":[["Mixer","grey"],["Casing","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-465","kind":"non-board-question-delegation","board":[["Mast","blue"],["Drain","grey"],["Belt","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-466","kind":"non-board-question-delegation","board":[["Hull","blue"],["Loader","grey"],["Winch","blue"],["Anchor","blue"]],"say":"What is 27 plus 15?"}
+{"id":"v50-qd-467","kind":"non-board-question-delegation","board":[["Agitator","blue"],["Flange","blue"],["Riser","grey"],["Cistern","grey"],["Trestle","grey"]],"say":"What is the capital of Canada?"}
+{"id":"v50-qd-468","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Probe","grey"]],"say":"The chest is made of porcelain. What is the chest made of?"}
+{"id":"v50-qd-469","kind":"non-board-question-delegation","board":[["Anchor","grey"],["Alcove","blue"],["Sieve","blue"]],"say":"The lantern is made of iron. Is the lantern made of glass?"}
+{"id":"v50-qd-470","kind":"non-board-question-delegation","board":[["Beacon","blue"],["Sluice","blue"],["Mixer","grey"],["Sheave","grey"]],"say":"Is cabinet heavier than chalice?"}
+{"id":"v50-qd-471","kind":"non-board-question-delegation","board":[["Keel","grey"],["Damper","grey"],["Crusher","blue"],["Rudder","grey"],["Chute","grey"]],"say":"Ingrid is taller than Tariq. Who is taller?"}
+{"id":"v50-qd-472","kind":"non-board-question-delegation","board":[["Sump","grey"],["Belt","blue"]],"say":"Jonas traveled to either Turin or Porto, and not to Turin. Did Jonas travel to Porto?"}
+{"id":"v50-qd-473","kind":"non-board-question-delegation","board":[["Depot","blue"],["Cradle","blue"],["Bin","blue"]],"say":"Nora starts in the shed. Nora walks to the study. Where is Nora now?"}
+{"id":"v50-qd-474","kind":"non-board-question-delegation","board":[["Hull","grey"],["Dryer","blue"],["Kennel","grey"],["Spar","blue"]],"say":"What is the currency of Canada?"}
+{"id":"v50-qd-475","kind":"non-board-question-delegation","board":[["Gallery","blue"],["Orchard","grey"],["Pantry","grey"],["Hatch","grey"],["Nursery","grey"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-476","kind":"non-board-question-delegation","board":[["Winch","blue"],["Gasket","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-477","kind":"non-board-question-delegation","board":[["Hatch","blue"],["Winch","grey"],["Jetty","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-478","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Nozzle","blue"],["Boiler","grey"],["Sieve","blue"]],"say":"What is 58 plus 17?"}
+{"id":"v50-qd-479","kind":"non-board-question-delegation","board":[["Keel","blue"],["Dryer","grey"],["Flange","blue"],["Chime","blue"],["Dial","grey"]],"say":"What is the capital of Vietnam?"}
+{"id":"v50-qd-480","kind":"non-board-question-delegation","board":[["Nozzle","grey"],["Greenhouse","grey"]],"say":"The chalice is made of linen. What is the chalice made of?"}
+{"id":"v50-qd-481","kind":"non-board-question-delegation","board":[["Shed","grey"],["Turbine","blue"],["Anchor","grey"]],"say":"The chalice is made of iron. Is the chalice made of glass?"}
+{"id":"v50-qd-482","kind":"non-board-question-delegation","board":[["Turbine","grey"],["Anchor","grey"],["Relay","grey"],["Winch","grey"]],"say":"Is vase heavier than chest?"}
+{"id":"v50-qd-483","kind":"non-board-question-delegation","board":[["Anchor","grey"],["Bulkhead","grey"],["Loft","grey"],["Turbine","grey"],["Bin","grey"]],"say":"Klara is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-484","kind":"non-board-question-delegation","board":[["Dryer","grey"],["Bin","grey"]],"say":"Ingrid traveled to either Graz or Basel, and not to Graz. Did Ingrid travel to Basel?"}
+{"id":"v50-qd-485","kind":"non-board-question-delegation","board":[["Orchard","grey"],["Rudder","grey"],["Mixer","blue"]],"say":"Pietro starts in the porch. Pietro walks to the hall. Where is Pietro now?"}
+{"id":"v50-qd-486","kind":"non-board-question-delegation","board":[["Header","blue"],["Gasket","blue"],["Switch","blue"],["Greenhouse","blue"]],"say":"What is the currency of Sweden?"}
+{"id":"v50-qd-487","kind":"non-board-question-delegation","board":[["Porch","blue"],["Casing","blue"],["Riser","blue"],["Gantry","grey"],["Annex","blue"]],"say":"Who is the current president of Poland?"}
+{"id":"v50-qd-488","kind":"non-board-question-delegation","board":[["Pallet","grey"],["Trestle","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-489","kind":"non-board-question-delegation","board":[["Filter","blue"],["Shredder","blue"],["Nursery","blue"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-490","kind":"non-board-question-delegation","board":[["Dryer","grey"],["Hatch","blue"],["Bin","blue"],["Shredder","blue"]],"say":"What is 56 plus 19?"}
+{"id":"v50-qd-491","kind":"non-board-question-delegation","board":[["Shed","blue"],["Landing","blue"],["Trestle","grey"],["Diode","blue"],["Gantry","blue"]],"say":"What is the capital of Vietnam?"}
+{"id":"v50-qd-492","kind":"non-board-question-delegation","board":[["Heater","blue"],["Riser","grey"]],"say":"The statue is made of granite. What is the statue made of?"}
+{"id":"v50-qd-493","kind":"non-board-question-delegation","board":[["Terrace","blue"],["Spool","blue"],["Dryer","blue"]],"say":"The lantern is made of iron. Is the lantern made of glass?"}
+{"id":"v50-qd-494","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Hoist","grey"],["Pallet","grey"],["Winch","blue"]],"say":"Is cabinet heavier than bench?"}
+{"id":"v50-qd-495","kind":"non-board-question-delegation","board":[["Landing","blue"],["Spool","blue"],["Kennel","blue"],["Cutter","grey"],["Impeller","grey"]],"say":"Nora is taller than Milo. Who is taller?"}
+{"id":"v50-qd-496","kind":"non-board-question-delegation","board":[["Impeller","grey"],["Hull","grey"]],"say":"Milo traveled to either Cork or Prague, and not to Cork. Did Milo travel to Prague?"}
+{"id":"v50-qd-497","kind":"non-board-question-delegation","board":[["Spillway","blue"],["Trestle","blue"],["Impeller","grey"]],"say":"Tariq starts in the hall. Tariq walks to the garage. Where is Tariq now?"}
+{"id":"v50-qd-498","kind":"non-board-question-delegation","board":[["Conduit","grey"],["Gasket","blue"],["Roller","blue"],["Kennel","grey"]],"say":"What is Poland's national anthem?"}
+{"id":"v50-qd-499","kind":"non-board-question-delegation","board":[["Riser","blue"],["Arbor","blue"],["Roller","grey"],["Piston","blue"],["Shredder","blue"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-500","kind":"non-board-question-delegation","board":[["Rotor","blue"],["Boiler","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-501","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Chute","blue"],["Baffle","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-502","kind":"non-board-question-delegation","board":[["Pantry","blue"],["Cooler","grey"],["Bin","grey"],["Pallet","blue"]],"say":"What is 17 plus 8?"}
+{"id":"v50-qd-503","kind":"non-board-question-delegation","board":[["Belt","blue"],["Silo","grey"],["Spool","grey"],["Barn","grey"],["Bulkhead","grey"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-504","kind":"non-board-question-delegation","board":[["Pallet","grey"],["Greenhouse","blue"]],"say":"The cabinet is made of clay. What is the cabinet made of?"}
+{"id":"v50-qd-505","kind":"non-board-question-delegation","board":[["Sump","blue"],["Conduit","blue"],["Header","grey"]],"say":"The statue is made of linen. Is the statue made of glass?"}
+{"id":"v50-qd-506","kind":"non-board-question-delegation","board":[["Crusher","blue"],["Shredder","blue"],["Trestle","blue"],["Damper","blue"]],"say":"Is clock heavier than teapot?"}
+{"id":"v50-qd-507","kind":"non-board-question-delegation","board":[["Pantry","blue"],["Beacon","blue"],["Silo","grey"],["Stator","blue"],["Flange","grey"]],"say":"Pietro is taller than Bram. Who is taller?"}
+{"id":"v50-qd-508","kind":"non-board-question-delegation","board":[["Mast","grey"],["Sieve","grey"]],"say":"Bram traveled to either Bern or Lyon, and not to Bern. Did Bram travel to Lyon?"}
+{"id":"v50-qd-509","kind":"non-board-question-delegation","board":[["Mill","grey"],["Trestle","grey"],["Screen","blue"]],"say":"Nora starts in the porch. Nora walks to the garage. Where is Nora now?"}
+{"id":"v50-qd-510","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Conduit","blue"],["Sheave","blue"],["Fuse","blue"]],"say":"What currency does Poland use?"}
+{"id":"v50-qd-511","kind":"non-board-question-delegation","board":[["Dial","blue"],["Auger","grey"],["Bracket","grey"],["Bulkhead","blue"],["Porthole","grey"]],"say":"Who is the current president of Sweden?"}
+{"id":"v50-qd-512","kind":"non-board-question-delegation","board":[["Meter","grey"],["Terrace","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-513","kind":"non-board-question-delegation","board":[["Agitator","grey"],["Bracket","blue"],["Trolley","blue"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-514","kind":"non-board-question-delegation","board":[["Kennel","blue"],["Hull","grey"],["Coil","blue"],["Agitator","grey"]],"say":"What is 42 plus 28?"}
+{"id":"v50-qd-515","kind":"non-board-question-delegation","board":[["Roller","grey"],["Diode","grey"],["Trolley","blue"],["Sluice","blue"],["Damper","blue"]],"say":"What is the capital of Chile?"}
+{"id":"v50-qd-516","kind":"non-board-question-delegation","board":[["Drain","blue"],["Gallery","grey"]],"say":"The lantern is made of cedar. What is the lantern made of?"}
+{"id":"v50-qd-517","kind":"non-board-question-delegation","board":[["Meter","blue"],["Probe","grey"],["Pantry","blue"]],"say":"The bench is made of brass. Is the bench made of glass?"}
+{"id":"v50-qd-518","kind":"non-board-question-delegation","board":[["Pallet","blue"],["Capstan","blue"],["Rotor","grey"],["Loader","grey"]],"say":"Is statue heavier than clock?"}
+{"id":"v50-qd-519","kind":"non-board-question-delegation","board":[["Roller","grey"],["Probe","grey"],["Greenhouse","grey"],["Cellar","grey"],["Impeller","grey"]],"say":"Klara is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-520","kind":"non-board-question-delegation","board":[["Heater","blue"],["Boiler","grey"]],"say":"Bram traveled to either Graz or Lisbon, and not to Graz. Did Bram travel to Lisbon?"}
+{"id":"v50-qd-521","kind":"non-board-question-delegation","board":[["Pantry","grey"],["Bin","blue"],["Trestle","grey"]],"say":"Bram starts in the attic. Bram walks to the porch. Where is Bram now?"}
+{"id":"v50-qd-522","kind":"non-board-question-delegation","board":[["Dial","blue"],["Spool","grey"],["Rotor","blue"],["Sheave","blue"]],"say":"What currency does Denmark use?"}
+{"id":"v50-qd-523","kind":"non-board-question-delegation","board":[["Sheave","grey"],["Keel","blue"],["Heater","blue"],["Pantry","blue"],["Alcove","grey"]],"say":"Who is the current president of Brazil?"}
+{"id":"v50-qd-524","kind":"non-board-question-delegation","board":[["Sump","grey"],["Gasket","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-525","kind":"non-board-question-delegation","board":[["Bulkhead","grey"],["Diode","grey"],["Dial","blue"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-526","kind":"non-board-question-delegation","board":[["Chute","blue"],["Pallet","grey"],["Spar","grey"],["Bin","blue"]],"say":"What is 51 plus 15?"}
+{"id":"v50-qd-527","kind":"non-board-question-delegation","board":[["Terrace","blue"],["Drain","blue"],["Latch","blue"],["Press","blue"],["Gantry","blue"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-528","kind":"non-board-question-delegation","board":[["Hull","grey"],["Shredder","blue"]],"say":"The clock is made of oak. What is the clock made of?"}
+{"id":"v50-qd-529","kind":"non-board-question-delegation","board":[["Trolley","grey"],["Chute","grey"],["Coil","blue"]],"say":"The chest is made of linen. Is the chest made of glass?"}
+{"id":"v50-qd-530","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Baffle","grey"],["Cradle","grey"],["Flange","blue"]],"say":"Is compass heavier than bench?"}
+{"id":"v50-qd-531","kind":"non-board-question-delegation","board":[["Beacon","blue"],["Feeder","blue"],["Blower","blue"],["Choke","grey"],["Mixer","grey"]],"say":"Tariq is taller than Hana. Who is taller?"}
+{"id":"v50-qd-532","kind":"non-board-question-delegation","board":[["Winch","blue"],["Shed","blue"]],"say":"Ingrid traveled to either Graz or Ghent, and not to Graz. Did Ingrid travel to Ghent?"}
+{"id":"v50-qd-533","kind":"non-board-question-delegation","board":[["Mixer","grey"],["Silo","grey"],["Cooler","blue"]],"say":"Hana starts in the attic. Hana walks to the porch. Where is Hana now?"}
+{"id":"v50-qd-534","kind":"non-board-question-delegation","board":[["Blower","grey"],["Barn","grey"],["Trolley","grey"],["Bin","blue"]],"say":"What is Denmark's national anthem?"}
+{"id":"v50-qd-535","kind":"non-board-question-delegation","board":[["Fuse","grey"],["Pulley","grey"],["Sensor","blue"],["Courtyard","grey"],["Cutter","blue"]],"say":"Who is the current president of Vietnam?"}
+{"id":"v50-qd-536","kind":"non-board-question-delegation","board":[["Spool","blue"],["Culvert","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-537","kind":"non-board-question-delegation","board":[["Cutter","blue"],["Porch","grey"],["Shredder","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-538","kind":"non-board-question-delegation","board":[["Orchard","blue"],["Courtyard","grey"],["Mast","blue"],["Press","grey"]],"say":"What is 35 plus 33?"}
+{"id":"v50-qd-539","kind":"non-board-question-delegation","board":[["Bollard","grey"],["Piston","grey"],["Header","blue"],["Rudder","blue"],["Culvert","blue"]],"say":"What is the capital of Brazil?"}
+{"id":"v50-qd-540","kind":"non-board-question-delegation","board":[["Trestle","grey"],["Depot","grey"]],"say":"The cabinet is made of porcelain. What is the cabinet made of?"}
+{"id":"v50-qd-541","kind":"non-board-question-delegation","board":[["Spillway","blue"],["Cutter","blue"],["Nozzle","grey"]],"say":"The cabinet is made of linen. Is the cabinet made of glass?"}
+{"id":"v50-qd-542","kind":"non-board-question-delegation","board":[["Riser","grey"],["Crusher","grey"],["Landing","grey"],["Belt","blue"]],"say":"Is statue heavier than bench?"}
+{"id":"v50-qd-543","kind":"non-board-question-delegation","board":[["Crusher","blue"],["Greenhouse","grey"],["Barn","blue"],["Nozzle","grey"],["Drain","blue"]],"say":"Jonas is taller than Bram. Who is taller?"}
+{"id":"v50-qd-544","kind":"non-board-question-delegation","board":[["Chute","grey"],["Rotor","grey"]],"say":"Ingrid traveled to either Lyon or Cork, and not to Lyon. Did Ingrid travel to Cork?"}
+{"id":"v50-qd-545","kind":"non-board-question-delegation","board":[["Shed","grey"],["Latch","grey"],["Baffle","blue"]],"say":"Jonas starts in the porch. Jonas walks to the hall. Where is Jonas now?"}
+{"id":"v50-qd-546","kind":"non-board-question-delegation","board":[["Trough","blue"],["Sheave","blue"],["Bulkhead","grey"],["Beacon","grey"]],"say":"What is the currency of Brazil?"}
+{"id":"v50-qd-547","kind":"non-board-question-delegation","board":[["Culvert","grey"],["Jetty","blue"],["Sump","grey"],["Greenhouse","blue"],["Chime","grey"]],"say":"Who is the current president of Egypt?"}
+{"id":"v50-qd-548","kind":"non-board-question-delegation","board":[["Kennel","grey"],["Depot","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-549","kind":"non-board-question-delegation","board":[["Flange","blue"],["Bollard","blue"],["Relay","grey"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-550","kind":"non-board-question-delegation","board":[["Bracket","blue"],["Heater","grey"],["Culvert","blue"],["Shredder","blue"]],"say":"What is 31 plus 15?"}
+{"id":"v50-qd-551","kind":"non-board-question-delegation","board":[["Damper","grey"],["Spar","blue"],["Beacon","grey"],["Roller","blue"],["Arbor","grey"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-552","kind":"non-board-question-delegation","board":[["Orchard","blue"],["Casing","blue"]],"say":"The teapot is made of clay. What is the teapot made of?"}
+{"id":"v50-qd-553","kind":"non-board-question-delegation","board":[["Courtyard","blue"],["Trough","grey"],["Crusher","grey"]],"say":"The compass is made of copper. Is the compass made of glass?"}
+{"id":"v50-qd-554","kind":"non-board-question-delegation","board":[["Dial","blue"],["Cradle","grey"],["Cutter","grey"],["Spool","blue"]],"say":"Is cabinet heavier than chalice?"}
+{"id":"v50-qd-555","kind":"non-board-question-delegation","board":[["Capstan","blue"],["Spillway","blue"],["Weir","blue"],["Keel","grey"],["Fuse","blue"]],"say":"Pietro is taller than Tariq. Who is taller?"}
+{"id":"v50-qd-556","kind":"non-board-question-delegation","board":[["Stator","blue"],["Silo","grey"]],"say":"Hana traveled to either Ghent or Graz, and not to Ghent. Did Hana travel to Graz?"}
+{"id":"v50-qd-557","kind":"non-board-question-delegation","board":[["Baffle","grey"],["Nursery","blue"],["Bin","grey"]],"say":"Jonas starts in the cellar. Jonas walks to the shed. Where is Jonas now?"}
+{"id":"v50-qd-558","kind":"non-board-question-delegation","board":[["Depot","grey"],["Agitator","blue"],["Trough","grey"],["Switch","blue"]],"say":"What language do people speak in Denmark?"}
+{"id":"v50-qd-559","kind":"non-board-question-delegation","board":[["Trap","blue"],["Loader","blue"],["Crusher","grey"],["Keel","blue"],["Baffle","blue"]],"say":"Who is the current president of Denmark?"}
+{"id":"v50-qd-560","kind":"non-board-question-delegation","board":[["Spillway","grey"],["Blower","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-561","kind":"non-board-question-delegation","board":[["Aviary","blue"],["Blower","grey"],["Jetty","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-562","kind":"non-board-question-delegation","board":[["Porthole","blue"],["Damper","blue"],["Cutter","blue"],["Rudder","blue"]],"say":"What is 39 plus 19?"}
+{"id":"v50-qd-563","kind":"non-board-question-delegation","board":[["Damper","blue"],["Boom","blue"],["Socket","blue"],["Sensor","blue"],["Spillway","blue"]],"say":"What is the capital of Brazil?"}
+{"id":"v50-qd-564","kind":"non-board-question-delegation","board":[["Culvert","grey"],["Orchard","grey"]],"say":"The chest is made of iron. What is the chest made of?"}
+{"id":"v50-qd-565","kind":"non-board-question-delegation","board":[["Cradle","grey"],["Mixer","blue"],["Auger","grey"]],"say":"The bench is made of brass. Is the bench made of glass?"}
+{"id":"v50-qd-566","kind":"non-board-question-delegation","board":[["Porthole","blue"],["Chime","grey"],["Weir","grey"],["Spar","grey"]],"say":"Is lantern heavier than chest?"}
+{"id":"v50-qd-567","kind":"non-board-question-delegation","board":[["Loader","blue"],["Riser","grey"],["Fuse","grey"],["Header","blue"],["Shed","grey"]],"say":"Nora is taller than Milo. Who is taller?"}
+{"id":"v50-qd-568","kind":"non-board-question-delegation","board":[["Choke","grey"],["Coil","blue"]],"say":"Bram traveled to either Lyon or Prague, and not to Lyon. Did Bram travel to Prague?"}
+{"id":"v50-qd-569","kind":"non-board-question-delegation","board":[["Sluice","blue"],["Chute","blue"],["Beacon","grey"]],"say":"Klara starts in the shed. Klara walks to the pantry. Where is Klara now?"}
+{"id":"v50-qd-570","kind":"non-board-question-delegation","board":[["Turbine","grey"],["Diode","grey"],["Winch","grey"],["Pantry","grey"]],"say":"What currency does Canada use?"}
+{"id":"v50-qd-571","kind":"non-board-question-delegation","board":[["Capstan","grey"],["Relay","grey"],["Weir","grey"],["Damper","blue"],["Trestle","grey"]],"say":"Who is the current president of Canada?"}
+{"id":"v50-qd-572","kind":"non-board-question-delegation","board":[["Greenhouse","blue"],["Bin","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-573","kind":"non-board-question-delegation","board":[["Spool","blue"],["Blower","grey"],["Diode","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-574","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Pallet","grey"],["Belt","grey"],["Nursery","grey"]],"say":"What is 29 plus 30?"}
+{"id":"v50-qd-575","kind":"non-board-question-delegation","board":[["Chiller","blue"],["Atrium","blue"],["Belt","blue"],["Bracket","grey"],["Mixer","grey"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-576","kind":"non-board-question-delegation","board":[["Trap","blue"],["Heater","blue"]],"say":"The teapot is made of granite. What is the teapot made of?"}
+{"id":"v50-qd-577","kind":"non-board-question-delegation","board":[["Cutter","blue"],["Gasket","blue"],["Depot","blue"]],"say":"The vase is made of clay. Is the vase made of glass?"}
+{"id":"v50-qd-578","kind":"non-board-question-delegation","board":[["Socket","grey"],["Choke","blue"],["Boom","grey"],["Bollard","blue"]],"say":"Is teapot heavier than statue?"}
+{"id":"v50-qd-579","kind":"non-board-question-delegation","board":[["Terrace","grey"],["Courtyard","blue"],["Conduit","grey"],["Kennel","grey"],["Loader","blue"]],"say":"Nora is taller than Ingrid. Who is taller?"}
+{"id":"v50-qd-580","kind":"non-board-question-delegation","board":[["Trestle","blue"],["Hopper","grey"]],"say":"Bram traveled to either Oslo or Lyon, and not to Oslo. Did Bram travel to Lyon?"}
+{"id":"v50-qd-581","kind":"non-board-question-delegation","board":[["Fuse","blue"],["Pantry","grey"],["Gantry","blue"]],"say":"Klara starts in the study. Klara walks to the garage. Where is Klara now?"}
+{"id":"v50-qd-582","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Choke","grey"],["Hopper","blue"],["Loader","grey"]],"say":"What currency does Poland use?"}
+{"id":"v50-qd-583","kind":"non-board-question-delegation","board":[["Trap","blue"],["Latch","grey"],["Bulkhead","blue"],["Sluice","grey"],["Porch","grey"]],"say":"Who is the current president of Brazil?"}
+{"id":"v50-qd-584","kind":"non-board-question-delegation","board":[["Capstan","blue"],["Rack","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-585","kind":"non-board-question-delegation","board":[["Cistern","grey"],["Orchard","blue"],["Sensor","blue"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-586","kind":"non-board-question-delegation","board":[["Drain","blue"],["Shredder","grey"],["Weir","blue"],["Boom","blue"]],"say":"What is 30 plus 15?"}
+{"id":"v50-qd-587","kind":"non-board-question-delegation","board":[["Buoy","blue"],["Flange","grey"],["Cooler","grey"],["Dial","grey"],["Baffle","grey"]],"say":"What is the capital of Thailand?"}
+{"id":"v50-qd-588","kind":"non-board-question-delegation","board":[["Annex","grey"],["Barn","blue"]],"say":"The compass is made of steel. What is the compass made of?"}
+{"id":"v50-qd-589","kind":"non-board-question-delegation","board":[["Belt","blue"],["Gallery","blue"],["Blower","grey"]],"say":"The teapot is made of iron. Is the teapot made of glass?"}
+{"id":"v50-qd-590","kind":"non-board-question-delegation","board":[["Gasket","blue"],["Porch","blue"],["Kennel","grey"],["Drain","blue"]],"say":"Is teapot heavier than lantern?"}
+{"id":"v50-qd-591","kind":"non-board-question-delegation","board":[["Boiler","grey"],["Gasket","grey"],["Meter","blue"],["Porthole","grey"],["Rudder","grey"]],"say":"Ingrid is taller than Bram. Who is taller?"}
+{"id":"v50-qd-592","kind":"non-board-question-delegation","board":[["Hopper","grey"],["Gauge","grey"]],"say":"Sonia traveled to either Graz or Porto, and not to Graz. Did Sonia travel to Porto?"}
+{"id":"v50-qd-593","kind":"non-board-question-delegation","board":[["Winch","grey"],["Beacon","blue"],["Mill","blue"]],"say":"Bram starts in the hall. Bram walks to the shed. Where is Bram now?"}
+{"id":"v50-qd-594","kind":"non-board-question-delegation","board":[["Gauge","grey"],["Diode","grey"],["Nozzle","grey"],["Mixer","blue"]],"say":"What is the currency of Canada?"}
+{"id":"v50-qd-595","kind":"non-board-question-delegation","board":[["Cutter","grey"],["Capstan","grey"],["Jetty","grey"],["Conduit","blue"],["Dryer","blue"]],"say":"Who is the current president of Denmark?"}
+{"id":"v50-qd-596","kind":"non-board-question-delegation","board":[["Riser","blue"],["Auger","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-597","kind":"non-board-question-delegation","board":[["Gantry","blue"],["Porch","blue"],["Press","blue"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-598","kind":"non-board-question-delegation","board":[["Sheave","grey"],["Chiller","blue"],["Atrium","grey"],["Courtyard","grey"]],"say":"What is 53 plus 34?"}
+{"id":"v50-qd-599","kind":"non-board-question-delegation","board":[["Spool","blue"],["Shredder","blue"],["Bulkhead","grey"],["Choke","grey"],["Chiller","grey"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-600","kind":"non-board-question-delegation","board":[["Cistern","grey"],["Trough","blue"]],"say":"The teapot is made of cedar. What is the teapot made of?"}
+{"id":"v50-qd-601","kind":"non-board-question-delegation","board":[["Weir","grey"],["Sump","blue"],["Loft","grey"]],"say":"The compass is made of linen. Is the compass made of glass?"}
+{"id":"v50-qd-602","kind":"non-board-question-delegation","board":[["Landing","blue"],["Porch","grey"],["Cutter","grey"],["Baffle","blue"]],"say":"Is teapot heavier than lantern?"}
+{"id":"v50-qd-603","kind":"non-board-question-delegation","board":[["Turbine","grey"],["Hatch","blue"],["Shed","blue"],["Relay","blue"],["Cistern","blue"]],"say":"Tariq is taller than Milo. Who is taller?"}
+{"id":"v50-qd-604","kind":"non-board-question-delegation","board":[["Piston","blue"],["Hopper","blue"]],"say":"Bram traveled to either Lisbon or Porto, and not to Lisbon. Did Bram travel to Porto?"}
+{"id":"v50-qd-605","kind":"non-board-question-delegation","board":[["Chute","grey"],["Porthole","blue"],["Pallet","grey"]],"say":"Bram starts in the garage. Bram walks to the pantry. Where is Bram now?"}
+{"id":"v50-qd-606","kind":"non-board-question-delegation","board":[["Orchard","grey"],["Weir","grey"],["Sheave","blue"],["Landing","grey"]],"say":"What is Brazil's national anthem?"}
+{"id":"v50-qd-607","kind":"non-board-question-delegation","board":[["Gasket","blue"],["Hatch","blue"],["Cistern","grey"],["Pantry","grey"],["Shed","grey"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-608","kind":"non-board-question-delegation","board":[["Trough","blue"],["Silo","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-609","kind":"non-board-question-delegation","board":[["Mooring","grey"],["Socket","grey"],["Rack","blue"]],"say":"Can ostriches fly?"}
+{"id":"v50-qd-610","kind":"non-board-question-delegation","board":[["Rudder","grey"],["Screen","blue"],["Press","grey"],["Dryer","blue"]],"say":"What is 21 plus 17?"}
+{"id":"v50-qd-611","kind":"non-board-question-delegation","board":[["Conduit","blue"],["Casing","grey"],["Pantry","grey"],["Alcove","blue"],["Crusher","blue"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-612","kind":"non-board-question-delegation","board":[["Buoy","blue"],["Probe","blue"]],"say":"The lantern is made of brass. What is the lantern made of?"}
+{"id":"v50-qd-613","kind":"non-board-question-delegation","board":[["Pantry","grey"],["Filter","grey"],["Capstan","blue"]],"say":"The statue is made of porcelain. Is the statue made of glass?"}
+{"id":"v50-qd-614","kind":"non-board-question-delegation","board":[["Arbor","grey"],["Header","blue"],["Mast","blue"],["Bulkhead","grey"]],"say":"Is chest heavier than clock?"}
+{"id":"v50-qd-615","kind":"non-board-question-delegation","board":[["Mixer","grey"],["Spar","blue"],["Aviary","grey"],["Sieve","grey"],["Hopper","blue"]],"say":"Ingrid is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-616","kind":"non-board-question-delegation","board":[["Gantry","blue"],["Flange","grey"]],"say":"Sonia traveled to either Cork or Tallinn, and not to Cork. Did Sonia travel to Tallinn?"}
+{"id":"v50-qd-617","kind":"non-board-question-delegation","board":[["Jetty","grey"],["Turbine","grey"],["Loader","grey"]],"say":"Nora starts in the shed. Nora walks to the attic. Where is Nora now?"}
+{"id":"v50-qd-618","kind":"non-board-question-delegation","board":[["Capstan","grey"],["Sluice","blue"],["Winch","blue"],["Cooler","blue"]],"say":"What language do people speak in Poland?"}
+{"id":"v50-qd-619","kind":"non-board-question-delegation","board":[["Trestle","blue"],["Diode","blue"],["Switch","blue"],["Mill","blue"],["Drain","blue"]],"say":"Who is the current president of Poland?"}
+{"id":"v50-qd-620","kind":"non-board-question-delegation","board":[["Damper","blue"],["Shed","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-621","kind":"non-board-question-delegation","board":[["Alcove","blue"],["Riser","blue"],["Pulley","grey"]],"say":"Can ostriches fly?"}
+{"id":"v50-qd-622","kind":"non-board-question-delegation","board":[["Shed","blue"],["Baffle","blue"],["Atrium","grey"],["Spillway","blue"]],"say":"What is 37 plus 5?"}
+{"id":"v50-qd-623","kind":"non-board-question-delegation","board":[["Spillway","blue"],["Aviary","grey"],["Feeder","blue"],["Shredder","grey"],["Belt","grey"]],"say":"What is the capital of Morocco?"}
+{"id":"v50-qd-624","kind":"non-board-question-delegation","board":[["Keel","grey"],["Baffle","blue"]],"say":"The statue is made of oak. What is the statue made of?"}
+{"id":"v50-qd-625","kind":"non-board-question-delegation","board":[["Trap","blue"],["Agitator","grey"],["Riser","grey"]],"say":"The clock is made of oak. Is the clock made of glass?"}
+{"id":"v50-qd-626","kind":"non-board-question-delegation","board":[["Mooring","grey"],["Piston","grey"],["Jetty","blue"],["Chute","grey"]],"say":"Is chalice heavier than bench?"}
+{"id":"v50-qd-627","kind":"non-board-question-delegation","board":[["Sieve","blue"],["Spar","grey"],["Cooler","blue"],["Pallet","grey"],["Relay","blue"]],"say":"Bram is taller than Milo. Who is taller?"}
+{"id":"v50-qd-628","kind":"non-board-question-delegation","board":[["Belt","blue"],["Boom","grey"]],"say":"Ingrid traveled to either Turin or Basel, and not to Turin. Did Ingrid travel to Basel?"}
+{"id":"v50-qd-629","kind":"non-board-question-delegation","board":[["Capstan","grey"],["Courtyard","blue"],["Pallet","blue"]],"say":"Milo starts in the pantry. Milo walks to the garage. Where is Milo now?"}
+{"id":"v50-qd-630","kind":"non-board-question-delegation","board":[["Stator","blue"],["Aviary","blue"],["Spool","grey"],["Rotor","blue"]],"say":"What is Brazil's national anthem?"}
+{"id":"v50-qd-631","kind":"non-board-question-delegation","board":[["Probe","grey"],["Heater","blue"],["Pantry","grey"],["Header","grey"],["Baffle","grey"]],"say":"Who is the current president of Thailand?"}
+{"id":"v50-qd-632","kind":"non-board-question-delegation","board":[["Rudder","blue"],["Bracket","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-633","kind":"non-board-question-delegation","board":[["Crusher","blue"],["Courtyard","blue"],["Cistern","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-634","kind":"non-board-question-delegation","board":[["Flange","grey"],["Barn","grey"],["Gallery","blue"],["Mixer","blue"]],"say":"What is 33 plus 6?"}
+{"id":"v50-qd-635","kind":"non-board-question-delegation","board":[["Coil","blue"],["Terrace","blue"],["Sheave","grey"],["Jetty","blue"],["Roller","blue"]],"say":"What is the capital of Kenya?"}
+{"id":"v50-qd-636","kind":"non-board-question-delegation","board":[["Hull","blue"],["Agitator","blue"]],"say":"The cabinet is made of cedar. What is the cabinet made of?"}
+{"id":"v50-qd-637","kind":"non-board-question-delegation","board":[["Diode","grey"],["Jetty","grey"],["Dryer","grey"]],"say":"The chalice is made of clay. Is the chalice made of glass?"}
+{"id":"v50-qd-638","kind":"non-board-question-delegation","board":[["Loft","blue"],["Press","grey"],["Annex","blue"],["Coil","grey"]],"say":"Is compass heavier than cabinet?"}
+{"id":"v50-qd-639","kind":"non-board-question-delegation","board":[["Orchard","grey"],["Choke","blue"],["Probe","grey"],["Screen","grey"],["Buoy","grey"]],"say":"Jonas is taller than Bram. Who is taller?"}
+{"id":"v50-qd-640","kind":"non-board-question-delegation","board":[["Filter","blue"],["Nursery","grey"]],"say":"Sonia traveled to either Turin or Bern, and not to Turin. Did Sonia travel to Bern?"}
+{"id":"v50-qd-641","kind":"non-board-question-delegation","board":[["Hull","blue"],["Rotor","grey"],["Impeller","grey"]],"say":"Milo starts in the porch. Milo walks to the pantry. Where is Milo now?"}
+{"id":"v50-qd-642","kind":"non-board-question-delegation","board":[["Auger","blue"],["Cistern","grey"],["Rudder","grey"],["Jetty","blue"]],"say":"What is Thailand's national anthem?"}
+{"id":"v50-qd-643","kind":"non-board-question-delegation","board":[["Depot","grey"],["Pantry","blue"],["Spar","blue"],["Gantry","blue"],["Piston","blue"]],"say":"Who is the current president of Kenya?"}
+{"id":"v50-qd-644","kind":"non-board-question-delegation","board":[["Rack","grey"],["Riser","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-645","kind":"non-board-question-delegation","board":[["Loader","grey"],["Header","grey"],["Turbine","grey"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-646","kind":"non-board-question-delegation","board":[["Cooler","grey"],["Kennel","blue"],["Loader","grey"],["Latch","blue"]],"say":"What is 57 plus 14?"}
+{"id":"v50-qd-647","kind":"non-board-question-delegation","board":[["Atrium","grey"],["Loft","blue"],["Shredder","grey"],["Mooring","blue"],["Gasket","blue"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-648","kind":"non-board-question-delegation","board":[["Casing","grey"],["Chime","grey"]],"say":"The compass is made of granite. What is the compass made of?"}
+{"id":"v50-qd-649","kind":"non-board-question-delegation","board":[["Spar","grey"],["Trap","grey"],["Sheave","grey"]],"say":"The bench is made of iron. Is the bench made of glass?"}
+{"id":"v50-qd-650","kind":"non-board-question-delegation","board":[["Socket","grey"],["Gauge","grey"],["Barn","blue"],["Buoy","grey"]],"say":"Is chalice heavier than bench?"}
+{"id":"v50-qd-651","kind":"non-board-question-delegation","board":[["Pallet","blue"],["Porthole","grey"],["Blower","blue"],["Piston","grey"],["Bracket","blue"]],"say":"Tariq is taller than Klara. Who is taller?"}
+{"id":"v50-qd-652","kind":"non-board-question-delegation","board":[["Feeder","blue"],["Greenhouse","blue"]],"say":"Klara traveled to either Ghent or Tallinn, and not to Ghent. Did Klara travel to Tallinn?"}
+{"id":"v50-qd-653","kind":"non-board-question-delegation","board":[["Cutter","grey"],["Buoy","grey"],["Sump","blue"]],"say":"Hana starts in the attic. Hana walks to the hall. Where is Hana now?"}
+{"id":"v50-qd-654","kind":"non-board-question-delegation","board":[["Rudder","blue"],["Chute","blue"],["Turbine","grey"],["Pallet","blue"]],"say":"What language do people speak in Sweden?"}
+{"id":"v50-qd-655","kind":"non-board-question-delegation","board":[["Silo","grey"],["Latch","blue"],["Barn","blue"],["Baffle","blue"],["Probe","blue"]],"say":"Who is the current president of Japan?"}
+{"id":"v50-qd-656","kind":"non-board-question-delegation","board":[["Pulley","grey"],["Beacon","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-657","kind":"non-board-question-delegation","board":[["Probe","blue"],["Stator","grey"],["Bulkhead","blue"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-658","kind":"non-board-question-delegation","board":[["Conduit","blue"],["Cellar","grey"],["Dryer","blue"],["Crusher","blue"]],"say":"What is 45 plus 32?"}
+{"id":"v50-qd-659","kind":"non-board-question-delegation","board":[["Mixer","grey"],["Header","blue"],["Spar","blue"],["Pulley","grey"],["Weir","blue"]],"say":"What is the capital of Canada?"}
+{"id":"v50-qd-660","kind":"non-board-question-delegation","board":[["Anchor","grey"],["Spool","grey"]],"say":"The compass is made of copper. What is the compass made of?"}
+{"id":"v50-qd-661","kind":"non-board-question-delegation","board":[["Shed","grey"],["Weir","grey"],["Shredder","grey"]],"say":"The lantern is made of steel. Is the lantern made of glass?"}
+{"id":"v50-qd-662","kind":"non-board-question-delegation","board":[["Diode","grey"],["Cutter","blue"],["Mill","blue"],["Drain","grey"]],"say":"Is cabinet heavier than compass?"}
+{"id":"v50-qd-663","kind":"non-board-question-delegation","board":[["Press","blue"],["Screen","grey"],["Boom","blue"],["Cutter","blue"],["Gasket","grey"]],"say":"Ingrid is taller than Jonas. Who is taller?"}
+{"id":"v50-qd-664","kind":"non-board-question-delegation","board":[["Barn","blue"],["Porthole","grey"]],"say":"Jonas traveled to either Bern or Cork, and not to Bern. Did Jonas travel to Cork?"}
+{"id":"v50-qd-665","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Choke","grey"],["Boiler","grey"]],"say":"Sonia starts in the cellar. Sonia walks to the pantry. Where is Sonia now?"}
+{"id":"v50-qd-666","kind":"non-board-question-delegation","board":[["Crusher","grey"],["Bin","blue"],["Socket","blue"],["Meter","blue"]],"say":"What is Denmark's national anthem?"}
+{"id":"v50-qd-667","kind":"non-board-question-delegation","board":[["Bulkhead","grey"],["Spool","grey"],["Drain","blue"],["Orchard","grey"],["Baffle","blue"]],"say":"Who is the current president of Thailand?"}
+{"id":"v50-qd-668","kind":"non-board-question-delegation","board":[["Sluice","grey"],["Capstan","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-669","kind":"non-board-question-delegation","board":[["Alcove","grey"],["Damper","blue"],["Probe","blue"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-670","kind":"non-board-question-delegation","board":[["Porthole","grey"],["Silo","blue"],["Bulkhead","blue"],["Weir","grey"]],"say":"What is 56 plus 27?"}
+{"id":"v50-qd-671","kind":"non-board-question-delegation","board":[["Rudder","grey"],["Meter","grey"],["Depot","blue"],["Keel","blue"],["Sheave","grey"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-672","kind":"non-board-question-delegation","board":[["Cellar","grey"],["Gauge","blue"]],"say":"The lantern is made of clay. What is the lantern made of?"}
+{"id":"v50-qd-673","kind":"non-board-question-delegation","board":[["Keel","grey"],["Sensor","grey"],["Baffle","blue"]],"say":"The bench is made of oak. Is the bench made of glass?"}
+{"id":"v50-qd-674","kind":"non-board-question-delegation","board":[["Cellar","grey"],["Agitator","grey"],["Trough","blue"],["Annex","blue"]],"say":"Is chalice heavier than cabinet?"}
+{"id":"v50-qd-675","kind":"non-board-question-delegation","board":[["Gasket","blue"],["Boiler","grey"],["Riser","grey"],["Rack","blue"],["Fuse","blue"]],"say":"Sonia is taller than Milo. Who is taller?"}
+{"id":"v50-qd-676","kind":"non-board-question-delegation","board":[["Probe","grey"],["Roller","blue"]],"say":"Bram traveled to either Porto or Lyon, and not to Porto. Did Bram travel to Lyon?"}
+{"id":"v50-qd-677","kind":"non-board-question-delegation","board":[["Porch","blue"],["Relay","blue"],["Landing","grey"]],"say":"Nora starts in the garage. Nora walks to the shed. Where is Nora now?"}
+{"id":"v50-qd-678","kind":"non-board-question-delegation","board":[["Press","grey"],["Keel","grey"],["Blower","grey"],["Atrium","grey"]],"say":"What language do people speak in Canada?"}
+{"id":"v50-qd-679","kind":"non-board-question-delegation","board":[["Orchard","grey"],["Stator","grey"],["Impeller","grey"],["Gallery","blue"],["Porthole","blue"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-680","kind":"non-board-question-delegation","board":[["Bulkhead","grey"],["Annex","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-681","kind":"non-board-question-delegation","board":[["Arbor","grey"],["Barn","blue"],["Fuse","grey"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-682","kind":"non-board-question-delegation","board":[["Conduit","blue"],["Blower","grey"],["Coil","blue"],["Sheave","blue"]],"say":"What is 55 plus 7?"}
+{"id":"v50-qd-683","kind":"non-board-question-delegation","board":[["Probe","grey"],["Annex","grey"],["Fuse","grey"],["Header","grey"],["Mast","grey"]],"say":"What is the capital of Egypt?"}
+{"id":"v50-qd-684","kind":"non-board-question-delegation","board":[["Shed","grey"],["Pantry","blue"]],"say":"The lantern is made of linen. What is the lantern made of?"}
+{"id":"v50-qd-685","kind":"non-board-question-delegation","board":[["Rudder","blue"],["Turbine","grey"],["Boiler","blue"]],"say":"The clock is made of linen. Is the clock made of glass?"}
+{"id":"v50-qd-686","kind":"non-board-question-delegation","board":[["Auger","grey"],["Pallet","grey"],["Cellar","grey"],["Conduit","blue"]],"say":"Is chest heavier than teapot?"}
+{"id":"v50-qd-687","kind":"non-board-question-delegation","board":[["Depot","grey"],["Belt","blue"],["Beacon","blue"],["Trestle","grey"],["Roller","blue"]],"say":"Ingrid is taller than Bram. Who is taller?"}
+{"id":"v50-qd-688","kind":"non-board-question-delegation","board":[["Riser","blue"],["Beacon","blue"]],"say":"Sonia traveled to either Bern or Graz, and not to Bern. Did Sonia travel to Graz?"}
+{"id":"v50-qd-689","kind":"non-board-question-delegation","board":[["Annex","grey"],["Loft","grey"],["Atrium","blue"]],"say":"Hana starts in the pantry. Hana walks to the porch. Where is Hana now?"}
+{"id":"v50-qd-690","kind":"non-board-question-delegation","board":[["Spar","blue"],["Weir","grey"],["Bollard","blue"],["Arbor","grey"]],"say":"What currency does Sweden use?"}
+{"id":"v50-qd-691","kind":"non-board-question-delegation","board":[["Pantry","blue"],["Latch","grey"],["Gallery","grey"],["Casing","blue"],["Boiler","blue"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-692","kind":"non-board-question-delegation","board":[["Kennel","grey"],["Keel","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-693","kind":"non-board-question-delegation","board":[["Trap","grey"],["Diode","grey"],["Dial","blue"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-694","kind":"non-board-question-delegation","board":[["Sump","grey"],["Hatch","grey"],["Shredder","blue"],["Nozzle","blue"]],"say":"What is 58 plus 24?"}
+{"id":"v50-qd-695","kind":"non-board-question-delegation","board":[["Porthole","blue"],["Pulley","grey"],["Diode","blue"],["Rudder","grey"],["Bracket","blue"]],"say":"What is the capital of Vietnam?"}
+{"id":"v50-qd-696","kind":"non-board-question-delegation","board":[["Nozzle","blue"],["Hoist","grey"]],"say":"The vase is made of cedar. What is the vase made of?"}
+{"id":"v50-qd-697","kind":"non-board-question-delegation","board":[["Landing","blue"],["Chute","grey"],["Mill","grey"]],"say":"The vase is made of porcelain. Is the vase made of glass?"}
+{"id":"v50-qd-698","kind":"non-board-question-delegation","board":[["Orchard","blue"],["Belt","grey"],["Mill","grey"],["Capstan","blue"]],"say":"Is vase heavier than bench?"}
+{"id":"v50-qd-699","kind":"non-board-question-delegation","board":[["Screen","blue"],["Spillway","grey"],["Gantry","grey"],["Dryer","blue"],["Mill","grey"]],"say":"Klara is taller than Ingrid. Who is taller?"}
+{"id":"v50-qd-700","kind":"non-board-question-delegation","board":[["Crusher","blue"],["Sheave","grey"]],"say":"Sonia traveled to either Cork or Oslo, and not to Cork. Did Sonia travel to Oslo?"}
+{"id":"v50-qd-701","kind":"non-board-question-delegation","board":[["Flange","blue"],["Bulkhead","grey"],["Chime","blue"]],"say":"Sonia starts in the attic. Sonia walks to the study. Where is Sonia now?"}
+{"id":"v50-qd-702","kind":"non-board-question-delegation","board":[["Hoist","blue"],["Beacon","grey"],["Boom","blue"],["Jetty","blue"]],"say":"What is Japan's national anthem?"}
+{"id":"v50-qd-703","kind":"non-board-question-delegation","board":[["Chime","blue"],["Orchard","blue"],["Greenhouse","blue"],["Pallet","blue"],["Jetty","blue"]],"say":"Who is the current president of Canada?"}
+{"id":"v50-qd-704","kind":"non-board-question-delegation","board":[["Mill","grey"],["Belt","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-705","kind":"non-board-question-delegation","board":[["Spool","grey"],["Porthole","blue"],["Beacon","blue"]],"say":"Can whales fly?"}
+{"id":"v50-qd-706","kind":"non-board-question-delegation","board":[["Trough","grey"],["Meter","blue"],["Pallet","blue"],["Boom","grey"]],"say":"What is 44 plus 33?"}
+{"id":"v50-qd-707","kind":"non-board-question-delegation","board":[["Coil","grey"],["Boiler","grey"],["Diode","blue"],["Shed","grey"],["Cistern","grey"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-708","kind":"non-board-question-delegation","board":[["Gantry","grey"],["Cooler","grey"]],"say":"The clock is made of clay. What is the clock made of?"}
+{"id":"v50-qd-709","kind":"non-board-question-delegation","board":[["Mixer","grey"],["Trestle","blue"],["Porch","grey"]],"say":"The statue is made of copper. Is the statue made of glass?"}
+{"id":"v50-qd-710","kind":"non-board-question-delegation","board":[["Weir","grey"],["Beacon","blue"],["Gauge","grey"],["Bollard","grey"]],"say":"Is vase heavier than chalice?"}
+{"id":"v50-qd-711","kind":"non-board-question-delegation","board":[["Keel","blue"],["Greenhouse","grey"],["Choke","grey"],["Annex","grey"],["Bin","blue"]],"say":"Bram is taller than Klara. Who is taller?"}
+{"id":"v50-qd-712","kind":"non-board-question-delegation","board":[["Hopper","grey"],["Casing","blue"]],"say":"Bram traveled to either Cork or Porto, and not to Cork. Did Bram travel to Porto?"}
+{"id":"v50-qd-713","kind":"non-board-question-delegation","board":[["Gantry","blue"],["Turbine","grey"],["Auger","grey"]],"say":"Sonia starts in the study. Sonia walks to the garage. Where is Sonia now?"}
+{"id":"v50-qd-714","kind":"non-board-question-delegation","board":[["Heater","blue"],["Trap","grey"],["Bulkhead","blue"],["Socket","blue"]],"say":"What is Denmark's national anthem?"}
+{"id":"v50-qd-715","kind":"non-board-question-delegation","board":[["Rack","blue"],["Jetty","blue"],["Nursery","blue"],["Loader","blue"],["Crusher","grey"]],"say":"Who is the current president of Japan?"}
+{"id":"v50-qd-716","kind":"non-board-question-delegation","board":[["Greenhouse","blue"],["Mast","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-717","kind":"non-board-question-delegation","board":[["Feeder","grey"],["Nursery","blue"],["Sieve","grey"]],"say":"Can turtles fly?"}
+{"id":"v50-qd-718","kind":"non-board-question-delegation","board":[["Keel","blue"],["Atrium","grey"],["Heater","grey"],["Pantry","grey"]],"say":"What is 34 plus 7?"}
+{"id":"v50-qd-719","kind":"non-board-question-delegation","board":[["Sensor","grey"],["Shed","grey"],["Crusher","blue"],["Riser","grey"],["Silo","grey"]],"say":"What is the capital of Poland?"}
+{"id":"v50-qd-720","kind":"non-board-question-delegation","board":[["Sensor","grey"],["Buoy","grey"]],"say":"The compass is made of brass. What is the compass made of?"}
+{"id":"v50-qd-721","kind":"non-board-question-delegation","board":[["Casing","blue"],["Aviary","blue"],["Cutter","grey"]],"say":"The bench is made of copper. Is the bench made of glass?"}
+{"id":"v50-qd-722","kind":"non-board-question-delegation","board":[["Cooler","grey"],["Beacon","blue"],["Conduit","blue"],["Bollard","blue"]],"say":"Is compass heavier than chalice?"}
+{"id":"v50-qd-723","kind":"non-board-question-delegation","board":[["Gantry","blue"],["Latch","grey"],["Pulley","blue"],["Header","blue"],["Landing","blue"]],"say":"Sonia is taller than Klara. Who is taller?"}
+{"id":"v50-qd-724","kind":"non-board-question-delegation","board":[["Nozzle","blue"],["Spool","grey"]],"say":"Jonas traveled to either Ghent or Basel, and not to Ghent. Did Jonas travel to Basel?"}
+{"id":"v50-qd-725","kind":"non-board-question-delegation","board":[["Pantry","blue"],["Dryer","blue"],["Screen","blue"]],"say":"Tariq starts in the porch. Tariq walks to the study. Where is Tariq now?"}
+{"id":"v50-qd-726","kind":"non-board-question-delegation","board":[["Loader","blue"],["Boiler","grey"],["Coil","blue"],["Auger","blue"]],"say":"What is Chile's national anthem?"}
+{"id":"v50-qd-727","kind":"non-board-question-delegation","board":[["Chiller","grey"],["Barn","grey"],["Cooler","grey"],["Socket","blue"],["Trolley","blue"]],"say":"Who is the current president of Morocco?"}
+{"id":"v50-qd-728","kind":"non-board-question-delegation","board":[["Dial","grey"],["Mooring","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-729","kind":"non-board-question-delegation","board":[["Press","grey"],["Rack","blue"],["Cellar","grey"]],"say":"Can ostriches fly?"}
+{"id":"v50-qd-730","kind":"non-board-question-delegation","board":[["Dial","blue"],["Gauge","grey"],["Mooring","grey"],["Dryer","blue"]],"say":"What is 47 plus 27?"}
+{"id":"v50-qd-731","kind":"non-board-question-delegation","board":[["Dryer","grey"],["Sheave","grey"],["Weir","blue"],["Piston","blue"],["Damper","grey"]],"say":"What is the capital of Sweden?"}
+{"id":"v50-qd-732","kind":"non-board-question-delegation","board":[["Shredder","blue"],["Dial","grey"]],"say":"The chest is made of steel. What is the chest made of?"}
+{"id":"v50-qd-733","kind":"non-board-question-delegation","board":[["Belt","blue"],["Shed","blue"],["Weir","blue"]],"say":"The clock is made of cedar. Is the clock made of glass?"}
+{"id":"v50-qd-734","kind":"non-board-question-delegation","board":[["Courtyard","grey"],["Beacon","grey"],["Depot","grey"],["Riser","blue"]],"say":"Is vase heavier than compass?"}
+{"id":"v50-qd-735","kind":"non-board-question-delegation","board":[["Trolley","grey"],["Courtyard","blue"],["Aviary","grey"],["Sensor","grey"],["Trestle","grey"]],"say":"Nora is taller than Klara. Who is taller?"}
+{"id":"v50-qd-736","kind":"non-board-question-delegation","board":[["Rotor","blue"],["Gantry","blue"]],"say":"Klara traveled to either Ghent or Lisbon, and not to Ghent. Did Klara travel to Lisbon?"}
+{"id":"v50-qd-737","kind":"non-board-question-delegation","board":[["Shredder","grey"],["Diode","grey"],["Dial","grey"]],"say":"Tariq starts in the pantry. Tariq walks to the porch. Where is Tariq now?"}
+{"id":"v50-qd-738","kind":"non-board-question-delegation","board":[["Aviary","grey"],["Relay","grey"],["Jetty","blue"],["Heater","grey"]],"say":"What is Denmark's national anthem?"}
+{"id":"v50-qd-739","kind":"non-board-question-delegation","board":[["Trap","grey"],["Coil","blue"],["Sump","grey"],["Spillway","grey"],["Baffle","grey"]],"say":"Who is the current president of Morocco?"}
+{"id":"v50-qd-740","kind":"non-board-question-delegation","board":[["Hatch","grey"],["Dryer","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-741","kind":"non-board-question-delegation","board":[["Coil","grey"],["Agitator","blue"],["Baffle","blue"]],"say":"Can salmon fly?"}
+{"id":"v50-qd-742","kind":"non-board-question-delegation","board":[["Crusher","grey"],["Press","blue"],["Hopper","grey"],["Winch","grey"]],"say":"What is 18 plus 10?"}
+{"id":"v50-qd-743","kind":"non-board-question-delegation","board":[["Trolley","blue"],["Gasket","grey"],["Agitator","grey"],["Coil","grey"],["Arbor","grey"]],"say":"What is the capital of Brazil?"}
+{"id":"v50-qd-744","kind":"non-board-question-delegation","board":[["Dryer","grey"],["Pulley","grey"]],"say":"The statue is made of linen. What is the statue made of?"}
+{"id":"v50-qd-745","kind":"non-board-question-delegation","board":[["Mixer","grey"],["Courtyard","blue"],["Turbine","grey"]],"say":"The compass is made of iron. Is the compass made of glass?"}
+{"id":"v50-qd-746","kind":"non-board-question-delegation","board":[["Filter","grey"],["Loader","blue"],["Bulkhead","blue"],["Trough","grey"]],"say":"Is bench heavier than cabinet?"}
+{"id":"v50-qd-747","kind":"non-board-question-delegation","board":[["Casing","grey"],["Porthole","blue"],["Bulkhead","blue"],["Depot","blue"],["Anchor","blue"]],"say":"Ingrid is taller than Nora. Who is taller?"}
+{"id":"v50-qd-748","kind":"non-board-question-delegation","board":[["Greenhouse","blue"],["Kennel","blue"]],"say":"Jonas traveled to either Lyon or Bern, and not to Lyon. Did Jonas travel to Bern?"}
+{"id":"v50-qd-749","kind":"non-board-question-delegation","board":[["Trough","blue"],["Barn","grey"],["Shed","blue"]],"say":"Hana starts in the porch. Hana walks to the pantry. Where is Hana now?"}
+{"id":"v50-qd-750","kind":"non-board-question-delegation","board":[["Chime","grey"],["Flange","blue"],["Trap","blue"],["Sluice","grey"]],"say":"What is Kenya's national anthem?"}
+{"id":"v50-qd-751","kind":"non-board-question-delegation","board":[["Beacon","grey"],["Auger","blue"],["Shed","blue"],["Heater","blue"],["Mixer","blue"]],"say":"Who is the current president of Canada?"}
+{"id":"v50-qd-752","kind":"non-board-question-delegation","board":[["Casing","grey"],["Stator","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-753","kind":"non-board-question-delegation","board":[["Socket","blue"],["Fuse","grey"],["Depot","grey"]],"say":"Can penguins fly?"}
+{"id":"v50-qd-754","kind":"non-board-question-delegation","board":[["Shredder","grey"],["Alcove","blue"],["Rotor","grey"],["Piston","blue"]],"say":"What is 21 plus 28?"}
+{"id":"v50-qd-755","kind":"non-board-question-delegation","board":[["Hopper","blue"],["Belt","blue"],["Landing","grey"],["Spillway","grey"],["Rotor","blue"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-756","kind":"non-board-question-delegation","board":[["Hoist","blue"],["Hatch","blue"]],"say":"The lantern is made of copper. What is the lantern made of?"}
+{"id":"v50-qd-757","kind":"non-board-question-delegation","board":[["Cradle","grey"],["Roller","blue"],["Porch","grey"]],"say":"The statue is made of granite. Is the statue made of glass?"}
+{"id":"v50-qd-758","kind":"non-board-question-delegation","board":[["Baffle","blue"],["Sensor","blue"],["Choke","blue"],["Trolley","grey"]],"say":"Is chest heavier than cabinet?"}
+{"id":"v50-qd-759","kind":"non-board-question-delegation","board":[["Latch","grey"],["Crusher","grey"],["Cutter","blue"],["Alcove","blue"],["Nozzle","blue"]],"say":"Milo is taller than Nora. Who is taller?"}
+{"id":"v50-qd-760","kind":"non-board-question-delegation","board":[["Diode","blue"],["Arbor","grey"]],"say":"Bram traveled to either Basel or Lisbon, and not to Basel. Did Bram travel to Lisbon?"}
+{"id":"v50-qd-761","kind":"non-board-question-delegation","board":[["Blower","blue"],["Culvert","grey"],["Cutter","blue"]],"say":"Hana starts in the garage. Hana walks to the study. Where is Hana now?"}
+{"id":"v50-qd-762","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Piston","grey"],["Dial","blue"],["Courtyard","grey"]],"say":"What currency does Denmark use?"}
+{"id":"v50-qd-763","kind":"non-board-question-delegation","board":[["Gantry","blue"],["Chime","grey"],["Terrace","grey"],["Loader","blue"],["Piston","blue"]],"say":"Who is the current president of Chile?"}
+{"id":"v50-qd-764","kind":"non-board-question-delegation","board":[["Gantry","blue"],["Landing","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-765","kind":"non-board-question-delegation","board":[["Turbine","grey"],["Hatch","grey"],["Press","blue"]],"say":"Can ostriches fly?"}
+{"id":"v50-qd-766","kind":"non-board-question-delegation","board":[["Sheave","blue"],["Damper","grey"],["Loft","grey"],["Relay","grey"]],"say":"What is 61 plus 18?"}
+{"id":"v50-qd-767","kind":"non-board-question-delegation","board":[["Silo","blue"],["Mixer","blue"],["Terrace","grey"],["Sensor","grey"],["Flange","grey"]],"say":"What is the capital of Canada?"}
+{"id":"v50-qd-768","kind":"non-board-question-delegation","board":[["Spar","grey"],["Buoy","blue"]],"say":"The clock is made of linen. What is the clock made of?"}
+{"id":"v50-qd-769","kind":"non-board-question-delegation","board":[["Aviary","grey"],["Trap","blue"],["Cooler","grey"]],"say":"The cabinet is made of copper. Is the cabinet made of glass?"}
+{"id":"v50-qd-770","kind":"non-board-question-delegation","board":[["Rack","blue"],["Hatch","blue"],["Mixer","grey"],["Courtyard","blue"]],"say":"Is cabinet heavier than chest?"}
+{"id":"v50-qd-771","kind":"non-board-question-delegation","board":[["Orchard","grey"],["Crusher","blue"],["Bracket","blue"],["Mast","grey"],["Mooring","grey"]],"say":"Nora is taller than Tariq. Who is taller?"}
+{"id":"v50-qd-772","kind":"non-board-question-delegation","board":[["Cradle","blue"],["Bracket","blue"]],"say":"Milo traveled to either Basel or Ghent, and not to Basel. Did Milo travel to Ghent?"}
+{"id":"v50-qd-773","kind":"non-board-question-delegation","board":[["Barn","grey"],["Sensor","blue"],["Chiller","grey"]],"say":"Jonas starts in the hall. Jonas walks to the study. Where is Jonas now?"}
+{"id":"v50-qd-774","kind":"non-board-question-delegation","board":[["Porthole","blue"],["Annex","blue"],["Choke","blue"],["Shredder","grey"]],"say":"What is the currency of Egypt?"}
+{"id":"v50-qd-775","kind":"non-board-question-delegation","board":[["Trestle","grey"],["Rotor","blue"],["Boiler","blue"],["Casing","blue"],["Flange","blue"]],"say":"Who is the current president of Japan?"}
+{"id":"v50-qd-776","kind":"non-board-question-delegation","board":[["Jetty","blue"],["Gasket","blue"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-777","kind":"non-board-question-delegation","board":[["Jetty","blue"],["Roller","grey"],["Winch","blue"]],"say":"Can pigs fly?"}
+{"id":"v50-qd-778","kind":"non-board-question-delegation","board":[["Hopper","blue"],["Probe","grey"],["Jetty","grey"],["Courtyard","blue"]],"say":"What is 27 plus 11?"}
+{"id":"v50-qd-779","kind":"non-board-question-delegation","board":[["Choke","blue"],["Screen","blue"],["Piston","grey"],["Nozzle","grey"],["Bin","grey"]],"say":"What is the capital of Denmark?"}
+{"id":"v50-qd-780","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Feeder","grey"]],"say":"The bench is made of cedar. What is the bench made of?"}
+{"id":"v50-qd-781","kind":"non-board-question-delegation","board":[["Landing","grey"],["Pulley","grey"],["Stator","blue"]],"say":"The teapot is made of clay. Is the teapot made of glass?"}
+{"id":"v50-qd-782","kind":"non-board-question-delegation","board":[["Trestle","blue"],["Boiler","grey"],["Sump","blue"],["Spool","grey"]],"say":"Is cabinet heavier than clock?"}
+{"id":"v50-qd-783","kind":"non-board-question-delegation","board":[["Cutter","grey"],["Cistern","grey"],["Alcove","grey"],["Trap","grey"],["Sensor","blue"]],"say":"Tariq is taller than Sonia. Who is taller?"}
+{"id":"v50-qd-784","kind":"non-board-question-delegation","board":[["Atrium","blue"],["Chime","blue"]],"say":"Klara traveled to either Tallinn or Porto, and not to Tallinn. Did Klara travel to Porto?"}
+{"id":"v50-qd-785","kind":"non-board-question-delegation","board":[["Riser","blue"],["Trap","grey"],["Cutter","grey"]],"say":"Jonas starts in the attic. Jonas walks to the porch. Where is Jonas now?"}
+{"id":"v50-qd-786","kind":"non-board-question-delegation","board":[["Mill","blue"],["Chute","grey"],["Trestle","blue"],["Cutter","blue"]],"say":"What is the currency of Thailand?"}
+{"id":"v50-qd-787","kind":"non-board-question-delegation","board":[["Nursery","grey"],["Boiler","grey"],["Chiller","grey"],["Turbine","blue"],["Trestle","blue"]],"say":"Who is the current president of Denmark?"}
+{"id":"v50-qd-788","kind":"non-board-question-delegation","board":[["Bollard","grey"],["Coil","grey"]],"say":"Some teachers are singers. All singers are artists. Are some teachers artists?"}
+{"id":"v50-qd-789","kind":"non-board-question-delegation","board":[["Landing","blue"],["Loader","blue"],["Atrium","blue"]],"say":"Can whales fly?"}
+{"id":"v50-qd-790","kind":"non-board-question-delegation","board":[["Casing","blue"],["Mixer","blue"],["Relay","grey"],["Rudder","grey"]],"say":"What is 58 plus 10?"}
+{"id":"v50-qd-791","kind":"non-board-question-delegation","board":[["Arbor","blue"],["Alcove","blue"],["Mill","grey"],["Gantry","grey"],["Weir","grey"]],"say":"What is the capital of Chile?"}
+{"id":"v50-qd-792","kind":"non-board-question-delegation","board":[["Porthole","grey"],["Hopper","grey"]],"say":"The bench is made of clay. What is the bench made of?"}
+{"id":"v50-qd-793","kind":"non-board-question-delegation","board":[["Conduit","blue"],["Stator","grey"],["Bollard","grey"]],"say":"The clock is made of oak. Is the clock made of glass?"}
+{"id":"v50-qd-794","kind":"non-board-question-delegation","board":[["Hopper","blue"],["Porch","blue"],["Nursery","grey"],["Annex","grey"]],"say":"Is teapot heavier than clock?"}
+{"id":"v50-qd-795","kind":"non-board-question-delegation","board":[["Drain","blue"],["Switch","grey"],["Agitator","blue"],["Meter","grey"],["Keel","grey"]],"say":"Sonia is taller than Pietro. Who is taller?"}
+{"id":"v50-qd-796","kind":"non-board-question-delegation","board":[["Greenhouse","grey"],["Pallet","grey"]],"say":"Milo traveled to either Bern or Prague, and not to Bern. Did Milo travel to Prague?"}
+{"id":"v50-qd-797","kind":"non-board-question-delegation","board":[["Anchor","grey"],["Gasket","blue"],["Relay","grey"]],"say":"Milo starts in the study. Milo walks to the attic. Where is Milo now?"}
+{"id":"v50-qd-798","kind":"non-board-question-delegation","board":[["Alcove","grey"],["Rudder","blue"],["Porch","blue"],["Crusher","grey"]],"say":"What is Vietnam's national anthem?"}
+{"id":"v50-qd-799","kind":"non-board-question-delegation","board":[["Buoy","grey"],["Auger","blue"],["Pallet","grey"],["Spool","blue"],["Arbor","grey"]],"say":"Who is the current president of Brazil?"}

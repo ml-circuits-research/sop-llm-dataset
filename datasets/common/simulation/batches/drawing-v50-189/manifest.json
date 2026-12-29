@@ -1,0 +1,17 @@
+{
+  "batch": "drawing-v50-189",
+  "files": {
+    "authored/large-drawings-6to10.jsonl": {
+      "sha256": "2510f1bcffd179e80ea16d5a2e1c0ff43393dd08219e3ad1fa37d7ccb6c34121",
+      "rows": 1500
+    },
+    "authored/question-delegation.jsonl": {
+      "sha256": "0cbd4a7d7b9a61af3e45cb912fe17fa05b3aa24c62bb8facce8d9a1c780310b5",
+      "rows": 800
+    },
+    "authored/same-again-register.jsonl": {
+      "sha256": "4da766deaf02e4f6b219c373708b1879f439aadd7e04d290cda31827138a1609",
+      "rows": 2150
+    }
+  }
+}
