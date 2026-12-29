@@ -1,6 +1,6 @@
 # `step3-grounded-v51`
 
-100%-verified authored training batch (**15446** kept conversations out of `16800` generated, **1354** excluded to `rejected.jsonl`, seed `20261251`) for Step 3 compact `workingMemory` summary wires and `textVSA`.
+100%-verified authored training batch (**15542** kept conversations out of `16800` generated, **1258** excluded to `rejected.jsonl`, seed `20261251`) for Step 3 compact `workingMemory` summary wires and `textVSA`.
 Generated purely from clean vocabularies and templates — **zero** evaluation cases read, shown, or copied.
 
 ## Slices (100% Real-VM Executed & Board-Verified)
@@ -9,20 +9,20 @@ Generated purely from clean vocabularies and templates — **zero** evaluation c
 | --- | :---: | ---: | ---: | ---: | ---: | --- |
 | `authored/slice-a-public-sets.jsonl` | A | 2786 | 3200 | 414 | 762 | Ranked/filtered/projected public sets & plain-noun board filters → `draw-node`/`draw-find`/`draw-group`/`draw-bar`/`draw-arrow`, plus comparative edits |
 | `authored/slice-b-nothing-found.jsonl` | B | 527 | 1000 | 473 | 268 | Nothing-found honest refusals (verified `workingMemory.nothings`, board unchanged) |
-| `authored/slice-c-conversation-setup.jsonl` | C | 1837 | 2000 | 163 | 714 | Turn 1 declarative told-fact setup (STOP, 0 gender mismatches) vs Turn 2 `draw-discussion`/`draw-node` (50/50 city order, 100% multi-turn replayed) |
-| `authored/slice-d-delegation.jsonl` | D | 2379 | 2500 | 121 | 50 | Board negative-taxonomy (24 patterns), bio/KB, time/clock arithmetic, and quantitative comparisons → delegate / STOP |
+| `authored/slice-c-conversation-setup.jsonl` | C | 1841 | 2000 | 159 | 714 | Turn 1 declarative told-fact setup (STOP, 0 gender mismatches) vs Turn 2 `draw-discussion`/`draw-node` (50/50 city order, 100% multi-turn replayed) |
+| `authored/slice-d-delegation.jsonl` | D | 2329 | 2500 | 171 | 49 | Board negative-taxonomy (24 patterns), bio/KB, time/clock arithmetic, and quantitative comparisons → delegate / STOP |
 | `authored/slice-e-register-and-find.jsonl` | E | 2000 | 2000 | 0 | 120 | 2-turn `register.last.value` STOP contrasts (100% multi-turn VM replayed + preserved-object verified) + substring `find` disambiguation |
 | `authored/slice-f-topologies.jsonl` | F | 2469 | 2500 | 31 | 29 | Cycles, fan-out, fan-in, disjoint chains, unpunctuated lists, `Add X and Y` split, ordinals (100% per-part VM executed) |
-| `authored/slice-g-negation-remarks-rare-quoted.jsonl` | G | 3448 | 3600 | 152 | 256 | `instead of`, `apart from`, autodraw off; remarks; 5 balanced rare ops (24 patterns each); 2-node & 3-node named deletions; quoted use-mention |
+| `authored/slice-g-negation-remarks-rare-quoted.jsonl` | G | 3590 | 3600 | 10 | 262 | `instead of`, `apart from`, autodraw off; remarks; 5 balanced rare ops (24 patterns each); 2-node & 3-node named deletions; quoted use-mention |
 
-Total kept: **15446** verified conversations (**1354** excluded in `rejected.jsonl`).
+Total kept: **15542** verified conversations (**1258** excluded in `rejected.jsonl`).
 
 ## Review-10 Overhaul Verification (Opus §4 + Astra §3, §4)
 
 - **Opus §4.1 (50/50 longer-stay city order):** First city longer = **228**, second city longer = **228** (**50.0% / 50.0%**).
-- **Opus §4.2 (>= 20 patterns per kind + plain-noun filters + multi-node deletions):** Plain-noun board-filter conversations kept: **314**; 2-node & 3-node named deletions kept: **458** (plus **140** bare-conjunction rows in `rejected.jsonl` tagged `pendingRuntimeRemovalFix: true`, ready for automatic promotion once `wt-rev10-runtime`'s `removal.mjs` fix merges).
+- **Opus §4.2 (>= 20 patterns per kind + plain-noun filters + multi-node deletions):** Plain-noun board-filter conversations kept: **314**; 2-node & 3-node named deletions kept: **600** (`366` 2-node + `234` 3-node, including all promoted bare-conjunction single-verb multi-node deletion rows after `removal.mjs` merged; `0` `pendingRuntimeRemovalFix`).
 - **Opus §4.3 (Relative pronoun gender):** **0** gender mismatches across all rows.
-- **Astra §3 (100% real-VM execution + preserved-object verification + all-step `wireTarget`):** **15446/15446** kept rows (**100%**) verified with `wireTarget` on every step `0..calls.length-1` and STOP; **7043** rows verified for untouched preserved objects (e.g. `blue`/`teal` distractor nodes); **2456** multi-turn conversations replayed passing committed session state `t-1 -> t`.
+- **Astra §3 (100% real-VM execution + preserved-object verification + all-step `wireTarget`):** **15542/15542** kept rows (**100%**) verified with `wireTarget` on every step `0..calls.length-1` and STOP; **7185** rows verified for untouched preserved objects (e.g. `blue`/`teal` distractor nodes); **2456** multi-turn conversations replayed passing committed session state `t-1 -> t`.
 - **Astra §4 (`tool.draw-bar` measure reference & exact bar verification):** **0** rows with `amount = literal.the`; 100% of kept bar-chart rows verified for exact requested bar count, names, order, and numeric values.
 
 ## Pattern Counts by Kind (De-named Structural Patterns)
@@ -43,9 +43,9 @@ Total kept: **15446** verified conversations (**1354** excluded in `rejected.jso
 | `setup-vs-draw-discussion` | C | 500 | 408 |
 | `setup-duration-vs-draw-only` | C | 456 | 165 |
 | `setup-correction-vs-draw` | C | 500 | 102 |
-| `setup-single-turn-stop` | C | 381 | 39 |
+| `setup-single-turn-stop` | C | 385 | 39 |
 | `delegate-board-neg-taxonomy` | D | 479 | 23 |
-| `delegate-kb-bio` | D | 500 | 10 |
+| `delegate-kb-bio` | D | 450 | 9 |
 | `delegate-calc-time` | D | 500 | 8 |
 | `delegate-comparison-question` | D | 400 | 4 |
 | `delegate-board-question` | D | 500 | 5 |
@@ -67,13 +67,13 @@ Total kept: **15446** verified conversations (**1354** excluded in `rejected.jso
 | `remark-non-command` | G | 600 | 24 |
 | `rare-op-rename` | G | 120 | 24 |
 | `rare-op-scale` | G | 115 | 23 |
-| `multi-delete-2` | G | 258 | 18 |
+| `multi-delete-2` | G | 366 | 22 |
 | `quoted-mention-label` | G | 625 | 14 |
 | `rare-op-layout` | G | 120 | 24 |
 | `rare-op-arrow-reverse` | G | 120 | 24 |
 | `quoted-use-and-mention` | G | 270 | 6 |
 | `rare-op-style-shape` | G | 120 | 24 |
-| `multi-delete-3` | G | 200 | 12 |
+| `multi-delete-3` | G | 234 | 14 |
 
 ## Label & `workingMemory` Summary Integrity
 
@@ -83,7 +83,7 @@ Total kept: **15446** verified conversations (**1354** excluded in `rejected.jso
 - `public-compare-edit` with 2× `draw-node` + `draw-find` + `draw-set`: **320/320**
 - `board-filter-draw-group` with `draw-group`: **237/237**
 - Unreplaced `$` placeholders in kept rows: **0**
-- Slice G rare ops & multi-delete distribution: `{"rare-op-rename":120,"rare-op-scale":115,"multi-delete-2":258,"rare-op-layout":120,"rare-op-arrow-reverse":120,"rare-op-style-shape":120,"multi-delete-3":200}`
+- Slice G rare ops & multi-delete distribution: `{"rare-op-rename":120,"rare-op-scale":115,"multi-delete-2":366,"rare-op-layout":120,"rare-op-arrow-reverse":120,"rare-op-style-shape":120,"multi-delete-3":234}`
 - `buildWorkingMemory` + `summaryWires` checked on **8656** grounded rows across Slices A–D (with summary wires: **7976**, max **5**/row, raw name leaks: **0**).
 
 - **Generator:** `wireVM-webmeet/tools/simulation/starts162/gen-step3-v51.mjs`
