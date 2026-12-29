@@ -1,0 +1,31 @@
+{
+ "batch": "drawing-topology-v52",
+ "seed": 20261252,
+ "generator": "wireVM-webmeet/tools/simulation/starts162/gen-drawing-v52.mjs",
+ "files": {
+  "authored/slice1-topologies.jsonl": {
+   "sha256": "9c6683cbbdd53d51c7a4bbddabfe89dd61222728e2d44b4ac1c71f72ad22ae19",
+   "rows": 7500
+  },
+  "authored/slice2-rare-edits.jsonl": {
+   "sha256": "acea3c6184394bd3a2d7996ac889c69464aab2eae6e514f189f9aa29aa54aa5c",
+   "rows": 2500
+  },
+  "authored/slice3-spans-lists.jsonl": {
+   "sha256": "ea4f20045ac21c6aa3ad8154b5b2d09d98b2292777530a203d61b4754c99edea",
+   "rows": 2200
+  },
+  "authored/slice4-remarks-vs-requests.jsonl": {
+   "sha256": "c94bb81e2d026bc14fb35b72eddfdb699185de291273b084eafe8b7d840cd108",
+   "rows": 1600
+  },
+  "authored/slice5-anaphora-register.jsonl": {
+   "sha256": "bda1afd850492b7a612336e4dcb4e93fffb54ff52847762437f7556716ad5bbf",
+   "rows": 2600
+  },
+  "authored/slice6-negations-quoted.jsonl": {
+   "sha256": "a6c5430f9d7b8eca184ee31e7d1146d35ec915761276e45ac9bc8eede816cdeb",
+   "rows": 1600
+  }
+ }
+}
