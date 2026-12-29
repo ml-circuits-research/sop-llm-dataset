@@ -3,9 +3,12 @@
 Oracle-verified multi-turn reasoning, KB follow-on, identity/residence separation, object-property memory, story-overrides-KB, location-rule exceptions, temporal movement stories, existential syllogisms, `kb.other` / `kb.currency`, and unanswerable abstention training conversations for the separate `reasoning` policy (`models/textVSA/weights/reasoning.zip`, `smalltalk-v10` menu with explicit `arg.none`).
 
 - **Author / Generator:** `wireVM-webmeet/tools/reasoning/gen-v9-188.mjs` (deterministic PRNG seed `20261228`), verified against `wireVM-webmeet/models/textVSA/weights/commonsense.json.gz` (`51,284` triples + `153` CLDR 48 currencies, `381.9 KB`) and `solveReasonQuery`.
-- **Rows:** `14,270` conversations (`24,509` turns) in `authored/train.jsonl` (see `manifest.json`).
-- **Validation:** `bad_kb = 0` (every `tool.knowledge-find` + `tool.knowledge-get` tuple validated against `catalog.json`), hard quota and Review-#9 assertions (`0` interrogative `frame-set`, `0` Turn-0 double same-subject `rel.at_loc`, `100%` multi-known `>= 2` seeded fields on visitor lookups), zero 5-gram overlap against eligible `nlu-demo/benchmarks/webmeet/cases/` (strictly excluding `cases/context/independent/`). Verified with `wireVM-webmeet/tools/check-batch.py` against `nlu-demo/benchmarks/webmeet/cases` (`ok`, `0` leaks).
-- **Status:** Regenerated for `reason-s16` hygiene (`afc95bba` §2 B2–B3 / Review #9).
+- **Rows:** `14,253` conversations (`24,362` turns) in `authored/train.jsonl` (see `manifest.json`).
+- **Validation:** `bad_kb = 0` (every `tool.knowledge-find` + `tool.knowledge-get` tuple validated against `catalog.json`), hard quota, Review-#9, and Astra #10 §2 assertions (`0` Turn-0 `(say, known, drawn)` call-plan collisions, `0` interrogative `frame-set`, `0` Turn-0 double same-subject `rel.at_loc`, `100%` multi-known `>= 2` seeded fields on visitor lookups), zero 5-gram overlap against eligible `nlu-demo/benchmarks/webmeet/cases/` (strictly excluding independent evaluation sets). Verified with `wireVM-webmeet/tools/check-batch.py` against all `nlu-demo/benchmarks/webmeet/cases` suites (`ok`, `0` leaks).
+- **Status:** Regenerated for Review #10 (`reason-s16` Turn-0 collision elimination, Astra #10 §2).
+
+## Review #10 Turn-0 Collision Elimination (29 December 2026)
+- **Astra #10 §2 (`identity_and_kb_anaphora_refresh` & `kb_to_reason_followon`):** Unified Turn-0 factual entity introductions (`"Share facts about Bern."`, `"What is Slovakia?"`, `"Tell me about robins."`, etc.) to emit the complete `tool.knowledge-find` + `tool.knowledge-get` call plan matching `kb_single_turn_refresh` (`kb.country` for cities, `kb.capital` for countries, `kb.habitat` / `kb.eats` for animals; `dialog.mjs` sets `session.knowledgeFocus` on `find+get`), reducing Turn-0 `(say, known, drawn)` call-plan collisions from `21` to **`0`** (enforced by generator assertion).
 
 ## S16 Hygiene & Relation-Balance Updates (29 December 2026)
 - **`multiclause_and_person` (`720`):** Fixed `Math.floor(mcTries / 4) % 2` inside `kind === 0` (eliminating unreachable positive branches) and replaced `kind === 2` conflicting Turn-0 double `rel.at_loc` with `rel.made_of` + `rel.has_part`.
@@ -37,7 +40,7 @@ Oracle-verified multi-turn reasoning, KB follow-on, identity/residence separatio
 - `quant_existential_syllogism`: `240`
 - `category_e_property_memory`: `480` · `multiclause_and_person`: `720`
 - `story_entity_override_kb`: `360` · `location_rule_with_exception`: `300` · `unanswerable_no_quantities`: `240` · `non_motion_story_negative`: `180` · `modus_ponens`: `192`
-- `third_party_lookup`: `186` · `unasked_field_lookup`: `1,084` · `multi_known_lookup`: `300` · `A_visitor_memory`: `300` · `pet_unknown_contrast`: `600` · `hobby_known_contrast`: `300`
+- `third_party_lookup`: `189` · `unasked_field_lookup`: `1,064` · `multi_known_lookup`: `300` · `A_visitor_memory`: `300` · `pet_unknown_contrast`: `600` · `hobby_known_contrast`: `300`
 - `tag_question_check`: `400` (`200` TRUE / `200` FALSE) · `tag_question_syllogism`: `500` (`250` TRUE / `250` FALSE/unentailed)
 - `identity_and_kb_anaphora_refresh`: `600` · `cold_knowledge_refresh`: `240`
 - `origin_and_residence`: `400`

@@ -2,30 +2,37 @@
  "batch": "drawing-topology-v52",
  "seed": 20261252,
  "generator": "wireVM-webmeet/tools/simulation/starts162/gen-drawing-v52.mjs",
+ "generated": 19400,
+ "kept": 19255,
+ "pendingRuntimeRemovalFix": 145,
  "files": {
   "authored/slice1-topologies.jsonl": {
-   "sha256": "fd468f1f89a4c5cc55e5869c0c263b5488bf40cee8463ee5775c9852fd1e17ca",
+   "sha256": "b31595a4e3b9b358df7494b68aabc467daf3fca086cb2beaec77ed86df762e9e",
    "rows": 7500
   },
   "authored/slice2-rare-edits.jsonl": {
-   "sha256": "d92ade968d675903b07673f6555094dde9956a101ae93f352614c5d53f37b14c",
-   "rows": 2500
+   "sha256": "a9d25c8f981adc5988a9fde66247b1e1822e9935967383ec429d00aeb59e8823",
+   "rows": 2955
   },
   "authored/slice3-spans-lists.jsonl": {
-   "sha256": "7ff430d87e852abced313791e13da0c125a8564b98a1b3d0e48d7e0abe7a92fb",
+   "sha256": "453a330495e34b670050c5647b1dfd215967c1897c76ba38e7d6cdb416bbeb1a",
    "rows": 2200
   },
   "authored/slice4-remarks-vs-requests.jsonl": {
-   "sha256": "63149ef5b0f3116662a5ba1ecdece95dce80e9e573a09311807ebdc3c55c3a79",
+   "sha256": "5d178412e9df4eec4a32b650e033b1d12b5c409ea1795255c83a0b69762f738f",
    "rows": 1600
   },
   "authored/slice5-anaphora-register.jsonl": {
-   "sha256": "842e9ed65fa9e0206fd3101eedc2c782ce2ab70fac8be23f5b15da35fa0ca29d",
+   "sha256": "2b29930246aac14dc50a9e9d3f3633aec087181e803a66e893a85e311b500b0c",
    "rows": 3400
   },
   "authored/slice6-negations-quoted.jsonl": {
-   "sha256": "0459410de0e2ff613b6a8719d12eead3d76b44147595209ad039bf203832721d",
+   "sha256": "9ef4e969e96734c6b7e2443355eb70b8bd7b5f5c490475fcc9e99cc7d014b054",
    "rows": 1600
+  },
+  "rejected.jsonl": {
+   "sha256": "6e60bf2705814677f48cbb3e8ee54728dc633d3583601aedb99b13037d1fe2e7",
+   "rows": 145
   }
  }
 }

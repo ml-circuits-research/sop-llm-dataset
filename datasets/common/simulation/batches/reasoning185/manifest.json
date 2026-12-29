@@ -7,7 +7,7 @@
  "totalHoldout": 653,
  "files": {
   "authored/cold-knowledge.jsonl": {
-   "sha256": "16fc33c43126e5b8a47bdfcaea3a67a8b73c4ad093429d242568e77f4bff5a03",
+   "sha256": "a2f0aa60f4b6f50e951fb40858001aa58f70d4778f81cced96520608f9d53bcb",
    "rows": 974
   },
   "authored/dialogue-board-safety.jsonl": {
@@ -15,7 +15,7 @@
    "rows": 953
   },
   "authored/identity-and-anaphora.jsonl": {
-   "sha256": "db114b713d481b47603c7155f4d53963a9849fc5229d4e275c6ac53981cb8790",
+   "sha256": "7df210db05e37d6e230d35174328008c5a59f587ff1b712610b02a2494f8911b",
    "rows": 3896
   },
   "authored/slice2-solver-skills.jsonl": {
@@ -27,7 +27,7 @@
    "rows": 5200
   },
   "authored/v42-knowledge.jsonl": {
-   "sha256": "426510f02b087e6f53ace12e0ff7618867430f61dc21a0279b06356b5a2e28ef",
+   "sha256": "856e57c7959ffbf1f55ab3585706d4180fbac2f31a6536e46a72003d7e07b455",
    "rows": 11332
   },
   "fit/holdout-r185.jsonl": {
