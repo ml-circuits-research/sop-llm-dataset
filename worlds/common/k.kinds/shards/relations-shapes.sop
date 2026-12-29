@@ -4,10 +4,10 @@
 # script: tools/relations-core.mjs
 
 @k.kinds.relation.k.shapes.shape.kind k.kinds.relation type=k.shapes.shape key=kind subject=shape subject_sense=shape object=kind found=schema core.source="hand-core 1"
-@k.kinds.relation.k.shapes.shape.sides k.kinds.relation type=k.shapes.shape key=sides subject=shape subject_sense=shape object=number found=schema core.source="hand-core 1"
-@k.kinds.relation.k.shapes.shape.corners k.kinds.relation type=k.shapes.shape key=corners subject=shape subject_sense=shape object=number found=schema core.source="hand-core 1"
-@k.kinds.relation.k.shapes.shape.faces k.kinds.relation type=k.shapes.shape key=faces subject=shape subject_sense=shape object=number found=schema core.source="hand-core 1"
-@k.kinds.relation.k.shapes.shape.edges k.kinds.relation type=k.shapes.shape key=edges subject=shape subject_sense=shape object=number found=schema core.source="hand-core 1"
+@k.kinds.relation.k.shapes.shape.sides k.kinds.relation type=k.shapes.shape key=sides subject=shape subject_sense=shape object=number scale=amount found=schema core.source="hand-core 1"
+@k.kinds.relation.k.shapes.shape.corners k.kinds.relation type=k.shapes.shape key=corners subject=shape subject_sense=shape object=number scale=amount found=schema core.source="hand-core 1"
+@k.kinds.relation.k.shapes.shape.faces k.kinds.relation type=k.shapes.shape key=faces subject=shape subject_sense=shape object=number scale=amount found=schema core.source="hand-core 1"
+@k.kinds.relation.k.shapes.shape.edges k.kinds.relation type=k.shapes.shape key=edges subject=shape subject_sense=shape object=number scale=amount found=schema core.source="hand-core 1"
 @k.kinds.relation.k.shapes.shape.face k.kinds.relation type=k.shapes.shape key=face subject=shape subject_sense=shape object=value object_type=k.shapes.shape object_sense=shape found=declared object_by=name core.source="hand-core 1"
 @k.kinds.relation.k.shapes.shape.round k.kinds.relation type=k.shapes.shape key=round subject=shape subject_sense=shape object=boolean found=schema core.source="hand-core 1"
 @k.kinds.relation.k.shapes.shape.equal_sides k.kinds.relation type=k.shapes.shape key=equal_sides subject=shape subject_sense=shape object=boolean found=schema core.source="hand-core 1"

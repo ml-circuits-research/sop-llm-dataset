@@ -98,7 +98,7 @@
 @k.geo.derived.capital_of.Jamestown.Saint_Helena k.geo.city name=Jamestown country="Saint Helena" capital_of="Saint Helena" derived=true core.source="rule k.geo.capital_of"
 @k.geo.derived.capital_of.Jerusalem.Israel k.geo.city name=Jerusalem country=Israel capital_of=Israel derived=true core.source="rule k.geo.capital_of"
 @k.geo.derived.capital_of.Juba.South_Sudan k.geo.city name=Juba country="South Sudan" capital_of="South Sudan" derived=true core.source="rule k.geo.capital_of"
-@k.geo.derived.capital_of.K_benhavn.Denmark k.geo.city name=København country=Denmark capital_of=Denmark derived=true core.source="rule k.geo.capital_of"
+@k.geo.derived.capital_of.K_benhavn.Denmark k.geo.city name=Copenhagen country=Denmark capital_of=Denmark derived=true core.source="rule k.geo.capital_of"
 @k.geo.derived.capital_of.Kabul.Afghanistan k.geo.city name=Kabul country=Afghanistan capital_of=Afghanistan derived=true core.source="rule k.geo.capital_of"
 @k.geo.derived.capital_of.Kampala.Uganda k.geo.city name=Kampala country=Uganda capital_of=Uganda derived=true core.source="rule k.geo.capital_of"
 @k.geo.derived.capital_of.Kathmandu.Nepal k.geo.city name=Kathmandu country=Nepal capital_of=Nepal derived=true core.source="rule k.geo.capital_of"

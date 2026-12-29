@@ -4,7 +4,7 @@
 # script: tools/relations-core.mjs
 
 @k.kinds.relation.k.animals.animal.class k.kinds.relation type=k.animals.animal key=class subject=animal subject_sense=animal object=kind object_type=k.animals.class found=declared object_by=name core.source="hand-core 1"
-@k.kinds.relation.k.animals.animal.legs k.kinds.relation type=k.animals.animal key=legs subject=animal subject_sense=animal object=number found=schema core.source="hand-core 1"
+@k.kinds.relation.k.animals.animal.legs k.kinds.relation type=k.animals.animal key=legs subject=animal subject_sense=animal object=number scale=amount found=schema core.source="hand-core 1"
 @k.kinds.relation.k.animals.animal.covering k.kinds.relation type=k.animals.animal key=covering subject=animal subject_sense=animal object=value found=schema core.source="hand-core 1"
 @k.kinds.relation.k.animals.animal.sound k.kinds.relation type=k.animals.animal key=sound subject=animal subject_sense=animal object=word object_type=k.words.sense found=declared object_by=word core.source="hand-core 1"
 @k.kinds.relation.k.animals.animal.habitat k.kinds.relation type=k.animals.animal key=habitat subject=animal subject_sense=animal object=place object_type=k.commonsense.lives found=declared object_by=in core.source="hand-core 1"
@@ -17,6 +17,6 @@
 @k.kinds.relation.k.animals.animal.thing k.kinds.relation type=k.animals.animal key=thing subject=animal subject_sense=animal object=thing object_type=k.objects.object found=declared object_by=name core.source="hand-core 1"
 @k.kinds.relation.k.animals.animal.group k.kinds.relation type=k.animals.animal key=group subject=animal subject_sense=animal object=word object_type=k.words.sense found=value core.source="hand-core 1"
 @k.kinds.relation.k.animals.animal.named k.kinds.relation type=k.animals.animal key=named subject=animal subject_sense=animal object=value found=schema core.source="hand-core 1"
-@k.kinds.relation.k.animals.class.legs k.kinds.relation type=k.animals.class key=legs subject=class object=number found=schema core.source="hand-core 1"
+@k.kinds.relation.k.animals.class.legs k.kinds.relation type=k.animals.class key=legs subject=class object=number scale=amount found=schema core.source="hand-core 1"
 @k.kinds.relation.k.animals.class.covering k.kinds.relation type=k.animals.class key=covering subject=class object=value found=schema core.source="hand-core 1"
 @k.kinds.relation.k.animals.class.named k.kinds.relation type=k.animals.class key=named subject=class object=value found=schema core.source="hand-core 1"

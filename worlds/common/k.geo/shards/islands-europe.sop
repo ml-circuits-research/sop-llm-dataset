@@ -113,7 +113,7 @@
 @k.geo.island.Ibiza k.geo.island name=Ibiza country=Spain lat=38.98 lon=1.43 wikidata=Q52631 core.source="wikidata-islands 2026-11-15"
 @k.geo.island.Icaria k.geo.island name=Icaria country=Greece lat=37.58 lon=26.17 wikidata=Q209576 core.source="wikidata-islands 2026-11-15"
 @k.geo.island.Iceland k.geo.island name=Iceland country=Iceland area=102775 lat=65 lon=-18 wikidata=Q3740828 core.source="wikidata-islands 2026-11-15"
-@k.geo.island.Illa_des_Bosc k.geo.island name="Illa des Bosc" country=Spain area=1666591 lat=38.97 lon=1.22 wikidata=Q5998714 core.source="wikidata-islands 2026-11-15"
+@k.geo.island.Illa_des_Bosc k.geo.island name="Illa des Bosc" country=Spain lat=38.97 lon=1.22 wikidata=Q5998714 core.source="wikidata-islands 2026-11-15"
 @k.geo.island.Illas_Ons k.geo.island name="Illas Ons" country=Spain lat=42.37 lon=-8.93 wikidata=Q23994125 core.source="wikidata-islands 2026-11-15"
 @k.geo.island.Ios k.geo.island name=Ios country=Greece lat=36.72 lon=25.32 wikidata=Q216993 core.source="wikidata-islands 2026-11-15"
 @k.geo.island.Ireland k.geo.island name=Ireland country=Ireland country="United Kingdom" archipelago="British Isles" area=84421 lat=53.35 lon=-7.92 wikidata=Q22890 core.source="wikidata-islands 2026-11-15"
