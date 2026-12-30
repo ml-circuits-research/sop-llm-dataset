@@ -67,3 +67,9 @@ Every agent working in this repository must follow these non-negotiable guardrai
 - **`Deduction` engine is a replaceable strategy:** Any logic engine (Datalog, Prolog, SMT) sits strictly behind an abstract replaceable `Deduction` strategy interface — never leaking into `Reading`, `Decision`, or `Execution`.
 - **Small frequent commits & reviews:** Commit and push after every small verified sub-step, and open review before long GPU fits.
 - **Mandatory escalation — STOP AND ASK THE OWNER:** If you hit missing `syntacticChunker` syntax, missing `knowledgeBase` SOPLang records, need a new file format, external library, fallback list, or any exception to these rules, **STOP immediately and ask the owner before writing any workaround**. Silent shortcuts or "temporary" hardcodings are strictly forbidden.
+
+## SOPLang schema discipline (inspect first, coherent extensions, mandatory verification)
+
+- **Inspect existing schemas before inventing:** Always read `schemas/common/wirevm.sop`, `schemas/common/worlds/*/schema.sop`, `../soplang-nlu/schemas/*/schema.sop`, and `../soplang-nlu/docs/reference/{sop-lang.md,schemas.md}` first. Never duplicate a type, relation, or slot that already exists in `k.words`, `k.actions`, `k.kinds`, `k.time`, `k.units`, `k.geo`, etc.
+- **Coherent new schemas when genuinely needed:** Adding a new schema is permitted when no existing world covers the required structure, provided it uses `core.module` / `core.type` (`closed=true`) / `core.slot`, reuses existing naming/join rules, keeps 1-to-1 `.sop` shards with `# sources:` and `# license:` headers, and is disclosed in reviews.
+- **Mandatory automated verification:** Verify every new or edited `schema.sop` and `.sop` shard with `loadSchema` / `checkSchema` / `checkCircuit` from `../soplang-nlu/lib/schema.mjs` (`0` errors; document any `wirevm.sop` dialect difference explicitly) before compiling `.sqlite.gz` catalog shards or committing.

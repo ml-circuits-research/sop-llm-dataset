@@ -122,3 +122,11 @@ action here.
 "What do you cut with?", "Who can fly?", "What is the opposite of push?", "What undoes tying?", "What comes of
 melting?", "What is done with a broom?", "What does one do in a library?", "Which action is stroll close to?",
 "What does the wind do?" (`tests/k.actions.questions.jsonl`).
+
+## Complementary VerbNet 3.4 frames in `procedures` (`k.verbnet` / `procedures-1.sqlite.gz`)
+
+`procedures-0.sqlite.gz` (2,054 facts from `k.actions` and `k.procedures`) remains byte-identical for WebMeet `6.15.194` compatibility. Broad-coverage English verb frames from University of Colorado **VerbNet 3.4** (`https://github.com/cu-clear/verbnet`, commit `ae8e9cfdc2c0d3414b748763612f1a0a34194cc1`, University of Colorado VerbNet 3.0 / 3.X License) live in the companion world [`k.verbnet`](../k.verbnet/WORLD.md) (`schemas/common/worlds/k.verbnet/schema.sop`, 27 `.sop` shards under `worlds/common/k.verbnet/shards/`) and are registered under `domains.procedures` in `worlds/common/catalog/catalog.json` as **`procedures-1.sqlite.gz`**:
+
+- **609 `k.verbnet.class` wires** and **6,738 `k.verbnet.member` wires** (7,347 facts total, 9,340 `term` entries, `core.source="verbnet 3.4"`, 601,235 bytes gzipped / 3,215,360 bytes unpacked, unpacked SHA-256 `c07283d7db2f44e5433df0d008be998331f79a7d9e066c866cbaeeba78527f5a`) covering **4,580 distinct verb lemmas**.
+- Every member and class records inherited thematic `roles`, syntactic `preps`, raw event-semantic `predicates`, and algebraically derived `effect` tags (`transfer_in`, `transfer_out`, `possession_stock`, `consumption`, `creation`, `cost_asset`, `measure_extent`, `motion_schedule`, `preference_emotion`, `epistemic_belief`). Where a verb exists in `procedures-0.sqlite.gz` (`k.actions.action` at `priority=0`), `k.verbnet.member` is indexed at `priority=1` cleanly below `k.actions.action`.
+- Rebuilt and verified deterministically via `python3 tools/complete-kb-wordnet-verbnet.py` (`--verify-only`).

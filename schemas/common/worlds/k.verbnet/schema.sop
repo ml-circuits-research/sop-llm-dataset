@@ -1,0 +1,35 @@
+# k.verbnet: English verb classes and verb-class memberships from University of Colorado VerbNet 3.4:
+# hierarchical classes with inherited thematic roles, syntactic preposition markers, event-semantic predicates,
+# and derived possession/consumption/creation/cost/extent/motion/emotion/epistemic effect tags.
+# Complements k.actions (application acts and everyday hand-core actions) and w.reader.en.frames without duplicating them.
+# sources: verbnet 3.4 (University of Colorado VerbNet 3.4, cu-clear/verbnet commit ae8e9cfdc2); the schema itself is hand-core 1
+# license: CC0-1.0
+# script: none (hand-written); the shards are written by tools/complete-kb-wordnet-verbnet.py
+
+@k.verbnet core.module name=k.verbnet version=1 exports=class exports=member core.source="hand-core 1"
+
+# One VerbNet 3.4 verb class or subclass (give-13.1, give-13.1-1, get-13.5.1, admire-31.2, ...).
+# `parent` names the immediate parent class when this class is a VNSUBCLASS.
+# `roles` (many) lists the inherited and own thematic roles declared in <THEMROLES>.
+# `preps` (many) lists explicit syntactic preposition markers from <SYNTAX><PREP value=.../>.
+# `predicates` (many) lists the event-semantic predicate names from <SEMANTICS><PRED value=.../>.
+# `effect` (many) lists schema effect tags derived purely algebraically from <SEMANTICS> predicate polarity and roles.
+@k.verbnet.class core.type of=k.verbnet.class shared=true closed=true core.source="hand-core 1"
+@k.verbnet.class.id core.slot of=k.verbnet.class key=id id=true required=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.class.parent core.slot of=k.verbnet.class key=parent kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.class.roles core.slot of=k.verbnet.class key=roles many=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.class.preps core.slot of=k.verbnet.class key=preps many=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.class.predicates core.slot of=k.verbnet.class key=predicates many=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.class.effect core.slot of=k.verbnet.class key=effect many=true enum=transfer_in enum=transfer_out enum=possession_stock enum=consumption enum=creation enum=cost_asset enum=measure_extent enum=motion_schedule enum=preference_emotion enum=epistemic_belief core.source="hand-core 1"
+
+# Membership of an English verb lemma (`word`) in a VerbNet 3.4 class (`class`), with its WordNet sense keys (`wn`,
+# where VerbNet gives them) and the class's resolved thematic `roles`, `preps`, `predicates`, and `effect` tags so a
+# single catalog lookup by verb lemma yields its full semantic frame signature.
+@k.verbnet.member core.type of=k.verbnet.member shared=true closed=true core.source="hand-core 1"
+@k.verbnet.member.word core.slot of=k.verbnet.member key=word id=true required=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.member.class core.slot of=k.verbnet.member key=class id=true required=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.member.wn core.slot of=k.verbnet.member key=wn many=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.member.roles core.slot of=k.verbnet.member key=roles many=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.member.preps core.slot of=k.verbnet.member key=preps many=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.member.predicates core.slot of=k.verbnet.member key=predicates many=true kind=atom kind=string core.source="hand-core 1"
+@k.verbnet.member.effect core.slot of=k.verbnet.member key=effect many=true enum=transfer_in enum=transfer_out enum=possession_stock enum=consumption enum=creation enum=cost_asset enum=measure_extent enum=motion_schedule enum=preference_emotion enum=epistemic_belief core.source="hand-core 1"

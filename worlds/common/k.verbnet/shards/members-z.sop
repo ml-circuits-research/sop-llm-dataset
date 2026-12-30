@@ -1,0 +1,15 @@
+# k.verbnet/shards/members-z: deterministic SOPLang shard (10 wires).
+# sources: verbnet 3.4 (University of Colorado VerbNet 3.4, cu-clear/verbnet commit ae8e9cfdc2)
+# license: VerbNet-3.0
+# script: tools/complete-kb-wordnet-verbnet.py
+
+@k.verbnet.member.zag.meander-47_7 k.verbnet.member word=zag class=meander-47.7 roles=Location roles=Theme predicates=be predicates=has_location predicates=has_physical_form predicates=fictive_motion predicates=equals effect=motion_schedule core.source="verbnet 3.4"
+@k.verbnet.member.zest.pit-10_7 k.verbnet.member word=zest class=pit-10.7 roles=Agent roles=Source predicates=has_location predicates=do predicates=motion predicates=cause predicates=part_of effect=motion_schedule core.source="verbnet 3.4"
+@k.verbnet.member.zig.meander-47_7 k.verbnet.member word=zig class=meander-47.7 roles=Location roles=Theme predicates=be predicates=has_location predicates=has_physical_form predicates=fictive_motion predicates=equals effect=motion_schedule core.source="verbnet 3.4"
+@k.verbnet.member.zigzag.meander-47_7-1 k.verbnet.member word=zigzag class=meander-47.7-1 wn="zigzag%2:38:00" roles=Location roles=Theme predicates=be predicates=has_location predicates=has_physical_form predicates=fictive_motion predicates=equals effect=motion_schedule core.source="verbnet 3.4"
+@k.verbnet.member.zigzag.run-51_3_2 k.verbnet.member word=zigzag class=run-51.3.2 wn="zigzag%2:38:00" roles=Theme roles=Trajectory roles=Initial_Location roles=Destination preps=to preps=towards preps=into predicates=motion predicates=has_location effect=motion_schedule core.source="verbnet 3.4"
+@k.verbnet.member.zing.sound_emission-43_2 k.verbnet.member word=zing class=sound_emission-43.2 roles=Theme roles=Location roles=Agent preps=with predicates=emit predicates=has_location predicates=do predicates=cause core.source="verbnet 3.4"
+@k.verbnet.member.zip.tape-22_4 k.verbnet.member word=zip class=tape-22.4 wn="zip%2:35:00" roles=Agent roles=Patient roles=Co-Patient roles=Instrument roles=Result preps=to preps=on preps=onto preps=with predicates=attached predicates=do predicates=utilize predicates=cause core.source="verbnet 3.4"
+@k.verbnet.member.zipcode.butter-9_9 k.verbnet.member word=zipcode class=butter-9.9 roles=Agent roles=Theme roles=Destination preps=with predicates=has_location predicates=do predicates=motion predicates=cause effect=motion_schedule core.source="verbnet 3.4"
+@k.verbnet.member.zonk_out.change_bodily_state-40_8_4 k.verbnet.member word="zonk out" class=change_bodily_state-40.8.4 wn="zonk_out%2:29:01" roles=Experiencer roles=Stimulus preps=from preps=at predicates=has_state predicates=body_reflex predicates=involuntary predicates=cause predicates=in_reaction_to core.source="verbnet 3.4"
+@k.verbnet.member.zoom.run-51_3_2 k.verbnet.member word=zoom class=run-51.3.2 wn="zoom%2:38:00" roles=Theme roles=Trajectory roles=Initial_Location roles=Destination preps=to preps=towards preps=into predicates=motion predicates=has_location effect=motion_schedule core.source="verbnet 3.4"

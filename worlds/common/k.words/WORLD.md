@@ -111,3 +111,15 @@ WordNet's antonyms are between words, and it pairs `big` with `little` and `larg
 `day` have no antonym among their first three senses. Of the 2,978 words in the first 3,000 lines of the frequency
 list, 2,416 have a sense here (the others are function words and inflected forms), 599 have an opposite and 953 an
 opposite or a near opposite.
+
+## Additive WordNet 3.1 completion (`language-1.sqlite.gz`)
+
+To preserve 100% backward compatibility with WebMeet `6.15.194` pins (`language-0.sqlite.gz` and all 348 original shards above remain byte-identical), the remaining WordNet 3.1 lexical graph is compiled from `/home/salboaie/work/sopworlds/external-data/wordnet-3.1/wordnet31.sop.gz` into 65 additive SOPLang shards `shards/wn31-*.sop` (`<= 1,900` wires and `<= 280 kB` each, `core.source="wordnet 3.1"`, license `WordNet-3.0`) and registered in `worlds/common/catalog/catalog.json` under `domains.language` as **`language-1.sqlite.gz`**:
+
+- **75,648 additional `k.words.sense` wires** (validated against `schemas/common/worlds/k.words/schema.sop` (`closed=true`), `../soplang-nlu/lib/schema.mjs`, and `SOPWorldInstance` with `0` violations):
+  - **Adjectives**: +28,368 senses across 20,921 words (100% of remaining non-slur WordNet 3.1 adjective senses, with `opposite`, synset-resolved `near_opposite`, `synonym`, `supersense` (`adj.all` / `adj.pert` / `adj.ppl`), `usage`, and de-duplicated canonical synset `gloss`, covering `generous` ↔ `stingy` and all remaining WordNet adjective pairs).
+  - **Adverbs**: +5,053 senses across 4,238 words (100% of remaining WordNet 3.1 adverb senses).
+  - **Verbs**: +11,551 senses across 8,297 words (100% of remaining WordNet 3.1 verb lemmas and hypernym/antonym closure senses).
+  - **Nouns**: +30,676 senses across 27,697 words (100% of WordNet 3.1 `is_a` (`hypernym`), `instance_of`, and `opposite` closure concepts — leaving **0** broken `is_a` links across all 116,461 `language-0 + language-1` records — plus all single-word concrete/entity nouns such as `unicycle`).
+- **Sizes and hashes**: `language-1.sqlite.gz` is 5,926,284 bytes gzipped (23,810,048 bytes unpacked, unpacked SHA-256 `aaf31f5cccf9dd49add1597c2795493850c10d7f2886b95b8b76ae489e617394`, 92,181 `term` rows); the merged browser JSON mirror (`language.json.gz`, 116,461 facts, 86,232 terms) is **4,466,456 bytes (`4.47 MB` decimal / `4.26 MiB`, `<= 4.5 MB`)**.
+- **Builder**: `python3 tools/complete-kb-wordnet-verbnet.py` (`--verify-only` runs all schema, circuit, hash, `is_a`-closure, and smoke checks).
