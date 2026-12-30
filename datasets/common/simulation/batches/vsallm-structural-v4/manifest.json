@@ -1,0 +1,10 @@
+{
+ "batch": "vsallm-structural-v4",
+ "writer": "vsaLLM/training/gen-vsallm-v3-aug.mjs (V3 structural augmentation: 6-slice oracle-verified build for 197-role template workingMemory)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "ac989fbd2296bb63fc973811ba7fa7e542ea111ef734257be12b63c8adedd9fd",
+   "rows": 2400
+  }
+ }
+}
