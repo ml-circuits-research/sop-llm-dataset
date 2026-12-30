@@ -1,13 +1,13 @@
 {
  "batch": "vsallm-core-v1",
- "writer": "vsaLLM/training/gen-vsallm-core-v1.mjs (Review #12 plausible multi-candidate ground-truth-verified build)",
+ "writer": "vsaLLM/training/gen-vsallm-core-v1.mjs (Review #12 + Review #13 Astra §2 multi-offer same-clause & polarity-verified build)",
  "files": {
   "authored/train.jsonl": {
-   "sha256": "32d91744695a93916e30090f983da590d66f9c147eb88ec56b374a1767ffc2fd",
+   "sha256": "d19f7b8f5e807e7bb4d1e1e2062754483dbd9d941fa1fe09464a2fd172c884e8",
    "rows": 2600
   },
   "authored/val.jsonl": {
-   "sha256": "a6fcf180fbe38a6d5cb681f59d6d317ba51fcce776797d35617d84774e3bce83",
+   "sha256": "ac8be531c3878c909cb63f7702d21703f6f989d53657cd300e9f125de6ee87e1",
    "rows": 400
   }
  }

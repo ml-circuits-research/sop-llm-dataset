@@ -1,0 +1,10 @@
+{
+ "batch": "vsallm-everyday-v2",
+ "writer": "vsaLLM/training/gen-vsallm-everyday-v2.mjs (Opus Review 13 §3.1-§3.7 natural everyday English ground-truth-verified build)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "1518eedd398db1892aaa99da1f9ebca2c3ed6fd0b3cc2c7a3d7e0caadb147147",
+   "rows": 3600
+  }
+ }
+}

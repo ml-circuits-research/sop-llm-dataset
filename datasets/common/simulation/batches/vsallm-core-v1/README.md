@@ -4,11 +4,14 @@ Oracle-verified & independent-ground-truth-checked multi-turn core reasoning, mu
 
 - **Author / Generator:** `vsaLLM/training/gen-vsallm-core-v1.mjs` (deterministic seeds `20261231` train / `20270109` validation), executed and verified **100%** through `vsaLLM`'s real 6-step cognitive loop (`Reading -> Retrieval <-> Deduction -> Decision -> Execution -> Update`) with `soplang-nlu` `syntacticChunker` (`chunker-i8.sc.gz`), `knowledgeBase`, and independent ground-truth reply + final `sessionState` verification (`0` rejected steps).
 - **Splits & Row Counts (see `manifest.json`):**
-  - `authored/train.jsonl`: **`2,600` conversations** (`13530` turns), SHA-256 `32d91744695a93916e30090f983da590d66f9c147eb88ec56b374a1767ffc2fd` (training split).
-  - `authored/val.jsonl`: **`400` conversations** (`2109` turns), SHA-256 `a6fcf180fbe38a6d5cb681f59d6d317ba51fcce776797d35617d84774e3bce83` (**held-out validation split for choosing candidates** — scenario-isolated entity pools + `>= 5` held-out phrasing templates per family, **`0`** sliding 5-gram overlaps with `train.jsonl`).
+  - `authored/train.jsonl`: **`2,600` conversations** (`14790` turns), SHA-256 `d19f7b8f5e807e7bb4d1e1e2062754483dbd9d941fa1fe09464a2fd172c884e8` (training split).
+  - `authored/val.jsonl`: **`400` conversations** (`2226` turns), SHA-256 `ac8be531c3878c909cb63f7702d21703f6f989d53657cd300e9f125de6ee87e1` (**held-out validation split for choosing candidates** — scenario-isolated entity pools + `>= 5` held-out phrasing templates per family, **`0`** sliding 5-gram overlaps with `train.jsonl`).
+- **Multi-Offer Clause-Split & Polarity Repair (Astra Review 13 §2):**
+  - Stratified multi-offer parity in `single_and_dual_replace_offer`: `train.jsonl` (`single_stay_replace=50, dual_stay_replace=100, triple_stay_replace=100`) and `val.jsonl` (`single_stay_replace=8, dual_stay_replace=16, triple_stay_replace=16`).
+  - Whenever `>= 2` offers are open simultaneously, the target entity/city is kept **inside the same confirmation/rejection clause** (`"Yes, apply that for ..."` / `"No, keep ... as it was."`), verified so Part 0 never has to guess an entity appearing only in Part 1, with `0` reject-polarity contradictions.
 - **Multi-Candidate `workingMemory` Balance (Opus Review 12 §1.2 & Astra Review 12 §1):**
-  - `train.jsonl`: `pos1 = 2363`, `pos2 = 1409`, `pos3+ = 1178` (`total = 4950` `@wm.*` choices; **position #1 share = `47.7%`**, **item `>= 2` share = `52.3%`**).
-  - `val.jsonl`: `pos1 = 369`, `pos2 = 210`, `pos3+ = 179` (`total = 758` `@wm.*` choices; **position #1 share = `48.7%`**, **item `>= 2` share = `51.3%`**).
+  - `train.jsonl`: `pos1 = 2188`, `pos2 = 1557`, `pos3+ = 1199` (`total = 4944` `@wm.*` choices; **position #1 share = `44.3%`**, **item `>= 2` share = `55.7%`**).
+  - `val.jsonl`: `pos1 = 360`, `pos2 = 224`, `pos3+ = 173` (`total = 757` `@wm.*` choices; **position #1 share = `47.6%`**, **item `>= 2` share = `52.4%`**).
 - **Domain Plausibility & Leak Hygiene (Opus Review 12 §1.1, §1.3, §1.4 & Astra Review 12 §2, §3):**
   - Month-scoped stays fit strictly inside a single month (`<= 21` days total); kinship relations agree 100% with given-name gender; everyday natural English noun phrases (`"the black cord"`, `"the cedar crate"`, `0` invented two-word Capitalized-Noun+Modifier names); all **`8 / 8`** incompatible physical-dimension pairs covered; past lived stays and current occupations keep exact tense/aspect fidelity.
   - Mixed `told -> public knowledgeBase -> told` slice verifies **`0`** `@wm.n*` marks on public KB questions after told quantities.
