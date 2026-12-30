@@ -1,0 +1,10 @@
+{
+ "batch": "vsallm-compositional-v3",
+ "writer": "vsaLLM/training/gen-vsallm-compositional-v3.mjs (Step 3 compositional @v*/wm.fact/min/max & 11-family oracle-verified build)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "940114010af584054bcf4e1a8df3f2cfa95dd1dc26ce26b01e4b706520bdf146",
+   "rows": 3600
+  }
+ }
+}
