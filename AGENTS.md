@@ -56,3 +56,14 @@ Owner decision (29 December 2026, `cognitive-architecture.md`): use this exact v
 - **`smallBrains`:** specialized small learned VSA policies sharing one word table: **`textVSA`** (drawing), **`reasoning`** (reasoning, knowledge, identity lookups), and **`smallTalk`** (conversation, visitor facts, profile, story sketches).
 - **No ad-hoc open-class word lists:** use only (1) one canonical closed-class grammar module, (2) comprehensive sourced descriptions in `knowledgeBase`, or (3) a small learned VSA classifier/head.
 - **High-level communication with the owner:** explain work, trade-offs, and progress in terms of the Cognitive Architecture components, **which `smallBrain`** is affected, **how components connect**, and **what semantic capability improves** — avoid cluttering replies with internal file paths or low-level code identifiers unless explicitly requested.
+
+## Zero-shortcut guardrails, direct SOPLang `knowledgeBase`, replaceable `Deduction` & mandatory ask-owner rule (30 December 2026)
+
+Every agent working in this repository must follow these non-negotiable guardrails:
+
+- **Direct SOPLang `knowledgeBase` only:** `knowledgeBase` is the SQLite catalog of sourced SOPLang wires (`fact(id, sop)`) and its 1-to-1 browser domain mirrors. Never invent parallel sidecar lexicon/taxonomy files or hardcode open-class word lists (foods, occupations, pets, vehicles, venues, verb-polarity lists, weekdays, months) in JS or Python code.
+- **Zero second raw-text parsers:** Modules outside **Reading** (`syntacticChunker`) — including `workingMemory`, `Deduction`, and all tools — must never re-read or regex-parse raw `visitorText`, `sourceText`, or `joinedLow`.
+- **No contamination & strict source rules:** Training and development builders use official upstream **`train` splits only**; `BATS`, `Google analogy`, `SAT analogies`, and `BIG-bench` are strictly forbidden; run `check-batch.py` (`0` 5-word overlaps) before any fit.
+- **`Deduction` engine is a replaceable strategy:** Any logic engine (Datalog, Prolog, SMT) sits strictly behind an abstract replaceable `Deduction` strategy interface — never leaking into `Reading`, `Decision`, or `Execution`.
+- **Small frequent commits & reviews:** Commit and push after every small verified sub-step, and open review before long GPU fits.
+- **Mandatory escalation — STOP AND ASK THE OWNER:** If you hit missing `syntacticChunker` syntax, missing `knowledgeBase` SOPLang records, need a new file format, external library, fallback list, or any exception to these rules, **STOP immediately and ask the owner before writing any workaround**. Silent shortcuts or "temporary" hardcodings are strictly forbidden.
