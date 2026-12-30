@@ -1,0 +1,101 @@
+{
+  "schema": "schemas/common/worlds/k.encyclopedia/schema.sop",
+  "sources": [
+    {
+      "name": "PubChem Periodic Table of Elements",
+      "version": "2026-12-10",
+      "license": "Public-Domain (17 U.S.C. 105)",
+      "sha256": "cd1227c74ee9905f71815f80094c10ce2d7fbd3d1f8bb9f28e1e0630446fab7f",
+      "records": 118
+    },
+    {
+      "name": "YAGO 4.6.0 (full-sop-sqlite-v3)",
+      "version": "4.6.0",
+      "license": "CC-BY-4.0",
+      "releaseManifestSha256": "963e33b1f6ffa979bb21acf2fbed0bd579980ee39889eff3444e8b31c748d273",
+      "selectionRule": "objective balanced top 60000 entities per domain (biography, places, general) by (siteLinks DESC, factCount DESC, id ASC) with siteLinks>=6, facts>=2, clean English Latin label",
+      "records": 180000,
+      "skippedDuplicateIds": 0
+    }
+  ],
+  "kindCounts": {
+    "person": 60000,
+    "city": 46845,
+    "work": 12660,
+    "taxon": 12172,
+    "place": 9873,
+    "organization": 8771,
+    "event": 8541,
+    "company": 4282,
+    "music": 4085,
+    "book": 3716,
+    "film": 2705,
+    "country": 1855,
+    "university": 1319,
+    "river": 994,
+    "concept": 895,
+    "product": 820,
+    "mountain": 433,
+    "award": 34
+  },
+  "shards": {
+    "places": [
+      {
+        "file": "places-3.sqlite.gz",
+        "sha256": "9281f8cd19ca5b36e88398daec02c9983aafcd7689a81898f95e76aa125ac961",
+        "unpacked": 44740608,
+        "compressed": 11102550,
+        "records": 60000,
+        "terms": 121893
+      }
+    ],
+    "biography": [
+      {
+        "file": "biography-1.sqlite.gz",
+        "sha256": "7683f7915fdd55aa8f0b9f5515812742383fa2cde6ed39e736e4dd5e35c7a1d1",
+        "unpacked": 58839040,
+        "compressed": 14927800,
+        "records": 60000,
+        "terms": 167742
+      }
+    ],
+    "general": [
+      {
+        "file": "general-1.sqlite.gz",
+        "sha256": "e8f141ad42cbe79ce01b4fef377e36361fc63b71b6aa8ee4580870bce5709f19",
+        "unpacked": 43450368,
+        "compressed": 11415733,
+        "records": 60000,
+        "terms": 147340
+      },
+      {
+        "file": "general-2.sqlite.gz",
+        "sha256": "375b95e08f198837fd06e663a733ff3933d241c6b38985ac01d43836a8d019e3",
+        "unpacked": 118784,
+        "compressed": 22106,
+        "records": 118,
+        "terms": 229
+      }
+    ]
+  },
+  "catalog": {
+    "catalog_sha256": "47e1872fcee443f82e30bea70ce8eb9973e40cf5dd72e29093fec5c1d3bb551a",
+    "catalog_bytes": 358402
+  },
+  "soplangVerification": {
+    "schemaFindings": [],
+    "elemWires": 118,
+    "elemFindings": [],
+    "sampleWires": 2000,
+    "sampleFindingsCount": 0,
+    "sampleFindings": []
+  },
+  "dialectAdaptations": [
+    "strip open core.* metadata attrs (core.source)",
+    "strip sopworld-only slot flags shared=true/false, id=true/false, min=, max=",
+    "map kind=number -> kind=integer kind=decimal",
+    "map required=true -> required=true present=true",
+    "rename dotted module name k.encyclopedia -> k_encyclopedia for checkSchema identifier check"
+  ],
+  "elapsedSec": 79.1
+}
