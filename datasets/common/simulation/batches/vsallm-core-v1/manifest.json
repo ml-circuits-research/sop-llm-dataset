@@ -3,11 +3,11 @@
  "writer": "vsaLLM/training/gen-vsallm-core-v1.mjs (Review #12 + Review #13 Astra §2 multi-offer same-clause & polarity-verified build)",
  "files": {
   "authored/train.jsonl": {
-   "sha256": "d19f7b8f5e807e7bb4d1e1e2062754483dbd9d941fa1fe09464a2fd172c884e8",
+   "sha256": "3ba0438307db713038e57ebc223a94cf68dad39218b7ad84646ea96baaeca3c9",
    "rows": 2600
   },
   "authored/val.jsonl": {
-   "sha256": "ac8be531c3878c909cb63f7702d21703f6f989d53657cd300e9f125de6ee87e1",
+   "sha256": "a7c82798636e58318fbc7615c750f56481b61941eb24fe45218ef453bd8f9b92",
    "rows": 400
   }
  }
