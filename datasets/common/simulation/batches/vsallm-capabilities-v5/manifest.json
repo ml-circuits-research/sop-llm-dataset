@@ -1,0 +1,10 @@
+{
+ "batch": "vsallm-capabilities-v5",
+ "writer": "vsaLLM/training/gen-vsallm-capabilities-v5.mjs (V4 capability batch: 6-slice oracle-verified build for 197-role template workingMemory + 5 R4 tool/KB/Deduction capabilities)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "bdbe9b4098a80396e382371c7cebd7e06530f1e20b6c5caf6c28d355e87d0373",
+   "rows": 3600
+  }
+ }
+}
