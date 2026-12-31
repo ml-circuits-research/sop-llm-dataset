@@ -1,0 +1,29 @@
+{
+  "batch": "jsminibrain-v2",
+  "contractVersion": "jsMiniBrain-v2",
+  "datasetHash": "35f75c4a0130f7ac1db47a66932c141cb21f48b46f51322798cbf9ba5456d876",
+  "writer": "vsaLLM (branch exp/jsminibrain): training/compile-public-datasets-to-sop.py + training/compile-js-ast-to-sop.mjs + training/generate-jsminibrain-v2-corpus.mjs + training/replay-jsminibrain.mjs",
+  "files": {
+    "authored/train.jsonl.gz": {
+      "sha256": "fd29afb6bff7db93e0cf76be51c70b91ac1838f7d26cd4c2c15b0042d13665da",
+      "rows": 7093
+    }
+  },
+  "stats": {
+    "episodesPacked": 7093,
+    "decisionsPacked": 84592,
+    "compressedBytes": 1156861,
+    "uncompressedBytes": 22832291,
+    "byEpisodeKind": {
+      "construction": 2619,
+      "draft_check_repair": 3017,
+      "repair": 1445,
+      "clarification": 12
+    },
+    "byDatasetSource": {
+      "mbpp": 992,
+      "apps-intro": 4836,
+      "compositional-js-v2": 1265
+    }
+  }
+}

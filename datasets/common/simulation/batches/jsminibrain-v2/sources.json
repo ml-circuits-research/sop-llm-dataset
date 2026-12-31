@@ -1,0 +1,29 @@
+{
+  "batch": "jsminibrain-v2",
+  "status": "training-split",
+  "sealedMbppTest11To510Used": 0,
+  "multiPlEUsed": false,
+  "sources": [
+    {
+      "dataset": "mbpp",
+      "upstream": "google-research/google-research (mbpp/mbpp.jsonl)",
+      "split": "official train subset (IDs 601..974 pre-split -> 300 train IDs; 74 dev IDs & sealed test IDs 11..510 excluded)",
+      "license": "CC-BY-4.0",
+      "episodes": 992
+    },
+    {
+      "dataset": "apps-intro",
+      "upstream": "codeparrot/apps (train.jsonl introductory callable subset)",
+      "split": "train (disjoint from 23 frozen apps-intro dev tasks)",
+      "license": "MIT",
+      "episodes": 4836
+    },
+    {
+      "dataset": "compositional-js-v2",
+      "upstream": "vsaLLM/training/generate-jsminibrain-v2-corpus.mjs compiled via acorn -> js-ir SOPLang wires",
+      "split": "synthetic train (0 5-word overlap with jsminibrain-dev, sealed MBPP 11..510, and WebMeet)",
+      "license": "MIT",
+      "episodes": 1265
+    }
+  ]
+}
