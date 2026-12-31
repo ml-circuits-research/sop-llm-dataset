@@ -1,0 +1,14 @@
+{
+ "batch": "vsallm-generic-v6",
+ "writer": "vsaLLM/training/gen-vsallm-generic-v6.mjs (Public-train + SOPLang knowledgeBase batch with independent 2D coordinate/graph/poset/kinship/truth-model/BigInt oracles & metamorphic swap verification)",
+ "files": {
+  "authored/train.jsonl": {
+   "sha256": "92f04e430cbebf4b5bf0499497a5c4fa5326b3c7aaf58c107568c9cd8843d6d0",
+   "rows": 8000
+  },
+  "authored/val.jsonl": {
+   "sha256": "781f0ec085ce9ebe0f854ba8f1bf858d4aa0d2e2021a70bd5b20b396610fb654",
+   "rows": 800
+  }
+ }
+}

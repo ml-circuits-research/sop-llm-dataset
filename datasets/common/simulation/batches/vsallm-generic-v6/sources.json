@@ -1,0 +1,58 @@
+{
+  "batch": "vsallm-generic-v6",
+  "policy": "strictly-public-train-and-soplang-kb-only",
+  "excludedBenchmarksAndAnalogySets": {
+    "BATS": 0,
+    "GoogleAnalogy": 0,
+    "SATAnalogies": 0,
+    "BIGBench": 0,
+    "nluDemoBenchmarkCasesInspected": 0
+  },
+  "sources": [
+    {
+      "name": "DSTC8 Schema-Guided Dialogue (SGD)",
+      "split": "train (dstc8-schema-guided-dialogue/train/dialogues_*.json ONLY; 0 dev, 0 test, 0 sgd_x)",
+      "archivePath": "external-data/schema-guided-dialogue/e852981ae34990f4358979625854259302feaa78/source.tar.gz",
+      "sha256": "ff97a9ab52b4cc9f25e1a093c96431512465e8377f9a1f57dc710a10484d2188",
+      "license": "CC-BY-SA-4.0",
+      "extractedVerifiedTurns": 750
+    },
+    {
+      "name": "GoEmotions (Google Research)",
+      "split": "train (external-data/goemotions/train.tsv ONLY, neutral label=27; 0 dev.tsv, 0 test.tsv)",
+      "filePath": "external-data/goemotions/train.tsv",
+      "sha256": "1c254a142be5c00e80d819b9ae1bbd36d94b2eeb8f4b1271846508d57e57d9c5",
+      "license": "Apache-2.0",
+      "extractedNeutralObservations": 220
+    },
+    {
+      "name": "WordNet 3.1 SOPLang Catalog Shards",
+      "split": "knowledgeBase lexical catalog (language-0.sqlite.gz + language-1.sqlite.gz)",
+      "files": {
+        "language-0.sqlite.gz": "1aae710fc3b5d26079a53cb2a08b459e8aac3caa3229ded79eba6f94fc33b105",
+        "language-1.sqlite.gz": "66a40e6193f177a585c343edf1971dac70a221e3aa0c84cda335363c1cebd080"
+      },
+      "license": "WordNet-3.1 (Princeton)"
+    },
+    {
+      "name": "VerbNet 3.4 & Actions SOPLang Catalog Shards",
+      "split": "knowledgeBase procedural catalog (procedures-0.sqlite.gz + procedures-1.sqlite.gz)",
+      "files": {
+        "procedures-0.sqlite.gz": "4e5a5624028d9822ea220e6401e17e605bfbd96bfc460170ee2a3153b16e53af",
+        "procedures-1.sqlite.gz": "360b993fd258ee4993734d76a69ca068877896f0c99ac95b05da241ecd42ae3a"
+      },
+      "license": "CC-BY-SA-4.0 / VerbNet-3.4 (CU CLEAR)"
+    },
+    {
+      "name": "GeoNames / Wikidata Places, Basics & General SOPLang Catalog Shards",
+      "split": "knowledgeBase domain catalog (places-0..2, general-0, basics-0)",
+      "files": {
+        "places-0.sqlite.gz": "7a6bc6856c60f2fa9cb409b55261a0388b7c9c8e8e18c88d02715e59cfedc14e",
+        "places-2.sqlite.gz": "dfe31fa228f7a1ac0eef5a5b97c5907b5b13ab4dab2483b03c5b1752f98725c9",
+        "general-0.sqlite.gz": "0f025f14434e5abddb23b9469f06fc9cef0e70abd7aa970e942d55f052a90156",
+        "basics-0.sqlite.gz": "d80f0026cb15f141d31a33d145347be45881cc76b800c1f9348b823f4bf7134b"
+      },
+      "license": "CC-BY-4.0 / CC0-1.0"
+    }
+  ]
+}

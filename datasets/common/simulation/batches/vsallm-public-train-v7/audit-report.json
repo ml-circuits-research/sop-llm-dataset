@@ -1,0 +1,1251 @@
+{
+  "batch": "vsallm-public-train-v7",
+  "trainConversations": 3774,
+  "trainTurns": 13898,
+  "valConversations": 257,
+  "trainVal5WordOverlaps": 0,
+  "dedupDrops": {
+    "droppedTurn0Dup": 2695,
+    "droppedSentCap": 429,
+    "droppedSigContradiction": 0,
+    "droppedPostEvalLeak": 0,
+    "droppedTrainValOverlap": 588
+  },
+  "opCounts": {
+    "tool.session-remember": 11752,
+    "tool.dialog-say": 882,
+    "tool.session-recall": 1671,
+    "tool.reason-assert": 7893,
+    "tool.reason-render": 1611,
+    "tool.knowledge-find": 492,
+    "tool.knowledge-get": 408
+  },
+  "perSourceSummary": {
+    "AlekseyKorshuk/persona-chat": {
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "license": "CC-BY-4.0",
+      "rawScanned": 17878,
+      "droppedEvalLeak": 0,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 6000,
+      "verifiedBeforeDedup": 3026,
+      "admittedTrain": 1255,
+      "admittedVal": 104,
+      "admittedTotal": 1359,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "insufficient_self_persona_facts": 1764,
+        "no_matching_untold_persona_question": 36,
+        "insufficient_persona_facts": 1138,
+        "persona_recall_mismatch": 36
+      }
+    },
+    "MultiWOZ_2.2": {
+      "sourceDataset": "MultiWOZ_2.2",
+      "sourceSplit": "train",
+      "license": "MIT",
+      "rawScanned": 3072,
+      "droppedEvalLeak": 845,
+      "droppedFormatOrFilter": 541,
+      "emittedCandidates": 955,
+      "verifiedBeforeDedup": 202,
+      "admittedTrain": 174,
+      "admittedVal": 5,
+      "admittedTotal": 179,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "setup_call_rejected:interrogative-clause-cannot-be-stored": 231,
+        "gold_scorer_no_answer": 358,
+        "gold_scorer_wrong": 164
+      }
+    },
+    "dstc8-schema-guided-dialogue": {
+      "sourceDataset": "dstc8-schema-guided-dialogue",
+      "sourceSplit": "train",
+      "license": "CC-BY-SA-4.0",
+      "rawScanned": 16142,
+      "droppedEvalLeak": 464,
+      "droppedFormatOrFilter": 5769,
+      "emittedCandidates": 1936,
+      "verifiedBeforeDedup": 298,
+      "admittedTrain": 242,
+      "admittedVal": 16,
+      "admittedTotal": 258,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "gold_scorer_no_answer": 1118,
+        "gold_scorer_wrong": 399,
+        "setup_call_rejected:interrogative-clause-cannot-be-stored": 121
+      }
+    },
+    "openai/gsm8k": {
+      "sourceDataset": "openai/gsm8k",
+      "sourceSplit": "train",
+      "license": "MIT",
+      "rawScanned": 7473,
+      "droppedEvalLeak": 372,
+      "droppedFormatOrFilter": 294,
+      "emittedCandidates": 6807,
+      "verifiedBeforeDedup": 80,
+      "admittedTrain": 72,
+      "admittedVal": 8,
+      "admittedTotal": 80,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "gold_scorer_no_answer": 4449,
+        "gold_scorer_wrong": 2023,
+        "query_call_rejected:interrogative-clause-cannot-be-stored": 241,
+        "setup_call_rejected:invalid-age-value": 4,
+        "setup_call_rejected:cross-clause-merged-assert-rejected": 4,
+        "replay_rejected:outcome-mismatch:reason-query-miss": 6
+      }
+    },
+    "MU-NLPC/Calc-mawps": {
+      "sourceDataset": "MU-NLPC/Calc-mawps",
+      "sourceSplit": "train",
+      "license": "MIT",
+      "rawScanned": 3636,
+      "droppedEvalLeak": 63,
+      "droppedFormatOrFilter": 1156,
+      "emittedCandidates": 2417,
+      "verifiedBeforeDedup": 615,
+      "admittedTrain": 544,
+      "admittedVal": 56,
+      "admittedTotal": 600,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "gold_scorer_no_answer": 857,
+        "gold_scorer_wrong": 942,
+        "setup_call_rejected:interrogative-clause-cannot-be-stored": 1,
+        "query_call_rejected:interrogative-clause-cannot-be-stored": 2
+      }
+    },
+    "stanfordnlp/web_questions": {
+      "sourceDataset": "stanfordnlp/web_questions",
+      "sourceSplit": "train",
+      "license": "CC-BY-4.0",
+      "rawScanned": 3778,
+      "droppedEvalLeak": 77,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 3701,
+      "verifiedBeforeDedup": 667,
+      "admittedTrain": 490,
+      "admittedVal": 56,
+      "admittedTotal": 546,
+      "honestKbAbstentions": 344,
+      "rejectionReasons": {
+        "kb_gold_not_found": 3032,
+        "setup_call_rejected:invalid-age-value": 2
+      }
+    },
+    "google-research-datasets/nq_open": {
+      "sourceDataset": "google-research-datasets/nq_open",
+      "sourceSplit": "train",
+      "license": "CC-BY-SA-3.0",
+      "rawScanned": 400,
+      "droppedEvalLeak": 35,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 365,
+      "verifiedBeforeDedup": 2,
+      "admittedTrain": 2,
+      "admittedVal": 0,
+      "admittedTotal": 2,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "kb_gold_not_found": 363
+      }
+    },
+    "tasksource/proofwriter": {
+      "sourceDataset": "tasksource/proofwriter",
+      "sourceSplit": "train",
+      "license": "CC-BY-4.0",
+      "rawScanned": 1600,
+      "droppedEvalLeak": 1579,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 21,
+      "verifiedBeforeDedup": 1,
+      "admittedTrain": 1,
+      "admittedVal": 0,
+      "admittedTotal": 1,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "gold_scorer_wrong": 8,
+        "gold_scorer_no_answer": 7,
+        "replay_rejected:outcome-mismatch:reason-render-miss": 5
+      }
+    },
+    "asaparov/prontoqa": {
+      "sourceDataset": "asaparov/prontoqa",
+      "sourceSplit": "train",
+      "license": "Apache-2.0",
+      "rawScanned": 1200,
+      "droppedEvalLeak": 1023,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 177,
+      "verifiedBeforeDedup": 0,
+      "admittedTrain": 0,
+      "admittedVal": 0,
+      "admittedTotal": 0,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "replay_rejected:outcome-mismatch:reason-render-miss": 38,
+        "gold_scorer_wrong": 84,
+        "gold_scorer_no_answer": 55
+      }
+    },
+    "Arthur-Heng/NLGraph": {
+      "sourceDataset": "Arthur-Heng/NLGraph",
+      "sourceSplit": "train",
+      "license": "MIT",
+      "rawScanned": 2177,
+      "droppedEvalLeak": 670,
+      "droppedFormatOrFilter": 1507,
+      "emittedCandidates": 0,
+      "verifiedBeforeDedup": 0,
+      "admittedTrain": 0,
+      "admittedVal": 0,
+      "admittedTotal": 0,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {}
+    },
+    "baharef/GraphQA": {
+      "sourceDataset": "baharef/GraphQA",
+      "sourceSplit": "train",
+      "license": "CC-BY-4.0",
+      "rawScanned": 300,
+      "droppedEvalLeak": 133,
+      "droppedFormatOrFilter": 167,
+      "emittedCandidates": 0,
+      "verifiedBeforeDedup": 0,
+      "admittedTrain": 0,
+      "admittedVal": 0,
+      "admittedTotal": 0,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {}
+    },
+    "tasksource/stepgame": {
+      "sourceDataset": "tasksource/stepgame",
+      "sourceSplit": "train",
+      "license": "MIT",
+      "rawScanned": 500,
+      "droppedEvalLeak": 500,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 0,
+      "verifiedBeforeDedup": 0,
+      "admittedTrain": 0,
+      "admittedVal": 0,
+      "admittedTotal": 0,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {}
+    },
+    "tasksource/SpaRTUN": {
+      "sourceDataset": "tasksource/SpaRTUN",
+      "sourceSplit": "train",
+      "license": "MIT",
+      "rawScanned": 400,
+      "droppedEvalLeak": 277,
+      "droppedFormatOrFilter": 120,
+      "emittedCandidates": 3,
+      "verifiedBeforeDedup": 0,
+      "admittedTrain": 0,
+      "admittedVal": 0,
+      "admittedTotal": 0,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "gold_scorer_no_answer": 3
+      }
+    },
+    "tasksource/tracie": {
+      "sourceDataset": "tasksource/tracie",
+      "sourceSplit": "train",
+      "license": "Apache-2.0",
+      "rawScanned": 1174,
+      "droppedEvalLeak": 136,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 1038,
+      "verifiedBeforeDedup": 240,
+      "admittedTrain": 72,
+      "admittedVal": 8,
+      "admittedTotal": 80,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "gold_scorer_no_answer": 548,
+        "gold_scorer_wrong": 239,
+        "replay_rejected:outcome-mismatch:reason-render-miss": 10,
+        "replay_rejected:outcome-mismatch:reason-query-miss": 1
+      }
+    },
+    "Muennighoff/babi": {
+      "sourceDataset": "Muennighoff/babi",
+      "sourceSplit": "train",
+      "license": "BSD-3-Clause",
+      "rawScanned": 5409,
+      "droppedEvalLeak": 5407,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 2,
+      "verifiedBeforeDedup": 2,
+      "admittedTrain": 1,
+      "admittedVal": 0,
+      "admittedTotal": 1,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {}
+    },
+    "facebookresearch/ToMi": {
+      "sourceDataset": "facebookresearch/ToMi",
+      "sourceSplit": "train",
+      "license": "MIT",
+      "rawScanned": 5994,
+      "droppedEvalLeak": 2870,
+      "droppedFormatOrFilter": 0,
+      "emittedCandidates": 3124,
+      "verifiedBeforeDedup": 2610,
+      "admittedTrain": 921,
+      "admittedVal": 4,
+      "admittedTotal": 925,
+      "honestKbAbstentions": 0,
+      "rejectionReasons": {
+        "gold_scorer_wrong": 514
+      }
+    }
+  },
+  "checkBatchSuites": {
+    "vsallm-dev": {
+      "exitCode": 0,
+      "status": "ok",
+      "output": "conversations.jsonl: 605 requests, 0 taught word for word, 0 with a taught wording\nok"
+    },
+    "reasoning": {
+      "exitCode": 0,
+      "status": "ok",
+      "output": "academic-verbatim.jsonl: 400 requests, 0 taught word for word, 0 with a taught wording\nexternal-public.jsonl: 320 requests, 0 taught word for word, 0 with a taught wording\nheldout.jsonl: 316 requests, 0 taught word for word, 0 with a taught wording\nok"
+    },
+    "dialogue": {
+      "exitCode": 0,
+      "status": "ok",
+      "output": "coherence-wide.jsonl: 600 requests, 0 taught word for word, 0 with a taught wording\ncoherence.jsonl: 308 requests, 0 taught word for word, 0 with a taught wording\nok"
+    },
+    "context": {
+      "exitCode": 0,
+      "status": "ok",
+      "output": "appended8/dev.jsonl: 53 requests, 0 taught word for word, 0 with a taught wording\nclutter/requests.jsonl: 300 requests, 0 taught word for word, 0 with a taught wording\ndistance/cases.jsonl: 320 requests, 0 taught word for word, 0 with a taught wording\nexchanges/drawing-pairs.jsonl: 224 requests, 0 taught word for word, 0 with a taught wording\ninvariance35/inputs.jsonl.gz: 1700 requests, 0 taught word for word, 0 with a taught wording\ninvariance35/swaps.jsonl: 100 requests, 0 taught word for word, 0 with a taught wording\nkept162/absent.jsonl.gz: 60 requests, 0 taught word for word, 0 with a taught wording\nkept162/arrow-ends.jsonl.gz: 272 requests, 0 taught word for word, 0 with a taught wording\nkept162/before-round14.jsonl.gz: 2269 requests, 0 taught word for word, 0 with a taught wording\nkept162/probes.jsonl: 228 requests, 0 taught word for word, 0 with a taught wording\nkept162/round14.jsonl.gz: 492 requests, 0 taught word for word, 0 with a taught wording\nkept162/round17.jsonl.gz: 457 requests, 0 taught word for word, 0 with a taught wording\nknowledge163/heldout.jsonl: 202 requests, 0 taught word for word, 0 with a taught wording\nnegation8/dev.jsonl: 89 requests, 0 taught word for word, 0 with a taught wording\nothertools/heldout.jsonl: 300 requests, 0 taught word for word, 0 with a taught wording\nothertools/outside.jsonl: 40 requests, 0 taught word for word, 0 with a taught wording\nothertools/own.jsonl: 28 requests, 0 taught word for word, 0 with a taught wording\npaired.jsonl: 32 requests, 0 taught word for word, 0 with a taught wording\nparameters79/arrow.jsonl: 100 requests, 0 taught word for word, 0 with a taught wording\nparameters79/properties.jsonl: 100 requests, 0 taught word for word, 0 with a taught wording\nparameters79/size.jsonl: 100 requests, 0 taught word for word, 0 with a taught wording\nstability97/controls.jsonl: 100 requests, 0 taught word for word, 0 with a taught wording\nstability97/dependent.jsonl: 100 requests, 0 taught word for word, 0 with a taught wording\nstability97/independent.jsonl: 100 requests, 0 taught word for word, 0 with a taught wording\nstarts162/graph-requests.jsonl: 200 requests, 0 taught word for word, 0 with a taught wording\nstarts162/heldout-wordings.jsonl: 261 requests, 0 taught word for word, 0 with a taught wording\nstarts162/references.jsonl: 160 requests, 0 taught word for word, 0 with a taught wording\nstarts162/remark-pairs.jsonl: 160 requests, 0 taught word for word, 0 with a taught wording\nstarts162/taught-phrasings.jsonl: 268 requests, 0 taught word for word, 0 with a taught wording\nstarts162/turns.jsonl: 160 requests, 0 taught word for word, 0 with a taught wording\nstarts162/typed-arrows.jsonl: 60 requests, 0 taught word for word, 0 with a taught wording\nstories35/draft.jsonl: 1 requests, 0 taught word for word, 0 with a taught wording\nstories35/goals.jsonl: 14 requests, 0 taught word for word, 0 with a taught wording\nstories35/messages.jsonl: 14 requests, 0 taught word for word, 0 with a taught wording\nvisitor97/opening.jsonl: 4 requests, 0 taught word for word, 0 with a taught wording\nok"
+    }
+  },
+  "sampleKept": [
+    {
+      "id": "v7-pc-00002",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_3",
+      "goldKind": "answer",
+      "expectedAnswer": "bicycling",
+      "goldAnswers": [
+        "bicycling"
+      ],
+      "rivalAnswers": [
+        "carrots",
+        "gourmet cook"
+      ],
+      "turns": [
+        {
+          "say": "I love bicycling.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.hobby",
+                  "value": "wm.f2",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I hate carrots.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f2",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Hi! I work as a gourmet cook.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.dialog-say",
+                "args": {
+                  "act": "act.interest",
+                  "topic": "topic.other",
+                  "tone": "tone.neutral",
+                  "move": "move.none",
+                  "field": "arg.none",
+                  "kind": "kind.none",
+                  "about": "arg.none"
+                }
+              }
+            ],
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "value": "wm.f3",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Do I have hobbies?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.hobby",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v7-pc-00003",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_5",
+      "goldKind": "answer",
+      "expectedAnswer": "alternative rock",
+      "goldAnswers": [
+        "alternative rock"
+      ],
+      "rivalAnswers": [
+        "this season"
+      ],
+      "turns": [
+        {
+          "say": "I own a hearse.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I like alternative rock.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I drive around in a long black hearse an love this season",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              },
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f3",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Where do I work?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v7-pc-00004",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_6",
+      "goldKind": "answer",
+      "expectedAnswer": "boxer dog",
+      "goldAnswers": [
+        "boxer dog"
+      ],
+      "rivalAnswers": [
+        "baths"
+      ],
+      "turns": [
+        {
+          "say": "I have a boxer dog.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.pet",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I like baths.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Live. moved there about ten years ago for a computer tech job.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.dialog-say",
+                "args": {
+                  "act": "act.interest",
+                  "topic": "topic.other",
+                  "tone": "tone.neutral",
+                  "move": "move.none",
+                  "field": "arg.none",
+                  "kind": "kind.none",
+                  "about": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Do I have animals?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.pet",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v7-pc-00006",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_9",
+      "goldKind": "answer",
+      "expectedAnswer": "australia",
+      "goldAnswers": [
+        "australia"
+      ],
+      "rivalAnswers": [
+        "my father",
+        "author"
+      ],
+      "turns": [
+        {
+          "say": "I've traveled to both ireland and australia.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.location",
+                  "value": "wm.f3",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "My father was an author.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "value": "wm.f8",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              },
+              {
+                "type": "tool.reason-assert",
+                "args": {
+                  "rel": "rel.moves_to",
+                  "polarity": "mod.pos",
+                  "weight": "wt.all",
+                  "subject": "literal.My_20father",
+                  "object": "literal.an_20author",
+                  "prop": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "No but my sons are watching a game right now",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.hobby",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Cool... I followed my father and became an author",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.hobby",
+                  "value": "wm.f3",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              },
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "value": "wm.f5",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Where do I live at?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.location",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v7-pc-00007",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_10",
+      "goldKind": "answer",
+      "expectedAnswer": "night owl",
+      "goldAnswers": [
+        "night owl"
+      ],
+      "rivalAnswers": [
+        "dancer",
+        "piano"
+      ],
+      "turns": [
+        {
+          "say": "I am a night owl.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.pet",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I'm a dancer.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "value": "wm.f6",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I can play the piano.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.hobby",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Hi I am sally, I live with my sweet dogs in taos, new mexico.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.location",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Do I have a pet?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.pet",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v7-pc-00008",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_11",
+      "goldKind": "answer",
+      "expectedAnswer": "aspiring singer",
+      "goldAnswers": [
+        "aspiring singer"
+      ],
+      "rivalAnswers": [
+        "garden"
+      ],
+      "turns": [
+        {
+          "say": "I love animals.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I'm an aspiring singer.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "value": "wm.f2",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I enjoy reading but also garden in my spare time.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f6",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Yes. lots of rabbits.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.dialog-say",
+                "args": {
+                  "act": "act.interest",
+                  "topic": "topic.other",
+                  "tone": "tone.neutral",
+                  "move": "move.none",
+                  "field": "arg.none",
+                  "kind": "kind.none",
+                  "about": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Do I watch any sports?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v7-pc-00009",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_13",
+      "goldKind": "answer",
+      "expectedAnswer": "rock music",
+      "goldAnswers": [
+        "rock music"
+      ],
+      "rivalAnswers": [
+        "venue"
+      ],
+      "turns": [
+        {
+          "say": "I prefer rock music, like led zeppelin.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.hobby",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "I work at the mall, so I'm close to the venue.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.location",
+                  "value": "wm.f6",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "What hobbies do I enjoy?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.hobby",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "v7-pc-00010",
+      "kind": "told_facts_persona",
+      "group": "persona_chat",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "sourceSplit": "train",
+      "sourceLicense": "CC-BY-4.0",
+      "sourceItemId": "personachat_train_14",
+      "goldKind": "abstain",
+      "goldAnswers": [],
+      "rivalAnswers": [
+        "hair stylist",
+        "socal weather",
+        "a houseboat"
+      ],
+      "turns": [
+        {
+          "say": "I'm a hair stylist.",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.work",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Seattle. I've a houseboat here. I like socal weather though",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f1",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              },
+              {
+                "type": "tool.session-remember",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.preference",
+                  "value": "wm.f6",
+                  "role": "arg.none",
+                  "unit": "arg.none"
+                }
+              }
+            ]
+          ]
+        },
+        {
+          "say": "Do I cut down all types of trees?",
+          "partCalls": [
+            [
+              {
+                "type": "tool.session-recall",
+                "args": {
+                  "subject": "party.user",
+                  "field": "field.pet",
+                  "role": "arg.none"
+                }
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "sampleDropped": [
+    {
+      "id": "v7-pc-00000",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "My mom is my best friend.",
+        "I have four sisters.",
+        "I believe that mermaids are real.",
+        "I love iced tea.",
+        "That is a good show I watch that while drinking iced tea",
+        "I'm a researcher I'm researching the fact that mermaids are real"
+      ],
+      "reason": "insufficient_self_persona_facts"
+    },
+    {
+      "id": "v7-pc-00060",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "My mom teaches kindergarten and my dad is a tax assessor.",
+        "I have always wanted a pot bellied pig.",
+        "My favorite book is anne of green gables.",
+        "I love owning nice office supplies.",
+        "Hi! I am trying to design a new app to get people out of poverty.",
+        "I've thought about that a bit. but everyone says that I obsess too much."
+      ],
+      "reason": "insufficient_self_persona_facts"
+    },
+    {
+      "id": "v7-pc-00070",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "I like the tv show the walking dead.",
+        "I like to hunt.",
+        "I love the tigers baseball team.",
+        "I am thin.",
+        "I teach japanese to children and just got done",
+        "I've such a thick accent that I find certain words hard to pronounce like hippopotamus"
+      ],
+      "reason": "insufficient_self_persona_facts"
+    },
+    {
+      "id": "v7-pc-00120",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "I graduated with a statistics degree.",
+        "I'm currently going back to school to try and become a casino manager.",
+        "I've 3 kids.",
+        "I know how to count cards in blackjack.",
+        "I finished my degree in statistics to go try work",
+        "How cool, I'm looking for publishing jobs."
+      ],
+      "reason": "insufficient_self_persona_facts"
+    },
+    {
+      "id": "v7-pc-00130",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "I've won an olympic medal.",
+        "I need certain medications to live.",
+        "I like fast food too much.",
+        "I skydive frequently.",
+        "Poodle, I don t know, I m not good with dogs",
+        "Yes, I quit cause I enjoy fast good too much"
+      ],
+      "reason": "insufficient_self_persona_facts"
+    },
+    {
+      "id": "v7-pc-00160",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "Playing quake on slackware linux makes me happy.",
+        "I have three dogs and two cats.",
+        "I like to use a lot of exclamation marks when I type.",
+        "Both my moms tell me they love me when I call them.",
+        "I like to play quake.",
+        "No, but I used to act!"
+      ],
+      "reason": "no_matching_untold_persona_question"
+    },
+    {
+      "id": "v7-pc-00190",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "Playing quake on slackware linux makes me happy.",
+        "Both my moms tell me they love me when I call them.",
+        "I have three dogs and two cats.",
+        "I like to use a lot of exclamation marks when I type.",
+        "I am doing okay enjoying my day off",
+        "That's awesome. I love to play with my pets, 3 dogs 2 cats."
+      ],
+      "reason": "no_matching_untold_persona_question"
+    },
+    {
+      "id": "v7-pc-00210",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "I am a mother of three.",
+        "I go to work early in the morning as a nurse.",
+        "I love to eat pita bread with hummus.",
+        "I am bipolar.",
+        "I'm thinking of becoming a mother next year.",
+        "Right now not much. I have three kids and work in nursing. pretty busy."
+      ],
+      "reason": "insufficient_self_persona_facts"
+    },
+    {
+      "id": "v7-pc-00220",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "I just got a new sweater.",
+        "I also eat too much french fries.",
+        "I cannot do math.",
+        "It was too small.",
+        "Hi my name is joan and I am a true dog lover",
+        "I am fair at math but I'd love to help"
+      ],
+      "reason": "insufficient_self_persona_facts"
+    },
+    {
+      "id": "v7-pc-00230",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "I grew up in the deep south.",
+        "Great, I got my new glasses today.",
+        "Seeing is good. I am getting ready to go out hunting.",
+        "True. sometimes I take my nephew fishing. we like fish.",
+        "I grew up in cajun country. not liking fish makes me weird lol",
+        "Other than fish I eat lots of chicken."
+      ],
+      "reason": "no_matching_untold_persona_question"
+    },
+    {
+      "id": "v7-pc-00240",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "I've a very tone body.",
+        "My son is a straight a student.",
+        "I have a collection of video games.",
+        "Haha I wish but I got a kids to provide for. luckily he's a genius",
+        "If he is a genius then he loves to recycle like I do."
+      ],
+      "reason": "insufficient_persona_facts"
+    },
+    {
+      "id": "v7-pc-00260",
+      "sourceDataset": "AlekseyKorshuk/persona-chat",
+      "turns": [
+        "It was too small.",
+        "I cannot do math.",
+        "I just got a new sweater.",
+        "I smell like french fries.",
+        "I am having the worst day.",
+        "I was at the mall today and bought a sweater. its too small now."
+      ],
+      "reason": "insufficient_persona_facts"
+    }
+  ]
+}

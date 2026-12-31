@@ -1,0 +1,15 @@
+{
+  "batch": "vsallm-public-train-v7",
+  "created": "2026-12-31",
+  "contractVersion": "vsaLLM-v1",
+  "files": {
+    "authored/train.jsonl.gz": {
+      "sha256": "3ca8be95de894f316496c4444c3b6cf480a92a3b36106e6de0d0831c561fe7bd",
+      "rows": 3774
+    },
+    "authored/val.jsonl.gz": {
+      "sha256": "e24936ee75232d4f4799b65e607d7aaf3abdc878a3d5ccc3c0edd571546877a7",
+      "rows": 257
+    }
+  }
+}
