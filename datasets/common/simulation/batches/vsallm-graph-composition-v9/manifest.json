@@ -1,0 +1,40 @@
+{
+  "batch": "vsallm-graph-composition-v9",
+  "status": "replay_verified_training_only",
+  "totalConversations": 486,
+  "bySlice": {
+    "chain_reach": 39,
+    "chain_distance": 48,
+    "chain_degree": 72,
+    "disjoint_reach": 30,
+    "disjoint_distance": 63,
+    "disjoint_degree": 57,
+    "star_reach": 33,
+    "star_distance": 24,
+    "star_degree": 30,
+    "cycle_reach": 12,
+    "cycle_distance": 24,
+    "cycle_degree": 27,
+    "branch_reach": 9,
+    "branch_distance": 6,
+    "branch_degree": 12
+  },
+  "seed": 3126129,
+  "attemptedWorlds": 504,
+  "rejectedWorlds": {
+    "overlap": 45,
+    "outcome-mismatch:reason-query-miss": 25,
+    "premises": 153,
+    "rejected:tool.reason-assert:cross-clause-merged-assert-rejected": 119
+  },
+  "files": {
+    "authored/train.jsonl": {
+      "rows": 486,
+      "sha256": "a6eaaa7e884598faf1c3696a42010a08720ee6b5cb4a941b91aae0c06ebab983"
+    },
+    "rejected/train.jsonl": {
+      "rows": 1026,
+      "sha256": "df645648cd2942fda5fb4c062626ae33e8d56656e4269423d9d3719df575f399"
+    }
+  }
+}
