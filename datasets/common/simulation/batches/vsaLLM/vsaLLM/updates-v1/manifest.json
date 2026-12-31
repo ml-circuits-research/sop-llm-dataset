@@ -1,0 +1,3438 @@
+{
+  "model": "vsaLLM",
+  "batch": "updates-v1",
+  "status": "partial-state-supervision",
+  "sources": {
+    "vsallm-public-train-v7/sources.json": "4894f306f357d8cb0ef26f4c89330184f029d87aacaa6dba9d0b7169bff70194",
+    "MultiWOZ_2.2:multiwoz22_train_001.json": "895a8109bf01fa5ecf15ccdbd2dfe1628bd923f6b61dcd2e26b10ee5076a1596",
+    "MultiWOZ_2.2:multiwoz22_train_002.json": "2f3ea771d4e01cb2780357738cff7f7496b87d34c221cc240df74501312438d3",
+    "MultiWOZ_2.2:multiwoz22_train_003.json": "da24961d28486be2d8462ee4d86a809db819d588ba90ae1a783383d95eb85daa",
+    "MultiWOZ_2.2:multiwoz22_train_004.json": "30c1172db1071c853b16215d1946de908d68d2b6ff8da7801de307000a179106",
+    "MultiWOZ_2.2:multiwoz22_train_005.json": "eaf58716df5de99524b3e0e7edf477b74749512788a6a51f53f2bdd76768d39a",
+    "MultiWOZ_2.2:multiwoz22_train_006.json": "8e75fd543b1964bc5e7118085d977f479c98fcdf6d606b971f67a45fb1745c83",
+    "dstc8-schema-guided-dialogue:train": "ff97a9ab52b4cc9f25e1a093c96431512465e8377f9a1f57dc710a10484d2188",
+    "vsaLLM/dialogue-v1": "edec31da4ab76f4898fc5e4dbe484e78202da1d8c0fdf4956e962a60097959f4"
+  },
+  "licenses": {
+    "MultiWOZ_2.2": "MIT",
+    "dstc8-schema-guided-dialogue": "CC-BY-SA-4.0"
+  },
+  "generator": {
+    "training/extract-circuit-recall.py": "1471ad5141f731935461de6cd71fb899c68ddadc27e2bcb6d0b64c9f8f50e029",
+    "training/build-circuit-updates.mjs": "2f194429f2e362d8215233664d56bfe4259f54335069457adc16506482f52edf",
+    "training/dialogue-diversity.mjs": "5e363ef8f948210c3c385f3708b07def570b8ee2ec02779ade945bfdeab6d9ce",
+    "training/circuit-hygiene.mjs": "050a5214b3aa0d20e952fac65348d8ec0574ff4dad0756f2aa40758556becaef",
+    "src/vendor/nlu/reader-input.mjs": "461c53b0dba8c743f5ec5bb1cb2081f14dbbdd0bca740291f33494bd926050e9"
+  },
+  "exclusionFiles": 111,
+  "offered": 16275,
+  "rejected": {
+    "five-word-overlap": 6780,
+    "exact-turn-overlap": 144,
+    "dialogue-v1-train": 211,
+    "dialogue-v1-held": 58,
+    "source-item-overlap": 18,
+    "unlinked-slot-reappearance": 240
+  },
+  "train": 7089,
+  "held": 1735,
+  "files": {
+    "fit/train.jsonl.gz": {
+      "sha256": "868630b9de539057465e5e00bcf90a9402648db3706f8f8f8f4a0a35641863f6",
+      "rows": 8824
+    }
+  },
+  "heldUnseenSlotUpdates": 0,
+  "diversity": {
+    "before": {
+      "rows": 16275,
+      "groups": {
+        "distinct": 16275,
+        "repeatedRows": 0,
+        "largest": 1,
+        "largestShare": 0.00006144393241167435
+      },
+      "prompts": {
+        "lastTurn": {
+          "distinct": 15960,
+          "repeatedRows": 562,
+          "largest": 5,
+          "largestShare": 0.00030721966205837174
+        },
+        "lastTurnSharedMasked": {
+          "distinct": 16070,
+          "repeatedRows": 380,
+          "largest": 4,
+          "largestShare": 0.0002457757296466974
+        },
+        "normalized": {
+          "distinct": 16273,
+          "repeatedRows": 4,
+          "largest": 2,
+          "largestShare": 0.0001228878648233487
+        },
+        "numberMasked": {
+          "distinct": 16273,
+          "repeatedRows": 4,
+          "largest": 2,
+          "largestShare": 0.0001228878648233487
+        },
+        "sharedMasked": {
+          "distinct": 16273,
+          "repeatedRows": 4,
+          "largest": 2,
+          "largestShare": 0.0001228878648233487
+        },
+        "answerMasked": {
+          "distinct": 16273,
+          "repeatedRows": 4,
+          "largest": 2,
+          "largestShare": 0.0001228878648233487
+        }
+      },
+      "answers": {
+        "distinct": 0,
+        "repeatedRows": 0,
+        "largest": 0,
+        "largestShare": null
+      },
+      "evidence": {
+        "noAnswer": 16275,
+        "noAnswerTokens": 0,
+        "earlierOnly": 0,
+        "finalOnly": 0,
+        "both": 0,
+        "absent": 0,
+        "uniqueEarlier": 0,
+        "multipleEarlier": 0,
+        "positionShapes": {
+          "distinct": 0,
+          "repeatedRows": 0,
+          "largest": 0,
+          "largestShare": null
+        }
+      },
+      "byAction": {
+        "update": {
+          "rows": 16275,
+          "groups": {
+            "distinct": 16275,
+            "repeatedRows": 0,
+            "largest": 1,
+            "largestShare": 0.00006144393241167435
+          },
+          "prompts": {
+            "lastTurn": {
+              "distinct": 15960,
+              "repeatedRows": 562,
+              "largest": 5,
+              "largestShare": 0.00030721966205837174
+            },
+            "lastTurnSharedMasked": {
+              "distinct": 16070,
+              "repeatedRows": 380,
+              "largest": 4,
+              "largestShare": 0.0002457757296466974
+            },
+            "normalized": {
+              "distinct": 16273,
+              "repeatedRows": 4,
+              "largest": 2,
+              "largestShare": 0.0001228878648233487
+            },
+            "numberMasked": {
+              "distinct": 16273,
+              "repeatedRows": 4,
+              "largest": 2,
+              "largestShare": 0.0001228878648233487
+            },
+            "sharedMasked": {
+              "distinct": 16273,
+              "repeatedRows": 4,
+              "largest": 2,
+              "largestShare": 0.0001228878648233487
+            },
+            "answerMasked": {
+              "distinct": 16273,
+              "repeatedRows": 4,
+              "largest": 2,
+              "largestShare": 0.0001228878648233487
+            }
+          },
+          "answers": {
+            "distinct": 0,
+            "repeatedRows": 0,
+            "largest": 0,
+            "largestShare": null
+          },
+          "evidence": {
+            "noAnswer": 16275,
+            "noAnswerTokens": 0,
+            "earlierOnly": 0,
+            "finalOnly": 0,
+            "both": 0,
+            "absent": 0,
+            "uniqueEarlier": 0,
+            "multipleEarlier": 0,
+            "positionShapes": {
+              "distinct": 0,
+              "repeatedRows": 0,
+              "largest": 0,
+              "largestShare": null
+            }
+          }
+        }
+      },
+      "actionsBySource": {
+        "MultiWOZ_2.2": {
+          "update": 1340
+        },
+        "dstc8-schema-guided-dialogue": {
+          "update": 14935
+        }
+      },
+      "coverage": {
+        "parents": 16275,
+        "turns": 99427,
+        "labeled": 49595,
+        "multiple": 13697,
+        "updates": 65698,
+        "replacements": 5870,
+        "replacementParents": 4533,
+        "exactTokenBoundaries": 65636,
+        "distinctValues": 5757,
+        "services": 32,
+        "distinctSlots": 107,
+        "slotsWithReplacements": 100,
+        "bySource": {
+          "MultiWOZ_2.2": {
+            "parents": 1340,
+            "updates": 3594,
+            "replacements": 437
+          },
+          "dstc8-schema-guided-dialogue": {
+            "parents": 14935,
+            "updates": 62104,
+            "replacements": 5433
+          }
+        },
+        "slots": [
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "attraction",
+            "slot": "attraction-name",
+            "parents": 159,
+            "values": 102,
+            "updates": 159,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "bus",
+            "slot": "bus-destination",
+            "parents": 1,
+            "values": 1,
+            "updates": 1,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "hotel",
+            "slot": "hotel-name",
+            "parents": 157,
+            "values": 69,
+            "updates": 159,
+            "replacements": 1
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "hotel",
+            "slot": "hotel-type",
+            "parents": 1,
+            "values": 1,
+            "updates": 1,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-booktime",
+            "parents": 672,
+            "values": 52,
+            "updates": 765,
+            "replacements": 90
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-food",
+            "parents": 797,
+            "values": 160,
+            "updates": 1136,
+            "replacements": 325
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-name",
+            "parents": 291,
+            "values": 160,
+            "updates": 297,
+            "replacements": 4
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-arriveby",
+            "parents": 140,
+            "values": 61,
+            "updates": 141,
+            "replacements": 1
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-departure",
+            "parents": 168,
+            "values": 140,
+            "updates": 174,
+            "replacements": 6
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-destination",
+            "parents": 164,
+            "values": 140,
+            "updates": 166,
+            "replacements": 1
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-leaveat",
+            "parents": 186,
+            "values": 84,
+            "updates": 186,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "train",
+            "slot": "train-arriveby",
+            "parents": 214,
+            "values": 55,
+            "updates": 217,
+            "replacements": 2
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "train",
+            "slot": "train-leaveat",
+            "parents": 180,
+            "values": 65,
+            "updates": 192,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Banks_1",
+            "slot": "amount",
+            "parents": 321,
+            "values": 278,
+            "updates": 324,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Banks_1",
+            "slot": "recipient_account_name",
+            "parents": 321,
+            "values": 23,
+            "updates": 327,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "from_location",
+            "parents": 910,
+            "values": 66,
+            "updates": 1002,
+            "replacements": 90
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "leaving_date",
+            "parents": 1026,
+            "values": 109,
+            "updates": 1154,
+            "replacements": 121
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "leaving_time",
+            "parents": 158,
+            "values": 137,
+            "updates": 181,
+            "replacements": 13
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "to_location",
+            "parents": 617,
+            "values": 60,
+            "updates": 681,
+            "replacements": 61
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "departure_date",
+            "parents": 1116,
+            "values": 110,
+            "updates": 1197,
+            "replacements": 69
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "departure_time",
+            "parents": 229,
+            "values": 167,
+            "updates": 260,
+            "replacements": 21
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "destination",
+            "parents": 573,
+            "values": 49,
+            "updates": 616,
+            "replacements": 36
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "origin",
+            "parents": 1055,
+            "values": 62,
+            "updates": 1123,
+            "replacements": 53
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_date",
+            "parents": 865,
+            "values": 113,
+            "updates": 1022,
+            "replacements": 157
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_location",
+            "parents": 147,
+            "values": 133,
+            "updates": 147,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_name",
+            "parents": 586,
+            "values": 228,
+            "updates": 586,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_time",
+            "parents": 353,
+            "values": 187,
+            "updates": 358,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "city_of_event",
+            "parents": 922,
+            "values": 74,
+            "updates": 1027,
+            "replacements": 100
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "date",
+            "parents": 719,
+            "values": 98,
+            "updates": 799,
+            "replacements": 61
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "event_name",
+            "parents": 375,
+            "values": 232,
+            "updates": 434,
+            "replacements": 58
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "subcategory",
+            "parents": 357,
+            "values": 32,
+            "updates": 382,
+            "replacements": 25
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "category",
+            "parents": 518,
+            "values": 29,
+            "updates": 565,
+            "replacements": 47
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "city",
+            "parents": 1780,
+            "values": 104,
+            "updates": 2042,
+            "replacements": 261
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "date",
+            "parents": 1155,
+            "values": 103,
+            "updates": 1290,
+            "replacements": 127
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "event_name",
+            "parents": 1120,
+            "values": 476,
+            "updates": 1372,
+            "replacements": 245
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "departure_date",
+            "parents": 1968,
+            "values": 136,
+            "updates": 2045,
+            "replacements": 72
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "destination_city",
+            "parents": 1779,
+            "values": 104,
+            "updates": 1838,
+            "replacements": 53
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "inbound_departure_time",
+            "parents": 93,
+            "values": 92,
+            "updates": 102,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "origin_city",
+            "parents": 2022,
+            "values": 106,
+            "updates": 2085,
+            "replacements": 59
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "outbound_departure_time",
+            "parents": 93,
+            "values": 92,
+            "updates": 106,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "return_date",
+            "parents": 1235,
+            "values": 90,
+            "updates": 1267,
+            "replacements": 28
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "departure_date",
+            "parents": 592,
+            "values": 92,
+            "updates": 607,
+            "replacements": 15
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "destination",
+            "parents": 264,
+            "values": 59,
+            "updates": 280,
+            "replacements": 16
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "origin",
+            "parents": 577,
+            "values": 77,
+            "updates": 600,
+            "replacements": 23
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "return_date",
+            "parents": 425,
+            "values": 69,
+            "updates": 431,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Homes_1",
+            "slot": "area",
+            "parents": 577,
+            "values": 94,
+            "updates": 617,
+            "replacements": 40
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Homes_1",
+            "slot": "visit_date",
+            "parents": 457,
+            "values": 97,
+            "updates": 581,
+            "replacements": 124
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "check_in_date",
+            "parents": 667,
+            "values": 95,
+            "updates": 748,
+            "replacements": 76
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "destination",
+            "parents": 332,
+            "values": 71,
+            "updates": 352,
+            "replacements": 17
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "hotel_name",
+            "parents": 206,
+            "values": 227,
+            "updates": 237,
+            "replacements": 28
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "number_of_days",
+            "parents": 789,
+            "values": 17,
+            "updates": 884,
+            "replacements": 88
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "check_in_date",
+            "parents": 275,
+            "values": 69,
+            "updates": 341,
+            "replacements": 55
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "check_out_date",
+            "parents": 320,
+            "values": 76,
+            "updates": 391,
+            "replacements": 64
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "rating",
+            "parents": 251,
+            "values": 21,
+            "updates": 269,
+            "replacements": 18
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "where_to",
+            "parents": 213,
+            "values": 56,
+            "updates": 245,
+            "replacements": 29
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "check_in_date",
+            "parents": 661,
+            "values": 95,
+            "updates": 760,
+            "replacements": 90
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "check_out_date",
+            "parents": 747,
+            "values": 92,
+            "updates": 842,
+            "replacements": 89
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "hotel_name",
+            "parents": 215,
+            "values": 227,
+            "updates": 238,
+            "replacements": 22
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "location",
+            "parents": 318,
+            "values": 69,
+            "updates": 340,
+            "replacements": 21
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "directed_by",
+            "parents": 559,
+            "values": 91,
+            "updates": 648,
+            "replacements": 89
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "genre",
+            "parents": 879,
+            "values": 69,
+            "updates": 1041,
+            "replacements": 162
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "title",
+            "parents": 77,
+            "values": 64,
+            "updates": 111,
+            "replacements": 33
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "genre",
+            "parents": 534,
+            "values": 60,
+            "updates": 568,
+            "replacements": 34
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "location",
+            "parents": 1011,
+            "values": 92,
+            "updates": 1051,
+            "replacements": 40
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "movie_name",
+            "parents": 168,
+            "values": 44,
+            "updates": 172,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "show_date",
+            "parents": 907,
+            "values": 92,
+            "updates": 926,
+            "replacements": 19
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "theater_name",
+            "parents": 789,
+            "values": 146,
+            "updates": 820,
+            "replacements": 31
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "album",
+            "parents": 126,
+            "values": 98,
+            "updates": 130,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "artist",
+            "parents": 213,
+            "values": 144,
+            "updates": 216,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "genre",
+            "parents": 128,
+            "values": 22,
+            "updates": 128,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "song_name",
+            "parents": 239,
+            "values": 214,
+            "updates": 249,
+            "replacements": 10
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "album",
+            "parents": 175,
+            "values": 133,
+            "updates": 186,
+            "replacements": 11
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "artist",
+            "parents": 221,
+            "values": 136,
+            "updates": 232,
+            "replacements": 11
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "genre",
+            "parents": 182,
+            "values": 25,
+            "updates": 195,
+            "replacements": 13
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "song_name",
+            "parents": 95,
+            "values": 85,
+            "updates": 99,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "dropoff_date",
+            "parents": 816,
+            "values": 96,
+            "updates": 904,
+            "replacements": 83
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_city",
+            "parents": 465,
+            "values": 86,
+            "updates": 508,
+            "replacements": 43
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_date",
+            "parents": 855,
+            "values": 102,
+            "updates": 927,
+            "replacements": 36
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_location",
+            "parents": 88,
+            "values": 52,
+            "updates": 98,
+            "replacements": 10
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_time",
+            "parents": 865,
+            "values": 183,
+            "updates": 954,
+            "replacements": 83
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "dropoff_date",
+            "parents": 717,
+            "values": 89,
+            "updates": 781,
+            "replacements": 60
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_city",
+            "parents": 489,
+            "values": 86,
+            "updates": 525,
+            "replacements": 36
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_date",
+            "parents": 694,
+            "values": 101,
+            "updates": 771,
+            "replacements": 50
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_location",
+            "parents": 90,
+            "values": 59,
+            "updates": 98,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_time",
+            "parents": 717,
+            "values": 178,
+            "updates": 793,
+            "replacements": 73
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "city",
+            "parents": 1285,
+            "values": 129,
+            "updates": 1354,
+            "replacements": 63
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "cuisine",
+            "parents": 1908,
+            "values": 232,
+            "updates": 1977,
+            "replacements": 69
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "date",
+            "parents": 482,
+            "values": 100,
+            "updates": 543,
+            "replacements": 49
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "restaurant_name",
+            "parents": 412,
+            "values": 419,
+            "updates": 484,
+            "replacements": 60
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "time",
+            "parents": 2004,
+            "values": 214,
+            "updates": 2414,
+            "replacements": 256
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RideSharing_1",
+            "slot": "destination",
+            "parents": 165,
+            "values": 198,
+            "updates": 210,
+            "replacements": 45
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RideSharing_2",
+            "slot": "destination",
+            "parents": 260,
+            "values": 293,
+            "updates": 321,
+            "replacements": 60
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "appointment_date",
+            "parents": 659,
+            "values": 114,
+            "updates": 855,
+            "replacements": 149
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "appointment_time",
+            "parents": 763,
+            "values": 211,
+            "updates": 982,
+            "replacements": 164
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "city",
+            "parents": 625,
+            "values": 99,
+            "updates": 711,
+            "replacements": 77
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "stylist_name",
+            "parents": 48,
+            "values": 50,
+            "updates": 63,
+            "replacements": 14
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "appointment_date",
+            "parents": 244,
+            "values": 98,
+            "updates": 344,
+            "replacements": 76
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "appointment_time",
+            "parents": 485,
+            "values": 189,
+            "updates": 663,
+            "replacements": 121
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "city",
+            "parents": 364,
+            "values": 66,
+            "updates": 428,
+            "replacements": 63
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "dentist_name",
+            "parents": 50,
+            "values": 64,
+            "updates": 71,
+            "replacements": 21
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "appointment_date",
+            "parents": 392,
+            "values": 98,
+            "updates": 521,
+            "replacements": 95
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "appointment_time",
+            "parents": 493,
+            "values": 195,
+            "updates": 672,
+            "replacements": 133
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "city",
+            "parents": 598,
+            "values": 114,
+            "updates": 740,
+            "replacements": 132
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "doctor_name",
+            "parents": 52,
+            "values": 66,
+            "updates": 68,
+            "replacements": 8
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Travel_1",
+            "slot": "location",
+            "parents": 932,
+            "values": 100,
+            "updates": 962,
+            "replacements": 30
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Weather_1",
+            "slot": "city",
+            "parents": 569,
+            "values": 200,
+            "updates": 655,
+            "replacements": 86
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Weather_1",
+            "slot": "date",
+            "parents": 730,
+            "values": 82,
+            "updates": 840,
+            "replacements": 110
+          }
+        ]
+      }
+    },
+    "train": {
+      "rows": 7089,
+      "groups": {
+        "distinct": 7089,
+        "repeatedRows": 0,
+        "largest": 1,
+        "largestShare": 0.0001410636196924813
+      },
+      "prompts": {
+        "lastTurn": {
+          "distinct": 6989,
+          "repeatedRows": 181,
+          "largest": 4,
+          "largestShare": 0.0005642544787699252
+        },
+        "lastTurnSharedMasked": {
+          "distinct": 7023,
+          "repeatedRows": 124,
+          "largest": 4,
+          "largestShare": 0.0005642544787699252
+        },
+        "normalized": {
+          "distinct": 7089,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0001410636196924813
+        },
+        "numberMasked": {
+          "distinct": 7089,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0001410636196924813
+        },
+        "sharedMasked": {
+          "distinct": 7089,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0001410636196924813
+        },
+        "answerMasked": {
+          "distinct": 7089,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0001410636196924813
+        }
+      },
+      "answers": {
+        "distinct": 0,
+        "repeatedRows": 0,
+        "largest": 0,
+        "largestShare": null
+      },
+      "evidence": {
+        "noAnswer": 7089,
+        "noAnswerTokens": 0,
+        "earlierOnly": 0,
+        "finalOnly": 0,
+        "both": 0,
+        "absent": 0,
+        "uniqueEarlier": 0,
+        "multipleEarlier": 0,
+        "positionShapes": {
+          "distinct": 0,
+          "repeatedRows": 0,
+          "largest": 0,
+          "largestShare": null
+        }
+      },
+      "byAction": {
+        "update": {
+          "rows": 7089,
+          "groups": {
+            "distinct": 7089,
+            "repeatedRows": 0,
+            "largest": 1,
+            "largestShare": 0.0001410636196924813
+          },
+          "prompts": {
+            "lastTurn": {
+              "distinct": 6989,
+              "repeatedRows": 181,
+              "largest": 4,
+              "largestShare": 0.0005642544787699252
+            },
+            "lastTurnSharedMasked": {
+              "distinct": 7023,
+              "repeatedRows": 124,
+              "largest": 4,
+              "largestShare": 0.0005642544787699252
+            },
+            "normalized": {
+              "distinct": 7089,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0001410636196924813
+            },
+            "numberMasked": {
+              "distinct": 7089,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0001410636196924813
+            },
+            "sharedMasked": {
+              "distinct": 7089,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0001410636196924813
+            },
+            "answerMasked": {
+              "distinct": 7089,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0001410636196924813
+            }
+          },
+          "answers": {
+            "distinct": 0,
+            "repeatedRows": 0,
+            "largest": 0,
+            "largestShare": null
+          },
+          "evidence": {
+            "noAnswer": 7089,
+            "noAnswerTokens": 0,
+            "earlierOnly": 0,
+            "finalOnly": 0,
+            "both": 0,
+            "absent": 0,
+            "uniqueEarlier": 0,
+            "multipleEarlier": 0,
+            "positionShapes": {
+              "distinct": 0,
+              "repeatedRows": 0,
+              "largest": 0,
+              "largestShare": null
+            }
+          }
+        }
+      },
+      "actionsBySource": {
+        "MultiWOZ_2.2": {
+          "update": 310
+        },
+        "dstc8-schema-guided-dialogue": {
+          "update": 6779
+        }
+      },
+      "coverage": {
+        "parents": 7089,
+        "turns": 37441,
+        "labeled": 19769,
+        "multiple": 6024,
+        "updates": 26983,
+        "replacements": 2142,
+        "replacementParents": 1676,
+        "exactTokenBoundaries": 26948,
+        "distinctValues": 3470,
+        "services": 31,
+        "distinctSlots": 106,
+        "slotsWithReplacements": 95,
+        "bySource": {
+          "MultiWOZ_2.2": {
+            "parents": 310,
+            "updates": 794,
+            "replacements": 87
+          },
+          "dstc8-schema-guided-dialogue": {
+            "parents": 6779,
+            "updates": 26189,
+            "replacements": 2055
+          }
+        },
+        "slots": [
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "attraction",
+            "slot": "attraction-name",
+            "parents": 33,
+            "values": 30,
+            "updates": 33,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "hotel",
+            "slot": "hotel-name",
+            "parents": 33,
+            "values": 27,
+            "updates": 33,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "hotel",
+            "slot": "hotel-type",
+            "parents": 1,
+            "values": 1,
+            "updates": 1,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-booktime",
+            "parents": 114,
+            "values": 41,
+            "updates": 129,
+            "replacements": 15
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-food",
+            "parents": 143,
+            "values": 80,
+            "updates": 210,
+            "replacements": 67
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-name",
+            "parents": 52,
+            "values": 48,
+            "updates": 54,
+            "replacements": 2
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-arriveby",
+            "parents": 42,
+            "values": 36,
+            "updates": 43,
+            "replacements": 1
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-departure",
+            "parents": 71,
+            "values": 68,
+            "updates": 73,
+            "replacements": 2
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-destination",
+            "parents": 71,
+            "values": 65,
+            "updates": 71,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-leaveat",
+            "parents": 49,
+            "values": 44,
+            "updates": 49,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "train",
+            "slot": "train-arriveby",
+            "parents": 47,
+            "values": 32,
+            "updates": 47,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "train",
+            "slot": "train-leaveat",
+            "parents": 51,
+            "values": 37,
+            "updates": 51,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Banks_1",
+            "slot": "amount",
+            "parents": 194,
+            "values": 177,
+            "updates": 196,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Banks_1",
+            "slot": "recipient_account_name",
+            "parents": 194,
+            "values": 23,
+            "updates": 198,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "from_location",
+            "parents": 387,
+            "values": 53,
+            "updates": 425,
+            "replacements": 38
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "leaving_date",
+            "parents": 465,
+            "values": 93,
+            "updates": 509,
+            "replacements": 44
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "leaving_time",
+            "parents": 50,
+            "values": 52,
+            "updates": 55,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "to_location",
+            "parents": 283,
+            "values": 50,
+            "updates": 305,
+            "replacements": 22
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "departure_date",
+            "parents": 560,
+            "values": 95,
+            "updates": 593,
+            "replacements": 33
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "departure_time",
+            "parents": 89,
+            "values": 79,
+            "updates": 95,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "destination",
+            "parents": 315,
+            "values": 39,
+            "updates": 332,
+            "replacements": 17
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "origin",
+            "parents": 508,
+            "values": 47,
+            "updates": 527,
+            "replacements": 19
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_date",
+            "parents": 429,
+            "values": 101,
+            "updates": 531,
+            "replacements": 102
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_location",
+            "parents": 73,
+            "values": 69,
+            "updates": 73,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_name",
+            "parents": 245,
+            "values": 126,
+            "updates": 245,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_time",
+            "parents": 157,
+            "values": 115,
+            "updates": 160,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "city_of_event",
+            "parents": 455,
+            "values": 66,
+            "updates": 498,
+            "replacements": 43
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "date",
+            "parents": 347,
+            "values": 91,
+            "updates": 377,
+            "replacements": 30
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "event_name",
+            "parents": 171,
+            "values": 138,
+            "updates": 193,
+            "replacements": 22
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "subcategory",
+            "parents": 192,
+            "values": 30,
+            "updates": 201,
+            "replacements": 9
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "category",
+            "parents": 247,
+            "values": 27,
+            "updates": 267,
+            "replacements": 20
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "city",
+            "parents": 843,
+            "values": 87,
+            "updates": 951,
+            "replacements": 108
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "date",
+            "parents": 533,
+            "values": 93,
+            "updates": 588,
+            "replacements": 55
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "event_name",
+            "parents": 518,
+            "values": 329,
+            "updates": 620,
+            "replacements": 102
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "departure_date",
+            "parents": 1056,
+            "values": 122,
+            "updates": 1096,
+            "replacements": 40
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "destination_city",
+            "parents": 970,
+            "values": 89,
+            "updates": 999,
+            "replacements": 29
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "inbound_departure_time",
+            "parents": 30,
+            "values": 30,
+            "updates": 31,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "origin_city",
+            "parents": 1091,
+            "values": 92,
+            "updates": 1119,
+            "replacements": 28
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "outbound_departure_time",
+            "parents": 30,
+            "values": 30,
+            "updates": 32,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "return_date",
+            "parents": 614,
+            "values": 80,
+            "updates": 626,
+            "replacements": 12
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "departure_date",
+            "parents": 273,
+            "values": 82,
+            "updates": 281,
+            "replacements": 8
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "destination",
+            "parents": 130,
+            "values": 44,
+            "updates": 138,
+            "replacements": 8
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "origin",
+            "parents": 286,
+            "values": 57,
+            "updates": 297,
+            "replacements": 11
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "return_date",
+            "parents": 187,
+            "values": 58,
+            "updates": 188,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Homes_1",
+            "slot": "area",
+            "parents": 279,
+            "values": 75,
+            "updates": 295,
+            "replacements": 16
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Homes_1",
+            "slot": "visit_date",
+            "parents": 218,
+            "values": 84,
+            "updates": 271,
+            "replacements": 53
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "check_in_date",
+            "parents": 271,
+            "values": 83,
+            "updates": 302,
+            "replacements": 31
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "destination",
+            "parents": 131,
+            "values": 48,
+            "updates": 132,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "hotel_name",
+            "parents": 92,
+            "values": 103,
+            "updates": 104,
+            "replacements": 12
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "number_of_days",
+            "parents": 315,
+            "values": 12,
+            "updates": 349,
+            "replacements": 34
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "check_in_date",
+            "parents": 106,
+            "values": 55,
+            "updates": 129,
+            "replacements": 23
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "check_out_date",
+            "parents": 120,
+            "values": 55,
+            "updates": 138,
+            "replacements": 18
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "rating",
+            "parents": 105,
+            "values": 17,
+            "updates": 112,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "where_to",
+            "parents": 76,
+            "values": 37,
+            "updates": 88,
+            "replacements": 12
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "check_in_date",
+            "parents": 265,
+            "values": 78,
+            "updates": 299,
+            "replacements": 34
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "check_out_date",
+            "parents": 302,
+            "values": 71,
+            "updates": 334,
+            "replacements": 32
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "hotel_name",
+            "parents": 88,
+            "values": 90,
+            "updates": 93,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "location",
+            "parents": 133,
+            "values": 50,
+            "updates": 143,
+            "replacements": 10
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "directed_by",
+            "parents": 268,
+            "values": 72,
+            "updates": 295,
+            "replacements": 27
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "genre",
+            "parents": 396,
+            "values": 66,
+            "updates": 473,
+            "replacements": 77
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "title",
+            "parents": 46,
+            "values": 46,
+            "updates": 65,
+            "replacements": 19
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "genre",
+            "parents": 193,
+            "values": 46,
+            "updates": 207,
+            "replacements": 14
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "location",
+            "parents": 393,
+            "values": 71,
+            "updates": 407,
+            "replacements": 14
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "movie_name",
+            "parents": 98,
+            "values": 33,
+            "updates": 100,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "show_date",
+            "parents": 347,
+            "values": 75,
+            "updates": 354,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "theater_name",
+            "parents": 284,
+            "values": 99,
+            "updates": 296,
+            "replacements": 12
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "album",
+            "parents": 52,
+            "values": 47,
+            "updates": 55,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "artist",
+            "parents": 82,
+            "values": 65,
+            "updates": 82,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "genre",
+            "parents": 62,
+            "values": 15,
+            "updates": 62,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "song_name",
+            "parents": 76,
+            "values": 77,
+            "updates": 80,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "album",
+            "parents": 97,
+            "values": 87,
+            "updates": 102,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "artist",
+            "parents": 129,
+            "values": 86,
+            "updates": 134,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "genre",
+            "parents": 105,
+            "values": 19,
+            "updates": 112,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "song_name",
+            "parents": 57,
+            "values": 55,
+            "updates": 59,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "dropoff_date",
+            "parents": 343,
+            "values": 79,
+            "updates": 375,
+            "replacements": 32
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_city",
+            "parents": 220,
+            "values": 70,
+            "updates": 240,
+            "replacements": 20
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_date",
+            "parents": 355,
+            "values": 91,
+            "updates": 371,
+            "replacements": 16
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_location",
+            "parents": 24,
+            "values": 23,
+            "updates": 27,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_time",
+            "parents": 364,
+            "values": 123,
+            "updates": 393,
+            "replacements": 29
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "dropoff_date",
+            "parents": 338,
+            "values": 76,
+            "updates": 358,
+            "replacements": 20
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_city",
+            "parents": 245,
+            "values": 74,
+            "updates": 258,
+            "replacements": 13
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_date",
+            "parents": 325,
+            "values": 84,
+            "updates": 351,
+            "replacements": 26
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_location",
+            "parents": 31,
+            "values": 24,
+            "updates": 34,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_time",
+            "parents": 338,
+            "values": 126,
+            "updates": 360,
+            "replacements": 22
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "city",
+            "parents": 378,
+            "values": 93,
+            "updates": 388,
+            "replacements": 10
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "cuisine",
+            "parents": 533,
+            "values": 160,
+            "updates": 549,
+            "replacements": 16
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "date",
+            "parents": 124,
+            "values": 66,
+            "updates": 126,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "restaurant_name",
+            "parents": 144,
+            "values": 146,
+            "updates": 154,
+            "replacements": 10
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "time",
+            "parents": 510,
+            "values": 161,
+            "updates": 563,
+            "replacements": 53
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RideSharing_1",
+            "slot": "destination",
+            "parents": 74,
+            "values": 94,
+            "updates": 97,
+            "replacements": 23
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RideSharing_2",
+            "slot": "destination",
+            "parents": 97,
+            "values": 114,
+            "updates": 119,
+            "replacements": 22
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "appointment_date",
+            "parents": 179,
+            "values": 88,
+            "updates": 217,
+            "replacements": 38
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "appointment_time",
+            "parents": 215,
+            "values": 138,
+            "updates": 257,
+            "replacements": 42
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "city",
+            "parents": 181,
+            "values": 58,
+            "updates": 203,
+            "replacements": 22
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "stylist_name",
+            "parents": 21,
+            "values": 22,
+            "updates": 24,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "appointment_date",
+            "parents": 84,
+            "values": 60,
+            "updates": 100,
+            "replacements": 16
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "appointment_time",
+            "parents": 157,
+            "values": 120,
+            "updates": 195,
+            "replacements": 38
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "city",
+            "parents": 129,
+            "values": 45,
+            "updates": 145,
+            "replacements": 16
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "dentist_name",
+            "parents": 20,
+            "values": 23,
+            "updates": 23,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "appointment_date",
+            "parents": 121,
+            "values": 65,
+            "updates": 144,
+            "replacements": 23
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "appointment_time",
+            "parents": 156,
+            "values": 122,
+            "updates": 194,
+            "replacements": 38
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "city",
+            "parents": 159,
+            "values": 73,
+            "updates": 198,
+            "replacements": 39
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "doctor_name",
+            "parents": 31,
+            "values": 34,
+            "updates": 35,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Travel_1",
+            "slot": "location",
+            "parents": 439,
+            "values": 81,
+            "updates": 454,
+            "replacements": 15
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Weather_1",
+            "slot": "city",
+            "parents": 304,
+            "values": 153,
+            "updates": 358,
+            "replacements": 54
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Weather_1",
+            "slot": "date",
+            "parents": 387,
+            "values": 69,
+            "updates": 461,
+            "replacements": 74
+          }
+        ]
+      }
+    },
+    "held": {
+      "rows": 1735,
+      "groups": {
+        "distinct": 1735,
+        "repeatedRows": 0,
+        "largest": 1,
+        "largestShare": 0.0005763688760806917
+      },
+      "prompts": {
+        "lastTurn": {
+          "distinct": 1727,
+          "repeatedRows": 16,
+          "largest": 2,
+          "largestShare": 0.0011527377521613833
+        },
+        "lastTurnSharedMasked": {
+          "distinct": 1728,
+          "repeatedRows": 14,
+          "largest": 2,
+          "largestShare": 0.0011527377521613833
+        },
+        "normalized": {
+          "distinct": 1735,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0005763688760806917
+        },
+        "numberMasked": {
+          "distinct": 1735,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0005763688760806917
+        },
+        "sharedMasked": {
+          "distinct": 1735,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0005763688760806917
+        },
+        "answerMasked": {
+          "distinct": 1735,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0005763688760806917
+        }
+      },
+      "answers": {
+        "distinct": 0,
+        "repeatedRows": 0,
+        "largest": 0,
+        "largestShare": null
+      },
+      "evidence": {
+        "noAnswer": 1735,
+        "noAnswerTokens": 0,
+        "earlierOnly": 0,
+        "finalOnly": 0,
+        "both": 0,
+        "absent": 0,
+        "uniqueEarlier": 0,
+        "multipleEarlier": 0,
+        "positionShapes": {
+          "distinct": 0,
+          "repeatedRows": 0,
+          "largest": 0,
+          "largestShare": null
+        }
+      },
+      "byAction": {
+        "update": {
+          "rows": 1735,
+          "groups": {
+            "distinct": 1735,
+            "repeatedRows": 0,
+            "largest": 1,
+            "largestShare": 0.0005763688760806917
+          },
+          "prompts": {
+            "lastTurn": {
+              "distinct": 1727,
+              "repeatedRows": 16,
+              "largest": 2,
+              "largestShare": 0.0011527377521613833
+            },
+            "lastTurnSharedMasked": {
+              "distinct": 1728,
+              "repeatedRows": 14,
+              "largest": 2,
+              "largestShare": 0.0011527377521613833
+            },
+            "normalized": {
+              "distinct": 1735,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0005763688760806917
+            },
+            "numberMasked": {
+              "distinct": 1735,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0005763688760806917
+            },
+            "sharedMasked": {
+              "distinct": 1735,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0005763688760806917
+            },
+            "answerMasked": {
+              "distinct": 1735,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0005763688760806917
+            }
+          },
+          "answers": {
+            "distinct": 0,
+            "repeatedRows": 0,
+            "largest": 0,
+            "largestShare": null
+          },
+          "evidence": {
+            "noAnswer": 1735,
+            "noAnswerTokens": 0,
+            "earlierOnly": 0,
+            "finalOnly": 0,
+            "both": 0,
+            "absent": 0,
+            "uniqueEarlier": 0,
+            "multipleEarlier": 0,
+            "positionShapes": {
+              "distinct": 0,
+              "repeatedRows": 0,
+              "largest": 0,
+              "largestShare": null
+            }
+          }
+        }
+      },
+      "actionsBySource": {
+        "MultiWOZ_2.2": {
+          "update": 68
+        },
+        "dstc8-schema-guided-dialogue": {
+          "update": 1667
+        }
+      },
+      "coverage": {
+        "parents": 1735,
+        "turns": 9377,
+        "labeled": 4883,
+        "multiple": 1457,
+        "updates": 6607,
+        "replacements": 564,
+        "replacementParents": 424,
+        "exactTokenBoundaries": 6603,
+        "distinctValues": 1538,
+        "services": 31,
+        "distinctSlots": 105,
+        "slotsWithReplacements": 82,
+        "bySource": {
+          "MultiWOZ_2.2": {
+            "parents": 68,
+            "updates": 163,
+            "replacements": 22
+          },
+          "dstc8-schema-guided-dialogue": {
+            "parents": 1667,
+            "updates": 6444,
+            "replacements": 542
+          }
+        },
+        "slots": [
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "attraction",
+            "slot": "attraction-name",
+            "parents": 5,
+            "values": 5,
+            "updates": 5,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "hotel",
+            "slot": "hotel-name",
+            "parents": 12,
+            "values": 12,
+            "updates": 12,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-booktime",
+            "parents": 26,
+            "values": 21,
+            "updates": 27,
+            "replacements": 1
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-food",
+            "parents": 34,
+            "values": 40,
+            "updates": 54,
+            "replacements": 20
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "restaurant",
+            "slot": "restaurant-name",
+            "parents": 9,
+            "values": 9,
+            "updates": 9,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-arriveby",
+            "parents": 5,
+            "values": 5,
+            "updates": 5,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-departure",
+            "parents": 8,
+            "values": 8,
+            "updates": 8,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-destination",
+            "parents": 7,
+            "values": 7,
+            "updates": 7,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "taxi",
+            "slot": "taxi-leaveat",
+            "parents": 7,
+            "values": 7,
+            "updates": 7,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "train",
+            "slot": "train-arriveby",
+            "parents": 14,
+            "values": 14,
+            "updates": 14,
+            "replacements": 0
+          },
+          {
+            "source": "MultiWOZ_2.2",
+            "service": "train",
+            "slot": "train-leaveat",
+            "parents": 14,
+            "values": 12,
+            "updates": 15,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Banks_1",
+            "slot": "amount",
+            "parents": 54,
+            "values": 54,
+            "updates": 54,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Banks_1",
+            "slot": "recipient_account_name",
+            "parents": 54,
+            "values": 14,
+            "updates": 56,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "from_location",
+            "parents": 105,
+            "values": 39,
+            "updates": 116,
+            "replacements": 11
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "leaving_date",
+            "parents": 116,
+            "values": 64,
+            "updates": 130,
+            "replacements": 14
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "leaving_time",
+            "parents": 15,
+            "values": 15,
+            "updates": 16,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_1",
+            "slot": "to_location",
+            "parents": 74,
+            "values": 37,
+            "updates": 84,
+            "replacements": 10
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "departure_date",
+            "parents": 132,
+            "values": 74,
+            "updates": 143,
+            "replacements": 11
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "departure_time",
+            "parents": 20,
+            "values": 21,
+            "updates": 22,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "destination",
+            "parents": 70,
+            "values": 30,
+            "updates": 71,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Buses_2",
+            "slot": "origin",
+            "parents": 126,
+            "values": 43,
+            "updates": 132,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_date",
+            "parents": 109,
+            "values": 61,
+            "updates": 129,
+            "replacements": 20
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_location",
+            "parents": 24,
+            "values": 24,
+            "updates": 24,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_name",
+            "parents": 69,
+            "values": 49,
+            "updates": 69,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Calendar_1",
+            "slot": "event_time",
+            "parents": 43,
+            "values": 41,
+            "updates": 44,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "city_of_event",
+            "parents": 101,
+            "values": 37,
+            "updates": 108,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "date",
+            "parents": 84,
+            "values": 52,
+            "updates": 93,
+            "replacements": 9
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "event_name",
+            "parents": 40,
+            "values": 38,
+            "updates": 46,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_1",
+            "slot": "subcategory",
+            "parents": 38,
+            "values": 14,
+            "updates": 41,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "category",
+            "parents": 56,
+            "values": 20,
+            "updates": 59,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "city",
+            "parents": 225,
+            "values": 60,
+            "updates": 257,
+            "replacements": 32
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "date",
+            "parents": 129,
+            "values": 64,
+            "updates": 143,
+            "replacements": 14
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Events_2",
+            "slot": "event_name",
+            "parents": 143,
+            "values": 138,
+            "updates": 177,
+            "replacements": 34
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "departure_date",
+            "parents": 271,
+            "values": 86,
+            "updates": 280,
+            "replacements": 9
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "destination_city",
+            "parents": 245,
+            "values": 60,
+            "updates": 250,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "inbound_departure_time",
+            "parents": 14,
+            "values": 16,
+            "updates": 16,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "origin_city",
+            "parents": 274,
+            "values": 66,
+            "updates": 280,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "outbound_departure_time",
+            "parents": 14,
+            "values": 14,
+            "updates": 14,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_1",
+            "slot": "return_date",
+            "parents": 154,
+            "values": 51,
+            "updates": 161,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "departure_date",
+            "parents": 59,
+            "values": 41,
+            "updates": 61,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "destination",
+            "parents": 26,
+            "values": 21,
+            "updates": 26,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "origin",
+            "parents": 66,
+            "values": 37,
+            "updates": 67,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Flights_2",
+            "slot": "return_date",
+            "parents": 44,
+            "values": 29,
+            "updates": 44,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Homes_1",
+            "slot": "area",
+            "parents": 73,
+            "values": 42,
+            "updates": 77,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Homes_1",
+            "slot": "visit_date",
+            "parents": 53,
+            "values": 44,
+            "updates": 68,
+            "replacements": 15
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "check_in_date",
+            "parents": 64,
+            "values": 42,
+            "updates": 68,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "destination",
+            "parents": 35,
+            "values": 27,
+            "updates": 38,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "hotel_name",
+            "parents": 25,
+            "values": 26,
+            "updates": 27,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_1",
+            "slot": "number_of_days",
+            "parents": 71,
+            "values": 11,
+            "updates": 74,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "check_in_date",
+            "parents": 27,
+            "values": 26,
+            "updates": 32,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "check_out_date",
+            "parents": 34,
+            "values": 27,
+            "updates": 39,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "rating",
+            "parents": 26,
+            "values": 8,
+            "updates": 29,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_2",
+            "slot": "where_to",
+            "parents": 20,
+            "values": 21,
+            "updates": 23,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "check_in_date",
+            "parents": 62,
+            "values": 44,
+            "updates": 69,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "check_out_date",
+            "parents": 70,
+            "values": 45,
+            "updates": 78,
+            "replacements": 8
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "hotel_name",
+            "parents": 24,
+            "values": 26,
+            "updates": 26,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Hotels_3",
+            "slot": "location",
+            "parents": 28,
+            "values": 21,
+            "updates": 29,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "directed_by",
+            "parents": 68,
+            "values": 50,
+            "updates": 83,
+            "replacements": 15
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "genre",
+            "parents": 107,
+            "values": 42,
+            "updates": 125,
+            "replacements": 18
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Media_1",
+            "slot": "title",
+            "parents": 9,
+            "values": 12,
+            "updates": 13,
+            "replacements": 4
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "genre",
+            "parents": 40,
+            "values": 25,
+            "updates": 43,
+            "replacements": 3
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "location",
+            "parents": 81,
+            "values": 40,
+            "updates": 87,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "movie_name",
+            "parents": 20,
+            "values": 14,
+            "updates": 20,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "show_date",
+            "parents": 78,
+            "values": 45,
+            "updates": 79,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Movies_1",
+            "slot": "theater_name",
+            "parents": 69,
+            "values": 45,
+            "updates": 71,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "album",
+            "parents": 16,
+            "values": 15,
+            "updates": 16,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "artist",
+            "parents": 26,
+            "values": 25,
+            "updates": 26,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "genre",
+            "parents": 17,
+            "values": 8,
+            "updates": 17,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_1",
+            "slot": "song_name",
+            "parents": 22,
+            "values": 20,
+            "updates": 22,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "album",
+            "parents": 24,
+            "values": 25,
+            "updates": 25,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "artist",
+            "parents": 27,
+            "values": 25,
+            "updates": 27,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "genre",
+            "parents": 24,
+            "values": 11,
+            "updates": 25,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Music_2",
+            "slot": "song_name",
+            "parents": 11,
+            "values": 12,
+            "updates": 12,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "dropoff_date",
+            "parents": 84,
+            "values": 51,
+            "updates": 90,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_city",
+            "parents": 49,
+            "values": 35,
+            "updates": 50,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_date",
+            "parents": 89,
+            "values": 54,
+            "updates": 95,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_location",
+            "parents": 7,
+            "values": 7,
+            "updates": 7,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_1",
+            "slot": "pickup_time",
+            "parents": 89,
+            "values": 65,
+            "updates": 96,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "dropoff_date",
+            "parents": 75,
+            "values": 45,
+            "updates": 85,
+            "replacements": 10
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_city",
+            "parents": 62,
+            "values": 44,
+            "updates": 70,
+            "replacements": 8
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_date",
+            "parents": 73,
+            "values": 46,
+            "updates": 79,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_location",
+            "parents": 4,
+            "values": 5,
+            "updates": 5,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RentalCars_2",
+            "slot": "pickup_time",
+            "parents": 75,
+            "values": 59,
+            "updates": 81,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "city",
+            "parents": 79,
+            "values": 36,
+            "updates": 81,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "cuisine",
+            "parents": 112,
+            "values": 74,
+            "updates": 118,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "date",
+            "parents": 28,
+            "values": 24,
+            "updates": 30,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "restaurant_name",
+            "parents": 31,
+            "values": 31,
+            "updates": 32,
+            "replacements": 1
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Restaurants_1",
+            "slot": "time",
+            "parents": 109,
+            "values": 87,
+            "updates": 120,
+            "replacements": 11
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RideSharing_1",
+            "slot": "destination",
+            "parents": 22,
+            "values": 27,
+            "updates": 27,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "RideSharing_2",
+            "slot": "destination",
+            "parents": 23,
+            "values": 29,
+            "updates": 29,
+            "replacements": 6
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "appointment_date",
+            "parents": 28,
+            "values": 26,
+            "updates": 35,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "appointment_time",
+            "parents": 35,
+            "values": 37,
+            "updates": 44,
+            "replacements": 9
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "city",
+            "parents": 30,
+            "values": 22,
+            "updates": 35,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_1",
+            "slot": "stylist_name",
+            "parents": 2,
+            "values": 2,
+            "updates": 2,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "appointment_date",
+            "parents": 29,
+            "values": 33,
+            "updates": 38,
+            "replacements": 9
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "appointment_time",
+            "parents": 53,
+            "values": 53,
+            "updates": 66,
+            "replacements": 13
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "city",
+            "parents": 38,
+            "values": 24,
+            "updates": 45,
+            "replacements": 7
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_2",
+            "slot": "dentist_name",
+            "parents": 8,
+            "values": 10,
+            "updates": 10,
+            "replacements": 2
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "appointment_date",
+            "parents": 38,
+            "values": 43,
+            "updates": 50,
+            "replacements": 12
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "appointment_time",
+            "parents": 47,
+            "values": 51,
+            "updates": 60,
+            "replacements": 13
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "city",
+            "parents": 59,
+            "values": 40,
+            "updates": 78,
+            "replacements": 19
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Services_3",
+            "slot": "doctor_name",
+            "parents": 2,
+            "values": 2,
+            "updates": 2,
+            "replacements": 0
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Travel_1",
+            "slot": "location",
+            "parents": 111,
+            "values": 45,
+            "updates": 116,
+            "replacements": 5
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Weather_1",
+            "slot": "city",
+            "parents": 78,
+            "values": 61,
+            "updates": 90,
+            "replacements": 12
+          },
+          {
+            "source": "dstc8-schema-guided-dialogue",
+            "service": "Weather_1",
+            "slot": "date",
+            "parents": 88,
+            "values": 38,
+            "updates": 97,
+            "replacements": 9
+          }
+        ]
+      }
+    }
+  }
+}
