@@ -1,0 +1,497 @@
+{
+  "model": "vsaLLM",
+  "batch": "dialogue-v1",
+  "status": "dialogue-training-pilot",
+  "sources": {
+    "facebookresearch/ToMi:fb_all_train": "d8389ecf09749b4a49c56752a8ce44afac8c3d363391b5c29c8fa7032613ece6",
+    "vsallm-public-train-v7": "3ca8be95de894f316496c4444c3b6cf480a92a3b36106e6de0d0831c561fe7bd"
+  },
+  "related": {
+    "proceduralVSA/arithmetic-v1": {
+      "sha256": "b11dd050b85ee4327e3c7bf0a4815aea9e03344eb769484939222ea764dcf84f",
+      "train": 1058,
+      "held": 272
+    },
+    "deductionVSA/relations-v1": {
+      "sha256": "93a6193e467899103c195bd9af509310c14b39f012886a04c45a52927c119e9d",
+      "train": 1895,
+      "held": 445
+    }
+  },
+  "generator": {
+    "build-circuit-dialogue.mjs": "2423a3b794cdac0a558930d5e556015b6907d7dcbba00f7cf5ff802c5995571e",
+    "dialogue-diversity.mjs": "5e363ef8f948210c3c385f3708b07def570b8ee2ec02779ade945bfdeab6d9ce",
+    "circuit-hygiene.mjs": "050a5214b3aa0d20e952fac65348d8ec0574ff4dad0756f2aa40758556becaef",
+    "extract-circuit-memory.py": "a0d3a2cf07ea55d72737662b2178c6d006770e441f639d3e9de86742cf2ad10d"
+  },
+  "offered": 6410,
+  "rejected": {
+    "five-word-overlap": 4518,
+    "exact-turn-overlap": 16,
+    "source-item-overlap": 12,
+    "no-evidence-span": 25
+  },
+  "train": 1456,
+  "held": 383,
+  "files": {
+    "fit/train.jsonl.gz": {
+      "sha256": "edec31da4ab76f4898fc5e4dbe484e78202da1d8c0fdf4956e962a60097959f4",
+      "rows": 1839
+    }
+  },
+  "diversity": {
+    "before": {
+      "rows": 6410,
+      "groups": {
+        "distinct": 1415,
+        "repeatedRows": 5994,
+        "largest": 6,
+        "largestShare": 0.00093603744149766
+      },
+      "prompts": {
+        "lastTurn": {
+          "distinct": 3036,
+          "repeatedRows": 4201,
+          "largest": 45,
+          "largestShare": 0.0070202808112324495
+        },
+        "lastTurnSharedMasked": {
+          "distinct": 377,
+          "repeatedRows": 6077,
+          "largest": 1920,
+          "largestShare": 0.2995319812792512
+        },
+        "normalized": {
+          "distinct": 6410,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.00015600624024960998
+        },
+        "numberMasked": {
+          "distinct": 6410,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.00015600624024960998
+        },
+        "sharedMasked": {
+          "distinct": 6410,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.00015600624024960998
+        },
+        "answerMasked": {
+          "distinct": 6375,
+          "repeatedRows": 64,
+          "largest": 3,
+          "largestShare": 0.00046801872074883
+        }
+      },
+      "answers": {
+        "distinct": 195,
+        "repeatedRows": 6311,
+        "largest": 253,
+        "largestShare": 0.03946957878315133
+      },
+      "evidence": {
+        "noAnswer": 0,
+        "noAnswerTokens": 0,
+        "earlierOnly": 6378,
+        "finalOnly": 0,
+        "both": 3,
+        "absent": 29,
+        "uniqueEarlier": 6370,
+        "multipleEarlier": 11,
+        "positionShapes": {
+          "distinct": 137,
+          "repeatedRows": 6329,
+          "largest": 833,
+          "largestShare": 0.13054380191192602
+        }
+      },
+      "byAction": {
+        "recall": {
+          "rows": 6410,
+          "groups": {
+            "distinct": 1415,
+            "repeatedRows": 5994,
+            "largest": 6,
+            "largestShare": 0.00093603744149766
+          },
+          "prompts": {
+            "lastTurn": {
+              "distinct": 3036,
+              "repeatedRows": 4201,
+              "largest": 45,
+              "largestShare": 0.0070202808112324495
+            },
+            "lastTurnSharedMasked": {
+              "distinct": 377,
+              "repeatedRows": 6077,
+              "largest": 1920,
+              "largestShare": 0.2995319812792512
+            },
+            "normalized": {
+              "distinct": 6410,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.00015600624024960998
+            },
+            "numberMasked": {
+              "distinct": 6410,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.00015600624024960998
+            },
+            "sharedMasked": {
+              "distinct": 6410,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.00015600624024960998
+            },
+            "answerMasked": {
+              "distinct": 6375,
+              "repeatedRows": 64,
+              "largest": 3,
+              "largestShare": 0.00046801872074883
+            }
+          },
+          "answers": {
+            "distinct": 195,
+            "repeatedRows": 6311,
+            "largest": 253,
+            "largestShare": 0.03946957878315133
+          },
+          "evidence": {
+            "noAnswer": 0,
+            "noAnswerTokens": 0,
+            "earlierOnly": 6378,
+            "finalOnly": 0,
+            "both": 3,
+            "absent": 29,
+            "uniqueEarlier": 6370,
+            "multipleEarlier": 11,
+            "positionShapes": {
+              "distinct": 137,
+              "repeatedRows": 6329,
+              "largest": 833,
+              "largestShare": 0.13054380191192602
+            }
+          }
+        }
+      },
+      "actionsBySource": {
+        "MultiWOZ_2.2": {
+          "recall": 174
+        },
+        "dstc8-schema-guided-dialogue": {
+          "recall": 242
+        },
+        "facebookresearch/ToMi": {
+          "recall": 5994
+        }
+      }
+    },
+    "train": {
+      "rows": 1456,
+      "groups": {
+        "distinct": 486,
+        "repeatedRows": 1164,
+        "largest": 6,
+        "largestShare": 0.004120879120879121
+      },
+      "prompts": {
+        "lastTurn": {
+          "distinct": 916,
+          "repeatedRows": 739,
+          "largest": 12,
+          "largestShare": 0.008241758241758242
+        },
+        "lastTurnSharedMasked": {
+          "distinct": 276,
+          "repeatedRows": 1203,
+          "largest": 388,
+          "largestShare": 0.2664835164835165
+        },
+        "normalized": {
+          "distinct": 1456,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0006868131868131869
+        },
+        "numberMasked": {
+          "distinct": 1456,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0006868131868131869
+        },
+        "sharedMasked": {
+          "distinct": 1456,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0006868131868131869
+        },
+        "answerMasked": {
+          "distinct": 1448,
+          "repeatedRows": 16,
+          "largest": 2,
+          "largestShare": 0.0013736263736263737
+        }
+      },
+      "answers": {
+        "distinct": 165,
+        "repeatedRows": 1375,
+        "largest": 70,
+        "largestShare": 0.04807692307692308
+      },
+      "evidence": {
+        "noAnswer": 0,
+        "noAnswerTokens": 0,
+        "earlierOnly": 1453,
+        "finalOnly": 0,
+        "both": 3,
+        "absent": 0,
+        "uniqueEarlier": 1447,
+        "multipleEarlier": 9,
+        "positionShapes": {
+          "distinct": 119,
+          "repeatedRows": 1405,
+          "largest": 198,
+          "largestShare": 0.13598901098901098
+        }
+      },
+      "byAction": {
+        "recall": {
+          "rows": 1456,
+          "groups": {
+            "distinct": 486,
+            "repeatedRows": 1164,
+            "largest": 6,
+            "largestShare": 0.004120879120879121
+          },
+          "prompts": {
+            "lastTurn": {
+              "distinct": 916,
+              "repeatedRows": 739,
+              "largest": 12,
+              "largestShare": 0.008241758241758242
+            },
+            "lastTurnSharedMasked": {
+              "distinct": 276,
+              "repeatedRows": 1203,
+              "largest": 388,
+              "largestShare": 0.2664835164835165
+            },
+            "normalized": {
+              "distinct": 1456,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0006868131868131869
+            },
+            "numberMasked": {
+              "distinct": 1456,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0006868131868131869
+            },
+            "sharedMasked": {
+              "distinct": 1456,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0006868131868131869
+            },
+            "answerMasked": {
+              "distinct": 1448,
+              "repeatedRows": 16,
+              "largest": 2,
+              "largestShare": 0.0013736263736263737
+            }
+          },
+          "answers": {
+            "distinct": 165,
+            "repeatedRows": 1375,
+            "largest": 70,
+            "largestShare": 0.04807692307692308
+          },
+          "evidence": {
+            "noAnswer": 0,
+            "noAnswerTokens": 0,
+            "earlierOnly": 1453,
+            "finalOnly": 0,
+            "both": 3,
+            "absent": 0,
+            "uniqueEarlier": 1447,
+            "multipleEarlier": 9,
+            "positionShapes": {
+              "distinct": 119,
+              "repeatedRows": 1405,
+              "largest": 198,
+              "largestShare": 0.13598901098901098
+            }
+          }
+        }
+      },
+      "actionsBySource": {
+        "MultiWOZ_2.2": {
+          "recall": 132
+        },
+        "dstc8-schema-guided-dialogue": {
+          "recall": 160
+        },
+        "facebookresearch/ToMi": {
+          "recall": 1164
+        }
+      }
+    },
+    "held": {
+      "rows": 383,
+      "groups": {
+        "distinct": 128,
+        "repeatedRows": 306,
+        "largest": 6,
+        "largestShare": 0.015665796344647518
+      },
+      "prompts": {
+        "lastTurn": {
+          "distinct": 307,
+          "repeatedRows": 122,
+          "largest": 5,
+          "largestShare": 0.013054830287206266
+        },
+        "lastTurnSharedMasked": {
+          "distinct": 77,
+          "repeatedRows": 314,
+          "largest": 102,
+          "largestShare": 0.26631853785900783
+        },
+        "normalized": {
+          "distinct": 383,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0026109660574412533
+        },
+        "numberMasked": {
+          "distinct": 383,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0026109660574412533
+        },
+        "sharedMasked": {
+          "distinct": 383,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0026109660574412533
+        },
+        "answerMasked": {
+          "distinct": 383,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.0026109660574412533
+        }
+      },
+      "answers": {
+        "distinct": 87,
+        "repeatedRows": 332,
+        "largest": 20,
+        "largestShare": 0.05221932114882506
+      },
+      "evidence": {
+        "noAnswer": 0,
+        "noAnswerTokens": 0,
+        "earlierOnly": 383,
+        "finalOnly": 0,
+        "both": 0,
+        "absent": 0,
+        "uniqueEarlier": 382,
+        "multipleEarlier": 1,
+        "positionShapes": {
+          "distinct": 53,
+          "repeatedRows": 361,
+          "largest": 48,
+          "largestShare": 0.12532637075718014
+        }
+      },
+      "byAction": {
+        "recall": {
+          "rows": 383,
+          "groups": {
+            "distinct": 128,
+            "repeatedRows": 306,
+            "largest": 6,
+            "largestShare": 0.015665796344647518
+          },
+          "prompts": {
+            "lastTurn": {
+              "distinct": 307,
+              "repeatedRows": 122,
+              "largest": 5,
+              "largestShare": 0.013054830287206266
+            },
+            "lastTurnSharedMasked": {
+              "distinct": 77,
+              "repeatedRows": 314,
+              "largest": 102,
+              "largestShare": 0.26631853785900783
+            },
+            "normalized": {
+              "distinct": 383,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0026109660574412533
+            },
+            "numberMasked": {
+              "distinct": 383,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0026109660574412533
+            },
+            "sharedMasked": {
+              "distinct": 383,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0026109660574412533
+            },
+            "answerMasked": {
+              "distinct": 383,
+              "repeatedRows": 0,
+              "largest": 1,
+              "largestShare": 0.0026109660574412533
+            }
+          },
+          "answers": {
+            "distinct": 87,
+            "repeatedRows": 332,
+            "largest": 20,
+            "largestShare": 0.05221932114882506
+          },
+          "evidence": {
+            "noAnswer": 0,
+            "noAnswerTokens": 0,
+            "earlierOnly": 383,
+            "finalOnly": 0,
+            "both": 0,
+            "absent": 0,
+            "uniqueEarlier": 382,
+            "multipleEarlier": 1,
+            "positionShapes": {
+              "distinct": 53,
+              "repeatedRows": 361,
+              "largest": 48,
+              "largestShare": 0.12532637075718014
+            }
+          }
+        }
+      },
+      "actionsBySource": {
+        "MultiWOZ_2.2": {
+          "recall": 29
+        },
+        "dstc8-schema-guided-dialogue": {
+          "recall": 48
+        },
+        "facebookresearch/ToMi": {
+          "recall": 306
+        }
+      }
+    }
+  }
+}
