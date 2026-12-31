@@ -1,0 +1,124 @@
+{
+  "model": "proceduralVSA",
+  "batch": "graph-contrasts-v1",
+  "status": "controlled-structural-diagnostic",
+  "sources": {
+    "graphs-v1": "caa907636e5bece4944a6520b4ad571c7ea5db55415bdc076c8b43c8a41ed0f7",
+    "graphs-v1/manifest.json": "ef11edb02c690c844d872cfef50dfc1a799cea2c299fb8fbfcb95c2a223f17c7"
+  },
+  "generatorCommit": "ff1fbe83d3593d1857810ba22a3a1f8555b5c9af",
+  "generator": {
+    "training/build-graph-contrasts.mjs": "352da5e02912935a0ac922b6f0d7341ece2fcee1645984bbad36626cfb230499",
+    "training/build-circuit-graphs.mjs": "246142484423120bd50852a29ac004dd2f57dfca45e1e4ccd62816c16b608b75",
+    "training/circuit-hygiene.mjs": "050a5214b3aa0d20e952fac65348d8ec0574ff4dad0756f2aa40758556becaef",
+    "training/inspect-graph-diversity.mjs": "26a73a5bfe7cdd71d0f07a7ea427a82799042aab4610f2175736858168654e6a",
+    "src/vendor/nlu/reader-input.mjs": "461c53b0dba8c743f5ec5bb1cb2081f14dbbdd0bca740291f33494bd926050e9"
+  },
+  "diversity": {
+    "train": {
+      "rows": 3264,
+      "problems": 816,
+      "pairs": 408,
+      "families": 68,
+      "topologies": 136,
+      "names": 334,
+      "sourceParents": 109,
+      "tasks": {
+        "degree": {
+          "1": 74,
+          "2": 113,
+          "3": 62,
+          "4": 23
+        },
+        "reach": {
+          "unknown": 136,
+          "yes": 136
+        },
+        "distance": {
+          "1": 105,
+          "2": 95,
+          "3": 50,
+          "4": 16,
+          "5": 5,
+          "6": 1
+        }
+      },
+      "layouts": {
+        "combined": 816,
+        "split": 816,
+        "separate": 816,
+        "split-reversed": 816
+      },
+      "graphEdgeCounts": {
+        "5": 2,
+        "6": 8,
+        "7": 32,
+        "8": 32,
+        "9": 28,
+        "10": 18,
+        "11": 8,
+        "12": 6,
+        "13": 2
+      }
+    },
+    "held": {
+      "rows": 720,
+      "problems": 180,
+      "pairs": 90,
+      "families": 15,
+      "topologies": 30,
+      "names": 72,
+      "sourceParents": 27,
+      "tasks": {
+        "degree": {
+          "1": 21,
+          "2": 20,
+          "3": 17,
+          "4": 2
+        },
+        "reach": {
+          "unknown": 30,
+          "yes": 30
+        },
+        "distance": {
+          "1": 19,
+          "2": 24,
+          "3": 8,
+          "4": 8,
+          "5": 1
+        }
+      },
+      "layouts": {
+        "combined": 180,
+        "split": 180,
+        "separate": 180,
+        "split-reversed": 180
+      },
+      "graphEdgeCounts": {
+        "6": 6,
+        "7": 6,
+        "8": 10,
+        "9": 4,
+        "10": 2,
+        "11": 2
+      }
+    },
+    "excludedOriginalTopologies": 21,
+    "crossSplit": {
+      "topologies": 0,
+      "names": 0,
+      "sourceParents": 0
+    }
+  },
+  "offeredFamilies": 83,
+  "rejectedFamiliesByReason": {},
+  "train": 3264,
+  "held": 720,
+  "exclusionFiles": 111,
+  "files": {
+    "fit/train.jsonl.gz": {
+      "sha256": "da653e5f0af364e4b4861fae71c85c4f0a0ebacaf745202bb37a37032665a525",
+      "rows": 3984
+    }
+  }
+}
