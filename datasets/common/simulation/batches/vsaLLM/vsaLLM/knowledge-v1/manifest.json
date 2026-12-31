@@ -1,0 +1,94 @@
+{
+  "model": "vsaLLM",
+  "batch": "knowledge-v1",
+  "status": "knowledge-training-pilot",
+  "sources": {
+    "knowledge/index.json": "a67d34fa80430b380fd7fd88ca33805bd2350390d4b8f99ae17f61d24249b6c1",
+    "commonsense.json.gz": "d8e69ea03d674131d9e4b7a45b41b2f47467c3adf6cbfdb5cfb4959639c64026",
+    "vsallm-core-v1": "3ba0438307db713038e57ebc223a94cf68dad39218b7ad84646ea96baaeca3c9",
+    "vsallm-everyday-v2": "1518eedd398db1892aaa99da1f9ebca2c3ed6fd0b3cc2c7a3d7e0caadb147147",
+    "vsallm-compositional-v3": "940114010af584054bcf4e1a8df3f2cfa95dd1dc26ce26b01e4b706520bdf146",
+    "vsallm-capabilities-v5": "bdbe9b4098a80396e382371c7cebd7e06530f1e20b6c5caf6c28d355e87d0373",
+    "vsallm-generic-v6": "92f04e430cbebf4b5bf0499497a5c4fa5326b3c7aaf58c107568c9cd8843d6d0"
+  },
+  "related": {
+    "vsaLLM/deductionVSA/relations-v1": "93a6193e467899103c195bd9af509310c14b39f012886a04c45a52927c119e9d"
+  },
+  "generator": {
+    "training/build-circuit-knowledge.mjs": "e3cb18b4d149ba83b135dd8ff24910f8d4fbd11cbeb0609e111011935c7e47e3",
+    "training/circuit-hygiene.mjs": "050a5214b3aa0d20e952fac65348d8ec0574ff4dad0756f2aa40758556becaef",
+    "src/kb/index.mjs": "143e4acbb3c84186f9896d1202faf85585ecdcffcb6a4679d3c6cdd8f12d0ae2",
+    "src/kb/catalog-browser.mjs": "60352d60389058218bfa9d6fe170268e90881c37dce7b0911a08c84d09c99aab",
+    "src/kb/commonsense.mjs": "1eaf2a0bd8df5e6a21bab4f0dfddab9f11f748174a3831991e59b00b8411484e",
+    "src/vendor/nlu/reader-input.mjs": "461c53b0dba8c743f5ec5bb1cb2081f14dbbdd0bca740291f33494bd926050e9"
+  },
+  "offered": 2321,
+  "rejected": {
+    "unbound-query": 65,
+    "no-direct-slot": 322,
+    "five-word-overlap": 122,
+    "multiple-values": 68,
+    "unsupported-plan": 100,
+    "exact-turn-overlap": 7
+  },
+  "train": 1052,
+  "held": 585,
+  "coverage": {
+    "train": {
+      "rows": 1052,
+      "fields": {
+        "kb.country": 186,
+        "kb.sound": 51,
+        "kb.habitat": 19,
+        "kb.baby": 23,
+        "kb.next": 113,
+        "kb.capital": 200,
+        "kb.legs": 212,
+        "miss": 97,
+        "kb.antonym": 142,
+        "kb.population": 9
+      },
+      "sources": {
+        "vsallm-core-v1": 152,
+        "vsallm-everyday-v2": 67,
+        "vsallm-compositional-v3": 139,
+        "vsallm-capabilities-v5": 58,
+        "vsallm-generic-v6": 636
+      },
+      "groups": 243,
+      "largestGroup": 62,
+      "evidence": 236,
+      "questions": 641
+    },
+    "held": {
+      "rows": 585,
+      "fields": {
+        "kb.capital": 334,
+        "kb.next": 87,
+        "kb.baby": 2,
+        "kb.legs": 29,
+        "kb.country": 35,
+        "miss": 10,
+        "kb.antonym": 66,
+        "kb.population": 22
+      },
+      "sources": {
+        "vsallm-core-v1": 92,
+        "vsallm-everyday-v2": 15,
+        "vsallm-compositional-v3": 39,
+        "vsallm-capabilities-v5": 24,
+        "vsallm-generic-v6": 415
+      },
+      "groups": 62,
+      "largestGroup": 293,
+      "evidence": 97,
+      "questions": 365
+    }
+  },
+  "files": {
+    "fit/train.jsonl.gz": {
+      "sha256": "2b70a5623e4321c6040a3f548604f1c43f18df3acb7ded98dfa3a898e2f9157c",
+      "rows": 1637
+    }
+  }
+}
