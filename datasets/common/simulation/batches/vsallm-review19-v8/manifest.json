@@ -1,18 +1,18 @@
 {
   "batch": "vsallm-review19-v8",
   "status": "verified_zero_llm_catalog_grounded",
-  "totalConversations": 1694,
+  "totalConversations": 1760,
   "bySlice": {
     "people_graphs": 480,
     "social_graph_contrast": 60,
-    "verb_jobs_and_recall": 414,
+    "verb_jobs_and_recall": 480,
     "taxonomic_kind_count": 420,
     "slot_corrections_vs_tentative": 320
   },
   "files": {
     "authored/train.jsonl": {
-      "rows": 1694,
-      "sha256": "b3a151ee8c78c04d2b419ede7f41b2fae98db10a261d1b0c0689b2314e017f0f"
+      "rows": 1760,
+      "sha256": "cede0c37d8d007d0a636a7f410d4dbe90ccbcba3c1054a93d8be7587a4df39ce"
     }
   }
 }
