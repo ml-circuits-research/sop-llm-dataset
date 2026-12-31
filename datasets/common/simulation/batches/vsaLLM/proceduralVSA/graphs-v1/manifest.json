@@ -1,0 +1,961 @@
+{
+  "model": "proceduralVSA",
+  "batch": "graphs-v1",
+  "status": "graph-result-supervision",
+  "sources": {
+    "vsallm-review19-v8": "ee9ea2ab35b06a0344274fdcc2954f60d4ccc40104da4860bb8ba903bcf033e2",
+    "vsallm-graph-composition-v9": "a6eaaa7e884598faf1c3696a42010a08720ee6b5cb4a941b91aae0c06ebab983",
+    "vsaLLM/deductionVSA/relations-v1": "93a6193e467899103c195bd9af509310c14b39f012886a04c45a52927c119e9d",
+    "vsallm-capabilities-v5": "bdbe9b4098a80396e382371c7cebd7e06530f1e20b6c5caf6c28d355e87d0373",
+    "vsallm-generic-v6": "92f04e430cbebf4b5bf0499497a5c4fa5326b3c7aaf58c107568c9cd8843d6d0"
+  },
+  "generatorCommit": "8dab7391991496e6bc67e26303508f397426ca39",
+  "generator": {
+    "training/build-circuit-graphs.mjs": "246142484423120bd50852a29ac004dd2f57dfca45e1e4ccd62816c16b608b75",
+    "training/circuit-hygiene.mjs": "050a5214b3aa0d20e952fac65348d8ec0574ff4dad0756f2aa40758556becaef",
+    "training/graph-supervision.mjs": "839990fad469ebe6771b675a5ee3dceeccef2ef7278de19087576a6ba45f0d5e",
+    "training/inspect-graph-diversity.mjs": "26a73a5bfe7cdd71d0f07a7ea427a82799042aab4610f2175736858168654e6a",
+    "src/vendor/nlu/reader-input.mjs": "461c53b0dba8c743f5ec5bb1cb2081f14dbbdd0bca740291f33494bd926050e9"
+  },
+  "skipped": {
+    "ambiguous-binary-operation": 470,
+    "outside-three-goals": 1200,
+    "closed-world-negative": 100,
+    "missing-node-declaration": 66
+  },
+  "offered": 1330,
+  "rejected": {
+    "missing-node-declaration": 90,
+    "five-word-overlap": 1
+  },
+  "train": 1026,
+  "held": 213,
+  "files": {
+    "fit/train.jsonl.gz": {
+      "sha256": "caa907636e5bece4944a6520b4ad571c7ea5db55415bdc076c8b43c8a41ed0f7",
+      "rows": 1239
+    }
+  },
+  "exclusionFiles": 111,
+  "availability": {
+    "heldParents": 161,
+    "namedGraphsInBoth": 0,
+    "unseenStructures": 0,
+    "unseenOrderedQueries": 5
+  },
+  "diversity": {
+    "train": {
+      "all": {
+        "rows": 1026,
+        "namedGraphs": 754,
+        "orderedQueries": 754,
+        "observedGraphShapes": 21,
+        "completeOrderedQueryShapes": 87,
+        "wording": {
+          "turns": 1026,
+          "joined": 754,
+          "maskedTurns": 413,
+          "maskedJoined": 153,
+          "skippedDeclarationTurns": 195,
+          "incompleteMaskRows": 0
+        },
+        "spans": {
+          "edges": 3066,
+          "alignedEdges": 1746,
+          "alignedQueries": 1026
+        },
+        "answersByRow": {
+          "n": 1026,
+          "counts": {
+            "1": 250,
+            "2": 327,
+            "3": 164,
+            "4": 6,
+            "yes": 252,
+            "unknown": 27
+          },
+          "modes": [
+            "2"
+          ],
+          "modalShare": 0.31871345029239767
+        },
+        "completeParents": {
+          "n": 754,
+          "counts": {
+            "1": 124,
+            "2": 259,
+            "3": 160,
+            "4": 2,
+            "yes": 200,
+            "unknown": 9
+          },
+          "modes": [
+            "2"
+          ],
+          "modalShare": 0.34350132625994695
+        },
+        "partialParents": {
+          "n": 0,
+          "counts": {},
+          "modes": [],
+          "modalShare": null
+        }
+      },
+      "byTask": {
+        "reach": {
+          "rows": 279,
+          "namedGraphs": 209,
+          "orderedQueries": 209,
+          "observedGraphShapes": 15,
+          "completeOrderedQueryShapes": 25,
+          "wording": {
+            "turns": 279,
+            "joined": 209,
+            "maskedTurns": 110,
+            "maskedJoined": 40,
+            "skippedDeclarationTurns": 87,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 822,
+            "alignedEdges": 387,
+            "alignedQueries": 279
+          },
+          "answersByRow": {
+            "n": 279,
+            "counts": {
+              "yes": 252,
+              "unknown": 27
+            },
+            "modes": [
+              "yes"
+            ],
+            "modalShare": 0.9032258064516129
+          },
+          "completeParents": {
+            "n": 209,
+            "counts": {
+              "yes": 200,
+              "unknown": 9
+            },
+            "modes": [
+              "yes"
+            ],
+            "modalShare": 0.9569377990430622
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "distance": {
+          "rows": 246,
+          "namedGraphs": 156,
+          "orderedQueries": 156,
+          "observedGraphShapes": 19,
+          "completeOrderedQueryShapes": 30,
+          "wording": {
+            "turns": 246,
+            "joined": 156,
+            "maskedTurns": 126,
+            "maskedJoined": 42,
+            "skippedDeclarationTurns": 0,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 693,
+            "alignedEdges": 693,
+            "alignedQueries": 246
+          },
+          "answersByRow": {
+            "n": 246,
+            "counts": {
+              "1": 87,
+              "2": 150,
+              "3": 6,
+              "4": 3
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.6097560975609756
+          },
+          "completeParents": {
+            "n": 156,
+            "counts": {
+              "1": 29,
+              "2": 124,
+              "3": 2,
+              "4": 1
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.7948717948717948
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "degree": {
+          "rows": 501,
+          "namedGraphs": 389,
+          "orderedQueries": 389,
+          "observedGraphShapes": 20,
+          "completeOrderedQueryShapes": 32,
+          "wording": {
+            "turns": 501,
+            "joined": 389,
+            "maskedTurns": 177,
+            "maskedJoined": 71,
+            "skippedDeclarationTurns": 108,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 1551,
+            "alignedEdges": 666,
+            "alignedQueries": 501
+          },
+          "answersByRow": {
+            "n": 501,
+            "counts": {
+              "1": 163,
+              "2": 177,
+              "3": 158,
+              "4": 3
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.3532934131736527
+          },
+          "completeParents": {
+            "n": 389,
+            "counts": {
+              "1": 95,
+              "2": 135,
+              "3": 158,
+              "4": 1
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 0.40616966580976865
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        }
+      },
+      "bySource": {
+        "vsallm-review19-v8": {
+          "rows": 312,
+          "namedGraphs": 312,
+          "orderedQueries": 312,
+          "observedGraphShapes": 1,
+          "completeOrderedQueryShapes": 3,
+          "wording": {
+            "turns": 312,
+            "joined": 312,
+            "maskedTurns": 20,
+            "maskedJoined": 20,
+            "skippedDeclarationTurns": 87,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 624,
+            "alignedEdges": 222,
+            "alignedQueries": 312
+          },
+          "answersByRow": {
+            "n": 312,
+            "counts": {
+              "2": 225,
+              "yes": 87
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.7211538461538461
+          },
+          "completeParents": {
+            "n": 312,
+            "counts": {
+              "2": 225,
+              "yes": 87
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.7211538461538461
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "vsallm-graph-composition-v9": {
+          "rows": 408,
+          "namedGraphs": 136,
+          "orderedQueries": 136,
+          "observedGraphShapes": 21,
+          "completeOrderedQueryShapes": 83,
+          "wording": {
+            "turns": 408,
+            "joined": 136,
+            "maskedTurns": 390,
+            "maskedJoined": 130,
+            "skippedDeclarationTurns": 0,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 1524,
+            "alignedEdges": 1524,
+            "alignedQueries": 408
+          },
+          "answersByRow": {
+            "n": 408,
+            "counts": {
+              "1": 189,
+              "2": 102,
+              "3": 6,
+              "4": 6,
+              "yes": 78,
+              "unknown": 27
+            },
+            "modes": [
+              "1"
+            ],
+            "modalShare": 0.4632352941176471
+          },
+          "completeParents": {
+            "n": 136,
+            "counts": {
+              "1": 63,
+              "2": 34,
+              "3": 2,
+              "4": 2,
+              "yes": 26,
+              "unknown": 9
+            },
+            "modes": [
+              "1"
+            ],
+            "modalShare": 0.4632352941176471
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "vsallm-capabilities-v5": {
+          "rows": 111,
+          "namedGraphs": 111,
+          "orderedQueries": 111,
+          "observedGraphShapes": 1,
+          "completeOrderedQueryShapes": 1,
+          "wording": {
+            "turns": 111,
+            "joined": 111,
+            "maskedTurns": 3,
+            "maskedJoined": 3,
+            "skippedDeclarationTurns": 0,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 333,
+            "alignedEdges": 0,
+            "alignedQueries": 111
+          },
+          "answersByRow": {
+            "n": 111,
+            "counts": {
+              "3": 111
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 1
+          },
+          "completeParents": {
+            "n": 111,
+            "counts": {
+              "3": 111
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 1
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "vsallm-generic-v6": {
+          "rows": 195,
+          "namedGraphs": 195,
+          "orderedQueries": 195,
+          "observedGraphShapes": 2,
+          "completeOrderedQueryShapes": 3,
+          "wording": {
+            "turns": 195,
+            "joined": 195,
+            "maskedTurns": 3,
+            "maskedJoined": 3,
+            "skippedDeclarationTurns": 108,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 585,
+            "alignedEdges": 0,
+            "alignedQueries": 195
+          },
+          "answersByRow": {
+            "n": 195,
+            "counts": {
+              "1": 61,
+              "3": 47,
+              "yes": 87
+            },
+            "modes": [
+              "yes"
+            ],
+            "modalShare": 0.4461538461538462
+          },
+          "completeParents": {
+            "n": 195,
+            "counts": {
+              "1": 61,
+              "3": 47,
+              "yes": 87
+            },
+            "modes": [
+              "yes"
+            ],
+            "modalShare": 0.4461538461538462
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        }
+      }
+    },
+    "held": {
+      "all": {
+        "rows": 213,
+        "namedGraphs": 161,
+        "orderedQueries": 161,
+        "observedGraphShapes": 14,
+        "completeOrderedQueryShapes": 28,
+        "wording": {
+          "turns": 213,
+          "joined": 161,
+          "maskedTurns": 97,
+          "maskedJoined": 45,
+          "skippedDeclarationTurns": 46,
+          "incompleteMaskRows": 0
+        },
+        "spans": {
+          "edges": 601,
+          "alignedEdges": 333,
+          "alignedQueries": 213
+        },
+        "answersByRow": {
+          "n": 213,
+          "counts": {
+            "1": 45,
+            "2": 75,
+            "3": 39,
+            "6": 3,
+            "yes": 48,
+            "unknown": 3
+          },
+          "modes": [
+            "2"
+          ],
+          "modalShare": 0.352112676056338
+        },
+        "completeParents": {
+          "n": 161,
+          "counts": {
+            "1": 19,
+            "2": 63,
+            "3": 39,
+            "6": 1,
+            "yes": 38,
+            "unknown": 1
+          },
+          "modes": [
+            "2"
+          ],
+          "modalShare": 0.391304347826087
+        },
+        "partialParents": {
+          "n": 0,
+          "counts": {},
+          "modes": [],
+          "modalShare": null
+        }
+      },
+      "byTask": {
+        "distance": {
+          "rows": 60,
+          "namedGraphs": 40,
+          "orderedQueries": 40,
+          "observedGraphShapes": 9,
+          "completeOrderedQueryShapes": 11,
+          "wording": {
+            "turns": 60,
+            "joined": 40,
+            "maskedTurns": 31,
+            "maskedJoined": 11,
+            "skippedDeclarationTurns": 0,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 174,
+            "alignedEdges": 174,
+            "alignedQueries": 60
+          },
+          "answersByRow": {
+            "n": 60,
+            "counts": {
+              "1": 15,
+              "2": 42,
+              "6": 3
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.7
+          },
+          "completeParents": {
+            "n": 40,
+            "counts": {
+              "1": 5,
+              "2": 34,
+              "6": 1
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.85
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "degree": {
+          "rows": 102,
+          "namedGraphs": 82,
+          "orderedQueries": 82,
+          "observedGraphShapes": 8,
+          "completeOrderedQueryShapes": 10,
+          "wording": {
+            "turns": 102,
+            "joined": 82,
+            "maskedTurns": 43,
+            "maskedJoined": 23,
+            "skippedDeclarationTurns": 26,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 285,
+            "alignedEdges": 96,
+            "alignedQueries": 102
+          },
+          "answersByRow": {
+            "n": 102,
+            "counts": {
+              "1": 30,
+              "2": 33,
+              "3": 39
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 0.38235294117647056
+          },
+          "completeParents": {
+            "n": 82,
+            "counts": {
+              "1": 14,
+              "2": 29,
+              "3": 39
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 0.47560975609756095
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "reach": {
+          "rows": 51,
+          "namedGraphs": 39,
+          "orderedQueries": 39,
+          "observedGraphShapes": 6,
+          "completeOrderedQueryShapes": 7,
+          "wording": {
+            "turns": 51,
+            "joined": 39,
+            "maskedTurns": 23,
+            "maskedJoined": 11,
+            "skippedDeclarationTurns": 20,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 142,
+            "alignedEdges": 63,
+            "alignedQueries": 51
+          },
+          "answersByRow": {
+            "n": 51,
+            "counts": {
+              "yes": 48,
+              "unknown": 3
+            },
+            "modes": [
+              "yes"
+            ],
+            "modalShare": 0.9411764705882353
+          },
+          "completeParents": {
+            "n": 39,
+            "counts": {
+              "yes": 38,
+              "unknown": 1
+            },
+            "modes": [
+              "yes"
+            ],
+            "modalShare": 0.9743589743589743
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        }
+      },
+      "bySource": {
+        "vsallm-review19-v8": {
+          "rows": 77,
+          "namedGraphs": 77,
+          "orderedQueries": 77,
+          "observedGraphShapes": 1,
+          "completeOrderedQueryShapes": 3,
+          "wording": {
+            "turns": 77,
+            "joined": 77,
+            "maskedTurns": 14,
+            "maskedJoined": 14,
+            "skippedDeclarationTurns": 20,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 154,
+            "alignedEdges": 60,
+            "alignedQueries": 77
+          },
+          "answersByRow": {
+            "n": 77,
+            "counts": {
+              "2": 57,
+              "yes": 20
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.7402597402597403
+          },
+          "completeParents": {
+            "n": 77,
+            "counts": {
+              "2": 57,
+              "yes": 20
+            },
+            "modes": [
+              "2"
+            ],
+            "modalShare": 0.7402597402597403
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "vsallm-graph-composition-v9": {
+          "rows": 78,
+          "namedGraphs": 26,
+          "orderedQueries": 26,
+          "observedGraphShapes": 13,
+          "completeOrderedQueryShapes": 24,
+          "wording": {
+            "turns": 78,
+            "joined": 26,
+            "maskedTurns": 78,
+            "maskedJoined": 26,
+            "skippedDeclarationTurns": 0,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 273,
+            "alignedEdges": 273,
+            "alignedQueries": 78
+          },
+          "answersByRow": {
+            "n": 78,
+            "counts": {
+              "1": 39,
+              "2": 18,
+              "6": 3,
+              "yes": 15,
+              "unknown": 3
+            },
+            "modes": [
+              "1"
+            ],
+            "modalShare": 0.5
+          },
+          "completeParents": {
+            "n": 26,
+            "counts": {
+              "1": 13,
+              "2": 6,
+              "6": 1,
+              "yes": 5,
+              "unknown": 1
+            },
+            "modes": [
+              "1"
+            ],
+            "modalShare": 0.5
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "vsallm-capabilities-v5": {
+          "rows": 19,
+          "namedGraphs": 19,
+          "orderedQueries": 19,
+          "observedGraphShapes": 1,
+          "completeOrderedQueryShapes": 1,
+          "wording": {
+            "turns": 19,
+            "joined": 19,
+            "maskedTurns": 3,
+            "maskedJoined": 3,
+            "skippedDeclarationTurns": 0,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 57,
+            "alignedEdges": 0,
+            "alignedQueries": 19
+          },
+          "answersByRow": {
+            "n": 19,
+            "counts": {
+              "3": 19
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 1
+          },
+          "completeParents": {
+            "n": 19,
+            "counts": {
+              "3": 19
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 1
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        },
+        "vsallm-generic-v6": {
+          "rows": 39,
+          "namedGraphs": 39,
+          "orderedQueries": 39,
+          "observedGraphShapes": 2,
+          "completeOrderedQueryShapes": 3,
+          "wording": {
+            "turns": 39,
+            "joined": 39,
+            "maskedTurns": 3,
+            "maskedJoined": 3,
+            "skippedDeclarationTurns": 26,
+            "incompleteMaskRows": 0
+          },
+          "spans": {
+            "edges": 117,
+            "alignedEdges": 0,
+            "alignedQueries": 39
+          },
+          "answersByRow": {
+            "n": 39,
+            "counts": {
+              "1": 6,
+              "3": 20,
+              "yes": 13
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 0.5128205128205128
+          },
+          "completeParents": {
+            "n": 39,
+            "counts": {
+              "1": 6,
+              "3": 20,
+              "yes": 13
+            },
+            "modes": [
+              "3"
+            ],
+            "modalShare": 0.5128205128205128
+          },
+          "partialParents": {
+            "n": 0,
+            "counts": {},
+            "modes": [],
+            "modalShare": null
+          }
+        }
+      }
+    },
+    "coverage": {
+      "vsallm-review19-v8": {
+        "reach": {
+          "parents": 20,
+          "graphSeen": 20,
+          "orderedQueryShapeSeen": 20,
+          "maskedJoinedSeen": 20,
+          "trainModalMatches": {
+            "yes": 20
+          }
+        },
+        "distance": {
+          "parents": 30,
+          "graphSeen": 30,
+          "orderedQueryShapeSeen": 30,
+          "maskedJoinedSeen": 30,
+          "trainModalMatches": {
+            "2": 30
+          }
+        },
+        "degree": {
+          "parents": 27,
+          "graphSeen": 27,
+          "orderedQueryShapeSeen": 27,
+          "maskedJoinedSeen": 27,
+          "trainModalMatches": {
+            "2": 27
+          }
+        }
+      },
+      "vsallm-graph-composition-v9": {
+        "reach": {
+          "parents": 6,
+          "graphSeen": 5,
+          "orderedQueryShapeSeen": 3,
+          "maskedJoinedSeen": 0,
+          "trainModalMatches": {
+            "yes": 5
+          }
+        },
+        "distance": {
+          "parents": 10,
+          "graphSeen": 10,
+          "orderedQueryShapeSeen": 7,
+          "maskedJoinedSeen": 0,
+          "trainModalMatches": {
+            "1": 5
+          }
+        },
+        "degree": {
+          "parents": 10,
+          "graphSeen": 10,
+          "orderedQueryShapeSeen": 9,
+          "maskedJoinedSeen": 0,
+          "trainModalMatches": {
+            "1": 8
+          }
+        }
+      },
+      "vsallm-capabilities-v5": {
+        "degree": {
+          "parents": 19,
+          "graphSeen": 19,
+          "orderedQueryShapeSeen": 19,
+          "maskedJoinedSeen": 19,
+          "trainModalMatches": {
+            "3": 19
+          }
+        }
+      },
+      "vsallm-generic-v6": {
+        "reach": {
+          "parents": 13,
+          "graphSeen": 13,
+          "orderedQueryShapeSeen": 13,
+          "maskedJoinedSeen": 13,
+          "trainModalMatches": {
+            "yes": 13
+          }
+        },
+        "degree": {
+          "parents": 26,
+          "graphSeen": 26,
+          "orderedQueryShapeSeen": 26,
+          "maskedJoinedSeen": 26,
+          "trainModalMatches": {
+            "1": 6
+          }
+        }
+      }
+    }
+  }
+}
