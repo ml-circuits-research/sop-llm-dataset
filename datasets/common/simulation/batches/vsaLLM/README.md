@@ -1,5 +1,7 @@
 # vsaLLM training data
 
+[Training diversity and structural coverage](DIVERSITY.md)
+
 The outer `vsaLLM/` directory is the project. Each child directory is named for the model that learns from its batches. The inner `vsaLLM/` directory contains only the conversation policy's decisions. Its first batch is [dialogue-v1](vsaLLM/dialogue-v1/). The previous vsaLLM V6c is a frozen comparison only. Never initialize a policy from its weights or use its choices, scores or answers as labels.
 
 | Directory | Decision to supervise |
