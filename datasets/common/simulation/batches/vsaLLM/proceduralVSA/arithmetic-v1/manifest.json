@@ -1,0 +1,498 @@
+{
+  "model": "proceduralVSA",
+  "batch": "arithmetic-v1",
+  "status": "specialist-training-pilot",
+  "sources": {
+    "MU-NLPC/Calc-mawps:train": "379233ef8365d207b0128f506cd4636e7b9cc64f2bbcf32c3c171aa07061cbb6"
+  },
+  "generator": {
+    "training/build-circuit-batches.mjs": "283c142c7e50cb3c81bebce997f0064c8199b4e6ceb56fb565d25a507fc2b68b",
+    "training/circuit-hygiene.mjs": "050a5214b3aa0d20e952fac65348d8ec0574ff4dad0756f2aa40758556becaef",
+    "training/circuit-diversity.mjs": "14af1926b6dc71d27a35122be6e16a29e7c5d3c8a06e0ff8032024b3845d6166",
+    "training/extract-circuit-arithmetic.py": "849e8a1e5da839a2742531696737d4301fdff707aec82c04180754914442cf3f"
+  },
+  "offered": 3624,
+  "rejected": {
+    "source-item-overlap": 81,
+    "five-word-overlap": 2193,
+    "exact-turn-overlap": 20
+  },
+  "train": 1058,
+  "held": 272,
+  "files": {
+    "fit/train.jsonl.gz": {
+      "rows": 1330,
+      "sha256": "b11dd050b85ee4327e3c7bf0a4815aea9e03344eb769484939222ea764dcf84f"
+    }
+  },
+  "diversity": {
+    "before": {
+      "rows": 3624,
+      "parents": {
+        "rows": 3624,
+        "distinct": 3624,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 1,
+        "largestShare": 0.0002759381898454746,
+        "missingRows": 0,
+        "inMultipleSplits": 0
+      },
+      "prompts": {
+        "normalized": {
+          "rows": 3624,
+          "distinct": 3623,
+          "extraCopies": 1,
+          "repeatedRows": 2,
+          "largest": 2,
+          "largestShare": 0.0005518763796909492,
+          "fiveGrams": {
+            "windows": 58221,
+            "distinct": 41214,
+            "shared": 3956,
+            "maxRows": 376
+          }
+        },
+        "numberMasked": {
+          "rows": 3624,
+          "distinct": 3615,
+          "extraCopies": 9,
+          "repeatedRows": 18,
+          "largest": 2,
+          "largestShare": 0.0005518763796909492,
+          "fiveGrams": {
+            "windows": 58221,
+            "distinct": 31275,
+            "shared": 4804,
+            "maxRows": 499
+          }
+        },
+        "tokensPerRow": {
+          "min": 13,
+          "median": 20,
+          "mean": 20.06539735099338,
+          "max": 63
+        },
+        "turnsPerRow": {
+          "min": 1,
+          "median": 1,
+          "mean": 1,
+          "max": 1
+        }
+      },
+      "expressions": {
+        "rows": 3624,
+        "distinct": 25,
+        "extraCopies": 3599,
+        "repeatedRows": 3610,
+        "largest": 1215,
+        "largestShare": 0.3352649006622517,
+        "maskedFormsPerStructure": {
+          "min": 1,
+          "median": 1,
+          "mean": 144.6,
+          "max": 1213
+        },
+        "rootOperations": {
+          "*": 605,
+          "+": 679,
+          "-": 1094,
+          "/": 1246
+        },
+        "rootMajorityShare": 0.34381898454746135,
+        "depth": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.028973509933775,
+          "max": 4
+        },
+        "operations": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.0295253863134657,
+          "max": 4
+        },
+        "nestedRows": 99,
+        "withOperandPositions": {
+          "rows": 3624,
+          "distinct": 79,
+          "extraCopies": 3545,
+          "repeatedRows": 3575,
+          "largest": 620,
+          "largestShare": 0.17108167770419427,
+          "maskedFormsPerStructure": {
+            "min": 1,
+            "median": 1,
+            "mean": 45.75949367088607,
+            "max": 619
+          }
+        },
+        "repeatedValueRows": 53,
+        "unmatchedValueRows": 11,
+        "ambiguousPositionRows": 59
+      },
+      "facts": {
+        "rows": 0,
+        "distinct": 0,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 0,
+        "largestShare": null,
+        "maskedFormsPerStructure": null,
+        "premisesPerRow": null,
+        "reusedEntityRows": 0
+      }
+    },
+    "after": {
+      "rows": 1330,
+      "parents": {
+        "rows": 1330,
+        "distinct": 1330,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 1,
+        "largestShare": 0.0007518796992481203,
+        "missingRows": 0,
+        "inMultipleSplits": 0
+      },
+      "prompts": {
+        "normalized": {
+          "rows": 1330,
+          "distinct": 1329,
+          "extraCopies": 1,
+          "repeatedRows": 2,
+          "largest": 2,
+          "largestShare": 0.0015037593984962407,
+          "fiveGrams": {
+            "windows": 24760,
+            "distinct": 19078,
+            "shared": 1436,
+            "maxRows": 252
+          }
+        },
+        "numberMasked": {
+          "rows": 1330,
+          "distinct": 1325,
+          "extraCopies": 5,
+          "repeatedRows": 10,
+          "largest": 2,
+          "largestShare": 0.0015037593984962407,
+          "fiveGrams": {
+            "windows": 24760,
+            "distinct": 16061,
+            "shared": 2028,
+            "maxRows": 252
+          }
+        },
+        "tokensPerRow": {
+          "min": 13,
+          "median": 22,
+          "mean": 22.616541353383457,
+          "max": 63
+        },
+        "turnsPerRow": {
+          "min": 1,
+          "median": 1,
+          "mean": 1,
+          "max": 1
+        }
+      },
+      "expressions": {
+        "rows": 1330,
+        "distinct": 23,
+        "extraCopies": 1307,
+        "repeatedRows": 1318,
+        "largest": 476,
+        "largestShare": 0.35789473684210527,
+        "maskedFormsPerStructure": {
+          "min": 1,
+          "median": 1,
+          "mean": 57.608695652173914,
+          "max": 474
+        },
+        "rootOperations": {
+          "*": 164,
+          "+": 268,
+          "-": 394,
+          "/": 504
+        },
+        "rootMajorityShare": 0.37894736842105264,
+        "depth": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.0714285714285714,
+          "max": 4
+        },
+        "operations": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.0729323308270677,
+          "max": 4
+        },
+        "nestedRows": 91,
+        "withOperandPositions": {
+          "rows": 1330,
+          "distinct": 73,
+          "extraCopies": 1257,
+          "repeatedRows": 1284,
+          "largest": 271,
+          "largestShare": 0.2037593984962406,
+          "maskedFormsPerStructure": {
+            "min": 1,
+            "median": 1,
+            "mean": 18.15068493150685,
+            "max": 270
+          }
+        },
+        "repeatedValueRows": 25,
+        "unmatchedValueRows": 10,
+        "ambiguousPositionRows": 30
+      },
+      "facts": {
+        "rows": 0,
+        "distinct": 0,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 0,
+        "largestShare": null,
+        "maskedFormsPerStructure": null,
+        "premisesPerRow": null,
+        "reusedEntityRows": 0
+      }
+    },
+    "train": {
+      "rows": 1058,
+      "parents": {
+        "rows": 1058,
+        "distinct": 1058,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 1,
+        "largestShare": 0.000945179584120983,
+        "missingRows": 0,
+        "inMultipleSplits": 0
+      },
+      "prompts": {
+        "normalized": {
+          "rows": 1058,
+          "distinct": 1057,
+          "extraCopies": 1,
+          "repeatedRows": 2,
+          "largest": 2,
+          "largestShare": 0.001890359168241966,
+          "fiveGrams": {
+            "windows": 19696,
+            "distinct": 15396,
+            "shared": 1185,
+            "maxRows": 194
+          }
+        },
+        "numberMasked": {
+          "rows": 1058,
+          "distinct": 1054,
+          "extraCopies": 4,
+          "repeatedRows": 8,
+          "largest": 2,
+          "largestShare": 0.001890359168241966,
+          "fiveGrams": {
+            "windows": 19696,
+            "distinct": 13053,
+            "shared": 1701,
+            "maxRows": 194
+          }
+        },
+        "tokensPerRow": {
+          "min": 13,
+          "median": 22,
+          "mean": 22.61625708884688,
+          "max": 54
+        },
+        "turnsPerRow": {
+          "min": 1,
+          "median": 1,
+          "mean": 1,
+          "max": 1
+        }
+      },
+      "expressions": {
+        "rows": 1058,
+        "distinct": 21,
+        "extraCopies": 1037,
+        "repeatedRows": 1048,
+        "largest": 378,
+        "largestShare": 0.3572778827977316,
+        "maskedFormsPerStructure": {
+          "min": 1,
+          "median": 2,
+          "mean": 50.19047619047619,
+          "max": 376
+        },
+        "rootOperations": {
+          "*": 127,
+          "+": 215,
+          "-": 312,
+          "/": 404
+        },
+        "rootMajorityShare": 0.3818525519848771,
+        "depth": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.0746691871455576,
+          "max": 4
+        },
+        "operations": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.0756143667296787,
+          "max": 4
+        },
+        "nestedRows": 75,
+        "withOperandPositions": {
+          "rows": 1058,
+          "distinct": 65,
+          "extraCopies": 993,
+          "repeatedRows": 1017,
+          "largest": 220,
+          "largestShare": 0.20793950850661624,
+          "maskedFormsPerStructure": {
+            "min": 1,
+            "median": 1,
+            "mean": 16.215384615384615,
+            "max": 219
+          }
+        },
+        "repeatedValueRows": 18,
+        "unmatchedValueRows": 10,
+        "ambiguousPositionRows": 20
+      },
+      "facts": {
+        "rows": 0,
+        "distinct": 0,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 0,
+        "largestShare": null,
+        "maskedFormsPerStructure": null,
+        "premisesPerRow": null,
+        "reusedEntityRows": 0
+      }
+    },
+    "held": {
+      "rows": 272,
+      "parents": {
+        "rows": 272,
+        "distinct": 272,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 1,
+        "largestShare": 0.003676470588235294,
+        "missingRows": 0,
+        "inMultipleSplits": 0
+      },
+      "prompts": {
+        "normalized": {
+          "rows": 272,
+          "distinct": 272,
+          "extraCopies": 0,
+          "repeatedRows": 0,
+          "largest": 1,
+          "largestShare": 0.003676470588235294,
+          "fiveGrams": {
+            "windows": 5064,
+            "distinct": 4210,
+            "shared": 161,
+            "maxRows": 58
+          }
+        },
+        "numberMasked": {
+          "rows": 272,
+          "distinct": 271,
+          "extraCopies": 1,
+          "repeatedRows": 2,
+          "largest": 2,
+          "largestShare": 0.007352941176470588,
+          "fiveGrams": {
+            "windows": 5064,
+            "distinct": 3807,
+            "shared": 288,
+            "maxRows": 58
+          }
+        },
+        "tokensPerRow": {
+          "min": 13,
+          "median": 22,
+          "mean": 22.61764705882353,
+          "max": 63
+        },
+        "turnsPerRow": {
+          "min": 1,
+          "median": 1,
+          "mean": 1,
+          "max": 1
+        }
+      },
+      "expressions": {
+        "rows": 272,
+        "distinct": 11,
+        "extraCopies": 261,
+        "repeatedRows": 268,
+        "largest": 98,
+        "largestShare": 0.3602941176470588,
+        "maskedFormsPerStructure": {
+          "min": 1,
+          "median": 4,
+          "mean": 24.636363636363637,
+          "max": 98
+        },
+        "rootOperations": {
+          "*": 37,
+          "+": 53,
+          "-": 82,
+          "/": 100
+        },
+        "rootMajorityShare": 0.36764705882352944,
+        "depth": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.0588235294117647,
+          "max": 2
+        },
+        "operations": {
+          "min": 1,
+          "median": 1,
+          "mean": 1.0625,
+          "max": 3
+        },
+        "nestedRows": 16,
+        "withOperandPositions": {
+          "rows": 272,
+          "distinct": 23,
+          "extraCopies": 249,
+          "repeatedRows": 261,
+          "largest": 59,
+          "largestShare": 0.21691176470588236,
+          "maskedFormsPerStructure": {
+            "min": 1,
+            "median": 1,
+            "mean": 11.782608695652174,
+            "max": 59
+          }
+        },
+        "repeatedValueRows": 7,
+        "unmatchedValueRows": 0,
+        "ambiguousPositionRows": 10
+      },
+      "facts": {
+        "rows": 0,
+        "distinct": 0,
+        "extraCopies": 0,
+        "repeatedRows": 0,
+        "largest": 0,
+        "largestShare": null,
+        "maskedFormsPerStructure": null,
+        "premisesPerRow": null,
+        "reusedEntityRows": 0
+      }
+    }
+  }
+}
