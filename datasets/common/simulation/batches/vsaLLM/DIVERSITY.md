@@ -14,6 +14,36 @@ A row is a conversation or source problem. The wording columns count the **last 
 | [Recall](vsaLLM/dialogue-v1/) | 1,456 | 916 | 276 | 388 | 119 | 51 | 8 / 383 |
 | [Knowledge](vsaLLM/knowledge-v1/) | 1,052 | 641 | 85 | 64 | 10 | 2 | 0 / 585 |
 | [Updates](vsaLLM/updates-v1/) | 7,089 | 6,989 | 6,073 | 132 | 4,523 | 3,737 | 931 / 1,735 |
+| [Graph questions](proceduralVSA/graphs-v1/) | 1,026 | 813 | 149 | 180 | 87 | 1 | 15 / 213 |
+
+## How much of the variation is in the question?
+
+Run `node training/inspect-circuit-phrasing.mjs --syntax` through pworker. The last segment of a message is a closer proxy for the question when the setup and question share a turn. The coarse form preserves function words and positions of quantities or annotated entities and collapses consecutive content words. The syntax signature keeps chunk roles, negation, links and changes of request from the original utterance, with no content strings. These are different projections. Either can merge unrelated meanings or separate equivalent ones. The chunker SHA-256 was `cd2d8b473b8488cc2bf675a1673be5f37fc82f92ca3d7edfc22f5471896ff2cf`.
+
+| Training sample | Observations | Coarse forms | Syntax signatures | Most common syntax, rows |
+|---|---:|---:|---:|---:|
+| Relation setup segments | 4,470 | 35 | 116 | 1,013 |
+| Relation final segments | 1,895 | 28 | 74 | 321 |
+| MAWPS whole messages | 1,058 | 181 | 286 | 147 |
+| MAWPS final segments | 1,058 | 164 | 214 | 193 |
+| GSM8K whole messages | 1,829 | 1,826 | 1,822 | 3 |
+| GSM8K final segments | 1,829 | 1,555 | 1,139 | 89 |
+| Graph setup segments | 3,155 | 14 | 31 | 1,590 |
+| Graph final segments | 1,026 | 11 | 20 | 384 |
+| Recall final segments | 1,456 | 165 | 104 | 388 |
+| Knowledge final segments | 1,052 | 75 | 77 | 86 |
+| Turns with any annotated update | 19,769 | 13,182 | 10,354 | 359 |
+| Turns with an annotated replacement | 1,874 | 1,726 | 1,547 | 18 |
+
+MAWPS contains 903 training messages sharing a coarse whole-message form with another parent. **No coarse whole-message form occurs with two calculation trees.** Only two messages have a full syntax signature that occurs with more than one tree. This permits a shortcut. It does not establish whether a fitted policy uses it. Examine matched examples in both directions, preserving the operation while varying phrasing and preserving the construction while changing the required operation. GSM8K has the opposite problem. Most whole-message forms are unique and 450 trees have only a single source problem.
+
+The graph split holds out 161 named graphs. Only five graph and ordered question shapes are new, in 15 layouts. Always report the number of distinct worlds beside the number of messages. A constant positive answer on reachability alone would match 38 of the 39 held reachability worlds.
+
+The 19,769 labeled update turns have 605 distinct combinations of dataset, field and replacement status, with 300 such combinations among replacement turns. Of the 26,983 labeled changes, 35 have boundaries that cannot be represented as complete reader tokens. These counts use the annotated occurrence in its own turn.
+
+## Historical selection bias
+
+`node training/inspect-circuit-diversity.mjs --historical-mawps` joins the 544 MAWPS rows of the historical v7 training file to the pinned raw source by ID. Of the 543 exactly verifiable calculations, 524 end in subtraction, including 523 single subtractions. The other roots are 17 additions and two divisions. One row has no exactly verified expression. This describes the old selected subset only. The original file is unchanged.
 
 ## What the measurements mean
 
